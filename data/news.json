@@ -1,12 +1,30 @@
 [
   {
-    "id": "news-feed-60be50c8b1",
+    "id": "news-feed-6f7a48e3b7",
+    "topic": "구글",
+    "tag": "업계",
+    "content": "‘구글 딥마인드 AI 해커톤’ 성료…설명으로 찾는 ‘어디예요?’ 등 수상",
+    "date": "2026-11-28",
+    "source": "위런치",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jcllIWmdybERhSWh1cmsxc1FsbGRTVEpWclBZUEtQQzZ5RWJQT3Z2N3p4RjNibkhJc000TkVoUGwtN2lwOWZValh5Z1Z2WFBJZ0hDZDRNbGM2NVBlN1lHTVk0SC0?oc=5"
+  },
+  {
+    "id": "news-feed-ae5537b6ae",
     "topic": "AI 코딩 도구",
     "tag": "업계",
-    "content": "Refact.ai – 오픈 소스 AI 코딩 에이전트, IDE 채팅 및 도구 연동",
+    "content": "밀양시시설관리공단, 네이처에코리움 자체 개발 ‘생체모방 AI 코딩교육’ 성황리 마무리",
     "date": "2026-11-28",
-    "source": "quasa.io",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWo3dFdEeUFMRF96aUJ0dm5FMXhRdVgxZ252dGcxMm54c3ltYW5Na3A2VjdoLVpNenhKalJUcGZSRHlXZXk4NzNRZTFHOFpzZkMzZE9DYWFzVk5OVDh6WmIwRU5pZnhaZ1dSLTlOUmRRSU9va3NjNWtxbWgza3FUTHU3eUhDQVVGbEJkYzNBdGFrWkpYOVA2TnBobUo?oc=5"
+    "source": "뉴스경남",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41VE9ib2RoZHRacmljX1l1ODVPbXh0azVLSXhuenJaUWpEOUx2cjBVaFlEUWJIQjRpblJWWE5ablk2ZjI2T1V0TTI5VUpXZ19nTW1lMXdRVGR5bWRxLUMwVTVoS3Z4N2hp?oc=5"
+  },
+  {
+    "id": "news-feed-80ac1b614d",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "아모레퍼시픽, 제3회 바이브 코딩 해커톤서 피지컬 AI 안전장비 대상",
+    "date": "2026-11-28",
+    "source": "위런치",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpR3F5N2xJOTF6RXhIM0JpWXJaQXd0Wkp4YW8tWk5jYllidHNVSk1LSTZRUWdfWGdSSFNlTzNuN3Y5QzNFazNUSHJVOXlFOHFFbVBXdE1jYS1uZGUzZFYzaFJvR0U?oc=5"
   },
   {
     "id": "news-feed-8f96f94a68",
@@ -16,15 +34,6 @@
     "date": "2026-11-27",
     "source": "CIO",
     "url": "https://www.cio.com/article/4250252/how-adesso-is-coping-with-the-ai-cost-spiral.html"
-  },
-  {
-    "id": "news-feed-66fdbe0ef8",
-    "topic": "AI 공모전",
-    "tag": "업계",
-    "content": "예스코, 임직원 ‘2026 AI 공모전’ 성료 … 3~4주 걸리던 업무 ‘10분’ 만에",
-    "date": "2026-11-27",
-    "source": "에너지코리아뉴스",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TREIzM0dMdUJlRWxxcVNISEMtcXVZZGRVNFJMcGFBUjVIdFQ4dnZueDRSUUExOW40aDladVZERWV1Vl9wSC0wOTlrSENfcmFnSmo4bDJnX00taW96Ul81WWxaaE1aQkVmTE9WUU12dmQ?oc=5"
   },
   {
     "id": "news-feed-ce218a1f03",
@@ -72,31 +81,22 @@
     "url": "https://www.cio.com/article/4252552/i-built-an-ai-agent-it-broke-my-assumptions-about-my-own-team.html"
   },
   {
-    "id": "news-feed-aeb6fa547b",
+    "id": "news-feed-f58f3a0b5d",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "동양생명·ABL생명, 개발자 70명 ‘AI 해커톤’",
+    "date": "2026-11-25",
+    "source": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xd1JjYW93NEIwd1JxV2Iwbk1XWXAxS1U0dnhIbTVSTjRKYlFXb24tYVNEQzZUQ2ttd2FSNElOdEZzY3htdTU0cXFGR2ZDamRlRm1YMTVxWTJFaHdFVWYyemstdEpvdktrSUM4Y3Y0dGpoWVYxZmlV0gF3QVVfeXFMTnF3UmNhb3c0QjB3UnFXYjBuTVdZcDFLVTR2eEhtNVJONEpiUVdvbi1hU0RDNlRDa213YVI0SU50RnNjeG11NTRxcUZHZkNqZGVGbVgxNXFZMkVod0VVZjJ6ay10Sm92S2tJQzhjdjR0amhZVjFmaVU?oc=5"
+  },
+  {
+    "id": "news-feed-6bfcb97228",
     "topic": "AI 코딩 도구",
     "tag": "업계",
-    "content": "동양생명·ABL생명, 통합 앞두고 AI 코딩 해커톤 공동 개최",
+    "content": "감염 8분 만에 훔친 계정 로그인... 클릭픽스와 원격 도구, AI 코딩 도구까지 공격 통로",
     "date": "2026-11-25",
-    "source": "서울타임즈뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DXzEydUtlTURPV1E1bTlzcXlwQTlZVkZiX2x5cmh2YlRaZ2NlZzlFY3J5WGdZZ3U1cTI2cG52QzNwZ1BFX285dHhsUjRHWERBelF1OFhxeEdYRGoybjE2YUQwN2hpNm9hYnU4?oc=5"
-  },
-  {
-    "id": "news-feed-9d185c34f3",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "한진, 물류 실무자 참여 AI 해커톤 ‘커넥톤’ 개최",
-    "date": "2026-11-25",
-    "source": "물류신문",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80cEZZbUljNFQxLTN1MVVvcmlfaEM5aXEwaWViNEtVTXZJYjhlQmF4SFFJNTJ0M3p0YVp1WHVQVHhkYzA3R2pBeC1PMG5ncnZYMGhabU0xNmt5QlctaFJ6azk4NzhDcjdrbjhN?oc=5"
-  },
-  {
-    "id": "news-feed-97b29b0a99",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "동양·ABL생명, AI 네이티브 통합 가속...개발자 70명 AI코딩 해커톤",
-    "date": "2026-11-25",
-    "source": "뉴스로드",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EZVFxNE53QTFURlRLRG9YYktPcFZFRkZMeWNJRHQ4Q01pOVlQSHV6ZUpMcW11M1hMdnBNaC1zWC1lQWZJWGc3eGlDTjJ0Z1FQTEp5R2tmZk9yRTFtS2ZuRjAxT1dwMXdkMGVr0gFvQVVfeXFMT0tHZU50QTBwWE5rQmZ5bHQwajNXYzNnLTE4OUQ4dVNCZmlod0pOMWFJZHpWSV9sSERuUXhNemladUNHeU5aTDE1Y2EtSFU3MVM5VUxKN0UwYnhINkhZakUtQVZiNFUtN2dmY3NISGRn?oc=5"
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkb3ZIelZBX0MybFVZM1VHYXVjTHl3dFEycGdmeU82ajhtcHZTV0hYNDRkczR1OUxIUzhSRlVDQkxpLS1Dd1BTdFAxTG1qemFwY084Q2NXTkpuWFVRby1Wd1pZWjVzRkpCS2NR?oc=5"
   },
   {
     "id": "news-feed-dc1728f916",
