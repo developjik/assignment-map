@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-30",
+  "postings": [
+    {
+      "id": "jobkorea:50083974",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "m GI_Read(2026-11-30, 50083974): 넷마블 AI엔지니어(게임 에이전트 VLM/음성AI TTS·ASR) 공고 제목 옆 '마감' 표기 — 마감일 2026-11-29 경과 실측(11-29 D-0 당일 생존 확인분)",
+          "field": "policy"
+        }
+      ]
+    },
+    {
+      "id": "jobkorea:50328375",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "m GI_Read(2026-11-30, 50328375): 문피아 웹툰 PD 공고 제목 옆 '마감' 표기 — 마감일 2026-11-29 경과 실측(11-29 D-0 '오늘마감' 생존 확인분)",
+          "field": "policy"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wevity:112518-qwen-autorag-hackathon",
+      "status": "closed",
+      "evidence": [
+        "위비티 상세 fetch(2026-11-30, ix 112518): period_raw '2026-11-23 ~ 2026-11-29 D+0' — 마감일 11-29 경과, 배지 D+ = 종결 실측"
+      ]
+    },
+    {
+      "id": "wevity:112294-seoul-tourism-prompton",
+      "status": "closed",
+      "evidence": [
+        "위비티 상세 fetch(2026-11-30, ix 112294): period_raw '2026-11-10 ~ 2026-11-29 D+0' — 마감일 11-29 경과, 배지 D+ = 종결 실측"
+      ]
+    },
+    {
+      "id": "ko-0038",
+      "status": "closed",
+      "evidence": [
+        "위비티 상세 fetch(2026-11-30, ix 112474): period_raw '2026-11-19 ~ 2026-11-29 D+0' — INNO-CODER AI HACKATHON 마감일 11-29 경과, 배지 D+ = 종결 실측(11-29 D-0 당일 생존 확인분)"
+      ]
+    }
+  ],
+  "checked": [
+    { "id": "wevity:111903-maekyung-ai-ad", "via": "detail", "note": "매경 AI 광고 공모전 대표행 D-1(11-30 마감) 당일 생존 — ix 111903" },
+    { "id": "wevity:112142-cliip-ai-webtoon-video", "via": "detail", "note": "CLIIP AI 웹툰 영상화 D-1(11-30 마감) 당일 생존" },
+    { "id": "wevity:112221-gimcheon-saeksaek-ai", "via": "detail", "note": "김천 삼색이수 AI 영상·웹툰 D-1(11-30 마감) 당일 생존" },
+    { "id": "wevity:112307-kiturami-ai-shorts", "via": "detail", "note": "귀뚜라미 AI 숏폼 D-1(11-30 마감) 당일 생존 — 제목 '(내용 수정)' 표기 관측(내용 수준, 정책 변경 아님)" },
+    { "id": "wevity:112236-daegu-local-ai-ground", "via": "detail", "note": "대구 로컬AI그라운드 D-1(11-30 마감) 당일 생존" },
+    { "id": "wevity:112184-suwon-ai-video", "via": "detail", "note": "수원 AI동영상 공모전 D-1(11-30 마감) 당일 생존" },
+    { "id": "wevity:112280-pipc-ai-shorts", "via": "detail", "note": "개인정보 보호 숏폼 D-1(11-30 마감) 당일 생존" },
+    { "id": "wevity:112493-postech-ai-fusion-idea", "via": "detail", "note": "포스텍 AI·데이터 융복합 아이디어 D-1(11-30 마감) 당일 생존" },
+    { "id": "wevity:112160-ksponco-publicdata", "via": "detail", "note": "체육공공데이터 경진대회 D-2(12-01 마감) 생존 — 내일 종결 감시" },
+    { "id": "ko-0030", "via": "detail", "note": "문경시 관광 AI영상 공모전 씽유 브라우저 렌더 — 접수기간 2026-10-30~11-30 '마감임박' D-0 당일 생존, 내일 종결 감시" },
+    { "id": "global-0023", "via": "api", "note": "STEM2Connect Devpost open 리스트 잔존 — 마감 11-29 경과에도 리스트 유지(리스트 이탈 시 종결), 내일 재확인" },
+    { "id": "global-0049", "via": "api", "note": "#BuildHybridAI Devpost open 리스트 잔존 — 11-30 마감 D-0 당일 생존" },
+    { "id": "kaggle:playground-series-s6e11", "via": "api", "note": "kaggle API deadline 2026-12-01 유지 — D-1 생존, 내일 종결 감시" },
+    { "id": "kaggle:gemma-4-developer-agent", "via": "api", "note": "kaggle API deadline 2026-12-03 유지 — D-3 마감 임박" },
+    { "id": "jobkorea:50426839", "via": "detail", "note": "셀트리온 m GI_Read '오늘마감' — D-0(11-30 마감) 당일 생존, 내일 종결 감시" },
+    { "id": "jobkorea:50394279", "via": "detail", "note": "노아에이티에스 m GI_Read '오늘마감' — D-0 당일 생존 + 상세 fetch로 사전과제 배포 12-03·제출 12-04~07 일정 재확인(변경 없음)" },
+    { "id": "jobkorea:50436083", "via": "search-exposure", "note": "아이디스 D-7(12-07 마감) — m검색 '사전과제' 노출" },
+    { "id": "jobkorea:50442219", "via": "search-exposure", "note": "펜타시큐리티 재등록 D-57(2027-01-26) — m검색 노출" },
+    { "id": "jobkorea:50394136", "via": "search-exposure", "note": "에이블리 인턴(사전과제) D-49 — m검색 노출" },
+    { "id": "jobkorea:50446317", "via": "search-exposure", "note": "고투엑스 AladdinX 경진대회 연계 PM D-14(12-14 마감) — m검색 '바이브코딩' 노출" },
+    { "id": "jobkorea:50441614", "via": "search-exposure", "note": "잉카인터넷 바이브코딩 PO D-57(2027-01-26) — m검색 노출" },
+    { "id": "jobkorea:50411795", "via": "search-exposure", "note": "한프카 플랫폼 개발자 D-6(12-06) — m검색+원티드 '사전과제' 동시 노출" },
+    { "id": "jobkorea:50275870", "via": "search-exposure", "note": "비오앰 AI Native/바이브코딩 풀스택 상시 — m검색 '바이브코딩' 노출" },
+    { "id": "jobkorea:50367740", "via": "search-exposure", "note": "미림미디어랩 AI 빌더랩 멘토 '오늘마감' D-0 — 교육/멘토링 광고 계열(미추적)" }
+  ],
+  "sources": [
+    {
+      "id": "queue-consumption",
+      "method": "file",
+      "pages": 0,
+      "result": "queue/2026-11-29(가드 페일오버분 잔여) 1후보 + coldscan 2026-11-30 5후보 = 6후보 소비 — 채택 0, 미채택 6: [11-29 잔여 devpost] WHAT THE HACK 2026($1,900·period Nov 28-29 마감경과) · [11-30 devpost 5] Innovate for Impact 'Open to students worldwide' 학생한정 · Artificiathon 2026 'open to Monta Vista High Schoolers' 고교한정 · HACKRISE'26 'College students only' 학생한정 · ECWoC(Winter of Code) Devpost 구조화 필드 'Students only'·비AI 오픈소스 프로그램·3 비현금상금·참가 2명 · BC Hacks '26 Nov 29 단일일 마감경과. 소비 날짜 파일 2개 삭제, _ledger.json 보존"
+    },
+    {
+      "id": "wevity-fetch",
+      "method": "coldscan gp 전수 스윕 + 파서",
+      "pages": 0,
+      "result": "coldscan gp 120p 스윕(11-29 PR #34 상한 인상 반영) — 유니크 ix 1,800 관측, 신규 관련 후보 0. 마감 배치 실측: D+0 2(Qwen AutoRAG 112518·서울관광 프롬프톤 112294)·INNO-CODER 112474 D+0·D-1 8(매경·CLIIP·김천·귀뚜라미·대구·수원·PIPC·포스텍 11-30 마감 전원 당일 생존)·체육공공데이터 112160 D-2(12-01)"
+    },
+    {
+      "id": "devpost-api",
+      "method": "fetch+parser 8p + rules 페이지 fetch",
+      "pages": 0,
+      "result": "open 63건(밴드 내) — 큐 5후보 전부 미채택(학생한정 4·마감경과 1, /rules 정적 fetch로 eligibility 실측). STEM2Connect open 리스트 잔존(11-29 마감 경과·이탈 시 종결)·#BuildHybridAI 11-30 마감 잔존"
+    },
+    {
+      "id": "daker-api",
+      "method": "coldscan fetch+parser",
+      "pages": 0,
+      "result": "24건(밴드 내) — 신규 0, 상태 변화 0"
+    },
+    {
+      "id": "hn-algolia-hiring",
+      "method": "fetch",
+      "pages": 0,
+      "result": "nbHits 514(밴드 내) — 11월 스레드 50338728 유지, 신규 스레드 없음. 12/1 T3 전체 파싱 예정"
+    },
+    {
+      "id": "gnews-kr-1~5,en",
+      "method": "fetch RSS 6피드",
+      "pages": 0,
+      "result": "6피드 패치 — 최근 4일 신선도+화이트리스트 매칭 4건 전부 기업 내부 세미나(HLB그룹 2·솔트웨어 AWS) 비참여형, 채택 0. kr-3·kr-4 피드 0건(주말 정체)"
+    },
+    {
+      "id": "devto-hackathons",
+      "method": "fetch + 보조 API",
+      "pages": 0,
+      "result": "/hackathons 스크레이프 0슬러그(CSR 셸) → /api/articles?tag=hackathon 10아티클 — 전부 종료 해커톤 참가자 후기 글(HackEPS·Kiro 등), 후보 0"
+    },
+    {
+      "id": "vercel-atom,supabase-rss,cloudflare-blog-rss",
+      "method": "fetch RSS",
+      "pages": 0,
+      "result": "해커톤/경진 필터 신규 0 — vercel 100타이틀 0·supabase 449중 8일 내 매칭 0·cloudflare 20 타이틀 0"
+    },
+    {
+      "id": "kaggle-api",
+      "method": "node collector/kaggle_fetch.mjs 2",
+      "pages": 0,
+      "result": "22대회(인증 fetch 성공) — Getting Started 11 제외 실질 11 전부 기추적·open 유지, 신규 0·마감 변화 0. s6e11 12-01·Gemma 4 $75K 12-03·enveda 12-15 감시"
+    },
+    {
+      "id": "jobkorea-mobile",
+      "method": "m검색 fetch 2키워드 + m GI_Read + GI_Read_Comt_Ifrm fetch",
+      "pages": 0,
+      "result": "'사전과제' 784건·30/p + '바이브코딩' 175건·30/p. 신규 판정 = gno > 전일 최대 50446317 → 0건(양 키워드 최대치 50446317 = 전일과 동일). 미추적 노출은 전부 기판정분(흰곰 FE/BE 과제전형 부재·이트라이브·파고다 교육광고·NC 아트 직군 노이즈). 종결 실측 2(넷마블 50083974·문피아 50328375 '마감' 표기). 노아 50394279 상세 fetch로 사전과제 배부 일정 재확인"
+    },
+    {
+      "id": "wanted",
+      "method": "browser 검색 2",
+      "pages": 2,
+      "result": "'사전과제' 4건 — 큐피스트(wd381276)·한프카 기추적, 인터엑스 B2G 정부과제 PM·마인드브이알 R&D 노이즈(전일과 동일 고정 세트). 'AI 과제' 1,000건 전부 정부과제 컨설팅/PM 노이즈(고정 패턴 재확인). 채택 0·변경 0"
+    },
+    {
+      "id": "jumpit",
+      "method": "browser CSR",
+      "pages": 1,
+      "result": "'사전과제' 80건 — 관련도순 상위 전부 기술스택 OR 노이즈(고정 패턴), 신규 0"
+    },
+    {
+      "id": "thinkyou-detail",
+      "method": "browser 렌더",
+      "pages": 1,
+      "result": "문경 ko-0030 렌더 정상 — 접수기간 2026-10-30~11-30 '마감임박' D-0 생존. 씽유 fetch는 전멸 유지(브라우저 필수 재확인)"
+    },
+    {
+      "id": "canary",
+      "method": "cli",
+      "pages": 0,
+      "result": "CANARY 6 OK + VIOLATION 1(wevity-sweep-unique-ix 1,800 vs 밴드 600~1,400) — 120p 상한 인상(PR #34) 후 첫 실측, 90p 기준 밴드와 측정 길이 불일치 + 리스트 유기적 성장. 정상 페이지 파싱(15/p)으로 fetch 붕괴 아님 — 12/1 T3 밴드 재조정 확정 예정. 잡코리아 사전과제 784(300~1500)·30/p(20~50)·devpost 63(30~150)·daker 24(10~50)·hn 514(400~700) 전부 밴드 내"
+    }
+  ],
+  "notes": "11-30 정상 런(03:00 KST 주 루틴 — 11-29 페일오버 가드 대비, 연속 무런 아님·last_run 11-29 1일 갭 정상). 신규 공고 0 / 신규 이벤트 0 / 정책 변경 0 / 종결 5(공고 2: 넷마블 AI엔지니어 50083974·문피아 웹툰PD 50328375 m GI_Read '마감' 실측 · 이벤트 3: Qwen AutoRAG 112518 D+0·서울관광 프롬프톤 112294 D+0·INNO-CODER ko-0038 D+0 전부 위비티 상세 fetch 종결 실측) / needs_review 0 / 방문 4/80(원티드 2·점핏 1·씽유 1 — 마감 배치·상세 전부 fetch 경로 0페이지) / checked 24건 / queue 6후보 소비(채택 0 — devpost 5 전부 학생한정 4·마감경과 1, /rules 정적 fetch eligibility 실측) / D-3 임박 17(이벤트 15: 11-30 마감 10[매경·CLIIP·김천·문경·귀뚜라미·대구·수원·PIPC·포스텍·#BuildHybridAI 전원 D-0 당일 생존 실측] + 12-01 2[체육공공데이터 D-2·kaggle s6e11] + 12-02 1[Gemini Tasks] + 12-03 2[에이전트-F·Gemma 4] · 공고 2: 노아 50394279·셀트리온 50426839 '오늘마감' D-0 생존) / CANARY 6 OK + 1 VIOLATION(wevity 1,800@120p — PR #34 상한 인상 후 측정 길이 변화+유기적 성장, 12/1 T3 밴드 재조정) / 노아 사전과제 배부 일정 재확인(배포 12-03·제출 12-04~07 변경 없음) / STEM2Connect 마감 경과에도 Devpost open 리스트 잔존 — 이탈 시 종결(내일 재확인). 매경 dedupe 그림자행 112073 open 유지(병합 정상). 다음 런 지시: (1) 12-01 종결 batch — 11-30 마감 12건(위비티 D+0 예정 8·매경 대표행·문경 ko-0030 씽유·#BuildHybridAI devpost 이탈 여부) + 셀트리온 50426839·노아 50394279 잡코리아 '마감' 실측 + s6e11·체육공공데이터 112160 종결 (2) 12/1 T3(화): HN 12월 스레드 파싱 + 소스 성과 리포 source_family 기준 + festa·taikai·naver-recruit 퇴출·wishket 제거 + gnews kr-2·3·4 이관 검토 + kaggle 백필 완료 보고 + encode-club 판정 정정 반영 + 콜드스탠바이 falsifier + CANARY 위비티 밴드 재조정(1,800@120p 실측 반영) (3) 노아 사전과제 배부 12-03 감시 (4) 고투엑스 AladdinX challenge.vibe-x.app 사전신청 추적(12-14 접수 마감). 실패 소스: 없음(T0 전 소스 정상 — taikai·wishket·naver-recruit·festa·dacon·씽유-fetch·링커리어·MLH는 월요 T2 비대상, 11-28 토 T2 판정분 유지)"
+}

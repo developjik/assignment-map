@@ -852,7 +852,7 @@
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
     "last_checked": "2026-11-29",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-10-24",
@@ -1035,24 +1035,30 @@
     "ai_policy": "unspecified",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-11-07): '전형절차 ㆍ서류전형 > AI 역량검사 > 1차면접 > 2차면접 > 검진/처우 > 최종합격 유의사항 * 직무에 따라 코딩테스트, 사전과제가 있을 수 있으며 별도 안내 예정입니다' — 조건부 사전과제(SOOP 계열과 유사한 조건부 문구)",
-        "field": "assignment"
+        "quote": "m GI_Read(2026-11-30, 50083974): 넷마블 AI엔지니어(게임 에이전트 VLM/음성AI TTS·ASR) 공고 제목 옆 '마감' 표기 — 마감일 2026-11-29 경과 실측(11-29 D-0 당일 생존 확인분)",
+        "field": "policy"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50083974",
     "deadline": "2026-11-29",
-    "status": "open",
+    "status": "closed",
     "review": "needs_review",
     "note": "조건부 코딩테스트/사전과제 + AI 역량검사 전형. 게임 에이전트(VLM)·음성 AI 포지션",
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-07",
-    "last_checked": "2026-11-29",
-    "check_cadence": "daily",
+    "last_seen": "2026-11-30",
+    "last_checked": "2026-11-30",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-10-25",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-11-30",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -1738,7 +1744,7 @@
     "note": "잡코리아 '바이브코딩' 검색 히트 — 전형절차 자체 과제 단계는 없으나 AI 산출물 포트폴리오 제출이 지원 필수요건",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1995,24 +2001,30 @@
     "ai_policy": "unspecified",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-11-12): 전형절차 '서류전형 > 사전 과제 > 1차면접(기업문화적합도 검사) > 2차면접 > 최종합격' + '사전과제 서류 전형 합격 후 사전과제가 진행됩니다' — 사전과제 단계 명시, AI 언급 없음. 접수 ~2026-11-29(D-17)",
-        "field": "assignment"
+        "quote": "m GI_Read(2026-11-30, 50328375): 문피아 웹툰 PD 공고 제목 옆 '마감' 표기 — 마감일 2026-11-29 경과 실측(11-29 D-0 '오늘마감' 생존 확인분)",
+        "field": "policy"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50328375",
     "deadline": "2026-11-29",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "잡코리아 '사전과제' 검색 히트 — 마감 종결된 문피아 50193361의 후속 신규 공고",
     "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
-    "last_checked": "2026-11-29",
-    "check_cadence": "daily",
+    "last_seen": "2026-11-30",
+    "last_checked": "2026-11-30",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-12",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-11-30",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ],
     "duplicates": [
@@ -2430,7 +2442,7 @@
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -2547,7 +2559,7 @@
     "note": "m검색 '사전과제'+'바이브코딩' 동시 히트(11-24 등록, D-4). 멀티트랙 통합 공고 — 사전과제는 AI Scientist 트랙, vibe/AI 역량은 AI Enablement 트랙",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -2659,7 +2671,7 @@
     "note": "m검색 '사전과제' 신규 — 영상보안 업체 다부문 수시채용, 과제+AI 도구 경험 우대 병존",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -2695,7 +2707,7 @@
     "note": "50251589(11-26 마감)의 재등록 — gno 교체로 마감 2개월 연장, 종결된 구 공고 대체",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2786,7 +2798,7 @@
     "note": "m검색 '사전과제' 재노출(기판정 없음 확인) — 커머스 유니콘 에이블리, 영업직 사전과제 전형",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2828,8 +2840,8 @@
     "note": "m검색 '바이브코딩' 11-27 등록 D-15 — 매경×고투엑스 경진대회 연계 채용. 기존 인턴빌더 공고 50399595(2027-01-18)와 별개 포지션·별개 마감(제목 토큰 포함관계 아님 — dedupe 비병합). 파이널 실무 전형 2027-03-12 매일경제 대강당(3시간 현장 앱 제작)",
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-11-29",
-    "check_cadence": "weekly",
+    "last_checked": "2026-11-30",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-11-29",
@@ -2869,7 +2881,7 @@
     "note": "m검색 '바이브코딩' 발굴 — AI 제약 포트폴리오 필수 제출(사전과제성). 같은 키워드의 이트라이브(AI 결과물 명시 '권유'·인적성 전형)·흰곰 FE/BE·티엔블루는 과제 전형 부재로 미채택",
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "weekly",
     "history": [
       {

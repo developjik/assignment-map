@@ -2198,8 +2198,8 @@
     "source": "devpost",
     "review": "auto",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-11-29",
-    "check_cadence": "daily",
+    "last_checked": "2026-11-30",
+    "check_cadence": "archive_candidate",
     "history": [
       {
         "date": "2026-10-25",
@@ -3185,7 +3185,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -3860,7 +3860,7 @@
     ],
     "source": "wevity",
     "first_seen": "2026-11-05",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -4335,7 +4335,7 @@
     ],
     "source": "wevity",
     "first_seen": "2026-11-07",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -4514,7 +4514,7 @@
     ],
     "source": "thinkyou",
     "first_seen": "2026-11-07",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -4806,7 +4806,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -4949,7 +4949,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -5012,7 +5012,7 @@
     "review": "confirmed",
     "note": "ix 112184가 추적 max 112221보다 낮은 활성 AI 공모전 — 11-07~09 스윕 누락 추정, 금일 갭복구 전수 스윕으로 발견·편입",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -5258,21 +5258,27 @@
     "apply_deadline": "2026-11-29",
     "submit_deadline": "2026-11-29",
     "result_date": null,
-    "status": "open",
+    "status": "closed",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112294",
     "evidence": [
-      "위비티 112294 리스팅·상세(2026-11-15): '접수기간 2026-11-10 ~ 2026-11-29 D-15' + '2026 서울관광 프롬프톤' + 홈페이지 sto.or.kr AI혁신팀 참가자 모집 공고 링크 — 프롬프트 활용 관광 콘텐츠 공모"
+      "위비티 상세 fetch(2026-11-30, ix 112294): period_raw '2026-11-10 ~ 2026-11-29 D+0' — 마감일 11-29 경과, 배지 D+ = 종결 실측"
     ],
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-29",
-    "check_cadence": "daily",
+    "last_checked": "2026-11-30",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-15",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-11-30",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -5328,7 +5334,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -5396,7 +5402,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -5556,7 +5562,7 @@
     "note": "홈페이지 https://smartcity-ai.kr/",
     "first_seen": "2026-11-17",
     "last_checked": "2026-11-29",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "review": "auto",
     "history": [
       {
@@ -5691,21 +5697,27 @@
     "apply_deadline": "2026-11-29",
     "submit_deadline": "2026-11-29",
     "result_date": "2026-12-06",
-    "status": "open",
+    "status": "closed",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112474",
     "evidence": [
-      "위비티 상세(2026-11-20): '일상 속 아이디어를 AI로 웹, 앱 서비스로 만들어 보는 1박 2일 해커톤입니다. 코딩을 한 번도 안 해 봤어도 괜찮습니다. AI에게 말로 설명하며 내 서비스를 직접 만들어 봅니다' + '주최 측 제공 AI 플랫폼 사용' — 접수 2026.11.19~11.29(접수순 10개 팀 내외), 해커톤 12.5(토)~12.6(일) 울산 관내 호텔. 지원자격 '고등학생, 대학생 재학생 및 예비창업자 / 팀원 중 1명 이상이 울산에 거주하거나 울산 소재 학교에 재학 중이면 타지역 팀원도 참여 가능' — 1박 2일 숙박·식사 제공"
+      "위비티 상세 fetch(2026-11-30, ix 112474): period_raw '2026-11-19 ~ 2026-11-29 D+0' — INNO-CODER AI HACKATHON 마감일 11-29 경과, 배지 D+ = 종결 실측(11-29 D-0 당일 생존 확인분)"
     ],
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-20",
-    "last_checked": "2026-11-29",
-    "check_cadence": "daily",
+    "last_checked": "2026-11-30",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-20",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-11-30",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -5862,7 +5874,7 @@
     "review": "confirmed",
     "note": "AI 미언급(unknown). 분야 웹/모바일/IT — 공공데이터 57종",
     "first_seen": "2026-11-21",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -5952,22 +5964,28 @@
     "hiring_link": false,
     "apply_deadline": "2026-11-29",
     "submit_deadline": "2026-11-29",
-    "status": "open",
+    "status": "closed",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112518",
     "evidence": [
-      "위비티 상세(2026-11-26, ix 112518): 접수기간 2026-11-23~11-29 D-3, 총상금 3천만원, 분야 웹/모바일, '전체 누구나 참여' — Qwen·AutoRAG 기반 AI 해커톤"
+      "위비티 상세 fetch(2026-11-30, ix 112518): period_raw '2026-11-23 ~ 2026-11-29 D+0' — 마감일 11-29 경과, 배지 D+ = 종결 실측"
     ],
     "source": "wevity",
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan 후보 채택 — D-3 마감 임박, 금일 채택 최대 상금(3천만원)",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-29",
-    "check_cadence": "daily",
+    "last_checked": "2026-11-30",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-26",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-11-30",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -6054,7 +6072,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-25 coldscan 후보 채택 — D-4 마감 임박",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -6272,7 +6290,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 판정 1순위(오너 결정) — 원장 11-22 흡수분, D-5 마감",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
@@ -6334,7 +6352,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — Playground 판정 대상(마감 D-3)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-11-30",
     "check_cadence": "daily",
     "history": [
       {
