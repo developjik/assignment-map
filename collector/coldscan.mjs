@@ -128,7 +128,7 @@ async function sweep() {
   // wevity gp 전수 — 빈 페이지까지(상한 90p). 매너: 페이지 사이 300ms.
   try {
     const items = []; let pages = 0;
-    for (let gp = 1; gp <= 90; gp++) {
+    for (let gp = 1; gp <= 120; gp++) {  // 2026-11-29 실측: 리스트 100p·1,500 ix 성장 — 90p 하드캡이 gp 101~ 관측 사각
       const html = await fetchText(`https://www.wevity.com/?c=find&s=1&gp=${gp}`);
       const r = parseWevityList(html);
       pages++;
