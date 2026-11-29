@@ -19,7 +19,7 @@
     ],
     "source": "thinkyou",
     "first_seen": "2026-10-24",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "archive_candidate",
     "review": "confirmed",
     "history": [
@@ -1302,7 +1302,7 @@
     ],
     "source": "devpost",
     "first_seen": "2026-10-24",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "review": "confirmed",
     "history": [
@@ -1370,7 +1370,7 @@
     ],
     "source": "devpost",
     "first_seen": "2026-10-24",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "review": "confirmed",
     "history": [
@@ -2198,7 +2198,7 @@
     "source": "devpost",
     "review": "auto",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -2467,7 +2467,7 @@
     "source": "devpost",
     "review": "auto",
     "first_seen": "2026-10-26",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -2512,7 +2512,7 @@
     "source": "devpost",
     "review": "auto",
     "first_seen": "2026-10-26",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2765,7 +2765,7 @@
     "source": "wevity",
     "review": "auto",
     "first_seen": "2026-10-27",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2907,7 +2907,7 @@
     "source": "wevity",
     "review": "auto",
     "first_seen": "2026-10-27",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2975,7 +2975,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3080,7 +3080,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3185,7 +3185,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -3473,8 +3473,8 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-11-28",
-    "check_cadence": "weekly",
+    "last_checked": "2026-11-29",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-11-01",
@@ -3544,7 +3544,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -3575,7 +3575,7 @@
     "source": "devpost",
     "note": "11/2 개시. 참가자 54명(수집 시점)",
     "first_seen": "2026-11-03",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -3607,7 +3607,7 @@
     "source": "devpost",
     "note": "AWS CDS 파트너형(global-0007)과 동일 유형의 파트너 한정 해커톤. 11/2 개시",
     "first_seen": "2026-11-03",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -3677,7 +3677,7 @@
     "source": "wevity",
     "note": "채택 사유: AI 생성 영상이 출품 조건인 콘텐츠 공모전(KICET·나뮥스·AI-Kive 계열). 카드 D-89(마감 2027-01-30 정합)",
     "first_seen": "2026-11-03",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -3860,7 +3860,7 @@
     ],
     "source": "wevity",
     "first_seen": "2026-11-05",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -4190,7 +4190,7 @@
     ],
     "source": "wevity",
     "first_seen": "2026-11-05",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -4304,7 +4304,7 @@
     "source": "devpost",
     "note": "참가 15명·$150 경품의 소규모 행사이나 공개·무료·AI 테마로 채택(Agentic $480·GenHacks CAD1,050 채택 라인). 모델·데이터·아이디어로 작동하는 무언가 만들기",
     "first_seen": "2026-11-06",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -4335,7 +4335,7 @@
     ],
     "source": "wevity",
     "first_seen": "2026-11-07",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -4619,7 +4619,7 @@
     ],
     "source": "dorahacks",
     "first_seen": "2026-11-07",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -4806,7 +4806,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -4837,7 +4837,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4868,7 +4868,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4949,7 +4949,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -4980,7 +4980,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5012,7 +5012,7 @@
     "review": "confirmed",
     "note": "ix 112184가 추적 max 112221보다 낮은 활성 AI 공모전 — 11-07~09 스윕 누락 추정, 금일 갭복구 전수 스윕으로 발견·편입",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5043,7 +5043,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5074,7 +5074,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5105,7 +5105,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5136,7 +5136,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5167,7 +5167,7 @@
     "source": "gnews-kr-5",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5198,7 +5198,7 @@
     "source": "daker",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -5235,7 +5235,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5266,7 +5266,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5297,7 +5297,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5328,7 +5328,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5396,7 +5396,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5427,7 +5427,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5457,7 +5457,7 @@
     ],
     "source": "devpost",
     "first_seen": "2026-11-17",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -5490,7 +5490,7 @@
     "note": "홈페이지 https://vo.la/b0TPU9z",
     "first_seen": "2026-11-17",
     "last_checked": "2026-11-17",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "review": "auto",
     "history": [
       {
@@ -5555,7 +5555,7 @@
     "source": "wevity",
     "note": "홈페이지 https://smartcity-ai.kr/",
     "first_seen": "2026-11-17",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -5587,7 +5587,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-19",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5608,23 +5608,36 @@
     "prize": "총 4,000만원 + 투자 확약 연계",
     "hiring_link": false,
     "apply_deadline": "2026-11-28",
-    "submit_deadline": null,
+    "submit_deadline": "2026-11-28",
     "result_date": "2027-01-18",
-    "status": "open",
+    "status": "closed",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=2&ix=112402",
     "evidence": [
-      "위비티 상세(2026-11-19): 대회명 'AI가 깨우는 지역의 불씨' + 'AI 역량(AQ) 진단: 인큐베이팅 전후 AI 활용 역량 진단, 개인 리포트 제공' + '총 상금 4,000만 원' + 투자 확약·VC 오피스아워 — 모집 2026.11.16~11.28, 결선 2027.1.18. 지원: 수도권 외 대학(원) 재학생·졸업 3년 이내(팀원 과반 지역대학 출신이면 수도권 대학 출신 포함 가능) 또는 예비 창업자·기창업자(창업 3년 이내)·학생 창업팀. 홈페이지 underdogsteam.notion.site"
+      "위비티 상세(2026-11-29, ix 112402): '2026-11-16 ~ 2026-11-28 D+1' — 마감 경과 실측. 11-28 D-0 당일 생존 관측 이후 종결"
     ],
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-19",
-    "last_checked": "2026-11-26",
-    "check_cadence": "daily",
+    "last_checked": "2026-11-29",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-19",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "deadline_changed",
+        "field": "submit_deadline",
+        "from": null,
+        "to": "2026-11-28"
       }
     ]
   },
@@ -5686,7 +5699,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-20",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5717,7 +5730,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-20",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5748,7 +5761,7 @@
     "review": "confirmed",
     "note": "상금 없음, 참여형. 저우선순위",
     "first_seen": "2026-11-21",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5779,7 +5792,7 @@
     "review": "confirmed",
     "note": "상금 없음, 참여형. 저우선순위",
     "first_seen": "2026-11-21",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5849,7 +5862,7 @@
     "review": "confirmed",
     "note": "AI 미언급(unknown). 분야 웹/모바일/IT — 공공데이터 57종",
     "first_seen": "2026-11-21",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5871,22 +5884,28 @@
     "hiring_link": false,
     "apply_deadline": null,
     "submit_deadline": "2026-11-28",
-    "status": "open",
+    "status": "closed",
     "url": "https://algoconnect-quantathon-2026.devpost.com/",
     "evidence": [
-      "Devpost rules(2026-11-24): 'Who can participate — Approved participants, Above legal age of majority in country of residence' — 전 연령 성인 온라인 해커톤, 2026-11-22~28, 상금 $700, 'Where the Algo gets evaluated, not the Pitch'"
+      "Devpost open API 스윕(2026-11-29, status=open 65건): algoconnect-quantathon-2026.devpost.com 부재 — 제출 마감 2026-11-28 경과(11-28 D-0 당일 생존 관측 이후 종결)"
     ],
     "source": "devpost-api",
     "review": "confirmed",
     "note": "queue/2026-11-23 coldscan 후보 → 자격 실측 채택. D-4 마감 임박",
     "first_seen": "2026-11-24",
-    "last_checked": "2026-11-28",
-    "check_cadence": "daily",
+    "last_checked": "2026-11-29",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-24",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -5911,7 +5930,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan 후보 → AI 매개 콘텐츠 공모전 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5942,7 +5961,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan 후보 채택 — D-3 마감 임박, 금일 채택 최대 상금(3천만원)",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -5973,7 +5992,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6004,7 +6023,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-25 coldscan 후보 채택 — 상금 5천만원",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -6035,7 +6054,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-25 coldscan 후보 채택 — D-4 마감 임박",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -6066,7 +6085,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-26 coldscan 후보 채택 — 김천 112221(삼색이수 AI 영상·웹툰)과 동일 브랜드 지역 확장",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -6129,7 +6148,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-26 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -6160,7 +6179,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-26 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -6191,8 +6210,8 @@
     "review": "confirmed",
     "note": "queue/2026-11-26 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
-    "check_cadence": "weekly",
+    "last_checked": "2026-11-29",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-11-26",
@@ -6222,7 +6241,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan kaggle 신규 후보 → 첫 kaggle 채택. kaggle 원장 기준선(11-22 흡수분)은 미판정 흡수 — Gemma 4 Developer Agent($75K·12-03) 등 기존 대회 큐 미노출, 채택 정책 오너 검토 과제",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6253,7 +6272,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 판정 1순위(오너 결정) — 원장 11-22 흡수분, D-5 마감",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -6284,7 +6303,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 판정 2순위(오너 결정) — $400K 최대 상금",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6315,7 +6334,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — Playground 판정 대상(마감 D-3)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -6346,7 +6365,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — ML 분류 대회",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6377,7 +6396,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 데이터 분석 대회(빌드형·전지구)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6408,7 +6427,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — AI 게임 대결 주제",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6439,7 +6458,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — LLM 주제",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6470,7 +6489,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 최적화 대회(AI 테마 아님·전지구 판단 채택)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6501,7 +6520,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 연례 산타 시리즈",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6532,7 +6551,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 장기 마감 Playground",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6626,7 +6645,7 @@
     "note": "T2 zindi 첫 커밋 판정 — 전지구 참여 가능, 최대 상금",
     "first_seen": "2026-11-28",
     "last_checked": "2026-11-28",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-11-28",
@@ -6966,7 +6985,7 @@
     "review": "confirmed",
     "note": "씽유 신규 — 정부기관 AI 접목 아이디어 공모(기획서형·대국민)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "daily",
     "history": [
       {
@@ -7022,22 +7041,28 @@
     "hiring_link": false,
     "apply_deadline": null,
     "submit_deadline": "2026-11-28",
-    "status": "open",
+    "status": "closed",
     "url": "https://www.meetup.com/ai-seoul-public/events/317206741/",
     "evidence": [
-      "meetup 검색(2026-11-28): 'AI Adoption Talk - Learning & Talking on AI 👥' — 2026-11-28(토) 12:00 강남역, ai-seoul-public 그룹 공개 밋업(레스토랑·카페 런치 세션, 'We usually meet at a restaurant or café for lunch')"
+      "Meetup(2026-11-29 fetch, ai-seoul-public/events/317206741): 행사일 2026-11-28(Nov 28 표기) 경과 — AI Adoption Talk 개최 종료"
     ],
     "source": "meetup-com",
     "review": "confirmed",
     "note": "meetup AI 키워드 스윕 신규 — 당일 무료 공개 소셜 미팅",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
-    "check_cadence": "daily",
+    "last_checked": "2026-11-29",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-28",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -7062,7 +7087,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-27 콜드스탠바이 후보 채택 — 접수 12-07 개시(현재 접수예정 D-39)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-11-29",
     "check_cadence": "weekly",
     "history": [
       {
