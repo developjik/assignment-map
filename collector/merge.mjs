@@ -79,6 +79,20 @@ const resolveTarget = (byId, id) => {
   return byId.get(direct.merged_into) || direct;
 };
 
+// 대표행 종결 전파(2026-12-01 매경 사고): 그림자행(merged_into)을 가진 대표행이
+// closed/gone 되면 그림자행도 동기 종결한다 — 안 하면 다음 dedupe 재계산의 pickRep 가
+// OPENISH 선호로 아직 open 인 그림자행을 새 대표로 뒤집어, 종료된 대회가 open 로
+// 화면에 부활한다(매경 AI 광고공모전 111903↔112073 실측). history 에 근거를 남긴다.
+const propagateClosure = (byId, ex, status, date) => {
+  if (status !== 'closed' && status !== 'gone') return;
+  for (const r of byId.values()) {
+    if (r.merged_into !== ex.id) continue;
+    if (!['open', 'upcoming', 'judging'].includes(r.status)) continue;   // 이미 종결 상태는 건드리지 않는다(soop 선례) — 위험은 open 그림자행뿐
+    r.history = [...(r.history || []), { date, event: 'status_changed', from: r.status, to: status, note: `rep(${ex.id}) 종결 동기` }];
+    r.status = status;
+  }
+};
+
 // ---- postings ----
 const postings = read('postings.json');
 const pById = new Map(postings.map(p => [p.id, p]));
@@ -104,6 +118,7 @@ for (const inc of run.postings || []) {
   if (inc.status && inc.status !== ex.status) {
     hist.push({ date, event: 'status_changed', from: ex.status, to: inc.status });
     ex.status = inc.status; S.status_changed.push(ex.id);
+    propagateClosure(pById, ex, inc.status, date);
   }
   ex.history = hist; ex.last_seen = date; ex.last_checked = date;
   if (fields.evidence.length) ex.evidence = fields.evidence;
@@ -151,6 +166,7 @@ for (const inc of run.events || []) {
   if (inc.status && inc.status !== ex.status) {
     hist.push({ date, event: 'status_changed', from: ex.status, to: inc.status });
     ex.status = inc.status; S.event_status_changed.push(ex.id);
+    propagateClosure(eById, ex, inc.status, date);
   }
   if (inc.hiring_link !== undefined && inc.hiring_link !== ex.hiring_link) {
     hist.push({ date, event: 'hiring_link_changed', from: ex.hiring_link, to: inc.hiring_link });
