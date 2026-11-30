@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01-a",
-  "note": "fetch()는 브라우저 페이지 상한 미소모. 발견=fetch(0페이지), 상세=브라우저(80페이지 상한 내). 2026-12-01-a: T3 — festa-io·taikai-hackathons·naver-recruit 퇴출(사망 실측), wishket-contest 제거, encode-club 브라우저 판정 정정. (이전: 2026-11-21-e T0 +kaggle-api(인증 API, kaggle_fetch.mjs 래퍼·키 미노출 구조). 콜드스탠바이도 env 시크릿으로 동일 소스 커버.",
+  "version": "2026-12-01-b",
+  "note": "fetch()는 브라우저 페이지 상한 미소모. 발견=fetch(0페이지), 상세=브라우저(80페이지 상한 내). 2026-12-01-b: gnews kr-2·kr-3·kr-4 퇴출(T3 실측 채택 0, 오너 결정) + merge.mjs 대표행 종결 전파(매경 뒤집힘 방지).",
   "tiers": {
     "T0_fetch_daily": [
       {
@@ -53,8 +53,8 @@
         "url": "https://news.google.com/rss/search?q=%22AI+%ED%95%B4%EC%BB%A4%ED%86%A4+%EB%AA%A8%EC%A7%91%22+OR+%22AI+%EA%B3%B5%EB%AA%A8%EC%A0%84+%EC%A0%91%EC%88%98%22&hl=ko&gl=KR&ceid=KR:ko",
         "target": "events",
         "cost": 0,
-        "note": "OR 다중쿼리 100건 — 지자체·대학 해커톤 조기 포착",
-        "status": "active"
+        "note": "OR 다중쿼리 100건 — 지자체·대학 해커톤 조기 포착 2026-12-01 T3 성과 리포(오너 결정): 직접 채택 실적 0건(kr-5만 이벤트 4건 기여, kr-1은 올리브영형 채용 리드 가치로 유지). 시상식 보도·지자체 노이즈 전량 — 퇴출.",
+        "status": "retired"
       },
       {
         "id": "gnews-kr-3",
@@ -62,7 +62,8 @@
         "url": "https://news.google.com/rss/search?q=%22%EC%82%AC%EC%A0%84%EA%B3%BC%EC%A0%9C+%EC%B1%84%EC%9A%A9%22+OR+%22%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9+%EB%8C%80%ED%9A%8C%22&hl=ko&gl=KR&ceid=KR:ko",
         "target": "postings",
         "cost": 0,
-        "status": "active"
+        "status": "retired",
+        "note": "2026-12-01 T3 성과 리포(오너 결정): 직접 채택 실적 0건(kr-5만 이벤트 4건 기여, kr-1은 올리브영형 채용 리드 가치로 유지). 시상식 보도·지자체 노이즈 전량 — 퇴출."
       },
       {
         "id": "gnews-kr-4",
@@ -70,7 +71,8 @@
         "url": "https://news.google.com/rss/search?q=%22%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C+%EC%B0%B8%EA%B0%80%EC%9E%90+%EB%AA%A8%EC%A7%91%22+OR+%22%EC%83%9D%EC%84%B1%ED%98%95+AI+%EB%8C%80%ED%9A%8C%22&hl=ko&gl=KR&ceid=KR:ko",
         "target": "events",
         "cost": 0,
-        "status": "active"
+        "status": "retired",
+        "note": "2026-12-01 T3 성과 리포(오너 결정): 직접 채택 실적 0건(kr-5만 이벤트 4건 기여, kr-1은 올리브영형 채용 리드 가치로 유지). 시상식 보도·지자체 노이즈 전량 — 퇴출."
       },
       {
         "id": "wevity-fetch",

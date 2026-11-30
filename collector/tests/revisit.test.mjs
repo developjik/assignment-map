@@ -179,3 +179,41 @@ test('normalize: source 를 정규 패밀리로 모은다', () => {
   assert.match(out, /바꿀 필드 없음/, '멱등 — 두 번째 실행은 무변화');
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test('merge: 대표행 종결이 그림자행에 전파된다 — pickRep 뒤집힘 방지 (매경 111903↔112073 사고)', () => {
+  const dir = sandbox();
+  // 사전 상태: 매경 그룹 — 대표행(open) + 그림자행(open, merged_into 대표) — 이전 merge가 남긴 표시
+  const events = readJSON(dir, 'data/events.json');
+  const rep = events.find((e) => e.id === 'ko:5000');
+  const dup = events.find((e) => e.id === 'wevity:111628-dup');
+  dup.merged_into = 'ko:5000';
+  dup.status = 'open';
+  rep.status = 'open';
+  delete rep.duplicates;
+  fs.writeFileSync(path.join(dir, 'data/events.json'), JSON.stringify(events, null, 2) + '\n');
+  // 매경 시나리오: 종결 엔트리가 그림자행 id로 들어온다
+  fs.writeFileSync(path.join(dir, 'runs/run-close.json'), JSON.stringify({
+    date: '2026-11-30', postings: [], checked: [],
+    events: [{ id: 'wevity:111628-dup', type: 'contest', title: '전혀 다른 제목의 같은 행사', host: '다른표기주최', ai_usage: 'allowed', status: 'closed', apply_deadline: '2026-11-20', submit_deadline: '2026-11-20', evidence: ['마감 배지 실측'] }],
+  }, null, 2));
+  const stdout = node(dir, 'merge.mjs', 'runs/run-close.json');
+  const S = JSON.parse(stdout.slice(stdout.indexOf('{')));
+  assert.ok(S.event_status_changed.includes('ko:5000'), '그림자행 종결 → 대표행 반영');
+  // 전파 검증: 그림자행도 closed, history에 근거 남음
+  const after = readJSON(dir, 'data/events.json');
+  const repA = after.find((e) => e.id === 'ko:5000');
+  const dupA = after.find((e) => e.id === 'wevity:111628-dup');
+  assert.equal(repA.status, 'closed');
+  assert.equal(dupA.status, 'closed', '그림자행 동기 종결 — pickRep OPENISH 뒤집힘 원천 차단');
+  assert.ok(dupA.history.some((h) => h.event === 'status_changed' && /rep\(ko:5000\) 종결 동기/.test(h.note || '')), '전파 근거 history');
+  // normalize 재계산(다음 런의 dedupe) 후에도 대표가 유지된다 — 뒤집힘 없음
+  node(dir, 'normalize.mjs');
+  const final = readJSON(dir, 'data/events.json');
+  const repF = final.find((e) => e.id === 'ko:5000');
+  const dupF = final.find((e) => e.id === 'wevity:111628-dup');
+  assert.equal(dupF.merged_into, 'ko:5000', '그림자 유지');
+  assert.equal(repF.merged_into, undefined, '대표가 뒤집히지 않음');
+  assert.equal(repF.status, 'closed');
+  assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
