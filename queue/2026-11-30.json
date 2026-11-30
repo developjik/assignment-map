@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-30",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 1800 ix / 120p",
+    "devpost": "ok 61 / 8p",
+    "daker": "ok 24",
+    "kaggle": "ok 22",
+    "hn": "ok thread 50338728"
+  },
+  "counts": {
+    "wevity": 0,
+    "devpost": 1,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 1,
+  "candidates": {
+    "wevity": [],
+    "devpost": [
+      {
+        "id": 32042,
+        "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge ",
+        "url": "https://kaya-ai-grand-challenge.devpost.com/",
+        "period": "Nov 29 - Dec 06, 2026",
+        "prize": "$<span data-currency-value>3,000</span>",
+        "org": "Kaya AI",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
