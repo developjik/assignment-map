@@ -1,5 +1,32 @@
 [
   {
+    "id": "news-feed-93cf123552",
+    "topic": "AI 코딩 도구",
+    "tag": "업계",
+    "content": "애큐온저축은행, 자체 AI 코딩 플랫폼 구축",
+    "date": "2026-11-30",
+    "source": "포인트데일리",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzNjFJSFY1MUVETEU0Sk41RE9zTmdJRVJfX09zZW1VQ3ZQREpOYVh2NnFjYkFhYVl1MUxwVV9aU2E0dmZRUjNFNzd3R0swLW5pTmRaX2FOMHU4NGZyNDdnanVQbHNFZDVKeWVVbmU4X1rSAXRBVV95cUxOYTJSMHN3aVJhT0VMbUpjbUdLdzZtQU1wejJuWUEzZnJpZ2gydWV1NkhtUWdTc3c4SF9GTnJHM2hVTk05dUZFUkZkSWR1azJRRkFFWnp5c3VYVzRSMFlpZnZzM0w3OG10Zjk1R0Fsb285QlA5YQ?oc=5"
+  },
+  {
+    "id": "news-feed-899f08d96a",
+    "topic": "AI 공모전",
+    "tag": "업계",
+    "content": "CJ제일제당, 햇반 30주년 AI 공모전 개최…3329건 아이디어 쏟아져",
+    "date": "2026-11-30",
+    "source": "스트레이트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kVHk3VVRRLXc1TW9YQ3RRczlzZ2lYNEdYMnhkRnlpWC14ajB4ZkZQdW1QdjdPeEh5VDFzdDYxZVF1REdZejhaUndLSmtkMGtHa1V3Q01wcnd1Zm5KTHBBNlh5aWhMbk4tMV9JcjJNR1VmSTDSAXdBVV95cUxNd1JTZDNVbE9MMDI0ZnlrdnUwMS1UTUVRX1VOYkxJQzFfWXZfM3ZJWVFmWTFPdlFVdkNndW5tLUlnY2JzZU8tOU03aUktYjJBaU85cDNtWmQ4aFM5MjRhQzltSG5jdHJZRHAyQkFXY1JLcnBzNEd4NA?oc=5"
+  },
+  {
+    "id": "news-feed-a65ebe255a",
+    "topic": "AI 코딩 도구",
+    "tag": "업계",
+    "content": "Fovia, 의료 영상 F.A.S.T.® AI 코딩 코파일럿 출시",
+    "date": "2026-11-29",
+    "source": "머니터링",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40Wm9XOGFZQkxsMWxsRUladHFiYWF0SVltNksxNFFOZ1ZtN01mb2NYbGJydnBwMW94aWM0X3RRUVNEUGZ3bENoZF9kMVZTdw?oc=5"
+  },
+  {
     "id": "news-feed-6f7a48e3b7",
     "topic": "구글",
     "tag": "업계",
@@ -9,24 +36,6 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jcllIWmdybERhSWh1cmsxc1FsbGRTVEpWclBZUEtQQzZ5RWJQT3Z2N3p4RjNibkhJc000TkVoUGwtN2lwOWZValh5Z1Z2WFBJZ0hDZDRNbGM2NVBlN1lHTVk0SC0?oc=5"
   },
   {
-    "id": "news-feed-ae5537b6ae",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "밀양시시설관리공단, 네이처에코리움 자체 개발 ‘생체모방 AI 코딩교육’ 성황리 마무리",
-    "date": "2026-11-28",
-    "source": "뉴스경남",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41VE9ib2RoZHRacmljX1l1ODVPbXh0azVLSXhuenJaUWpEOUx2cjBVaFlEUWJIQjRpblJWWE5ablk2ZjI2T1V0TTI5VUpXZ19nTW1lMXdRVGR5bWRxLUMwVTVoS3Z4N2hp?oc=5"
-  },
-  {
-    "id": "news-feed-80ac1b614d",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "아모레퍼시픽, 제3회 바이브 코딩 해커톤서 피지컬 AI 안전장비 대상",
-    "date": "2026-11-28",
-    "source": "위런치",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpR3F5N2xJOTF6RXhIM0JpWXJaQXd0Wkp4YW8tWk5jYllidHNVSk1LSTZRUWdfWGdSSFNlTzNuN3Y5QzNFazNUSHJVOXlFOHFFbVBXdE1jYS1uZGUzZFYzaFJvR0U?oc=5"
-  },
-  {
     "id": "news-feed-8f96f94a68",
     "topic": "AI 업계 동향",
     "tag": "업계",
@@ -34,15 +43,6 @@
     "date": "2026-11-27",
     "source": "CIO",
     "url": "https://www.cio.com/article/4250252/how-adesso-is-coping-with-the-ai-cost-spiral.html"
-  },
-  {
-    "id": "news-feed-ce218a1f03",
-    "topic": "바이브코딩",
-    "tag": "업계",
-    "content": "회의록도, 홍보영상 제작도…안성시, AI바이브코딩 교육",
-    "date": "2026-11-27",
-    "source": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HZEJnTkdYQ2hKQzhWWnJKa2FwcXhiYm12RFVCdHp0d2M2R2Y1NUpKU3d6eEQtMzhuX0JaZ1VTTEJnajZDd1NwdXRFZHdYczYzSHVvVlJ5RlRPUC1MdkhhR9IBeEFVX3lxTFB6Mk51RDdXOWxCRGU3UTZLeHRZRHVmZ25rbU9rQ3M5UEFIeTc5OEhXcXk5dWFCT3k1bUhMZDZVYTRPMENJNld0cWpRLXFIa1ZrMTNGVjR3ZGlmemZiWHFjekRJSUxDTTZkd0didG9PcXBycC1pUW9RTw?oc=5"
   },
   {
     "id": "news-feed-2bd3e676d1",
@@ -81,22 +81,13 @@
     "url": "https://www.cio.com/article/4252552/i-built-an-ai-agent-it-broke-my-assumptions-about-my-own-team.html"
   },
   {
-    "id": "news-feed-f58f3a0b5d",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "동양생명·ABL생명, 개발자 70명 ‘AI 해커톤’",
-    "date": "2026-11-25",
-    "source": "핀포인트뉴스",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xd1JjYW93NEIwd1JxV2Iwbk1XWXAxS1U0dnhIbTVSTjRKYlFXb24tYVNEQzZUQ2ttd2FSNElOdEZzY3htdTU0cXFGR2ZDamRlRm1YMTVxWTJFaHdFVWYyemstdEpvdktrSUM4Y3Y0dGpoWVYxZmlV0gF3QVVfeXFMTnF3UmNhb3c0QjB3UnFXYjBuTVdZcDFLVTR2eEhtNVJONEpiUVdvbi1hU0RDNlRDa213YVI0SU50RnNjeG11NTRxcUZHZkNqZGVGbVgxNXFZMkVod0VVZjJ6ay10Sm92S2tJQzhjdjR0amhZVjFmaVU?oc=5"
-  },
-  {
-    "id": "news-feed-6bfcb97228",
+    "id": "news-feed-16dd27f29a",
     "topic": "AI 코딩 도구",
     "tag": "업계",
-    "content": "감염 8분 만에 훔친 계정 로그인... 클릭픽스와 원격 도구, AI 코딩 도구까지 공격 통로",
+    "content": "동양생명, ABL생명과 AI 코딩 해커톤 개최",
     "date": "2026-11-25",
-    "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkb3ZIelZBX0MybFVZM1VHYXVjTHl3dFEycGdmeU82ajhtcHZTV0hYNDRkczR1OUxIUzhSRlVDQkxpLS1Dd1BTdFAxTG1qemFwY084Q2NXTkpuWFVRby1Wd1pZWjVzRkpCS2NR?oc=5"
+    "source": "PRESS9",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GS1FBTTZPWVhRTWkzOENBcC0zXzI0d3pCOTJuM2Vmd3RZUENsdDluX2FLc1l1aXJpMWMtV3pWLUp1cGZNRHdxWjZZb2Y3RkhpWjRBRlV0TG5kd1ZIUV93SDUyang?oc=5"
   },
   {
     "id": "news-feed-dc1728f916",
@@ -124,6 +115,15 @@
     "date": "2026-11-19",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+  },
+  {
+    "id": "news-feed-f054a54f82",
+    "topic": "OpenAI",
+    "tag": "통계",
+    "content": "How Revolut raises ambition without lowering the bar",
+    "date": "2026-11-16",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/revolut"
   },
   {
     "id": "news-policy-01",
