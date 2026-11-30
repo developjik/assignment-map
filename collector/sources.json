@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-21-e",
-  "note": "fetch()는 브라우저 페이지 상한 미소모. 발견=fetch(0페이지), 상세=브라우저(80페이지 상한 내). 2026-11-21-e: T0 +kaggle-api(인증 API, kaggle_fetch.mjs 래퍼·키 미노출 구조). 콜드스탠바이도 env 시크릿으로 동일 소스 커버.",
+  "version": "2026-12-01-a",
+  "note": "fetch()는 브라우저 페이지 상한 미소모. 발견=fetch(0페이지), 상세=브라우저(80페이지 상한 내). 2026-12-01-a: T3 — festa-io·taikai-hackathons·naver-recruit 퇴출(사망 실측), wishket-contest 제거, encode-club 브라우저 판정 정정. (이전: 2026-11-21-e T0 +kaggle-api(인증 API, kaggle_fetch.mjs 래퍼·키 미노출 구조). 콜드스탠바이도 env 시크릿으로 동일 소스 커버.",
   "tiers": {
     "T0_fetch_daily": [
       {
@@ -231,7 +231,7 @@
         "url": "https://encodeclub.com/programmes",
         "target": "events",
         "cost_pages": 2,
-        "note": "루트에서 Featured 5~10건, /programmes가 실제 목록",
+        "note": "루트에서 Featured 5~10건, /programmes가 실제 목록. 2026-12-01 판정 정정: fetch는 셸 반환 — 브라우저만 가능(11-28 T2 실측+12-01 재확인).",
         "status": "active"
       },
       {
@@ -320,7 +320,8 @@
         "target": "events",
         "cost_pages": 1,
         "note": "국내 테크 밋업 플랫폼, IT/개발 카테고리",
-        "status": "active"
+        "status": "retired",
+        "retired_reason": "2026-12-01 T3 퇴출: 이벤트 API가 Squarespace Coming Soon 스텝으로 교체(11-15~12-01 실측, 15일+ 무관측)"
       },
       {
         "id": "starfield-lablab-events",
@@ -400,17 +401,9 @@
         "url": "https://taikai.net/hackathons",
         "target": "events",
         "cost_pages": 1,
-        "status": "active",
-        "note": "웹3+AI 해커톤 플랫폼(DoraHacks 유사, AI 필터로 채택). fetch 114B 셸 — 브라우저만."
-      },
-      {
-        "id": "wishket-contest",
-        "kind": "browser",
-        "url": "https://contest.wishket.com/",
-        "target": "events",
-        "cost_pages": 1,
-        "status": "watch",
-        "note": "위시캣 공모전(국내 상위권). 2026-11-21 실측: fetch 전멸(봇월 추정) — 첫 브라우저 실행에서 접근성 확인, 열리면 active 승격+카테고리(IT) 확정."
+        "status": "retired",
+        "note": "웹3+AI 해커톤 플랫폼(DoraHacks 유사, AI 필터로 채택). fetch 114B 셸 — 브라우저만.",
+        "retired_reason": "2026-12-01 T3 퇴출: 도메인 매물 — taikai.io 루트가 Taikai Court 스텁(14B), hackathons 콘텐츠 소멸(11-28·12-01 실측)"
       },
       {
         "id": "naver-recruit",
@@ -418,8 +411,9 @@
         "url": "https://naver.recruit.com/",
         "target": "postings",
         "cost_pages": 1,
-        "status": "watch",
-        "note": "네이버 채용 — 구경로(recruit.navercorp.com) 404, 신규 도메인 fetch 실패(DNS/TLS). 첫 브라우저 실행에서 실제 경로 확인 후 watch 해제/제거 판정."
+        "status": "retired",
+        "note": "네이버 채용 — 구경로(recruit.navercorp.com) 404, 신규 도메인 fetch 실패(DNS/TLS). 첫 브라우저 실행에서 실제 경로 확인 후 watch 해제/제거 판정.",
+        "retired_reason": "2026-12-01 T3 퇴출: 구경로 recruit.navercorp.com API 404 + 신규 도메인 fetch 불가(11-28 DNS·12-01 listJson 404 실측)"
       }
     ],
     "T3_monthly": [
