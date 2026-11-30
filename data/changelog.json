@@ -2765,7 +2765,8 @@
         "wevity:112280-pipc-ai-shorts",
         "wevity:112493-postech-ai-fusion-idea",
         "ko-0030",
-        "global-0062"
+        "global-0062",
+        "wevity:112073-maekyung-ai-ad-contest"
       ],
       "event_deadline_changed": [
         "global-0023"
@@ -2919,7 +2920,7 @@
         }
       ],
       "notes": "12-01 정상 런(03:00 KST 주 루틴·T3 월간 겸일). 신규 공고 2(씨어스 플랫폼 엔지니어 — 사전과제가 AI 활용 방식 자체를 평가, required·에스투더블위 AI Research Engineer 사전과제 전형, required — 잡코리아 m검색 gno 50446317 초과 2건 www iframe 실측) / 신규 이벤트 4(전부 위비티 AI 공모전: RAYPLE AI 콘텐츠 12-15·YBM AI영상 12-20·선봄 AI 박람회 부업상품 12-14·사학연금 생성AI ESG 12-09) / 정책 변경 0 / 종결 12(공고 2: 셀트리온·노아 m GI_Read '마감' 실측 · 이벤트 10: 11-30 마감 위비티 9건 D+0[매경 대표+그림자행 포함] + 문경 씽유 마감) / needs_review 0 / 방문 13/80(원티드 2·점핏 2·씽유 4·encode 3·도라핵스 1·zindi 1·카카오 1 — 위비티·잡코리아·devpost·kaggle·drivendata·gnews·그리팅 상세는 전부 fetch 0페이지) / checked 15건 / queue 21후보 소비(채택 4 위비티·미채택 17) / D-3 임박 7(전부 이벤트: s6e11 D-0·체육공공데이터 D-1·Gemini Tasks ko-0042 D-1·Gemma 4 D-2·드리븐데이터 GEMS D-3·STEM2Connect D-3[마감 12-04 2차 연장 확인]·사운드 오브 어스 ko-0044 D-3 · 공고 0 — 노아·셀트리온 종결로 D-3 공고 소멸) / T3 월간 완료: 퇴출 4건(festa·taikai·naver-recruit retired + wishket 제거 — sources.json v2026-12-01-a)·소스 성과 리포 source_family 기준 작성·encode-club 브라우저 판정 정정·CANARY 위비티 밴드 재조정(1200~2000) 후 7/7 OK·kaggle 백필 완료 보고·콜드스탠바이 falsifier OK · gnews kr-2/3/4 이관 검토 결과 직접 채택 0건 — 오너 결정 대기 / HN 12월 스레드 미개시 → 12-02 이월 · global-0062 FLUX upcoming→open 전환 / 노아 사전과제 배부(12-03)는 지원자 대상 — 공고 종결로 데이터 추적 대상 소멸, 감시 종료 / 다음 런 지시: (1) 12-02 종결 batch — s6e11(kaggle 마감 경과+리스트 이탈 확인)·체육공공데이터 112160 D+ 확인·Gemini Tasks ko-0042 씽유 마감 확인·#BuildHybridAI·STEM2Connect devpost 이탈 재확인 (2) HN 12월 Who is hiring 스레드 파싱(개시 지연 이월분) (3) 12-03: 에이전트-F 사업설명회 ko-0034·Gemma 4 마감 (4) 고투엑스 AladdinX challenge.vibe-x.app 사전신청 추적(12-14 접수 마감) (5) 12-05(토) T2 주간 로테이션(직전 7일 내 T2 실행 없음 — 11-28이 마지막). 실패 소스: 없음(T0 전 소스 정상 — 퇴출 4건은 T3 계획 실행, 링커리어·MLH·dacon은 T2 비대상·11-28 판정 유지)",
-      "summary": "+2공고 +4이벤트 · 정책변경 0 · 상태변경 12 · 마감변경 1 · 중복병합 3"
+      "summary": "+2공고 +4이벤트 · 정책변경 0 · 상태변경 13 · 마감변경 1 · 중복병합 3"
     }
   ]
 }
