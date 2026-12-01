@@ -1,39 +1,102 @@
 [
   {
-    "id": "news-feed-93cf123552",
+    "id": "news-feed-7adf04fc48",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "윤수혁 시의원 “AI 채용시험 부정행위 막는다”…예산 5억5000만 원 증액",
+    "date": "2026-12-01",
+    "source": "서울뉴스통신",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LckRyWVFKYzNpdXdBQnB1QkFCMTJsZXBQbWtLSFFIbk5ITFQ0b3BBZk1rTlV4TlJhdXYzT092SERwelh2NE1KOFYwNVlBN2ZmWEpQMEF6R05VVmlRUE43eW85YlFfSjlUa0k4?oc=5"
+  },
+  {
+    "id": "news-feed-939be1a746",
+    "topic": "AI 경진대회",
+    "tag": "정책",
+    "content": "국립목포대 AI부트캠프사업단 전국 AI 경진대회 한국인공지능/소프트웨어산업협회장상 수상.. 채용공고 분석 교육과정 추천 에이전트",
+    "date": "2026-12-01",
+    "source": "베리타스알파",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90WjdfSVVTOGx5bkNaRENydldReUpCOWxMVVJOeExNSzhuMTJUbTRqUi1xOTU4eDRNWi13X29oWFFZSDFCSWI1SHRDTHFHUzd4ZnAyVFNxSkdwZ2RlbGQtNjE5aWt3RnpLaFhQQw?oc=5"
+  },
+  {
+    "id": "news-feed-3e75ef412c",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "대학·전공 벽 허문 AI 해커톤…광주대 학생들 잇단 수상",
+    "date": "2026-12-01",
+    "source": "진일보 | 전남일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocWRSWkpGRmNvN3NFb2hyTXl4OGFfY0lta3gwQzVueUd0bFBPQVViSnRLUm1yNy1OY3l3emE2Vkcwb21uQ1pHX1Z1TjRIc3NXSjZHUzg2dEV0bmNZSmpJaVdnaDdFXzIxcUJFb3ZHSQ?oc=5"
+  },
+  {
+    "id": "news-feed-1bddf8af12",
+    "topic": "바이브코딩",
+    "tag": "업계",
+    "content": "전주대 HUSS 사업단 'AI 바이브코딩 아이디어 경진대회' 결선.. 5개 대학 5개 팀 지역문제 해결 시제품 선보여",
+    "date": "2026-12-01",
+    "source": "베리타스알파",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NbUZZMk1CX1pCbW9GeVNIaXJEcFRtWE5obDgzM01jd29MNEZ2d1JMLURERGQ0OXdGODdjWDktbTYxSURqSW1FTXVCNFBxckJpTS1PcnhNSmNNVm9qOHRWSzRjUnA1WWcyZnpTVg?oc=5"
+  },
+  {
+    "id": "news-feed-fe07d30e40",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "AI 면접 앞 취준생, 평가 기준 모른 채 연습은 계속된다",
+    "date": "2026-12-01",
+    "source": "OhmyNews",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrRXBKeTZ5S3MwRjZ6R3ZNNGZCSjdkRmw1OTNzZEtUUTA5ZUFWM1ZpUW5LM0RqNUtpWXAtcGtWSi1PVnNSWmxXS01jOWxXbHJVRWpXc1pjVU9fam9vMDBaLUxOUWlrRlQzem5kLU5BdDNBNjVNM3lZ0gF0QVVfeXFMUGdVTTNqbUY1dWJ3bHNwR0JoTEtqaFdVenNMVmJpN1BlY2JEMkR6UnRlYUE1ZkpWUDJiOXhPMTlTaHpFMWd2OXpaZ2c2c3gxdG9HMExIWWR1Wmx6M0NBMGVfd3YyUERJd1RWaTBkRHF0Y3FPb3k?oc=5"
+  },
+  {
+    "id": "news-feed-35b6939132",
+    "topic": "Google",
+    "tag": "업계",
+    "content": "We're rolling out a new model training control for Search Services History.",
+    "date": "2026-12-01",
+    "source": "Google AI",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  {
+    "id": "news-feed-9f2068b21c",
+    "topic": "AI 업계 동향",
+    "tag": "업계",
+    "content": "Who will dominate the agentic AI market? Early signs point to chaos",
+    "date": "2026-11-30",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4248684/who-will-dominate-the-agentic-ai-market-early-signs-point-to-chaos.html"
+  },
+  {
+    "id": "news-feed-54b5deac60",
     "topic": "AI 코딩 도구",
     "tag": "업계",
-    "content": "애큐온저축은행, 자체 AI 코딩 플랫폼 구축",
+    "content": "전자정부 표준프레임워크 5.1 공개…NIA, AI 코딩 에이전트 지원·보안 강화",
     "date": "2026-11-30",
-    "source": "포인트데일리",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzNjFJSFY1MUVETEU0Sk41RE9zTmdJRVJfX09zZW1VQ3ZQREpOYVh2NnFjYkFhYVl1MUxwVV9aU2E0dmZRUjNFNzd3R0swLW5pTmRaX2FOMHU4NGZyNDdnanVQbHNFZDVKeWVVbmU4X1rSAXRBVV95cUxOYTJSMHN3aVJhT0VMbUpjbUdLdzZtQU1wejJuWUEzZnJpZ2gydWV1NkhtUWdTc3c4SF9GTnJHM2hVTk05dUZFUkZkSWR1azJRRkFFWnp5c3VYVzRSMFlpZnZzM0w3OG10Zjk1R0Fsb285QlA5YQ?oc=5"
+    "source": "인공지능신문",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TR21DNzNyLWZkSDFSeUFPcXdEX0NnV0hiSnhtSjg2RWZNVFh0OElVdWFYZTlna0J1RU9NTFZHaEQ5UnZsMzFHc3poWXNkUklBeWpVaHF1ZThucXdBaWNVUUtGaGViWTA?oc=5"
   },
   {
-    "id": "news-feed-899f08d96a",
-    "topic": "AI 공모전",
+    "id": "news-feed-740dc3a7a7",
+    "topic": "개발자 이직",
     "tag": "업계",
-    "content": "CJ제일제당, 햇반 30주년 AI 공모전 개최…3329건 아이디어 쏟아져",
+    "content": "‘바이브 코딩’ 한계 넘어 에이전틱 엔지니어링으로…베이직인터내셔널, 기업 SI 전 주기 AI 자동화",
     "date": "2026-11-30",
-    "source": "스트레이트뉴스",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kVHk3VVRRLXc1TW9YQ3RRczlzZ2lYNEdYMnhkRnlpWC14ajB4ZkZQdW1QdjdPeEh5VDFzdDYxZVF1REdZejhaUndLSmtkMGtHa1V3Q01wcnd1Zm5KTHBBNlh5aWhMbk4tMV9JcjJNR1VmSTDSAXdBVV95cUxNd1JTZDNVbE9MMDI0ZnlrdnUwMS1UTUVRX1VOYkxJQzFfWXZfM3ZJWVFmWTFPdlFVdkNndW5tLUlnY2JzZU8tOU03aUktYjJBaU85cDNtWmQ4aFM5MjRhQzltSG5jdHJZRHAyQkFXY1JLcnBzNEd4NA?oc=5"
+    "source": "인공지능신문",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00bkJ3eW1LbDI2YmFNVDZIUF8wbUpUaDJwVjBKZVFoakQ3N2M4TnRER2JEYkQ0QmNGRFdXbmlneDZ6XzlVZUxJdlV5RFJOOVZjUzI4cVFpdFM5NWxfSUdELV9jbS0wZG8?oc=5"
   },
   {
-    "id": "news-feed-a65ebe255a",
-    "topic": "AI 코딩 도구",
+    "id": "news-feed-690514718f",
+    "topic": "AI 해커톤",
     "tag": "업계",
-    "content": "Fovia, 의료 영상 F.A.S.T.® AI 코딩 코파일럿 출시",
-    "date": "2026-11-29",
-    "source": "머니터링",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40Wm9XOGFZQkxsMWxsRUladHFiYWF0SVltNksxNFFOZ1ZtN01mb2NYbGJydnBwMW94aWM0X3RRUVNEUGZ3bENoZF9kMVZTdw?oc=5"
+    "content": "아모레퍼시픽, 임직원이 AI 업무 도구 개발... 바이브 코딩 해커톤 개최",
+    "date": "2026-11-30",
+    "source": "핸드메이커",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RUmI0b1BKUXFLQ002M2NtQ1Uzd0Vjd0VsRW0tdk5iQVlkZEl3NEY4RjY3MEs1ampqZ0w0cXZfam1IcnBQWUhmdFk2N2lWTVowUUJ2TVMxZnh4bi00TUtiSzMzdUlMbEHSAWtBVV95cUxQN3NrRVRNZU5oaEw0VFNDTl9WYTdLUmNfOWdpcV83a2hBMGJqMTVRekZHeEljalRrcDlRNUliU25Jb05ZNEZraXpoVXJvcDFwekxxTlM2VEgybFpKOWdpVWtKRnMyTTloVWJuaw?oc=5"
   },
   {
-    "id": "news-feed-6f7a48e3b7",
-    "topic": "구글",
+    "id": "news-feed-42e75c4eea",
+    "topic": "OpenAI",
     "tag": "업계",
-    "content": "‘구글 딥마인드 AI 해커톤’ 성료…설명으로 찾는 ‘어디예요?’ 등 수상",
-    "date": "2026-11-28",
-    "source": "위런치",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jcllIWmdybERhSWh1cmsxc1FsbGRTVEpWclBZUEtQQzZ5RWJQT3Z2N3p4RjNibkhJc000TkVoUGwtN2lwOWZValh5Z1Z2WFBJZ0hDZDRNbGM2NVBlN1lHTVk0SC0?oc=5"
+    "content": "People must remain in control of the future",
+    "date": "2026-11-30",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
   },
   {
     "id": "news-feed-8f96f94a68",
@@ -45,6 +108,15 @@
     "url": "https://www.cio.com/article/4250252/how-adesso-is-coping-with-the-ai-cost-spiral.html"
   },
   {
+    "id": "news-feed-1d9df22f92",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "“개발자 아닌데 AI로 처음 만들었다”…직장인이 고용24 AI 해커톤 대상",
+    "date": "2026-11-27",
+    "source": "뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DUWF1MVlnVndGMTU3bU9Ja2cwREVnLWIyc1ZjS2stbk5XX2hvdDZOck1kRENDM0xRRmtGdnFPendxY3BOcDZBX0czNDZ5V1NZYTZkRzZENWpGaWpiX1E?oc=5"
+  },
+  {
     "id": "news-feed-2bd3e676d1",
     "topic": "AI 과제 전형",
     "tag": "정책",
@@ -52,78 +124,6 @@
     "date": "2026-11-27",
     "source": "뉴스락",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWUFUeV9oMlJMM2k5NUZVN1hONWhJa1RuU3dOYnEwV1I4TVQ2NGlqLVpnR0Z1aHRpN1I1T2FEbjVlekcxN0V5NWxKUldqSU41LWx4ZFgtNzZjQUV0WEZsV1RPV0hmSG1EcHpRYw?oc=5"
-  },
-  {
-    "id": "news-feed-ca6ed55498",
-    "topic": "AI 채용",
-    "tag": "정책",
-    "content": "대전세종중기청, 세종 청년 취업 도약 및 AI 채용 매칭데이",
-    "date": "2026-11-26",
-    "source": "중도일보",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VbEgzalB6NWR6UFZSTDNUNW9VRUsteFVQWTBtVHVYMExNT0h6bEFiRjJnS1NERmJPLXhDSzRIVGhuYWpDT2ZjaEhZUTd2aXR0aWpnaHZEaU5yUGlIaGpDMEN3ZEI?oc=5"
-  },
-  {
-    "id": "news-feed-bb2f933496",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "세종 청년 채용에 AI 면접 첫 활용…7개 기업 참여",
-    "date": "2026-11-26",
-    "source": "대전일보",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pMzZzWksteUdoLXFOMGhzeWd0R05wMlA2dUxsT2pidTVWOTdXV09nLWNoWkxvU2tqWXFESjh6eW1jZ0xWb2pSWFU3YlRFQ0ZlTndSUGhFSFlkSmZGSDlDQWRNUWRhRjZ2Z3Bpb1NETdIBc0FVX3lxTFBxYkRnZmVoVlRfOEFxSnlGcDdCWUNjRzhQLXIzOXNpT3RxVEZiUkE5Z216emRFZkdkTFJfZ0diWmFlcHk2ZG9MY0Ewc3BFeEFjNTMwVDFsLXk2VWlPNTNIaUw3WUp5TkZ2SUE5QXBiQTBLeEE?oc=5"
-  },
-  {
-    "id": "news-feed-9b0befc9a2",
-    "topic": "SK",
-    "tag": "업계",
-    "content": "I built an AI agent. It broke my assumptions about my own team",
-    "date": "2026-11-25",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4252552/i-built-an-ai-agent-it-broke-my-assumptions-about-my-own-team.html"
-  },
-  {
-    "id": "news-feed-16dd27f29a",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "동양생명, ABL생명과 AI 코딩 해커톤 개최",
-    "date": "2026-11-25",
-    "source": "PRESS9",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GS1FBTTZPWVhRTWkzOENBcC0zXzI0d3pCOTJuM2Vmd3RZUENsdDluX2FLc1l1aXJpMWMtV3pWLUp1cGZNRHdxWjZZb2Y3RkhpWjRBRlV0TG5kd1ZIUV93SDUyang?oc=5"
-  },
-  {
-    "id": "news-feed-dc1728f916",
-    "topic": "AI 경진대회",
-    "tag": "정책",
-    "content": "기업이 낸 AI 과제에 대학생 도전…부여서 부트캠프 경진대회",
-    "date": "2026-11-25",
-    "source": "이투데이",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RMng0aVZPT29HMHJrSnBLNTdBVlNYRHBnTGdxdWltZ1FDX3VqaDNQalhVZkllZGQxVkJXaXA0RGtMcUMtZlprUElvUHFiVmExQlhWbg?oc=5"
-  },
-  {
-    "id": "news-feed-c5903c8754",
-    "topic": "Google",
-    "tag": "업계",
-    "content": "A more tailored Google Search that’s uniquely yours",
-    "date": "2026-11-24",
-    "source": "Google AI",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
-  },
-  {
-    "id": "news-feed-03ca256a4a",
-    "topic": "Google",
-    "tag": "업계",
-    "content": "The Gemini app is now available on lower-memory Android devices.",
-    "date": "2026-11-19",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
-  },
-  {
-    "id": "news-feed-f054a54f82",
-    "topic": "OpenAI",
-    "tag": "통계",
-    "content": "How Revolut raises ambition without lowering the bar",
-    "date": "2026-11-16",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/revolut"
   },
   {
     "id": "news-policy-01",
