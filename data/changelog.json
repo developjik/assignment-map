@@ -2921,6 +2921,170 @@
       ],
       "notes": "12-01 정상 런(03:00 KST 주 루틴·T3 월간 겸일). 신규 공고 2(씨어스 플랫폼 엔지니어 — 사전과제가 AI 활용 방식 자체를 평가, required·에스투더블위 AI Research Engineer 사전과제 전형, required — 잡코리아 m검색 gno 50446317 초과 2건 www iframe 실측) / 신규 이벤트 4(전부 위비티 AI 공모전: RAYPLE AI 콘텐츠 12-15·YBM AI영상 12-20·선봄 AI 박람회 부업상품 12-14·사학연금 생성AI ESG 12-09) / 정책 변경 0 / 종결 12(공고 2: 셀트리온·노아 m GI_Read '마감' 실측 · 이벤트 10: 11-30 마감 위비티 9건 D+0[매경 대표+그림자행 포함] + 문경 씽유 마감) / needs_review 0 / 방문 13/80(원티드 2·점핏 2·씽유 4·encode 3·도라핵스 1·zindi 1·카카오 1 — 위비티·잡코리아·devpost·kaggle·drivendata·gnews·그리팅 상세는 전부 fetch 0페이지) / checked 15건 / queue 21후보 소비(채택 4 위비티·미채택 17) / D-3 임박 7(전부 이벤트: s6e11 D-0·체육공공데이터 D-1·Gemini Tasks ko-0042 D-1·Gemma 4 D-2·드리븐데이터 GEMS D-3·STEM2Connect D-3[마감 12-04 2차 연장 확인]·사운드 오브 어스 ko-0044 D-3 · 공고 0 — 노아·셀트리온 종결로 D-3 공고 소멸) / T3 월간 완료: 퇴출 4건(festa·taikai·naver-recruit retired + wishket 제거 — sources.json v2026-12-01-a)·소스 성과 리포 source_family 기준 작성·encode-club 브라우저 판정 정정·CANARY 위비티 밴드 재조정(1200~2000) 후 7/7 OK·kaggle 백필 완료 보고·콜드스탠바이 falsifier OK · gnews kr-2/3/4 이관 검토 결과 직접 채택 0건 — 오너 결정 대기 / HN 12월 스레드 미개시 → 12-02 이월 · global-0062 FLUX upcoming→open 전환 / 노아 사전과제 배부(12-03)는 지원자 대상 — 공고 종결로 데이터 추적 대상 소멸, 감시 종료 / 다음 런 지시: (1) 12-02 종결 batch — s6e11(kaggle 마감 경과+리스트 이탈 확인)·체육공공데이터 112160 D+ 확인·Gemini Tasks ko-0042 씽유 마감 확인·#BuildHybridAI·STEM2Connect devpost 이탈 재확인 (2) HN 12월 Who is hiring 스레드 파싱(개시 지연 이월분) (3) 12-03: 에이전트-F 사업설명회 ko-0034·Gemma 4 마감 (4) 고투엑스 AladdinX challenge.vibe-x.app 사전신청 추적(12-14 접수 마감) (5) 12-05(토) T2 주간 로테이션(직전 7일 내 T2 실행 없음 — 11-28이 마지막). 실패 소스: 없음(T0 전 소스 정상 — 퇴출 4건은 T3 계획 실행, 링커리어·MLH·dacon은 T2 비대상·11-28 판정 유지)",
       "summary": "+2공고 +4이벤트 · 정책변경 0 · 상태변경 13 · 마감변경 1 · 중복병합 3"
+    },
+    {
+      "date": "2026-12-02",
+      "new_postings": [
+        "jobkorea:50459404",
+        "jobkorea:50465380",
+        "jobkorea:50465374",
+        "jobkorea:50459972"
+      ],
+      "policy_changed": [],
+      "deadline_changed": [],
+      "status_changed": [
+        "jobkorea:50359571"
+      ],
+      "new_events": [
+        "wevity:112616-gb-social-ai-musicvideo",
+        "wevity:112660-maekyung-aladdinx-ai-startup",
+        "global-0065",
+        "global-0066",
+        "kaggle:playground-series-s6e12",
+        "ko-0048"
+      ],
+      "event_status_changed": [
+        "wevity:112160-ksponco-publicdata",
+        "kaggle:playground-series-s6e11",
+        "global-0023",
+        "global-0049"
+      ],
+      "event_deadline_changed": [],
+      "updated_postings": 1,
+      "updated_events": 4,
+      "merged_postings": [
+        "jobkorea:50213617->jobkorea:50459972",
+        "jobkorea:50359571->jobkorea:50459972",
+        "jobkorea:50193361->jobkorea:50459404",
+        "jobkorea:50328375->jobkorea:50459404",
+        "jobkorea:50035351->jobkorea:50465380",
+        "jobkorea:50035273->jobkorea:50465374"
+      ],
+      "merged_events": [],
+      "checked": [
+        "jobkorea:50418981",
+        "jobkorea:50431394",
+        "jobkorea:50425293",
+        "jobkorea:50446317",
+        "jobkorea:50411795",
+        "jobkorea:50436083",
+        "jobkorea:50458008",
+        "jobkorea:50457086",
+        "jobkorea:50172427",
+        "jobkorea:50317339",
+        "jobkorea:50317329",
+        "jobkorea:50442219",
+        "jobkorea:50441614",
+        "jobkorea:50394136",
+        "jobkorea:50405264",
+        "jobkorea:50402639",
+        "wanted:wd381276",
+        "ko-0034",
+        "ko-0042",
+        "ko-0045",
+        "kaggle:enveda-CASMI26-molecule-id-mass-spectra",
+        "kaggle:gemma-4-developer-agent",
+        "global-0011",
+        "global-0050",
+        "global-0029",
+        "global-0045",
+        "global-0047",
+        "global-0041",
+        "global-0042",
+        "global-0051",
+        "wevity:112234-lowfloor-bus-ai-image",
+        "wevity:112565-kwater-ai-5th",
+        "wevity:112519-kepco-kps-ai-idea",
+        "wevity:112572-saeksaek-ai-shorts"
+      ],
+      "sources": [
+        {
+          "id": "queue-consumption",
+          "method": "file",
+          "pages": 0,
+          "result": "queue/2026-12-01(Actions coldscan 17:46 적립) 13후보 소비 — 채택 3(위비티 112660 매경 AladdinX·devpost Zyrelyx·kaggle s6e12), 미채택 10: [wevity 7] FLIP48 충주 해커톤(AI/데이터 문구 0 실측 — 비AI 지역 해커톤)·청소년위원회·숙박 서포터즈·메타툰 작화 모집·레드버튼 보드게임·반도체 브랜드 명칭·핫플 영상(전부 비AI/모집) [devpost 3] UrbanForge 학생한정(\"Open to eligible students worldwide\")·PIXL 학기 과제 쇼케이스($0·등록 3·\"Upload your PIXL semester projects\")·305 CodeFest(FIU ColorStack 대학 커뮤니티·$0·29등록). 소비 날짜 파일 삭제, _ledger.json 보존"
+        },
+        {
+          "id": "wevity-fetch",
+          "method": "fetch gp 전수 스윕 + 상세 fetch 파서",
+          "pages": 0,
+          "result": "gp 120p 스윕 — 유니크 ix 1,800(밴드 1200~2000 내, coldscan과 동일). 원장 미관측 신규 7(채택 1: 112616 사회연대경제 AI뮤직비디오 12-13, 미채택 6: GSEA 학생 창업가·교과서 콘테스트·희곡·문학상·재난 아이디어·여성정책 숏폼 — 전부 비AI). 12-02 종결 batch 실측: 체육공공데이터 112160 D+0/마감 배지 종결. 임박 생존 4(112234 D-3·112565 D-5·112519 D-5·112572 D-7). 추적 open 25건 중 생존 24·종결 1·리스트 이탈 0"
+        },
+        {
+          "id": "devpost-api",
+          "method": "fetch+parser 8p(6p 소진) + /rules·상세 fetch",
+          "pages": 0,
+          "result": "open 54건(밴드 30~150) — 신규 채택 2(Zyrelyx Global AI $15K 12-07·Twilio Voice AI $30K 2027-01-25, 전부 원장 미관측 후 T0 진입), 큐 후보 판정 4(채택 1·미채택 3). 기추적 open 19건 중 17 생존·2 이탈 — STEM2Connect 이탈+상세 'This hackathon has ended' 조기 종결(12-04 2차 연장 무효), #BuildHybridAI 마감경과(11-30)+리스트 이탈 종결. 부활(종결행 open 리스트 재진입) 0 — PR #35 대표행 전파 방어 유지"
+        },
+        {
+          "id": "daker-api",
+          "method": "coldscan fetch+parser",
+          "pages": 0,
+          "result": "24건(밴드 10~50) — 신규 0, 상태 변화 0(KIC ko-0001 judging 유지)"
+        },
+        {
+          "id": "hn-algolia-hiring",
+          "method": "fetch + T3 이월분 전체 파싱",
+          "pages": 0,
+          "result": "12월 Who is hiring 스레드 개시 확인(id 50716606, 2026-12-02 01:01 KST — 12-01 런 시점 미개시 이월분). T3 전체 파싱: 65댓글 — 과제 전형 AI 정책 문구 0(AI/LLM/Copilot 언급 24건은 전부 직무 스택·기업 AI 제품 소개, 11월 스레드와 동일 패턴). 스레드 개시 1일차라 댓글 성장 후 월중 재파싱 권장(11월 선례: 11-05 238댓글 재파싱)"
+        },
+        {
+          "id": "gnews-kr-1~5,en",
+          "method": "fetch RSS 3피드(퇴출 4소스 제외)",
+          "pages": 0,
+          "result": "3피드 패치 — 4일 내 신선 6건 중 유효 후보 1(아키스케치 12-08 AI 세미나, 한스경제 12-01 보도)이나 등록 오픈 실측 불가(관련 Luma 페이지 전부 Registration Closed·12월 별개 등록 페이지 미발견) — 미채택. gnews-kr-1(AI 과제 전형) 신선 0. 잔여 5건 전부 성료·예산 뉴스·일반 보도(광주대·전주대·목포대 수상 성료, AI 면접 일반, CEE 데이터 서밋 성료 보도). news.json 최근 3일 11건 교차 — 추적 기업·공고 히트 0(§4.3 승격 대상 없음)"
+        },
+        {
+          "id": "devto-hackathons",
+          "method": "fetch SSR + 보조 API",
+          "pages": 0,
+          "result": "/hackathons SSR 2아티클(발표 이메일 템플릿·내부 해커톤 개념 글) + /api/articles?tag=hackathon 10아티클(전부 Kiroween 2026 참가작 빌드 후기) — 후보 0"
+        },
+        {
+          "id": "vercel-atom,supabase-rss,cloudflare-blog-rss",
+          "method": "fetch RSS/Atom",
+          "pages": 0,
+          "result": "vercel atom 100엔트리 — hackathon/contest 관련 0(가드 임시 스크립트의 RSS <item> 정규식 miss — 실제는 Atom <entry> 포맷, fetch 자체는 정상·채택 영향 0). supabase rss 449엔트리 hits 39 전부 2024-25 구형(LW12-15 해커톤). cloudflare rss 20엔트리 hits 0. 채택 0"
+        },
+        {
+          "id": "kaggle-api",
+          "method": "kaggle_fetch.mjs 인증 2p",
+          "pages": 0,
+          "result": "22대회 — s6e12 신규(Playground, dl 2027-01-01, 채택), s6e11 종결(활성 리스트 이탈·마감 12-01 경과), enveda CASMI26 dl 12-15 생존, gemma-4 dl 12-03 D-1 생존. 잔여 18건은 Community/Educational(2030 마감 등) 장기 상시 — 기판정 유지"
+        },
+        {
+          "id": "jobkorea-mobile",
+          "method": "m검색 fetch 2키워드 + GI_Read_Comt_Ifrm 상세 fetch",
+          "pages": 0,
+          "result": "'사전과제' 755건·30/p + '바이브코딩' 30/p. 신규 판정 gno > 50458008: 4건 — 문피아 웹툰 PD 50459404(D-11, 사전과제 전형 채택)·클라우드네트웍스 B2B 마케터 50465380/50465374(쌍둥이 공고, 사전과제 전형 채택)·오로라월드 50459972(D-29, 사전과제 바이브코딩+AI 역량검사 required 채택 — 구 gno 50359571 마감 재등록). 기추적 노출 21+4건, 마감 표시 1(50359571). NC 단기계약직 4건·SOOP·컨쿼이노베이션 등 미추적 노출은 전부 기판정 노이즈"
+        },
+        {
+          "id": "wanted",
+          "method": "browser 검색 1p + 상세 렌더 1p + API",
+          "pages": 2,
+          "result": "'사전과제' 3건 전부 기판정 패턴(한프카·인터엑스 B2G·마인드브이알) — 신규 0. wd390319 렌더 실측 재활성('사전과제 제출이 필수'·API active) — 50411795 대표행 크로스리스팅 그림자행이라 상태 변경 없음(checked 기록). wd381276 큐피스트 API active 생존(검색 결과 이탈은 랭킹 변동). 'AI 과제' 1,000건 고정 노이즈 패턴(11-30·12-01 재확인분 유지, 미방문)"
+        },
+        {
+          "id": "jumpit",
+          "method": "browser CSR",
+          "pages": 1,
+          "result": "'사전과제' 16건 관련도순 — 전부 기술스택 OR 키워드 노이즈(고정 패턴), 신규 0. jumpit:55361658(데이터드리븐) 미노출 — 랭킹 밖, cadence 대기"
+        },
+        {
+          "id": "t1-browser-budget",
+          "method": "browser",
+          "pages": 3,
+          "result": "3/80 페이지(원티드 검색 1·원티드 wd390319 렌더 1·점핏 1) — 위비티·잡코리아·devpost·kaggle·씽유·fashionbiz·vibe-x 상세는 전부 fetch 0페이지"
+        },
+        {
+          "id": "canary",
+          "method": "node collector/canary.mjs",
+          "pages": 0,
+          "result": "7/7 OK — wevity-list-per-page 15(10~20)·wevity-sweep-unique-ix 1800(1200~2000)·devpost-open-total 54(30~150)·daker-list-count 24(10~50)·jobkorea-mobile-items-per-page 30(20~50)·jobkorea-search-sagwaje-total 755(300~1500)·hn-whoishiring-stories 516(400~700)"
+        }
+      ],
+      "notes": "12-02 가드 페일오버 실행 — 주 루틴 puAESHORrsutaaoA 03:00 스폰 후 런 파일 미생성·커밋 없음(04:15 기준 3중 확인 전부 불성립), status active·nextRunAt 12-03 03:00 유지 — 11-29 '스폰 후 조기 사망(active 유지)' 패턴 2회차 재발. 가드(04:15)가 ROUTINE_PROMPT v1.5 전문 수행. 신규 공고 4(전부 잡코리아 m검색 실측: 문피아 웹툰 PD 사전과제 unspecified·클라우드네트웍스 B2B 마케터 경력/신입 사전과제 unspecified 2건·오로라월드 PI오퍼레이션 컨설턴트 사전과제(바이브 코딩)+AI 역량검사 required — 마감 50359571 재등록 gno) / 신규 이벤트 6(위비티 2: 사회연대경제 AI뮤직비디오 12-13·매경 AladdinX AI 창업경진대회 12-20(총 상금 1,700만원·vibe-x 대회 개막 12-01~2027-03-12 실측·고투엑스 50446317 연계 hiring_link) / devpost 2: Zyrelyx Global AI $15K 12-07·Twilio Voice AI $30K 2027-01-25 / kaggle 1: Playground S6E12 2027-01-01 / ko-0048 서울 로컬브랜드 AI 콘텐츠 마케팅 공모전 12-04 — 씽유 추천 발견·websearch 실측·11-28 T2 미포착 D-2) / 정책 변경 0 / 종결 5(공고 1: 오로라월드 50359571 m '마감' 표시+마감일 11-30 / 이벤트 4: 체육공공데이터 112160 D+0 배지·kaggle s6e11 마감경과+리스트이탈·STEM2Connect 조기 종결·#BuildHybridAI 마감경과+리스트이탈) / 재활성 관측 1(원티드 wd390319 렌더 실측 '사전과제 제출이 필수'·API active — 50411795 대표행 크로스리스팅 그림자행이라 데이터 변경 없음) / needs_review 0 / 방문 3/80(원티드 2·점핏 1 — 상세·종결 실측은 전부 fetch 0페이지) / checked 35건·overdue detail_needed 6건 전량 실측 해소 / queue 13후보 소비(채택 3·미채택 10) / CANARY 7/7 OK(wevity 1,800ix@120p 밴드 내). HN 12월 스레드 개시(50716606, 12-02 01:01 KST) — T3 이월분 파싱 완료(65댓글·과제 전형 AI 정책 문구 0·직무 스택 언급 24). 특이사항: (1) 위비티 D-데이 시맨틱 재확정(11-29 기록 정정) — D-N=마감일이 오늘+(N-1)·D-1=마감 당일: 112660(마감 12-20·배지 D-19)·112616(12-13·D-12)·K-water(12-06·D-5) 상세 period end 실측 3건 교차 — wevity.mjs 헤더 주석과 일치. (2) STEM2Connect 12-04 2차 연장 예정이었으나 상세 'This hackathon has ended' 조기 종결 — 12-01 판정(연장 생존)과 상반, 오늘 페이지 상태가 근거. (3) ko-0042 Gemini Tasks 마감 12-02 당일 D-0 생존(연장 없음 — 씽유 접수기간 2026-11-25~12-02 실측), 내일 종결 후보. (4) vercel-atom 가드 파서 miss(RSS <item>→Atom <entry>) — fetch 정상·채택 영향 0, 가드 임시 스크립트 한정 문제. 다음 런 지시: (1) 12-03 종결 batch — ko-0042 Gemini Tasks(D-0 당일 생존 확인분)·ko-0034 에이전트-F(12-03 마감)·kaggle gemma-4(12-03 마감 D-1)·Kiroween 12-04 임박 (2) 12-04: ko-0048 로컬브랜드 마감(11:00)·112234 저상버스(12-04)·STEM2Connect winners 12-13 아님 종결 유지·Deck the Pixels·SPECS·SLAY(12-07 임박) (3) 12-05(토) T2 주간 로테이션(직전 7일 내 T2 없음 — 11-28이 마지막) (4) 매경 AladdinX 3단 마감 감시: 위비티 112660 접수 12-20·고투엑스 50446317 사전신청 12-14·vibe-x 대회 전체 2027-03-12 (5) HN 12월 스레드(50716606) 월중 재파싱 — 댓글 성장 후(11월 선례 238댓글). 실패 소스: 없음(T0 전 소스 정상 — 아키스케치 gnews 리다이렉트 미해결은 미채택 사유로만 기록, 브라우저 대안 미시도)",
+      "summary": "+4공고 +6이벤트 · 정책변경 0 · 상태변경 5 · 마감변경 0 · 중복병합 6"
     }
   ]
 }

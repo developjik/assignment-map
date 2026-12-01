@@ -1,0 +1,556 @@
+{
+ "date": "2026-12-02",
+ "postings": [
+  {
+   "id": "jobkorea:50459404",
+   "source": "jobkorea-mobile",
+   "company": "㈜문피아",
+   "title": "[문피아] 웹툰 PD",
+   "positions": [
+    "planning"
+   ],
+   "positions_raw": "웹툰 PD — 웹툰 제작 일정 및 관리·원고 편집, 웹툰·만화 제작 실무 경력자 대상",
+   "assignment_type": "assignment",
+   "process_raw": "서류전형 > 사전 과제 > 1차면접(기업문화적합도 검사) > 2차면접 > 최종합격 — 사전과제는 서류 전형 합격 후 진행",
+   "ai_policy": "unspecified",
+   "policy_raw": "사전과제 전형 존재(서류 합격자 대상), AI 언급 없음",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459404): '전형절차 ㆍ서류전형 > 사전 과제 > 1차면접(기업문화적합도 검사) > 2차면접 > 최종합격' + '사전과제 서류 전형 합격 후 사전과제가 진행됩니다'",
+     "field": "assignment"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459404",
+   "deadline": "2026-12-13",
+   "status": "open",
+   "review": "confirmed",
+   "note": "m검색 '사전과제' 19시간 전 등록(D-11). 11-30 종결된 문피아 50328375와 별개 신규 공고(웹툰 PD 직무)"
+  },
+  {
+   "id": "jobkorea:50465380",
+   "source": "jobkorea-mobile",
+   "company": "㈜클라우드네트웍스",
+   "title": "[클라우드네트웍스] B2B 마케터 채용 (경력 3년 이상)",
+   "positions": [
+    "etc"
+   ],
+   "positions_raw": "B2B 마케터 — B2B 콘텐츠·리드마케팅·오프라인 행사 기획 운영, IT/B2B 마케팅 경력 3년+",
+   "assignment_type": "assignment",
+   "process_raw": "서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 — 사전 과제는 서류 전형 합격자에 한해 안내, 1차 면접에서 과제 내용 함께 논의",
+   "ai_policy": "unspecified",
+   "policy_raw": "사전과제 전형 존재(서류 합격자 한정), AI 언급은 기업 소개(AI·클라우드·보안·데이터 솔루션 기업) 수준",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50465380): '전형절차 ㆍ서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 * 사전 과제는 서류 전형 합격자에 한해 안내드리며, 1차 면접에서 과제 내용에 대해 함께 이야기를 나눕니다'",
+     "field": "assignment"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50465380",
+   "deadline": null,
+   "status": "open",
+   "review": "confirmed",
+   "note": "m검색 '사전과제' 12시간 전 등록(상시채용). AI·클라우드 IT 솔루션 기업의 마케팅 직군 사전과제 전형"
+  },
+  {
+   "id": "jobkorea:50465374",
+   "source": "jobkorea-mobile",
+   "company": "㈜클라우드네트웍스",
+   "title": "[클라우드네트웍스] B2B 신입 마케터 채용 (전환형 인턴)",
+   "positions": [
+    "etc"
+   ],
+   "positions_raw": "B2B 신입 마케터(전환형 인턴) — B2B 콘텐츠 제작·브랜드 콘텐츠, IT 기술 학습력 및 AI 툴 활용 역량 요구",
+   "assignment_type": "assignment",
+   "process_raw": "서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 — 사전 과제는 서류 전형 합격자에 한해 안내, 1차 면접에서 과제 내용 함께 논의",
+   "ai_policy": "unspecified",
+   "policy_raw": "사전과제 전형 존재 + 지원자격에 'IT 기술 학습력 및 AI 툴 활용 역량' 명시 — AI 툴 활용 역량 요구(과제 AI 정책 문구는 아님)",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50465374): '전형절차 ㆍ서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 * 사전 과제는 서류 전형 합격자에 한해 안내드리며, 1차 면접에서 과제 내용에 대해 함께 이야기를 나눕니다'",
+     "field": "assignment"
+    },
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50465374): '[지원자격] ㆍIT 기술 학습력 및 AI 툴 활용 역량' — 지원자격에 AI 툴 활용 역량 명시",
+     "field": "research"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50465374",
+   "deadline": null,
+   "status": "open",
+   "review": "confirmed",
+   "note": "m검색 '사전과제' 12시간 전 등록(상시채용, 50465380 경력 공고와 쌍둥이 신입 공고)"
+  },
+  {
+   "id": "jobkorea:50459972",
+   "source": "jobkorea-mobile",
+   "company": "오로라월드(AURORA WORLD)",
+   "title": "PI오퍼레이션 컨설턴트",
+   "positions": [
+    "pm"
+   ],
+   "positions_raw": "PI오퍼레이션 컨설턴트 — AI 도구 활용 개선 아이디어 PoC 검증, 포트폴리오 제출자 우대",
+   "assignment_type": "pre_assignment",
+   "process_raw": "서류 전형 > AI 역량검사 및 사전과제(필요시) > 1차 실무면접 > 2차 임원면접 > 최종 합격 — 서류 합격자에 한해 사전 과제(바이브 코딩) 부여",
+   "ai_policy": "required",
+   "policy_raw": "사전 과제가 '바이브 코딩'으로 명시 + 전형에 'AI 역량검사' 단계 포함 — AI 활용 역량이 전형의 구성 요소",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459972): 'ㆍ서류 합격하신 분에 한해 사전 과제(바이브 코딩)가 주어질 수 있습니다'",
+     "field": "policy"
+    },
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459972): '합류 여정은 이렇게 진행돼요 ㆍ서류 전형 > AI 역량검사 및 사전과제(필요시) > 1차 실무면접 > 2차 임원면접 > 최종 합격'",
+     "field": "assignment"
+    },
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459972): 'ㆍAI 도구를 활용해 개선 아이디어를 PoC 수준까지 빠르게 검증합니다' — 담당업무 AI 도구 활용 중심",
+     "field": "research"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459972",
+   "deadline": "2026-12-31",
+   "status": "open",
+   "review": "confirmed",
+   "note": "m검색 '사전과제'+'바이브코딩' 교차 노출 18시간 전 등록(D-29). 구 gno 50359571(재공고, 마감일 11-30 마감 실측)의 재등록 — 별개 gno 신규 채택"
+  },
+  {
+   "id": "jobkorea:50359571",
+   "status": "closed",
+   "evidence": [
+    {
+     "quote": "잡코리아 m GI_Read(2026-12-02, 50359571): 오로라월드 PI오퍼레이션 컨설턴트(재공고) 공고 제목 옆 '마감' 표기 + meta '마감일: 2026-11-30' — 마감 경과 실측. 신규 gno 50459972(사전과제 바이브코딩·AI 역량검사)로 재등록",
+     "field": "policy"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "wevity:112616-gb-social-ai-musicvideo",
+   "type": "contest",
+   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+   "host": "경상북도",
+   "ai_usage": "required",
+   "format": "online",
+   "team": "unknown",
+   "prize": null,
+   "hiring_link": false,
+   "apply_deadline": null,
+   "submit_deadline": "2026-12-13",
+   "result_date": null,
+   "status": "open",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112616",
+   "evidence": [
+    "위비티 상세(2026-12-02, ix 112616): 접수기간 2026-11-27 ~ 2026-12-13 D-12, 주최 경상북도 — 2026 사회연대경제 AI뮤직비디오(영상) 공모전, 사회연대경제 주제 AI 영상 공모"
+   ],
+   "source": "wevity",
+   "review": "confirmed",
+   "note": "T0 gp 전수 스윕 원장 미관측 신규(coldscan 12-01 17:46 이후 등재분) — AI 영상 공모전"
+  },
+  {
+   "id": "wevity:112660-maekyung-aladdinx-ai-startup",
+   "type": "contest",
+   "title": "[매일경제] 매경 AladdinX AI 창업경진대회",
+   "host": "매일경제(주최) · 고투엑스(주관)",
+   "ai_usage": "required",
+   "format": "online",
+   "team": "unknown",
+   "prize": "총 상금 1,700만원",
+   "hiring_link": true,
+   "apply_deadline": "2026-12-20",
+   "submit_deadline": null,
+   "result_date": null,
+   "status": "open",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112660",
+   "evidence": [
+    "위비티 상세(2026-12-02, ix 112660): 접수기간 2026-12-01 ~ 2026-12-20 D-19 — [매일경제] 매경 AladdinX AI 창업경진대회, 총 상금 1,700만원(씽유 교차확인)",
+    "challenge.vibe-x.app 실측(2026-12-02): 대회 일정 2026.12.01 ~ 2027.03.12, 'AladdinX AI 로 누구나 앱을 만들고 출시까지 도전합니다. 개발 경험이 없어도, 말로 설명하면 앱이 만들어집니다', 주최 매일경제·주관 고투엑스 — 연계 채용 공고 jobkorea:50446317(실무 경진대회 과제전형 기획자·PM 6명)"
+   ],
+   "source": "wevity",
+   "review": "confirmed",
+   "note": "고투엑스 50446317(11-29 채택)의 연계 대회 이벤트 등재. 종결 매경 111903(AI 광고 공모전·11-30 마감)과 별개 대회 — dedupe 비충돌 확인. 접수 12-20(위비티)·고투엑스 사전신청 12-14·대회 전체 2027-03-12 3단 마감"
+  },
+  {
+   "id": "global-0065",
+   "type": "hackathon",
+   "title": "Zyrelyx Global AI Hackathon",
+   "host": "Zyrelyx",
+   "ai_usage": "required",
+   "format": "online",
+   "team": "solo/team",
+   "prize": "$15,000",
+   "hiring_link": false,
+   "apply_deadline": null,
+   "submit_deadline": "2026-12-07",
+   "result_date": null,
+   "status": "open",
+   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "evidence": [
+    "devpost API(2026-12-02, id 32231): Zyrelyx Global AI Hackathon — \"Architect, deploy, and scale next generation AI agents and autonomous SaaS\", 상금 $15,000, 기간 Dec 01 - Dec 07 2026, themes Machine Learning/AI·Open Ended·Web, 등록 237"
+   ],
+   "source": "devpost",
+   "review": "confirmed",
+   "note": "queue coldscan 12-01 후보 채택 — /rules 자격 제한 문구 미발견(전 지구 대상), AI 에이전트 해커톤"
+  },
+  {
+   "id": "global-0066",
+   "type": "hackathon",
+   "title": "Twilio Voice AI Hackathon",
+   "host": "Twilio",
+   "ai_usage": "required",
+   "format": "online",
+   "team": "solo/team",
+   "prize": "$30,000",
+   "hiring_link": false,
+   "apply_deadline": null,
+   "submit_deadline": "2027-01-25",
+   "result_date": null,
+   "status": "open",
+   "url": "https://twilio.devpost.com/",
+   "evidence": [
+    "devpost API(2026-12-02, id 31893): Twilio Voice AI Hackathon — $30,000, Dec 01 2026 - Jan 25 2027, themes Machine Learning/AI·Communication·Voice skills, 주최 Twilio",
+    "devpost /rules(2026-12-02): \"Individuals who are at least the age of majority where they reside as of the time of entry (Eligible Individuals); Teams of Eligible Individuals (Teams)\" — 연령 최소 외 자격 제한 없음"
+   ],
+   "source": "devpost",
+   "review": "confirmed",
+   "note": "T0 devpost open 리스트 원장 미관측 신규(12-01 coldscan 이후 진입) — Twilio 공식 Voice AI 해커톤"
+  },
+  {
+   "id": "kaggle:playground-series-s6e12",
+   "type": "competition",
+   "title": "Predicting Employee Attrition (Playground Series S6E12)",
+   "host": "Kaggle",
+   "ai_usage": "required",
+   "format": "online",
+   "team": "unknown",
+   "prize": "3 Swag",
+   "hiring_link": false,
+   "apply_deadline": null,
+   "submit_deadline": "2027-01-01",
+   "result_date": null,
+   "status": "open",
+   "url": "https://www.kaggle.com/competitions/playground-series-s6e12",
+   "evidence": [
+    "kaggle API(2026-12-02, kaggle_fetch 인증 스윕): Playground Series S6E12 \"Predicting Employee Attrition\" — deadline 2027-01-01, category Playground, reward 3 Swag, tags beginner·tabular·ROC AUC"
+   ],
+   "source": "kaggle",
+   "review": "confirmed",
+   "note": "queue coldscan 12-01 후보 채택 — s6e11 후속 시즌(11-03~12-01), s6e11과 동일 패턴 채택"
+  },
+  {
+   "id": "ko-0048",
+   "type": "contest",
+   "title": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
+   "host": "명지전문대학교 앵커사업단",
+   "ai_usage": "required",
+   "format": "online",
+   "team": "개인 또는 팀",
+   "prize": null,
+   "hiring_link": false,
+   "apply_deadline": null,
+   "submit_deadline": "2026-12-04",
+   "result_date": "2026-12-11",
+   "status": "open",
+   "url": "https://gcontest.co.kr/front/m/comp/view/38336",
+   "evidence": [
+    "지콘테스트(2026-12-02 실측, comp 38336): \"제공된 제품 에셋과 생성형 AI를 활용해 15~60초 세로형(9:16, 1080×1920px) 숏폼 영상(MP4) 제작\" — 접수·제출 마감 2026-11-13 ~ 2026-12-04 오전 11:00, 심사 12-07~12-10, 우수작 발표 12-11",
+    "지콘테스트(2026-12-02): 참가 대상 \"AI와 콘텐츠 제작·마케팅에 관심 있는 학생 및 일반인 누구나 (개인 또는 팀)\" — 오우즈너리·툴리프 서울 로컬브랜드 제품 에셋 활용, 인스타 릴스/유튜브 쇼츠 업로드 후 제출"
+   ],
+   "source": "thinkyou",
+   "review": "confirmed",
+   "note": "씽유 추천 섹션 발견 → websearch 실측 채택 — 11-28 T2 씽유 스윕 미포착분, D-2 임박(마감 12-04 11:00)"
+  },
+  {
+   "id": "wevity:112160-ksponco-publicdata",
+   "status": "closed",
+   "evidence": [
+    "위비티 리스트(2026-12-02, gp 120p 스윕): ix 112160 배지 D+0/마감 — 마감일 2026-12-01 경과 종결 실측(12-01 D-1 당일 상세 생존 확인분)"
+   ]
+  },
+  {
+   "id": "kaggle:playground-series-s6e11",
+   "status": "closed",
+   "evidence": [
+    "kaggle API(2026-12-02, 22대회 활성 스윕): s6e11 리스트 부재(이탈) — 마감일 2026-12-01 경과, 마감경과+리스트이탈 종결(12-01 D-0 당일 활성 생존 확인분)"
+   ]
+  },
+  {
+   "id": "global-0023",
+   "status": "closed",
+   "evidence": [
+    "devpost(2026-12-02): open 54건 리스트에서 이탈 + 상세 페이지 \"This hackathon has ended\"·\"Winners announced soon View schedule Dec 13, 2026\" 표기 — 12-04 2차 연장 예정이었으나 조기 종결 실측(12-01 판정과 상반, 페이지 상태가 근거)"
+   ]
+  },
+  {
+   "id": "global-0049",
+   "status": "closed",
+   "evidence": [
+    "devpost open 리스트(2026-12-02, 54건)에서 이탈 — 마감일 2026-11-30 경과(12-01 open 리스트 잔존 확인분), 마감경과+리스트이탈 종결"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "id": "jobkorea:50418981",
+   "via": "detail",
+   "note": "러쉬코리아 샵 디자이너 — GI_Read_Comt_Ifrm 실측 생존, \"2차 면접 시 사전과제 및 PT 발표 진행\" 유지(dl 12-13)"
+  },
+  {
+   "id": "jobkorea:50431394",
+   "via": "detail",
+   "note": "코스알엑스 VMD 디자인(경력) — 실측 생존, \"서류 전형 합격자 대상으로 사전 과제가 부여\" 유지(dl 12-09)"
+  },
+  {
+   "id": "jobkorea:50425293",
+   "via": "detail",
+   "note": "에스디바이오센서 기구설계 개발자 — 실측 생존, \"서류 전형 진행 시 별도 사전 과제 진행\" 유지(dl 12-06)"
+  },
+  {
+   "id": "ko-0034",
+   "via": "detail",
+   "note": "에이전트-F 사업설명회 — fashionbiz 원문 실측 생존, 12-03 마감 D-1 임박(내일 종결 후보)"
+  },
+  {
+   "id": "ko-0042",
+   "via": "detail",
+   "note": "Google Gemini Tasks 우수 활용사례 공모전 — 씽유 상세 실측 마감임박(접수 2026-11-25~12-02) 당일 D-0 생존, 연장 없음 — 내일 종결 후보"
+  },
+  {
+   "id": "ko-0045",
+   "via": "detail",
+   "note": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전 — 씽유 접수중(2026-11-23~12-10) 실측 생존 D-8"
+  },
+  {
+   "id": "kaggle:enveda-CASMI26-molecule-id-mass-spectra",
+   "via": "api",
+   "note": "Enveda CASMI 2026 — kaggle 활성 리스트 생존, deadline 2026-12-15"
+  },
+  {
+   "id": "kaggle:gemma-4-developer-agent",
+   "via": "api",
+   "note": "Google Gemma 4 Developer Agent $75K — kaggle 활성 리스트 생존, deadline 2026-12-03 D-1 임박(내일 종결 후보)"
+  },
+  {
+   "id": "global-0011",
+   "via": "list-sweep",
+   "note": "Kiroween 2026 — devpost open 리스트 잔존 \"3 days left\"(dl 12-04 D-2)"
+  },
+  {
+   "id": "global-0050",
+   "via": "list-sweep",
+   "note": "Reddit's Game of the Day Hackathon — devpost open 리스트 잔존 7 days left(dl 12-08)"
+  },
+  {
+   "id": "global-0029",
+   "via": "list-sweep",
+   "note": "Learn AR with SPECS — devpost open 리스트 잔존(dl 12-07)"
+  },
+  {
+   "id": "global-0045",
+   "via": "list-sweep",
+   "note": "Deck the Pixels — devpost open 리스트 잔존(dl 12-07)"
+  },
+  {
+   "id": "global-0047",
+   "via": "list-sweep",
+   "note": "SLAY HACKS — devpost open 리스트 잔존(dl 12-07)"
+  },
+  {
+   "id": "global-0041",
+   "via": "list-sweep",
+   "note": "AWS MSP AI Hackathon — devpost open 리스트 잔존(dl 12-11)"
+  },
+  {
+   "id": "global-0042",
+   "via": "list-sweep",
+   "note": "AI OpenBuild: Build anything with AI — devpost open 리스트 잔존(dl 12-11)"
+  },
+  {
+   "id": "global-0051",
+   "via": "list-sweep",
+   "note": "Relate by Neo4j Hackathon — devpost open 리스트 잔존(dl 12-11)"
+  },
+  {
+   "id": "wevity:112234-lowfloor-bus-ai-image",
+   "via": "list-sweep",
+   "note": "저상버스 인식개선 사진·AI 이미지 공모전 — 위비티 리스트 D-3 생존(dl 12-04)"
+  },
+  {
+   "id": "wevity:112565-kwater-ai-5th",
+   "via": "list-sweep",
+   "note": "제5회 대국민 K-water AI 경진대회 — 위비티 리스트 D-5 생존(dl 12-06)"
+  },
+  {
+   "id": "wevity:112519-kepco-kps-ai-idea",
+   "via": "list-sweep",
+   "note": "한전KPS AI 활용 아이디어 공모전 — 위비티 리스트 D-5 생존(dl 12-06)"
+  },
+  {
+   "id": "wevity:112572-saeksaek-ai-shorts",
+   "via": "list-sweep",
+   "note": "삼색이수 브랜드 홍보 AI 숏폼 영상 공모전 — 위비티 리스트 D-7 생존(dl 12-08)"
+  },
+  {
+   "id": "jobkorea:50446317",
+   "via": "search-exposure",
+   "note": "고투엑스코리아 매경 AladdinX 실무 경진대회 — m검색 '바이브코딩' 노출 D-18 생존 + challenge.vibe-x.app 대회 개막 실측(12-01~2027-03-12, 사전신청 12-14)"
+  },
+  {
+   "id": "jobkorea:50411795",
+   "via": "search-exposure",
+   "note": "한국프리미엄카드마케팅 플랫폼 개발자(사전과제 필수) — m검색 노출 D-4, 원티드 크로스리스팅 wd390319 재활성"
+  },
+  {
+   "id": "jobkorea:50436083",
+   "via": "search-exposure",
+   "note": "아이디스 2026년 11월 수시채용 — m검색 노출 D-5 생존"
+  },
+  {
+   "id": "jobkorea:50458008",
+   "via": "search-exposure",
+   "note": "에스투더블위 AI Research Engineer — m검색 노출 D-29 생존(12-01 채택분)"
+  },
+  {
+   "id": "jobkorea:50457086",
+   "via": "search-exposure",
+   "note": "씨어스 플랫폼 엔지니어 — m검색 노출 D-58 생존(12-01 채택분)"
+  },
+  {
+   "id": "jobkorea:50172427",
+   "via": "search-exposure",
+   "note": "m검색 '사전과제' 노출 D-12 생존(overdue list_covered 해소)"
+  },
+  {
+   "id": "jobkorea:50317339",
+   "via": "search-exposure",
+   "note": "m검색 '사전과제' 노출 D-5 생존(overdue list_covered 해소)"
+  },
+  {
+   "id": "jobkorea:50317329",
+   "via": "search-exposure",
+   "note": "m검색 '사전과제' 노출 D-5 생존(overdue list_covered 해소)"
+  },
+  {
+   "id": "jobkorea:50442219",
+   "via": "search-exposure",
+   "note": "펜타시큐리티 재등록 gno — m검색 상위 노출 D-55 생존"
+  },
+  {
+   "id": "jobkorea:50441614",
+   "via": "search-exposure",
+   "note": "잉카인터넷 — m검색 노출 D-55 생존(11-29 채택분)"
+  },
+  {
+   "id": "jobkorea:50394136",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-47 생존"
+  },
+  {
+   "id": "jobkorea:50405264",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-17 생존"
+  },
+  {
+   "id": "jobkorea:50402639",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-18 생존"
+  },
+  {
+   "id": "wanted:wd381276",
+   "via": "api",
+   "note": "큐피스트(글램) — 원티드 API status active 생존(사전과제 검색 결과 이탈은 랭킹 변동)"
+  },
+  {
+   "id": "wanted:wd390319",
+   "via": "detail",
+   "note": "한프카 플랫폼 개발자 원티드 채널 — 렌더 실측 재활성(사전과제 제출 필수·API active). 50411795 대표행 크로스리스팅 그림자행(merged_into)이라 데이터 상태 변경 없음 — 대표행 D-4 추적 유지"
+  }
+ ],
+ "sources": [
+  {
+   "id": "queue-consumption",
+   "method": "file",
+   "pages": 0,
+   "result": "queue/2026-12-01(Actions coldscan 17:46 적립) 13후보 소비 — 채택 3(위비티 112660 매경 AladdinX·devpost Zyrelyx·kaggle s6e12), 미채택 10: [wevity 7] FLIP48 충주 해커톤(AI/데이터 문구 0 실측 — 비AI 지역 해커톤)·청소년위원회·숙박 서포터즈·메타툰 작화 모집·레드버튼 보드게임·반도체 브랜드 명칭·핫플 영상(전부 비AI/모집) [devpost 3] UrbanForge 학생한정(\"Open to eligible students worldwide\")·PIXL 학기 과제 쇼케이스($0·등록 3·\"Upload your PIXL semester projects\")·305 CodeFest(FIU ColorStack 대학 커뮤니티·$0·29등록). 소비 날짜 파일 삭제, _ledger.json 보존"
+  },
+  {
+   "id": "wevity-fetch",
+   "method": "fetch gp 전수 스윕 + 상세 fetch 파서",
+   "pages": 0,
+   "result": "gp 120p 스윕 — 유니크 ix 1,800(밴드 1200~2000 내, coldscan과 동일). 원장 미관측 신규 7(채택 1: 112616 사회연대경제 AI뮤직비디오 12-13, 미채택 6: GSEA 학생 창업가·교과서 콘테스트·희곡·문학상·재난 아이디어·여성정책 숏폼 — 전부 비AI). 12-02 종결 batch 실측: 체육공공데이터 112160 D+0/마감 배지 종결. 임박 생존 4(112234 D-3·112565 D-5·112519 D-5·112572 D-7). 추적 open 25건 중 생존 24·종결 1·리스트 이탈 0"
+  },
+  {
+   "id": "devpost-api",
+   "method": "fetch+parser 8p(6p 소진) + /rules·상세 fetch",
+   "pages": 0,
+   "result": "open 54건(밴드 30~150) — 신규 채택 2(Zyrelyx Global AI $15K 12-07·Twilio Voice AI $30K 2027-01-25, 전부 원장 미관측 후 T0 진입), 큐 후보 판정 4(채택 1·미채택 3). 기추적 open 19건 중 17 생존·2 이탈 — STEM2Connect 이탈+상세 'This hackathon has ended' 조기 종결(12-04 2차 연장 무효), #BuildHybridAI 마감경과(11-30)+리스트 이탈 종결. 부활(종결행 open 리스트 재진입) 0 — PR #35 대표행 전파 방어 유지"
+  },
+  {
+   "id": "daker-api",
+   "method": "coldscan fetch+parser",
+   "pages": 0,
+   "result": "24건(밴드 10~50) — 신규 0, 상태 변화 0(KIC ko-0001 judging 유지)"
+  },
+  {
+   "id": "hn-algolia-hiring",
+   "method": "fetch + T3 이월분 전체 파싱",
+   "pages": 0,
+   "result": "12월 Who is hiring 스레드 개시 확인(id 50716606, 2026-12-02 01:01 KST — 12-01 런 시점 미개시 이월분). T3 전체 파싱: 65댓글 — 과제 전형 AI 정책 문구 0(AI/LLM/Copilot 언급 24건은 전부 직무 스택·기업 AI 제품 소개, 11월 스레드와 동일 패턴). 스레드 개시 1일차라 댓글 성장 후 월중 재파싱 권장(11월 선례: 11-05 238댓글 재파싱)"
+  },
+  {
+   "id": "gnews-kr-1~5,en",
+   "method": "fetch RSS 3피드(퇴출 4소스 제외)",
+   "pages": 0,
+   "result": "3피드 패치 — 4일 내 신선 6건 중 유효 후보 1(아키스케치 12-08 AI 세미나, 한스경제 12-01 보도)이나 등록 오픈 실측 불가(관련 Luma 페이지 전부 Registration Closed·12월 별개 등록 페이지 미발견) — 미채택. gnews-kr-1(AI 과제 전형) 신선 0. 잔여 5건 전부 성료·예산 뉴스·일반 보도(광주대·전주대·목포대 수상 성료, AI 면접 일반, CEE 데이터 서밋 성료 보도). news.json 최근 3일 11건 교차 — 추적 기업·공고 히트 0(§4.3 승격 대상 없음)"
+  },
+  {
+   "id": "devto-hackathons",
+   "method": "fetch SSR + 보조 API",
+   "pages": 0,
+   "result": "/hackathons SSR 2아티클(발표 이메일 템플릿·내부 해커톤 개념 글) + /api/articles?tag=hackathon 10아티클(전부 Kiroween 2026 참가작 빌드 후기) — 후보 0"
+  },
+  {
+   "id": "vercel-atom,supabase-rss,cloudflare-blog-rss",
+   "method": "fetch RSS/Atom",
+   "pages": 0,
+   "result": "vercel atom 100엔트리 — hackathon/contest 관련 0(가드 임시 스크립트의 RSS <item> 정규식 miss — 실제는 Atom <entry> 포맷, fetch 자체는 정상·채택 영향 0). supabase rss 449엔트리 hits 39 전부 2024-25 구형(LW12-15 해커톤). cloudflare rss 20엔트리 hits 0. 채택 0"
+  },
+  {
+   "id": "kaggle-api",
+   "method": "kaggle_fetch.mjs 인증 2p",
+   "pages": 0,
+   "result": "22대회 — s6e12 신규(Playground, dl 2027-01-01, 채택), s6e11 종결(활성 리스트 이탈·마감 12-01 경과), enveda CASMI26 dl 12-15 생존, gemma-4 dl 12-03 D-1 생존. 잔여 18건은 Community/Educational(2030 마감 등) 장기 상시 — 기판정 유지"
+  },
+  {
+   "id": "jobkorea-mobile",
+   "method": "m검색 fetch 2키워드 + GI_Read_Comt_Ifrm 상세 fetch",
+   "pages": 0,
+   "result": "'사전과제' 755건·30/p + '바이브코딩' 30/p. 신규 판정 gno > 50458008: 4건 — 문피아 웹툰 PD 50459404(D-11, 사전과제 전형 채택)·클라우드네트웍스 B2B 마케터 50465380/50465374(쌍둥이 공고, 사전과제 전형 채택)·오로라월드 50459972(D-29, 사전과제 바이브코딩+AI 역량검사 required 채택 — 구 gno 50359571 마감 재등록). 기추적 노출 21+4건, 마감 표시 1(50359571). NC 단기계약직 4건·SOOP·컨쿼이노베이션 등 미추적 노출은 전부 기판정 노이즈"
+  },
+  {
+   "id": "wanted",
+   "method": "browser 검색 1p + 상세 렌더 1p + API",
+   "pages": 2,
+   "result": "'사전과제' 3건 전부 기판정 패턴(한프카·인터엑스 B2G·마인드브이알) — 신규 0. wd390319 렌더 실측 재활성('사전과제 제출이 필수'·API active) — 50411795 대표행 크로스리스팅 그림자행이라 상태 변경 없음(checked 기록). wd381276 큐피스트 API active 생존(검색 결과 이탈은 랭킹 변동). 'AI 과제' 1,000건 고정 노이즈 패턴(11-30·12-01 재확인분 유지, 미방문)"
+  },
+  {
+   "id": "jumpit",
+   "method": "browser CSR",
+   "pages": 1,
+   "result": "'사전과제' 16건 관련도순 — 전부 기술스택 OR 키워드 노이즈(고정 패턴), 신규 0. jumpit:55361658(데이터드리븐) 미노출 — 랭킹 밖, cadence 대기"
+  },
+  {
+   "id": "t1-browser-budget",
+   "method": "browser",
+   "pages": 3,
+   "result": "3/80 페이지(원티드 검색 1·원티드 wd390319 렌더 1·점핏 1) — 위비티·잡코리아·devpost·kaggle·씽유·fashionbiz·vibe-x 상세는 전부 fetch 0페이지"
+  },
+  {
+   "id": "canary",
+   "method": "node collector/canary.mjs",
+   "pages": 0,
+   "result": "7/7 OK — wevity-list-per-page 15(10~20)·wevity-sweep-unique-ix 1800(1200~2000)·devpost-open-total 54(30~150)·daker-list-count 24(10~50)·jobkorea-mobile-items-per-page 30(20~50)·jobkorea-search-sagwaje-total 755(300~1500)·hn-whoishiring-stories 516(400~700)"
+  }
+ ],
+ "notes": "12-02 가드 페일오버 실행 — 주 루틴 puAESHORrsutaaoA 03:00 스폰 후 런 파일 미생성·커밋 없음(04:15 기준 3중 확인 전부 불성립), status active·nextRunAt 12-03 03:00 유지 — 11-29 '스폰 후 조기 사망(active 유지)' 패턴 2회차 재발. 가드(04:15)가 ROUTINE_PROMPT v1.5 전문 수행. 신규 공고 4(전부 잡코리아 m검색 실측: 문피아 웹툰 PD 사전과제 unspecified·클라우드네트웍스 B2B 마케터 경력/신입 사전과제 unspecified 2건·오로라월드 PI오퍼레이션 컨설턴트 사전과제(바이브 코딩)+AI 역량검사 required — 마감 50359571 재등록 gno) / 신규 이벤트 6(위비티 2: 사회연대경제 AI뮤직비디오 12-13·매경 AladdinX AI 창업경진대회 12-20(총 상금 1,700만원·vibe-x 대회 개막 12-01~2027-03-12 실측·고투엑스 50446317 연계 hiring_link) / devpost 2: Zyrelyx Global AI $15K 12-07·Twilio Voice AI $30K 2027-01-25 / kaggle 1: Playground S6E12 2027-01-01 / ko-0048 서울 로컬브랜드 AI 콘텐츠 마케팅 공모전 12-04 — 씽유 추천 발견·websearch 실측·11-28 T2 미포착 D-2) / 정책 변경 0 / 종결 5(공고 1: 오로라월드 50359571 m '마감' 표시+마감일 11-30 / 이벤트 4: 체육공공데이터 112160 D+0 배지·kaggle s6e11 마감경과+리스트이탈·STEM2Connect 조기 종결·#BuildHybridAI 마감경과+리스트이탈) / 재활성 관측 1(원티드 wd390319 렌더 실측 '사전과제 제출이 필수'·API active — 50411795 대표행 크로스리스팅 그림자행이라 데이터 변경 없음) / needs_review 0 / 방문 3/80(원티드 2·점핏 1 — 상세·종결 실측은 전부 fetch 0페이지) / checked 35건·overdue detail_needed 6건 전량 실측 해소 / queue 13후보 소비(채택 3·미채택 10) / CANARY 7/7 OK(wevity 1,800ix@120p 밴드 내). HN 12월 스레드 개시(50716606, 12-02 01:01 KST) — T3 이월분 파싱 완료(65댓글·과제 전형 AI 정책 문구 0·직무 스택 언급 24). 특이사항: (1) 위비티 D-데이 시맨틱 재확정(11-29 기록 정정) — D-N=마감일이 오늘+(N-1)·D-1=마감 당일: 112660(마감 12-20·배지 D-19)·112616(12-13·D-12)·K-water(12-06·D-5) 상세 period end 실측 3건 교차 — wevity.mjs 헤더 주석과 일치. (2) STEM2Connect 12-04 2차 연장 예정이었으나 상세 'This hackathon has ended' 조기 종결 — 12-01 판정(연장 생존)과 상반, 오늘 페이지 상태가 근거. (3) ko-0042 Gemini Tasks 마감 12-02 당일 D-0 생존(연장 없음 — 씽유 접수기간 2026-11-25~12-02 실측), 내일 종결 후보. (4) vercel-atom 가드 파서 miss(RSS <item>→Atom <entry>) — fetch 정상·채택 영향 0, 가드 임시 스크립트 한정 문제. 다음 런 지시: (1) 12-03 종결 batch — ko-0042 Gemini Tasks(D-0 당일 생존 확인분)·ko-0034 에이전트-F(12-03 마감)·kaggle gemma-4(12-03 마감 D-1)·Kiroween 12-04 임박 (2) 12-04: ko-0048 로컬브랜드 마감(11:00)·112234 저상버스(12-04)·STEM2Connect winners 12-13 아님 종결 유지·Deck the Pixels·SPECS·SLAY(12-07 임박) (3) 12-05(토) T2 주간 로테이션(직전 7일 내 T2 없음 — 11-28이 마지막) (4) 매경 AladdinX 3단 마감 감시: 위비티 112660 접수 12-20·고투엑스 50446317 사전신청 12-14·vibe-x 대회 전체 2027-03-12 (5) HN 12월 스레드(50716606) 월중 재파싱 — 댓글 성장 후(11월 선례 238댓글). 실패 소스: 없음(T0 전 소스 정상 — 아키스케치 gnews 리다이렉트 미해결은 미채택 사유로만 기록, 브라우저 대안 미시도)"
+}

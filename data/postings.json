@@ -851,7 +851,7 @@
     "note": "본문 미렌더링",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -1321,7 +1321,7 @@
         "to": "closed"
       }
     ],
-    "merged_into": "jobkorea:50359571"
+    "merged_into": "jobkorea:50459972"
   },
   {
     "id": "jobkorea:50317339",
@@ -1347,7 +1347,7 @@
     "note": "패션 디자인 직군 사전과제(제안서) — 개발직군 외 AI 과제 확장 사례",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -1381,7 +1381,7 @@
     "note": "50317339 팀장급과 동시 모집",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -1470,7 +1470,7 @@
         "to": "closed"
       }
     ],
-    "merged_into": "jobkorea:50328375"
+    "merged_into": "jobkorea:50459404"
   },
   {
     "id": "jobkorea:50256313",
@@ -1908,7 +1908,8 @@
         "from": "open",
         "to": "closed"
       }
-    ]
+    ],
+    "merged_into": "jobkorea:50465380"
   },
   {
     "id": "jobkorea:50035273",
@@ -1948,7 +1949,8 @@
         "from": "open",
         "to": "closed"
       }
-    ]
+    ],
+    "merged_into": "jobkorea:50465374"
   },
   {
     "id": "jobkorea:50184128",
@@ -2028,9 +2030,7 @@
         "to": "closed"
       }
     ],
-    "duplicates": [
-      "jobkorea:50193361"
-    ]
+    "merged_into": "jobkorea:50459404"
   },
   {
     "id": "jobkorea:50326430",
@@ -2132,29 +2132,33 @@
     "ai_policy": "required",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-11-15): '서류 합격하신 분에 한해 사전 과제(바이브 코딩)가 주어질 수 있습니다' + 기술스택 'Claude code' 명시 — 사전과제가 바이브 코딩(AI 활용) 그 자체. 접수마감 2026-12-13(D-28)",
-        "field": "assignment"
+        "quote": "잡코리아 m GI_Read(2026-12-02, 50359571): 오로라월드 PI오퍼레이션 컨설턴트(재공고) 공고 제목 옆 '마감' 표기 + meta '마감일: 2026-11-30' — 마감 경과 실측. 신규 gno 50459972(사전과제 바이브코딩·AI 역량검사)로 재등록",
+        "field": "policy"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50359571",
     "deadline": "2026-12-13",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "추적 중 50213617(11-20 마감, unspecified)의 재공고 — 사전과제가 '바이브 코딩'으로 명시화되어 required 판정. 구공고는 11-21 런 종결 예정",
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-21",
-    "last_checked": "2026-11-29",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-02",
+    "last_checked": "2026-12-02",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-15",
         "event": "created",
         "ai_policy": "required"
+      },
+      {
+        "date": "2026-12-02",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ],
-    "duplicates": [
-      "jobkorea:50213617"
-    ]
+    "merged_into": "jobkorea:50459972"
   },
   {
     "id": "jobkorea:50384587",
@@ -2337,7 +2341,7 @@
     "note": "AI 언급 없음(unspecified). 비개발 직군이나 룩캐스트 패션디자인 선례에 따른 과제전형 수집",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2372,7 +2376,7 @@
     "note": "AI 언급 없음(unspecified)",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2409,7 +2413,7 @@
     "note": "원티드 '사전과제' 검색 신규 발견(11-21 미노출). 디자인 과제 전형 — 스튜디오리코·아이아이컴바인드(11-21)와 동일 계열",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2445,7 +2449,7 @@
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -2485,7 +2489,7 @@
     "note": "m검색 '사전과제' 18시간 전 등록 신규",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -2600,7 +2604,7 @@
     "note": "m검색 '사전과제' 신규 — VMD 디자인 사전과제 전형",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -2636,7 +2640,7 @@
     "note": "m검색 '사전과제' 신규 — 전 게시 50257784(11-09 종결 확인) 이후 재모집, 기구설계 트랙 과제 전형",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -2676,7 +2680,7 @@
     "note": "m검색 '사전과제' 신규 — 영상보안 업체 다부문 수시채용, 과제+AI 도구 경험 우대 병존",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -2712,7 +2716,7 @@
     "note": "50251589(11-26 마감)의 재등록 — gno 교체로 마감 2개월 연장, 종결된 구 공고 대체",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-02",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2803,7 +2807,7 @@
     "note": "m검색 '사전과제' 재노출(기판정 없음 확인) — 커머스 유니콘 에이블리, 영업직 사전과제 전형",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-02",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2845,7 +2849,7 @@
     "note": "m검색 '바이브코딩' 11-27 등록 D-15 — 매경×고투엑스 경진대회 연계 채용. 기존 인턴빌더 공고 50399595(2027-01-18)와 별개 포지션·별개 마감(제목 토큰 포함관계 아님 — dedupe 비병합). 파이널 실무 전형 2027-03-12 매일경제 대강당(3시간 현장 앱 제작)",
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-02",
     "check_cadence": "daily",
     "history": [
       {
@@ -2886,7 +2890,7 @@
     "note": "m검색 '바이브코딩' 발굴 — AI 제약 포트폴리오 필수 제출(사전과제성). 같은 키워드의 이트라이브(AI 결과물 명시 '권유'·인적성 전형)·흰곰 FE/BE·티엔블루는 과제 전형 부재로 미채택",
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-02",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2927,7 +2931,7 @@
     "note": "m검색 '사전과제' 10시간 전 등록(D-59). 코스닥 상장 의료기기·헬스케어(EMR) 기업 — 사전과제가 AI 활용 방식 자체를 평가하는 required급 정책, 'AI 과제' 채용 확산 패턴의 신규 사례",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-02",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2970,7 +2974,7 @@
     "note": "m검색 '사전과제' 8시간 전 등록(D-30). 경기 성남 분당·재택근무 가능. AI 직무+사전과제 → krafton:8836426002 판정 관례 적용",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-02",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2978,6 +2982,188 @@
         "event": "created",
         "ai_policy": "required"
       }
+    ]
+  },
+  {
+    "id": "jobkorea:50459404",
+    "source": "jobkorea-mobile",
+    "company": "㈜문피아",
+    "title": "[문피아] 웹툰 PD",
+    "positions": [
+      "planning"
+    ],
+    "positions_raw": "웹툰 PD — 웹툰 제작 일정 및 관리·원고 편집, 웹툰·만화 제작 실무 경력자 대상",
+    "assignment_type": "assignment",
+    "process_raw": "서류전형 > 사전 과제 > 1차면접(기업문화적합도 검사) > 2차면접 > 최종합격 — 사전과제는 서류 전형 합격 후 진행",
+    "ai_policy": "unspecified",
+    "policy_raw": "사전과제 전형 존재(서류 합격자 대상), AI 언급 없음",
+    "evidence": [
+      {
+        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459404): '전형절차 ㆍ서류전형 > 사전 과제 > 1차면접(기업문화적합도 검사) > 2차면접 > 최종합격' + '사전과제 서류 전형 합격 후 사전과제가 진행됩니다'",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459404",
+    "deadline": "2026-12-13",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 '사전과제' 19시간 전 등록(D-11). 11-30 종결된 문피아 50328375와 별개 신규 공고(웹툰 PD 직무)",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "last_checked": "2026-12-02",
+    "check_cadence": "daily",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50193361",
+      "jobkorea:50328375"
+    ]
+  },
+  {
+    "id": "jobkorea:50465380",
+    "source": "jobkorea-mobile",
+    "company": "㈜클라우드네트웍스",
+    "title": "[클라우드네트웍스] B2B 마케터 채용 (경력 3년 이상)",
+    "positions": [
+      "etc"
+    ],
+    "positions_raw": "B2B 마케터 — B2B 콘텐츠·리드마케팅·오프라인 행사 기획 운영, IT/B2B 마케팅 경력 3년+",
+    "assignment_type": "assignment",
+    "process_raw": "서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 — 사전 과제는 서류 전형 합격자에 한해 안내, 1차 면접에서 과제 내용 함께 논의",
+    "ai_policy": "unspecified",
+    "policy_raw": "사전과제 전형 존재(서류 합격자 한정), AI 언급은 기업 소개(AI·클라우드·보안·데이터 솔루션 기업) 수준",
+    "evidence": [
+      {
+        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50465380): '전형절차 ㆍ서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 * 사전 과제는 서류 전형 합격자에 한해 안내드리며, 1차 면접에서 과제 내용에 대해 함께 이야기를 나눕니다'",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50465380",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 '사전과제' 12시간 전 등록(상시채용). AI·클라우드 IT 솔루션 기업의 마케팅 직군 사전과제 전형",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "last_checked": "2026-12-02",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50035351"
+    ]
+  },
+  {
+    "id": "jobkorea:50465374",
+    "source": "jobkorea-mobile",
+    "company": "㈜클라우드네트웍스",
+    "title": "[클라우드네트웍스] B2B 신입 마케터 채용 (전환형 인턴)",
+    "positions": [
+      "etc"
+    ],
+    "positions_raw": "B2B 신입 마케터(전환형 인턴) — B2B 콘텐츠 제작·브랜드 콘텐츠, IT 기술 학습력 및 AI 툴 활용 역량 요구",
+    "assignment_type": "assignment",
+    "process_raw": "서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 — 사전 과제는 서류 전형 합격자에 한해 안내, 1차 면접에서 과제 내용 함께 논의",
+    "ai_policy": "allowed",
+    "policy_raw": "사전과제 전형 존재 + 지원자격에 'IT 기술 학습력 및 AI 툴 활용 역량' 명시 — AI 툴 활용 역량 요구(과제 AI 정책 문구는 아님)",
+    "evidence": [
+      {
+        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50465374): '전형절차 ㆍ서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 * 사전 과제는 서류 전형 합격자에 한해 안내드리며, 1차 면접에서 과제 내용에 대해 함께 이야기를 나눕니다'",
+        "field": "assignment"
+      },
+      {
+        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50465374): '[지원자격] ㆍIT 기술 학습력 및 AI 툴 활용 역량' — 지원자격에 AI 툴 활용 역량 명시",
+        "field": "research"
+      },
+      {
+        "quote": "m GI_Read(2026-11-26, 50035273): 클라우드네트웍스 B2B 신입 마케터(전환형 인턴) 상단 '마감' 표기",
+        "field": "policy"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50465374",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 '사전과제' 12시간 전 등록(상시채용, 50465380 경력 공고와 쌍둥이 신입 공고)",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "last_checked": "2026-12-02",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "event": "created",
+        "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-11-26",
+        "event": "policy_promoted",
+        "from": "unspecified",
+        "to": "allowed",
+        "via": "jobkorea:50035273",
+        "evidence": "m GI_Read(2026-11-26, 50035273): 클라우드네트웍스 B2B 신입 마케터(전환형 인턴) 상단 '마감' 표기"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50035273"
+    ]
+  },
+  {
+    "id": "jobkorea:50459972",
+    "source": "jobkorea-mobile",
+    "company": "오로라월드(AURORA WORLD)",
+    "title": "PI오퍼레이션 컨설턴트",
+    "positions": [
+      "pm"
+    ],
+    "positions_raw": "PI오퍼레이션 컨설턴트 — AI 도구 활용 개선 아이디어 PoC 검증, 포트폴리오 제출자 우대",
+    "assignment_type": "pre_assignment",
+    "process_raw": "서류 전형 > AI 역량검사 및 사전과제(필요시) > 1차 실무면접 > 2차 임원면접 > 최종 합격 — 서류 합격자에 한해 사전 과제(바이브 코딩) 부여",
+    "ai_policy": "required",
+    "policy_raw": "사전 과제가 '바이브 코딩'으로 명시 + 전형에 'AI 역량검사' 단계 포함 — AI 활용 역량이 전형의 구성 요소",
+    "evidence": [
+      {
+        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459972): 'ㆍ서류 합격하신 분에 한해 사전 과제(바이브 코딩)가 주어질 수 있습니다'",
+        "field": "policy"
+      },
+      {
+        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459972): '합류 여정은 이렇게 진행돼요 ㆍ서류 전형 > AI 역량검사 및 사전과제(필요시) > 1차 실무면접 > 2차 임원면접 > 최종 합격'",
+        "field": "assignment"
+      },
+      {
+        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459972): 'ㆍAI 도구를 활용해 개선 아이디어를 PoC 수준까지 빠르게 검증합니다' — 담당업무 AI 도구 활용 중심",
+        "field": "research"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459972",
+    "deadline": "2026-12-31",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 '사전과제'+'바이브코딩' 교차 노출 18시간 전 등록(D-29). 구 gno 50359571(재공고, 마감일 11-30 마감 실측)의 재등록 — 별개 gno 신규 채택",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "last_checked": "2026-12-02",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50213617",
+      "jobkorea:50359571"
     ]
   }
 ]
