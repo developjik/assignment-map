@@ -1821,9 +1821,18 @@
   112641,
   112642,
   112643,
-  112646
+  112646,
+  112647,
+  112648,
+  112650,
+  112658,
+  112660,
+  112661,
+  112663,
+  112665
  ],
  "devpostUrls": [
+  "https://305codefestdec2026.devpost.com",
   "https://305veteransnov2026.devpost.com",
   "https://accessed-hacks.devpost.com",
   "https://accountable-agents.devpost.com",
@@ -1922,6 +1931,7 @@
   "https://perceive-drawing-challenge.devpost.com",
   "https://phystech2027.devpost.com",
   "https://pico-space-program.devpost.com",
+  "https://pixl-project-showcase.devpost.com",
   "https://qloo.devpost.com",
   "https://qnx.devpost.com",
   "https://redditgameofday2026.devpost.com",
@@ -1954,10 +1964,12 @@
   "https://twitchcon-codex.devpost.com",
   "https://ugreenhackathon.devpost.com",
   "https://unihacks-youth.devpost.com",
+  "https://urbanforge.devpost.com",
   "https://wellesleyhack-2026.devpost.com",
   "https://what-the-hack-2026.devpost.com",
   "https://whs-build.devpost.com",
-  "https://youcam-api-skin-ai-ecommerce.devpost.com"
+  "https://youcam-api-skin-ai-ecommerce.devpost.com",
+  "https://zyrelyx-global-ai-hackathon.devpost.com"
  ],
  "dakerTitles": [
   "2026 AI 플랫폼 구축 경진대회 : AI Platform Build Challenge",
@@ -2031,6 +2043,7 @@
   "https://www.kaggle.com/competitions/nlp-getting-started",
   "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
   "https://www.kaggle.com/competitions/playground-series-s6e11",
+  "https://www.kaggle.com/competitions/playground-series-s6e12",
   "https://www.kaggle.com/competitions/santa-2026",
   "https://www.kaggle.com/competitions/spaceship-titanic",
   "https://www.kaggle.com/competitions/squares-in-squares",
