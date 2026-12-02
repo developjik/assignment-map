@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-03",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 1800 ix / 120p",
+    "devpost": "ok 54 / 7p",
+    "daker": "ok 25",
+    "kaggle": "ok 22",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 16,
+    "devpost": 4,
+    "daker": 1,
+    "kaggle": 0,
+    "hn": 1
+  },
+  "total_candidates": 22,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 112688,
+        "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112688",
+        "dday": "D-26",
+        "badge": "접수중",
+        "organ": "아이들과미래재단"
+      },
+      {
+        "ix": 112687,
+        "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112687",
+        "dday": "D-86",
+        "badge": "접수중",
+        "organ": "개똥이네 놀이터"
+      },
+      {
+        "ix": 112685,
+        "title": "더마드라이 AI디어 영상 광고 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112685",
+        "dday": "D-18",
+        "badge": "접수중",
+        "organ": "(주)트루석세스헬스앤메디컬"
+      },
+      {
+        "ix": 112682,
+        "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112682",
+        "dday": "D-27",
+        "badge": "접수중",
+        "organ": "한국벤처투자"
+      },
+      {
+        "ix": 112681,
+        "title": "[좋은생각] 제22회 생활문예대상 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112681",
+        "dday": "D-75",
+        "badge": "접수중",
+        "organ": "좋은생각사람들"
+      },
+      {
+        "ix": 112680,
+        "title": "KENSINGTON GLOBAL SUPPORTERS RECRUITMENT (켄싱턴 글로벌 서포터즈 모집)",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112680",
+        "dday": "D-11",
+        "badge": "접수중",
+        "organ": "이랜드파크"
+      },
+      {
+        "ix": 112678,
+        "title": "제12기 고용·산재보험 바로알리미 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112678",
+        "dday": "D-19",
+        "badge": "접수중",
+        "organ": "근로복지공단"
+      },
+      {
+        "ix": 112675,
+        "title": "AI게임·아트 페스타 2026 WINTER 대학생 디지털아트 공모전 with NC AI",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112675",
+        "dday": "D-11",
+        "badge": "접수중",
+        "organ": "AI게임·아트 페스타 조직위원회"
+      },
+      {
+        "ix": 112672,
+        "title": "GSEA Korea 2027 학생 창업가 국제대회 참가자 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112672",
+        "dday": "D-9",
+        "badge": "접수중",
+        "organ": "EO Korea"
+      },
+      {
+        "ix": 112633,
+        "title": "2026년 전북특별자치도 도민정책 아이디어 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112633",
+        "dday": "D-6",
+        "badge": "마감임박",
+        "organ": "전북연구원"
+      },
+      {
+        "ix": 112621,
+        "title": "2026 초등 국어 교과서 단원 설계 콘테스트",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112621",
+        "dday": "D-29",
+        "badge": "접수중",
+        "organ": "미래엔"
+      },
+      {
+        "ix": 112620,
+        "title": "제2회 그린스테이지 희곡 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112620",
+        "dday": "D-119",
+        "badge": "접수예정",
+        "organ": "서강대학교 커뮤니케이션센터"
+      },
+      {
+        "ix": 112619,
+        "title": "2027 5·18문학상 신인상 작품 공모",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112619",
+        "dday": "D-99",
+        "badge": "접수예정",
+        "organ": "5‧18기념재단"
+      },
+      {
+        "ix": 112617,
+        "title": "2026년 김천시시설관리공단 재난·안전 아이디어 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112617",
+        "dday": "D-9",
+        "badge": "접수중",
+        "organ": "김천시시설관리공단"
+      },
+      {
+        "ix": 112616,
+        "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112616",
+        "dday": "D-11",
+        "badge": "접수중",
+        "organ": "경상북도"
+      },
+      {
+        "ix": 112615,
+        "title": "2026 여성정책 숏폼 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112615",
+        "dday": "D-29",
+        "badge": "접수중",
+        "organ": "국민의힘"
+      }
+    ],
+    "devpost": [
+      {
+        "id": 31893,
+        "title": "Twilio Voice AI Hackathon",
+        "url": "https://twilio.devpost.com/",
+        "period": "Dec 01, 2026 - Jan 25, 2027",
+        "prize": "$<span data-currency-value>30,000</span>",
+        "org": "Twilio",
+        "invite_only": false
+      },
+      {
+        "id": 32091,
+        "title": "Econet E-Novate Hackathon 2026",
+        "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
+        "period": "Dec 02 - 08, 2026",
+        "prize": "$<span data-currency-value>45,000</span>",
+        "org": "Econet Wireless Zimbabwe",
+        "invite_only": false
+      },
+      {
+        "id": 32299,
+        "title": "TestSubmissionHackathon",
+        "url": "https://testsubmissionhackathon.devpost.com/",
+        "period": "Dec 02, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "Nucleate",
+        "invite_only": false
+      },
+      {
+        "id": 32134,
+        "title": "Dev Winter of Creativity",
+        "url": "https://devwoc.devpost.com/",
+        "period": "Dec 02 - 08, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "Hackspire AI",
+        "invite_only": false
+      }
+    ],
+    "daker": [
+      {
+        "id": "69740b9e-179f-43da-a3f1-17a5450efd33",
+        "title": "월간 해커톤: HUMAN IN THE LOOP",
+        "url": "https://daker.ai/hackathon/dacon-human-in-the-loop-2026",
+        "registration_deadline": "2027-01-04",
+        "prize": "1000000",
+        "organizer": "DACON"
+      }
+    ],
+    "kaggle": [],
+    "hn": [
+      {
+        "thread_id": "50716606",
+        "title": "Ask HN: Who is hiring? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50716606",
+        "month": "December 2026"
+      }
+    ]
+  }
+}
