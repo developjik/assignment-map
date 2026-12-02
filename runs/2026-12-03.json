@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-03",
+  "postings": [
+    {
+      "id": "jobkorea:50474508",
+      "source": "jobkorea-mobile",
+      "company": "㈜여기어때컴퍼니",
+      "title": "Affiliate Marketer",
+      "positions": ["marketing"],
+      "positions_raw": "Affiliate Marketer — 인플루언서 공동구매 등 어필리에이트 사업 기획·운영, 경력 5년 이상 정규직",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 과제 전형 > 1차 인터뷰 > 2차 인터뷰 > 처우 협의 > 입사 확정",
+      "ai_policy": "unspecified",
+      "policy_raw": "과제 전형 존재(사전과제 상세는 전형 대상자에게 개별 안내), AI 언급 없음",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-03, 50474508): '이렇게 합류해요 - 서류 전형 > 과제 전형 > 1차 인터뷰 > 2차 인터뷰 > 처우 협의 > 입사 확정' + '사전과제 상세 내용은 해당 전형 대상자에게 개별 안내 드리고 있습니다' — m GI_Read D-30(~2027-01-02 마감, 채용 시 마감)",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50474508",
+      "deadline": "2027-01-02",
+      "status": "open"
+    }
+  ],
+  "events": [
+    {
+      "id": "wevity:112685-dermadry-ai-video-ad",
+      "type": "contest",
+      "title": "더마드라이 AI디어 영상 광고 공모전",
+      "host": "(주)트루석세스헬스앤메디컬 (더마드라이)",
+      "ai_usage": "required",
+      "format": "online",
+      "team": "개인(국내외 대학 재학생·휴학생)",
+      "prize": "1등 200만원 (총 1천만원 이하)",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "submit_deadline": "2026-12-20",
+      "result_date": null,
+      "status": "open",
+      "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112685",
+      "evidence": [
+        "위비티 상세(2026-12-03, ix 112685): '공모 내용: 생성형 AI를 활용한 더마드라이 브랜드 및 제품 광고 영상 제작' — 생성형 AI 활용이 공모 내용 자체 · 접수기간 2026-12-02~12-20 D-18 · 지원자격 '국내외 대학 재학생 및 휴학생' · 1등 상금 200만원 · 심사 '기획 및 스토리 텔링의 독창성과 AI 기술 활용의 참신함'"
+      ]
+    },
+    {
+      "id": "wevity:112682-kvic-startup-wings-ai-video",
+      "type": "contest",
+      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
+      "host": "한국벤처투자",
+      "ai_usage": "required",
+      "format": "online",
+      "team": "unknown",
+      "prize": "총 상금 500만원(2개 부문)",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "submit_deadline": "2026-12-29",
+      "result_date": null,
+      "status": "open",
+      "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112682",
+      "evidence": [
+        "위비티 상세(2026-12-03, ix 112682): '\"생성형 AI로 만든 1분 세로 영상으로 모태펀드와 벤처투자를 국민의 눈높이에서 전해주세요!\"' + '필수사항: AI 활용 문구 3초 이상 삽입, 한국벤처투자 CI 삽입' — 생성형 AI 제작 필수 · 접수기간 2026-12-02~12-29 D-27 · 총 상금 500만원(2개 부문) · 작품규격 1분 내외 세로형(9:16)"
+      ]
+    },
+    {
+      "id": "wevity:112675-aigameart-festa-digitalart",
+      "type": "contest",
+      "title": "AI게임·아트 페스타 2026 WINTER 대학생 디지털아트 공모전 with NC AI",
+      "host": "AI게임·아트 페스타 조직위원회 (후원 NC AI·한국인공지능게임산업협회)",
+      "ai_usage": "required",
+      "format": "online",
+      "team": "대학생(개인)",
+      "prize": "1등 30만원",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "submit_deadline": "2026-12-13",
+      "result_date": null,
+      "status": "open",
+      "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112675",
+      "evidence": [
+        "위비티 상세(2026-12-03, ix 112675): '공모 부문 - 인공지능(AI) 부문: AI를 활용하여 제작한 작품. AI로 제작한 뒤 직접 수정하거나 다듬은 작품도 포함 - 비인공지능(Non-AI) 부문: AI 없이 직접 제작한 작품' — 전용 AI 부문 존재 · 접수기간 2026-12-01~12-13 D-11 · 후원 NC AI·한국인공지능게임산업협회 · 1등 상금 30만원 · 홈페이지 xstage.co/ko/contest"
+      ]
+    },
+    {
+      "id": "wevity:112633-jeonbuk-policy-idea",
+      "type": "contest",
+      "title": "2026년 전북특별자치도 도민정책 아이디어 공모전",
+      "host": "전북연구원",
+      "ai_usage": "allowed",
+      "format": "online",
+      "team": "개인(전북도민)",
+      "prize": "총 상금 260만원(최우수 100만원)",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "submit_deadline": "2026-12-08",
+      "result_date": null,
+      "status": "open",
+      "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112633",
+      "evidence": [
+        "위비티 상세(2026-12-03, ix 112633): '내 용 : 다음 4대 분야에서 도민이 일상에서 변화를 체감할 수 있는 정책 아이디어 ① AI : 도민의 일상을 바꾸는 AI 활용 정책 ② 에너지 ③ 기본사회 ④ 체감경제' — AI 활용 정책이 4대 분야 중 하나 · 접수기간 2026-11-18~12-08 18:00 D-6 · 수상 5명 총 260만원 · 참가자격 전북도민"
+      ]
+    },
+    {
+      "id": "global-0067",
+      "type": "hackathon",
+      "title": "Dev Winter of Creativity",
+      "host": "Hackspire AI",
+      "ai_usage": "required",
+      "format": "online",
+      "team": "solo/team",
+      "prize": "7 non-cash prizes",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "submit_deadline": "2026-12-08",
+      "result_date": null,
+      "status": "open",
+      "url": "https://devwoc.devpost.com/",
+      "evidence": [
+        "Devpost rules+메인 실측(2026-12-03, devwoc.devpost.com): 'Dev Winter of Creativity welcomes individuals from diverse educational, professional, and creative backgrounds… Participants are not required to belong to a specific university, institution, organization, or academic discipline' — 지역·소속 제한 없음 · 트랙 1 'AI & Data Science: natural language processing, computer vision, automation, recommendation engines, and responsible AI applications' · Deadline: Dec 8, 2026 5:00pm EST · Online Public · 7 non-cash prizes"
+      ]
+    },
+    {
+      "id": "ko-0049",
+      "type": "hackathon",
+      "title": "월간 해커톤: HUMAN IN THE LOOP",
+      "host": "DACON (데이콘)",
+      "ai_usage": "required",
+      "format": "online",
+      "team": "개인(1인 팀만)",
+      "prize": "총 100만원",
+      "hiring_link": true,
+      "apply_deadline": "2027-01-04",
+      "submit_deadline": "2027-01-29",
+      "result_date": null,
+      "status": "open",
+      "url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
+      "evidence": [
+        "daker API 상세(2026-12-03, dacon-human-in-the-loop-2026): '[주제] AI를 활용한 대회 서비스 및 대회 운영 개선' · 'AI와 바이브코딩을 활용해 기획을 실제 결과물로 구현할 수 있는 인재를 찾기 위해 이번 해커톤을 개최합니다' · 1차 평가 'LLM AI 50% + 심사위원 50%' — AI 주제·AI 심사 · '기획·UX/UI·프로토타입 제작 역량을 바탕으로 데이콘 채용에 도전하고 싶은 분' — 채용 연계 · 접수마감 2027-01-04 · 최종 2027-01-29 · 총 상금 100만원 · 1인 팀만 참가 · eligibility anyone"
+      ]
+    },
+    {
+      "id": "ko-0042",
+      "status": "closed",
+      "evidence": [
+        "씽유 페이지 실측(2026-12-03, thinkyou.co.kr/contest/68347): 상단 '마감' 표시 — 접수기간 2026-11-25~12-02 경과, 결과 발표 ~12-09 #TeamGemini 카카오톡 채널"
+      ]
+    },
+    {
+      "id": "ko-0016",
+      "status": "closed",
+      "evidence": [
+        "aichallenge4all API 실측(2026-12-03, /api/competition-schedule): '2026 금융 AI Challenge' displayStatus '종료' — 접수 7-13~9-7, 결과발표 2026-10-23 완료"
+      ]
+    },
+    {
+      "id": "ko-0015",
+      "status": "closed",
+      "evidence": [
+        "aichallenge4all API 실측(2026-12-03): 'AGENTIC PLAYER 10 (카카오)' displayStatus '종료' — 최종 시상식 2026-10-23 완료 (b.kakao.com/views/PlayMCP/AGENTIC_Player_10)"
+      ]
+    },
+    {
+      "id": "global-0012",
+      "status": "open",
+      "evidence": [
+        "Google Cloud 페이지 실측(2026-12-03, cloud.google.com/resources/agents-for-impact-2026): Phase I 라이브 해커톤 [Oct-Dec 2026] 진행 중 — 'New York Dec 8, 2026 Register here' · Phase III Digital Hackathon [Jan-Mar 2027] 'Individuals will submit their agentic AI solutions for social impact on a rolling basis' — 프로그램 개시·참가 접수 가능 상태로 upcoming→open 전환 (global-0062 'Programme has started' 선례와 동일 기준)"
+      ]
+    }
+  ],
+  "checked": [
+    { "id": "wevity:111869-chuncheon-mbc-ai", "via": "detail", "note": "춘천MBC AI영상 공모전 — D-8 배지 생존(마감 12-10)" },
+    { "id": "wevity:112299-national-pilot-city-ai-idea", "via": "detail", "note": "국가시범도시 AI 아이디어·기술 공모 — D-12 생존(12-14)" },
+    { "id": "ko-0039", "via": "detail", "note": "밀양아리랑대축제 AI 포스터 공모전(ix 112439) — D-9 생존(12-11)" },
+    { "id": "wevity:112528-ai-video-china", "via": "detail", "note": "제1회 AI 영상 공모전(중국) — D-14 생존(12-16), 제목 '(내용변경)' 표기 — 주최측 요강 갱신 관측" },
+    { "id": "wevity:112549-daegu-namgu-ai-admin", "via": "detail", "note": "대구 남구 AI 행정혁신 경진대회 — D-7 생존(12-09)" },
+    { "id": "wevity:112505-ai-seoul-content", "via": "detail", "note": "AI x Seoul 혁신 콘텐츠 공모전 — D-11 생존(12-13)" },
+    { "id": "wevity:112234-lowfloor-bus-ai-image", "via": "detail", "note": "제2회 저상버스 인식개선 사진·AI 이미지 공모전 — D-2 생존(12-04), 내일 종결 후보" },
+    { "id": "wevity:112565-kwater-ai-5th", "via": "detail", "note": "제5회 대국민 K-water AI 경진대회 — D-4 생존(12-06)" },
+    { "id": "wevity:112519-kepco-kps-ai-idea", "via": "detail", "note": "한전KPS AI 활용 전력설비 아이디어 공모전 — D-4 생존(12-06)" },
+    { "id": "wevity:112660-maekyung-aladdinx-ai-startup", "via": "detail", "note": "매경 AladdinX AI 창업경진대회 — D-18 생존(접수 12-01~12-20, 총 상금 1,700만원) · 고투엑스 사전신청 12-14·vibe-x 전체 2027-03-12 3단 마감 감시 유지" },
+    { "id": "wevity:112021-vivid-replay", "via": "detail", "note": "VIVID RE:PLAY AI영상 공모전(ix 112021) — D-11 생존(12-13)" },
+    { "id": "kaggle:gemma-4-developer-agent", "via": "api", "note": "kaggle 활성 대회 리스트 잔존 실측(kaggle_fetch 22항목) — 마감 12-03 당일 D-0 생존, 12-04 종결 후보" },
+    { "id": "global-0011", "via": "api", "note": "Kiroween 2026 — devpost open 리스트 잔존 D-1(12-04 마감)" },
+    { "id": "global-0040", "via": "api", "note": "QNX Global Hackathon — devpost open 리스트 잔존(12-15)" },
+    { "id": "global-0048", "via": "api", "note": "Silicon Valley Buildathon — devpost open 리스트 잔존(12-15)" },
+    { "id": "global-0045", "via": "api", "note": "Deck the Pixels — devpost open 리스트 잔존(12-07)" },
+    { "id": "global-0047", "via": "api", "note": "SLAY HACKS — devpost open 리스트 잔존(12-07)" },
+    { "id": "global-0029", "via": "api", "note": "Learn AR with SPECS — devpost open 리스트 잔존(12-07)" },
+    { "id": "global-0066", "via": "api", "note": "Twilio Voice AI Hackathon — devpost open 리스트 잔존(2027-01-25)" },
+    { "id": "global-0060", "via": "api", "note": "GEMS Prize Challenge — drivendata 리스트 'active' 실측 생존(마감 12-04 07:00 KST, D-1)" },
+    { "id": "global-0061", "via": "api", "note": "Where the Wild Features Are — drivendata 'active' 생존" },
+    { "id": "ko-0048", "via": "detail", "note": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전 — gcontest 실측 D-1 생존(마감 12-04 오전 11:00, 심사 12-07~12-10, 우수작 발표 12-11, 총상금 200만원)" },
+    { "id": "ko-0014", "via": "api", "note": "대한민국 고등학생 AI·SW 공모전 — aichallenge4all API displayStatus '진행중'(본선 11-24 경과 후에도 진행중 표기 유지) — judging 유지" },
+    { "id": "ko-0034", "via": "detail", "note": "에이전트-F 사업설명회 — fashionbiz 기사 잔존 실측, 12-03 개최(당일) D-0 생존 — 12-04 종결 후보(개최일 경과 후 페이지 잔존 확인)" },
+    { "id": "ko-0035", "via": "api", "note": "제주 AI·빅데이터 AI Agent 개발 챌린지 — daker API status 'evaluation' 심사중 유지(최종 12-07)" },
+    { "id": "greeting:musinsa-245220", "via": "api", "note": "무신사 [AI Agent 전형] Product Engineer (Retention) — greeting openings(100건) 잔존, [AI Agent 전형] 제3공고 미개시" },
+    { "id": "greeting:musinsa-245715", "via": "api", "note": "무신사 [AI Agent 전형] Product Engineer (Global Integration) — 잔존 유지" },
+    { "id": "jobkorea:50411795", "via": "search-exposure", "note": "한프카 플랫폼 개발자 — m검색 '사전과제' 노출 D-3(12-06 마감)" },
+    { "id": "jobkorea:50425293", "via": "search-exposure", "note": "에스디바이오센서 기구설계 개발자 — m검색 노출 D-3(12-06)" },
+    { "id": "jobkorea:50436083", "via": "search-exposure", "note": "영상제작·기술지원 등 수시 채용 — m검색 노출 D-4 유지" },
+    { "id": "jobkorea:50459404", "via": "search-exposure", "note": "문피아 웹툰 PD — m검색 노출 D-10(12-13)" },
+    { "id": "jobkorea:50457086", "via": "search-exposure", "note": "씨어스 플랫폼 엔지니어 — m검색 노출 D-57(2027-01-29, AI 활용 평가 required급)" },
+    { "id": "jobkorea:50459972", "via": "search-exposure", "note": "오로라월드 PI오퍼레이션 컨설턴트 — m검색 노출 D-28 유지" },
+    { "id": "jobkorea:50465380", "via": "search-exposure", "note": "클라우드네트웍스 B2B 마케터(경력) — 상시채용 노출 유지" },
+    { "id": "jobkorea:50465374", "via": "search-exposure", "note": "클라우드네트웍스 B2B 신입 마케터 — 상시채용 노출 유지" }
+  ],
+  "sources": [
+    { "id": "queue-consumption", "method": "file", "pages": 0, "result": "queue/2026-12-03(Actions coldscan 적립 + 런 내 coldscan 재실행) 22후보 소비 — 채택 6(위비티 112685·112682·112675·112633 + devpost Dev Winter of Creativity + daker 월간 해커톤 HUMAN IN THE LOOP), 미채택 13, 중복 2(위비티 112616·devpost Twilio), 보류 1(HN 12월 스레드 — 월중 재파싱 이월). 미채택 상세: [wevity 11] 그루터기 멘토 모집·개똥이네 창작동화·생활문예대상·켄싱턴 서포터즈·고용산재 바로알리미·초등 교과서 설계·그린스테이지 희곡·5·18문학상·여성정책 숏폼(전부 비AI·비빌드) + GSEA Korea 2027 학생 창업가 국제대회(AI 미언급·비빌드 피치 대회)·김천 재난안전 아이디어(AI 미언급·1등 10만원) [devpost 2] Econet E-Novate Hackathon(Zimbabwe citizens only — Kaya AI 지역제한 선례와 동일 미채택 기준)·TestSubmissionHackathon(테스트 공고, $0, 단일일) [jobkorea 1] NC 50469039 3D메카닉/로봇 컨셉 아티스트 — '사전과제 추가될 수 있습니다' 조건부 보일러플레이트 + NC 아티스트군 노이즈 판정(11-08·50262160 노트 선례 유지)" },
+    { "id": "coldscan", "method": "fetch", "pages": 0, "result": "wevity gp 전수 1,800ix/120p · devpost open 55/8p · daker 25 · hn thread 50716606 — 카나리 7/7 OK(wevity 15/p·1800ix·devpost 55·daker 25·잡코리아 749·30/p·HN 516)" },
+    { "id": "gnews-kr-1", "method": "fetch", "pages": 0, "result": "35건 전부 3일 신선도 미달(7월 올리브영 재보도 포함 최상위) — 후보 0" },
+    { "id": "gnews-kr-5-meetup", "method": "fetch", "pages": 0, "result": "59건 중 fresh 1(동해시 예산 재점검 촉구 — 정책 뉴스 노이즈) — 후보 0" },
+    { "id": "gnews-en-meetup", "method": "fetch", "pages": 0, "result": "fetch 실패 — 3회 재시도 전부 0바이트(쿼리 변형 포함) — 실패 소스" },
+    { "id": "devto-hackathons", "method": "fetch", "pages": 0, "result": "2아티클(hackathon announcement email templates·what is an internal hackathon) — 에버그린 문서, 발견 신호 없음" },
+    { "id": "vercel-atom", "method": "fetch", "pages": 0, "result": "3일 내 16건 전부 제품 changelog(MCP·AI Gateway·Firewall 등) — 해커톤/챌린지 공지 없음" },
+    { "id": "supabase-rss", "method": "fetch", "pages": 0, "result": "3일 내 신규 발행 0건(최신 11-23 Knowledge Base)" },
+    { "id": "cloudflare-blog-rss", "method": "fetch", "pages": 0, "result": "3일 내 2건(Varlock 인수·Post-quantum crypto) — 이벤트 아님" },
+    { "id": "kaggle-api", "method": "fetch", "pages": 0, "result": "활성 22(추적 11 + 상시 튜토리얼급 11) — 신규 0, gemma-4(마감 12-03) 리스트 잔존 실측" },
+    { "id": "jobkorea-mobile", "method": "fetch", "pages": 0, "result": "m검색 '사전과제' 30건(총 749) — 신규 gno 2 중 50474508(여기어때 Affiliate Marketer, 과제 전형) 채택, 50469039(NC 아티스트) 미채택" },
+    { "id": "wanted", "method": "browser", "pages": 2, "result": "'사전과제' 4건 전부 기존 고정(한프카·마인드브이알·인터엑스 B2G + 큐피스트 랭킹 노출 — 언어발전소 이번 스냅 미노출) · 'AI 과제' 1,000건 전부 정부 R&D 과제 PM 노이즈" },
+    { "id": "jumpit", "method": "browser", "pages": 1, "result": "'사전과제' 84건(83→84) — 상위 20 전부 기술스택 OR 노이즈, 채택 후보 없음" },
+    { "id": "thinkyou", "method": "browser", "pages": 1, "result": "ko-0042 Gemini Tasks — '마감' 표시 실측 종결" },
+    { "id": "hack2skill", "method": "browser", "pages": 1, "result": "global-0015 AI Builder Cup — 'Registration Closed'·상위 50팀 Grand Finale 진출 발표(한국 6팀: malo·VibeRick·Hey Merlion!·copybara·Grab Your Dream·Uh?), 결승 데모데이 12-04 싱가포르 — judging 유지, 수상 발표 후 종결" },
+    { "id": "greeting-ats", "method": "fetch", "pages": 0, "result": "무신사 100·컬리 66·올리브영 192 openings — [AI Agent 전형] 2건 유지(제3공고 없음), 컬리 AI 관련 0, 올리브영 AI Engineer(추천)·Data Scientist(AI 추천) 재게시(11-12)는 전형안내 '서류전형/사전코딩테스트-Live Coding' — 'AI 과제' 전형 공고 미개시(11-21 T2 판정 유지, 감시 계속)" },
+    { "id": "aichallenge4all", "method": "fetch", "pages": 0, "result": "/api/competition-schedule 61건 — ko-0016 금융 AI Challenge·ko-0015 AGENTIC PLAYER 10 displayStatus '종료'(종결), ko-0014 '진행중'(judging 유지), 접수중 1(AI 퀴즈대회 — 월별 퀴즈, 비빌드 미채택)" },
+    { "id": "google-cloud", "method": "fetch", "pages": 0, "result": "global-0012 Agents for Impact — Phase I Oct-Dec 진행·NYC 12-8 등록 가능·Phase III 롤링 — upcoming→open" },
+    { "id": "daker-api", "method": "fetch", "pages": 0, "result": "public-list 25건 + 상세 API — 월간 해커톤 HUMAN IN THE LOOP 신규 채택(ko-0049), ko-0035 'evaluation' 유지, KIC AI 에이전트 공모전은 등록 마감(11-12) 상태 재확인" },
+    { "id": "drivendata-competitions", "method": "fetch", "pages": 0, "result": "GEMS·Where the Wild Features Are 'active' 생존 실측" },
+    { "id": "hn-algolia-hiring", "method": "fetch", "pages": 0, "result": "12월 스레드 50716606 — 108 댓글(11월 종료 238 대비 45%) · 과제 언급 4건(Mesmer 'no take-home'·Leny 'no take-home+LLM feature 질문'·CX2 'take-home'·Desana 'take-home') 중 AI 과제 전형 정책 문구 0 — 월중(12-15경) 재파싱 이월" }
+  ],
+  "notes": "12-03 주 루틴 정상 런(03:00) · 12-02 가드 페일오버 런에 이어 2일째 · validate 6/6 통과 · CANARY 7/7 OK. 신규 공고 1(여기어때 Affiliate Marketer 50474508 — '서류 전형 > 과제 전형 > 1차 인터뷰' 과제 전형 명시, AI 미언급 unspecified, 마감 2027-01-02 D-30 · NC 50469039 3D메카닉 아티스트는 '사전과제 추가될 수 있습니다' 조건부 — 미채택) / 신규 이벤트 6 — 위비티 4(더마드라이 AI디어 영상 광고 required·한국벤처투자 대국민 AI 영상 required·AI게임·아트 페스타 with NC AI required·전북 도민정책 아이디어 allowed[4대 분야 중 ① AI 활용 정책]) + devpost Dev Winter of Creativity global-0067 required(지역·소속 무제한, 12-08 마감) + daker 월간 해커톤 HUMAN IN THE LOOP ko-0049 required(주제 'AI를 활용한 대회 서비스 및 운영 개선'·LLM AI 심사 50%·데이콘 채용 연계 hiring_link·총 100만원·접수 2027-01-04) / 정책 변경 0 / 종결 3(공고 0 · 이벤트 3: ko-0042 Gemini Tasks 씽유 '마감' 실측[접수 11-25~12-02] · ko-0016 금융 AI Challenge aichallenge4all API '종료'[결과발표 10-23] · ko-0015 AGENTIC PLAYER 10 API '종료'[시상식 10-23 — overdue 밖 추가 발견]) / 상태전환 1(global-0012 Agents for Impact upcoming→open — Phase I 진행중·NYC 12-8 등록·Phase III 롤링) / D-3 임박 11(이벤트 9·공고 2): 이벤트 — ko-0034 에이전트-F(12-03 D-0)·kaggle gemma-4(12-03 D-0, 리스트 잔존)·global-0011 Kiroween(12-04)·wevity:112234 저상버스(12-04)·global-0060 GEMS(12-04 07:00)·ko-0044 사운드 오브 어스(12-04)·ko-0048 로컬브랜드(12-04 11:00)·wevity:112565 K-water(12-06)·wevity:112519 한전KPS(12-06), 공고 — 50411795 한프카(12-06)·50425293 에스디바이오센서(12-06) / needs_review 0 · 방문 5/80(원티드 2·점핏 1·씽유 1·hack2skill 1 — 상세·종결·리스트 실측은 전부 fetch 0페이지) · checked 35건 · overdue detail_needed 4건 전량 실측(ko-0014 진행중·ko-0016 종료·global-0012 open 전환·global-0015 judging 유지) · queue 22후보 소비(채택 6·미채택 13·중복 2·보류 1) / HN 12월 스레드 108댓글 — 과제 언급 4건 중 AI 정책 문구 0, 12-15경 재파싱 이월 / 특이사항: (1) 위비티 112528 'AI가 상상하는 중국' 제목 '(내용변경)' 표기 — 요강 갱신 관측, AI 주제 유지 (2) aichallenge4all API(/api/competition-schedule) 발견 — 경쟁 페이지 fetch 셸 우회 경로로 유효(61건, displayStatus 필드) (3) global-0015 AI Builder Cup 결승 데모데이 12-04 싱가포르 — 수상 발표 후 종결 예정 (4) daker 상세 API(/api/hackathons/{slug}) 확인 — SPA 셸 우회 (5) 올리브영 AI Engineer(추천) 213973·Data Scientist(AI 추천) 213964 11-12 재게시 — 전형 '서류/사전코딩테스트-Live Coding', 'AI 과제' 전형 미개시 감시 유지 (6) 무신사 [AI Agent 전형] 제3공고 미개시. 다음 런 지시: (1) 12-04 종결 batch — ko-0034 에이전트-F(개최일 경과+페이지 잔존 확인)·kaggle gemma-4(활성 리스트 이탈 확인)·112234 저상버스(D+ 배지)·global-0011 Kiroween(devpost open 리스트 이탈)·global-0060 GEMS(drivendata 상태)·ko-0044 사운드 오브 어스(씽유 마감)·ko-0048 로컬브랜드(gcontest 마감 11:00 경과 후)·112633 전북(12-08 아님 — D-6, 12-08 런에서 종결) (2) 12-05(토) T2 주간 로테이션 필수(직전 7일 내 T2 없음 — 11-28이 마지막, 소스 22종 active) (3) 매경 AladdinX 3단 마감 감시 유지: 위비티 112660 12-20·고투엑스 50446317 사전신청 12-14·vibe-x 2027-03-12 (4) HN 12월 스레드(50716606) 월중 재파싱 — 12-15경(현재 108댓글) (5) 12-06: 112565 K-water·112519 한전KPS·50411795 한프카·50425293 에스디바이오센서 종결 후보. 실패 소스: gnews-en-meetup(3회 0바이트 — 일시적 네트워크·구글뉴스 차단 가능성, 내일 재시도)"
+}

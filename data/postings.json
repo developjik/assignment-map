@@ -2230,7 +2230,7 @@
     "note": "상시 지원(우수 인재 확보 시 조기 마감). 국내 대기업 계열에서 AI Agent 활용이 전형의 핵심인 'AI Agent 전형' 공식 명명 첫 실측",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-03",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2266,7 +2266,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-03",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2449,7 +2449,7 @@
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -2640,7 +2640,7 @@
     "note": "m검색 '사전과제' 신규 — 전 게시 50257784(11-09 종결 확인) 이후 재모집, 기구설계 트랙 과제 전형",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -2680,7 +2680,7 @@
     "note": "m검색 '사전과제' 신규 — 영상보안 업체 다부문 수시채용, 과제+AI 도구 경험 우대 병존",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -2931,7 +2931,7 @@
     "note": "m검색 '사전과제' 10시간 전 등록(D-59). 코스닥 상장 의료기기·헬스케어(EMR) 기업 — 사전과제가 AI 활용 방식 자체를 평가하는 required급 정책, 'AI 과제' 채용 확산 패턴의 신규 사례",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3010,7 +3010,7 @@
     "note": "m검색 '사전과제' 19시간 전 등록(D-11). 11-30 종결된 문피아 50328375와 별개 신규 공고(웹툰 PD 직무)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -3050,7 +3050,7 @@
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용). AI·클라우드 IT 솔루션 기업의 마케팅 직군 사전과제 전형",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3097,7 +3097,7 @@
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용, 50465380 경력 공고와 쌍둥이 신입 공고)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3152,7 +3152,7 @@
     "note": "m검색 '사전과제'+'바이브코딩' 교차 노출 18시간 전 등록(D-29). 구 gno 50359571(재공고, 마감일 11-30 마감 실측)의 재등록 — 별개 gno 신규 채택",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3164,6 +3164,41 @@
     "duplicates": [
       "jobkorea:50213617",
       "jobkorea:50359571"
+    ]
+  },
+  {
+    "id": "jobkorea:50474508",
+    "source": "jobkorea-mobile",
+    "company": "㈜여기어때컴퍼니",
+    "title": "Affiliate Marketer",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "Affiliate Marketer — 인플루언서 공동구매 등 어필리에이트 사업 기획·운영, 경력 5년 이상 정규직",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 > 과제 전형 > 1차 인터뷰 > 2차 인터뷰 > 처우 협의 > 입사 확정",
+    "ai_policy": "unspecified",
+    "policy_raw": "과제 전형 존재(사전과제 상세는 전형 대상자에게 개별 안내), AI 언급 없음",
+    "evidence": [
+      {
+        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-03, 50474508): '이렇게 합류해요 - 서류 전형 > 과제 전형 > 1차 인터뷰 > 2차 인터뷰 > 처우 협의 > 입사 확정' + '사전과제 상세 내용은 해당 전형 대상자에게 개별 안내 드리고 있습니다' — m GI_Read D-30(~2027-01-02 마감, 채용 시 마감)",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50474508",
+    "deadline": "2027-01-02",
+    "status": "open",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "last_checked": "2026-12-03",
+    "check_cadence": "weekly",
+    "review": "auto",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
     ]
   }
 ]
