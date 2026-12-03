@@ -1,30 +1,30 @@
 [
   {
-    "id": "news-feed-67a170a629",
-    "topic": "SK",
-    "tag": "업계",
-    "content": "Your data platform wasn’t built for AI. Here’s how to fix it",
-    "date": "2026-12-02",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4254627/your-data-platform-wasnt-built-for-ai-heres-how-to-fix-it.html"
-  },
-  {
-    "id": "news-feed-0b50a6988b",
-    "topic": "앤트로픽",
-    "tag": "업계",
-    "content": "아마존, 무료 AI 코딩 도구 에르고 출시…투자한 앤트로픽에 도전장",
-    "date": "2026-12-02",
-    "source": "CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUpOMzF0Q25FUW9pckFCZngzcktTZkZobGxCNGUweGRxWGdqUEFZSGhPdmdhZjZtazdnUTM4NzU1Ql9jcUJfX2RsaDg0cWg1R1l1YjJlVTF4NHpYeWNyZFdYcHp6cHJnM29DMnFiVFhiWFZ2WEFFZzZjZzQ3UE0wNUtVTDlLUm1nU0pkQlFYNldfN0xyd3VQWUVXUERJNENmb2VwOG5Rb3dHZmFMeWNyRml3RG5aOVh4UjRVZzJGSmU0Rkp1YjlOc0h3?oc=5"
-  },
-  {
-    "id": "news-feed-052feeeec1",
+    "id": "news-feed-b1cefebd96",
     "topic": "AI 업계 동향",
     "tag": "업계",
-    "content": "7 agentic AI pitfalls hiding behind successful pilots",
-    "date": "2026-12-02",
+    "content": "Salesforce releases new AI agent infrastructure capabilities",
+    "date": "2026-12-03",
     "source": "CIO",
-    "url": "https://www.cio.com/article/4254556/7-agentic-ai-pitfalls-hiding-behind-successful-pilots.html"
+    "url": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html"
+  },
+  {
+    "id": "news-feed-27f80bd9a1",
+    "topic": "바이브코딩",
+    "tag": "업계",
+    "content": "경북대, HUSS AI 바이브코딩 아이디어 경진대회 최우수상 수상",
+    "date": "2026-12-03",
+    "source": "뉴스와이어",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JUnNlbXh3Y0lqZTdaY3lNUVRHNVRBXzFDNllVYjRGMXJxQUVUUmVtV3p1M2JZWlo3YXBvTUhOZmRFVW81Q2tWQ2JRcVhTRFNyLVdhRXhqeEU4aW56Wjdr?oc=5"
+  },
+  {
+    "id": "news-feed-8deecff55d",
+    "topic": "SK",
+    "tag": "업계",
+    "content": "You can’t govern AI agents you can’t explain",
+    "date": "2026-12-03",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4255906/you-cant-govern-ai-agents-you-cant-explain.html"
   },
   {
     "id": "news-feed-7bcffb690d",
@@ -36,13 +36,31 @@
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XYjN6Q2ZQemNfQVZPQkxxSUNyX0kwNDdTUWsxNVg3Z3d1WlM1bTFnMk96d29fUGxKbDF4YkRhVkdCMFhMQVJiUklfNEU0SUhpeDFxN2JiQWVyTXdvVnZTa0EtcFI2aEFVeXhR0gFvQVVfeXFMTm9CVnNCZkdfVUF6amR0elU2Z0NEU2tEWDl2U0tNbXpLa1RPLThLdlAtb1JCdjdaLU5VckRCcVlIbURxcVdzRzlpV21CUTNtQ2liX2NaUTFPUUU4UmJCMjBfdkhPUVEzQ3BRb0JKTEtj?oc=5"
   },
   {
-    "id": "news-feed-b81d25f2d5",
+    "id": "news-feed-5b2802e4fc",
+    "topic": "AI 과제 전형",
+    "tag": "정책",
+    "content": "한난, 혁신 아이디어 612건 접수···난방비 절감 AI 과제 대상",
+    "date": "2026-12-02",
+    "source": "스마트비즈",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUWtCMHdRSXl6ZnJYcFFkaVVQVWlHLXdYUzNXRHF6dEpYeUJvalV5WjFuNG9VU0V4MjRUUWtPX2lpdjNGUzNVbWwyRmdzTnkwc3ZFNTl1cnJEeFJmajZ6OGVtdUJIYnJEY0R1TQ?oc=5"
+  },
+  {
+    "id": "news-feed-a7ba952ed8",
+    "topic": "OpenAI",
+    "tag": "업계",
+    "content": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  {
+    "id": "news-feed-b746c41f30",
     "topic": "AI 공모전",
     "tag": "업계",
-    "content": "세종사이버대 AI실무활용학과/AI창작학과, 'AI 공모전을 위한 특별강연' 개최",
+    "content": "공문서부터 부동산 권리까지…관악구 직원 AI 공모전 8건 수상",
     "date": "2026-12-02",
-    "source": "베리타스알파",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJOUswTUF4WVE1SlZkU0twRC1vR0dsZ2VsOWZhT18wellVR0tPS2VXWjZGR0RyR1FOWExIV3liQVlTWC11VVVWaGkxTmoxcndNazBkNTNEMk5hZUxSamdBZ2xHSmpwdHRIZjhwYw?oc=5"
+    "source": "미디어이슈",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81LWdyci1veHo3Q19Zd09QbHRtWlJ0Ykw2R3ZpZUZ4aUVka0Nmdi1kOGZvTUg4dExKbFZJa3N4UENwcXdYYW9tNg?oc=5"
   },
   {
     "id": "news-feed-6a46874ad8",
@@ -52,24 +70,6 @@
     "date": "2026-12-02",
     "source": "quasa.io",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUQ2bzAyM2NjX3RWQ1p0NEUxYm53NkMyd0JIVTViTVJyOUJFdW9LUGp2MnhHSWFTR0JZSDlrS1RWclo1UWpObjhOY3dRWlhTN214WjJaSXhuWDliTExRTkJ6N1N3VHpvNHFBM2VwcmFZamZ2bU9YbmJ0N2wyOWpxbXhHdlVKczl4cHl0TEVZbzJaLWh3Y1YwaXJDM2YtWHdCTi10VkVn?oc=5"
-  },
-  {
-    "id": "news-feed-bde8e2e9af",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "원스토어, AI 코딩 도구에서 게임 출시까지…개발자용 플러그인 공개",
-    "date": "2026-12-02",
-    "source": "서울경제",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yVEZ4dnZDTXFYYjMyT1JCczZ6Uk1VU2IxODhtUGE4NFpmSWxTNTMyR0lCazFUb0xPTTJWeXFFVDlUd0NIT0Z6VkRjbkI3ZEVYa2fSAVNBVV95cUxQZEV1SGNKWWsxbzI4d04ySlhOQVQ0QmFTVFlWNDMzODVNZGt0X0xRblBjZGJpR1M5LTRBbFZXYVpTWXJjaTFZWWRoc0V6b1FoLWhCNA?oc=5"
-  },
-  {
-    "id": "news-feed-574d73863e",
-    "topic": "OpenAI",
-    "tag": "업계",
-    "content": "OpenAI and AWS expand partnership at re:Invent",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026"
   },
   {
     "id": "news-feed-d58b43c783",
@@ -90,22 +90,13 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90WjdfSVVTOGx5bkNaRENydldReUpCOWxMVVJOeExNSzhuMTJUbTRqUi1xOTU4eDRNWi13X29oWFFZSDFCSWI1SHRDTHFHUzd4ZnAyVFNxSkdwZ2RlbGQtNjE5aWt3RnpLaFhQQw?oc=5"
   },
   {
-    "id": "news-feed-1bddf8af12",
+    "id": "news-feed-e4d62784c8",
     "topic": "바이브코딩",
     "tag": "업계",
-    "content": "전주대 HUSS 사업단 'AI 바이브코딩 아이디어 경진대회' 결선.. 5개 대학 5개 팀 지역문제 해결 시제품 선보여",
+    "content": "포천시, 공직자 대상 '인공지능(AI) 이해·활용(리터러시) 및 바이브코딩' 교육 실시",
     "date": "2026-12-01",
-    "source": "베리타스알파",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NbUZZMk1CX1pCbW9GeVNIaXJEcFRtWE5obDgzM01jd29MNEZ2d1JMLURERGQ0OXdGODdjWDktbTYxSURqSW1FTXVCNFBxckJpTS1PcnhNSmNNVm9qOHRWSzRjUnA1WWcyZnpTVg?oc=5"
-  },
-  {
-    "id": "news-feed-fe07d30e40",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "AI 면접 앞 취준생, 평가 기준 모른 채 연습은 계속된다",
-    "date": "2026-12-01",
-    "source": "OhmyNews",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrRXBKeTZ5S3MwRjZ6R3ZNNGZCSjdkRmw1OTNzZEtUUTA5ZUFWM1ZpUW5LM0RqNUtpWXAtcGtWSi1PVnNSWmxXS01jOWxXbHJVRWpXc1pjVU9fam9vMDBaLUxOUWlrRlQzem5kLU5BdDNBNjVNM3lZ0gF0QVVfeXFMUGdVTTNqbUY1dWJ3bHNwR0JoTEtqaFdVenNMVmJpN1BlY2JEMkR6UnRlYUE1ZkpWUDJiOXhPMTlTaHpFMWd2OXpaZ2c2c3gxdG9HMExIWWR1Wmx6M0NBMGVfd3YyUERJd1RWaTBkRHF0Y3FPb3k?oc=5"
+    "source": "한국시사경제",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9keVJoYlpaTm5tNEFmYThPYVRncUstZ3ZMdnFzZGk0NTd1YmNiTXpKVXhCa0NfdXp4d01BODVSNjNxRnljMW1rbGtYODY5Sjc0WndfbFNlQ2VPY1ZXbEJUQ0pJOU1zbnN4MUE?oc=5"
   },
   {
     "id": "news-feed-35b6939132",
@@ -117,13 +108,22 @@
     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
   },
   {
-    "id": "news-feed-740dc3a7a7",
-    "topic": "개발자 이직",
+    "id": "news-feed-54b5deac60",
+    "topic": "AI 코딩 도구",
     "tag": "업계",
-    "content": "‘바이브 코딩’ 한계 넘어 에이전틱 엔지니어링으로…베이직인터내셔널, 기업 SI 전 주기 AI 자동화",
+    "content": "전자정부 표준프레임워크 5.1 공개…NIA, AI 코딩 에이전트 지원·보안 강화",
     "date": "2026-11-30",
     "source": "인공지능신문",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00bkJ3eW1LbDI2YmFNVDZIUF8wbUpUaDJwVjBKZVFoakQ3N2M4TnRER2JEYkQ0QmNGRFdXbmlneDZ6XzlVZUxJdlV5RFJOOVZjUzI4cVFpdFM5NWxfSUdELV9jbS0wZG8?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TR21DNzNyLWZkSDFSeUFPcXdEX0NnV0hiSnhtSjg2RWZNVFh0OElVdWFYZTlna0J1RU9NTFZHaEQ5UnZsMzFHc3poWXNkUklBeWpVaHF1ZThucXdBaWNVUUtGaGViWTA?oc=5"
+  },
+  {
+    "id": "news-feed-f0f227db2f",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "화성시, AI 채용시험 부정행위 차단…금속탐지기 검사에 앞치마까지",
+    "date": "2026-11-29",
+    "source": "데일리엔뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YOUVPenN0bndHQzg0YlhVRUZQa0Q5U2NPSGdQdjltaGxCR3VYZEN3T1lKZjI0bm56Ui1EUl9aZkt0enFBQWFTbjk4RkFpbnRlb0E5WGNEM0ExQQ?oc=5"
   },
   {
     "id": "news-policy-01",
