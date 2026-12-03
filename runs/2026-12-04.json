@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-04",
+  "postings": [],
+  "events": [
+    {
+      "id": "wevity:112705-next-geumsan-ai-hackathon",
+      "type": "hackathon",
+      "title": "[대전] NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
+      "host": "중부대학교 도농복합경제지원센터",
+      "ai_usage": "required",
+      "format": "offline",
+      "team": "1순위 중부대학교 재학생·2순위 금산 청년(청년농 포함), 전공·학년 무관",
+      "prize": "대상 50만원·최우수 30만원 (총 1천만원 이하, TOP 상위 3팀 고도화 멘토링·취업/창업 연계 지원)",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "submit_deadline": "2026-12-13",
+      "result_date": null,
+      "status": "open",
+      "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112705",
+      "evidence": [
+        "위비티 상세(2026-12-04, ix 112705): '금산 지역 문제를 AI로 풀어 보는 2일 경진대회입니다. 전공과 학년은 상관없습니다. ■ 참가 대상 - 1순위 중부대학교 재학생 - 2순위 금산 청년 (청년농 포함)' — AI 활용이 대회 주제 자체 · 접수기간 2026-11-17~12-13 D-10 · 시상 대상 50만원·최우수 30만원·우수 1팀·장려 3팀 + '상위 3팀 고도화 멘토링, 취업 및 창업 연계 지원' · 구글폼 접수 · 식사·간식 제공·희망자 숙박 제공(2일 오프라인)"
+      ]
+    },
+    {
+      "id": "ko-0050",
+      "type": "contest",
+      "title": "2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
+      "host": "(주)프롬프트뱅크 / AI뮤직타운(AMT)",
+      "ai_usage": "required",
+      "format": "online",
+      "team": "AMT(AI Music Town) 회원가입 후 참가 가능 — AI 음악 크리에이터 누구나",
+      "prize": "1위 30만원 상품권 (총 59만원, TOP 10 시상)",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "submit_deadline": "2026-12-13",
+      "result_date": null,
+      "status": "open",
+      "url": "https://www.thinkyou.co.kr/contest/68014",
+      "evidence": [
+        "씽유 상세(2026-12-04, contest/68014, 접수중): 'AI를 활용해 댄스 퍼포먼스에 어울리는 독창적이고 완성도 높은 음악 제작' — AI 활용이 공모 주제 자체 · 대회 기간 2026.11.16~12.13 · 출품 규격 'AI를 활용해 직접 제작한 음원' 총 3곡(예선·본선·결선 각 1곡, 1분 30초~2분) · 심사 일반평가(투표·좋아요·재생)+동료평가 · 총 59만원 상품권(1위 30만원 신세계·2위 10만원·3위 5만원·4~10위 각 2만원) · AMT 챌린지 페이지 참가 신청 후 제출"
+      ]
+    },
+    {
+      "id": "ko-0051",
+      "type": "contest",
+      "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
+      "host": "(주)프롬프트뱅크 / AI뮤직타운(AMT)",
+      "ai_usage": "required",
+      "format": "online",
+      "team": "SUNO AI 크리에이터 누구나 (참가비 무료, 기존 제작 음원 참가 가능)",
+      "prize": "총 100명 메가커피 쿠폰 (정확히 맞췄상 4장·아차상 2장·일반 당첨 1장)",
+      "hiring_link": false,
+      "apply_deadline": "2026-12-14",
+      "submit_deadline": "2026-12-20",
+      "result_date": "2027-01-04",
+      "status": "upcoming",
+      "url": "https://www.thinkyou.co.kr/contest/68441",
+      "evidence": [
+        "씽유 상세(2026-12-04, contest/68441, 접수예정): 'SUNO AI를 활용해 크리스마스의 설렘과 즐거움을 표현한 음악 제작' — SUNO AI 활용 필수 · 참가 접수 2026.12.14(월)~12.20(일) · 음원 게시 및 좋아요 집계 12.21~12.31 · 당첨자 발표 2027.01.04 · 참가비 무료 · 음악 1곡 제출 + 좋아요 수 예측 참여형 이벤트 · 총 100명 메가커피 쿠폰 · AMT 챌린지 페이지 제출(aimusictown.com)"
+      ]
+    },
+    {
+      "id": "ko-0052",
+      "type": "conference",
+      "title": "아키스케치 AI 시대 인테리어 상담·계약 전략 세미나",
+      "host": "아키스케치",
+      "ai_usage": "required",
+      "format": "offline",
+      "team": "인테리어 업계 종사자 (참가비 1만원)",
+      "prize": null,
+      "hiring_link": false,
+      "apply_deadline": "2026-12-08",
+      "submit_deadline": null,
+      "result_date": null,
+      "status": "open",
+      "url": "https://news.mtn.co.kr/article/2026120109434578732",
+      "evidence": [
+        "MTN 기사(2026-12-01, gnews kr-5 히트, 재실측 2026-12-04): '이번 세미나는 12월 8일 오후 6시부터 9시까지 아키스케치 성수 오피스에서 진행한다. 참가비는 1만원이며 참가 신청은 12월 4일까지 공식 홈페이지를 통해 가능하다' + '웹 기반 도면 편집 솔루션 아키스케치 CAD와 AI 가구 설계·제작 솔루션 아키스케치 Modular' 현장 시연 — AI 솔루션 실무 활용 세미나(ko-0034 에이전트-F 패션 AI 세미나와 동일 유형) · 행사일 기준 apply_deadline 12-08, 신청 마감은 12-04(당일)"
+      ]
+    },
+    {
+      "id": "kaggle:gemma-4-developer-agent",
+      "status": "closed",
+      "evidence": [
+        "kaggle_fetch 실측(2026-12-04): 활성 리스트 21건(전일 22건) — 'Google - The Gemma 4 Developer Agent Comp...' 부재(활성 리스트 이탈 확인) — 마감일 2026-12-03 경과"
+      ]
+    },
+    {
+      "id": "ko-0034",
+      "status": "closed",
+      "evidence": [
+        "패션비즈 기사 실측(2026-12-04, fashionbiz.co.kr/article/230975): HTTP 200 페이지 잔존 — 제목 '패션기업 자율주행 돕는다··· 에이전트-F AI 세미나 신청 오픈' — 개최일 2026-12-03 경과(meetup 종결 규칙: 개최일 경과 + 페이지 잔존 확인)"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "id": "wevity:112234-lowfloor-bus-ai-image",
+      "via": "detail",
+      "note": "제2회 저상버스 인식개선 사진·AI 이미지 공모전 — D-1 배지 생존(마감 12-04 당일) — 12-05 런 D+/마감 배지 확인 후 종결"
+    },
+    {
+      "id": "ko-0044",
+      "via": "detail",
+      "note": "사운드 오브 어스 — 씽유 '마감임박' 배지, 마감 12-04 18:00 잔여 생존 — 12-05 런 '마감' 표기 확인 후 종결"
+    },
+    {
+      "id": "ko-0048",
+      "via": "detail",
+      "note": "서울 로컬브랜드 — gcontest 접수기간 2026-11-13~12-04 표기, 마감 12-04 11:00 잔여(D-0 생존) — 12-05 런 종결"
+    },
+    {
+      "id": "global-0011",
+      "via": "api",
+      "note": "Kiroween 2026 — devpost open API 리스트(54건) 잔존, 마감 12-04 당일 — 12-05 런 리스트 이탈 확인 후 종결"
+    },
+    {
+      "id": "global-0060",
+      "via": "list-sweep",
+      "note": "GEMS Prize Challenge — drivendata competitions active 섹션 잔존 '3 hours left'(마감 12-04 06-07:00경) — 12-05 런 active 이탈 확인 후 종결"
+    },
+    {
+      "id": "ko-0041",
+      "via": "detail",
+      "note": "2026 비 마이 에이전트(Be My Agent) — 씽유 '접수중', 마감 12-11 15:00 · '빌더 플랫폼 오픈: 12월 4일(금) 예정' 관측(당일 개시) · 총 상금 4천만원(최대 20팀·팀당 200만원) — 생존"
+    },
+    {
+      "id": "global-0015",
+      "via": "detail",
+      "note": "Google Cloud AI Builder Cup — hack2skill 'Registration Closed' · top 50 결선 팀 리스트 공개 · 그랜드 파이날레 데모데이 12-04 싱가포르 진행 — 수상 발표 미게시, judging 유지 — 12-05 런 수상 발표 확인 후 종결"
+    },
+    {
+      "id": "global-0056",
+      "via": "detail",
+      "note": "GenAI for Good Challenge: Cities Edition — zindi 'Closing soon! (9 days left)', 980 joined·320 active, 마감 12-13 생존"
+    },
+    {
+      "id": "global-0062",
+      "via": "detail",
+      "note": "FLUX: In Production — encode 'Programme has started but you can still apply!', 11-30 시작·2주, 마감 12-11 생존"
+    },
+    {
+      "id": "global-0063",
+      "via": "detail",
+      "note": "Concordium Trusted Agents Hackathon — encode 'Programme has started but you can still apply!', 11-02 시작·6주, 마감 12-09 생존"
+    },
+    {
+      "id": "global-0064",
+      "via": "detail",
+      "note": "Agent Arena Competition: Evidence Mining — dorahacks '7 days left for submission', 2170 hackers, 마감 12-12 02:00 생존"
+    },
+    {
+      "id": "wevity:112565-kwater-ai-5th",
+      "via": "detail",
+      "note": "제5회 대국민 K-water AI 경진대회 — D-3 배지 생존(마감 12-06) — 12-06/07 런 종결 후보"
+    },
+    {
+      "id": "wevity:112519-kepco-kps-ai-idea",
+      "via": "detail",
+      "note": "한전KPS AI 활용 전력설비 정비·안전지원 서비스 아이디어 공모전 — D-3 배지 생존(마감 12-06) — 12-06/07 런 종결 후보"
+    },
+    {
+      "id": "jobkorea:50474508",
+      "via": "search-exposure",
+      "note": "여기어때 Affiliate Marketer — m검색 '사전과제' 스냅 D-29 노출 생존(마감 2027-01-02)"
+    },
+    {
+      "id": "jobkorea:50411795",
+      "via": "search-exposure",
+      "note": "한국프리미엄카드마케팅 플랫폼 개발자 — m검색 '사전과제' 스냅 D-2 노출 생존(마감 12-06) — 12-06/07 런 종결 후보"
+    },
+    {
+      "id": "jobkorea:50425293",
+      "via": "search-exposure",
+      "note": "에스디바이오센서 기구설계 개발자 — m검색 '사전과제' 스냅 D-2 노출 생존(마감 12-06) — 12-06/07 런 종결 후보"
+    },
+    {
+      "id": "jobkorea:50436083",
+      "via": "search-exposure",
+      "note": "아이디스 11월 수시 채용 — m검색 '사전과제' 스냅 D-3 노출 생존(마감 12-07)"
+    },
+    {
+      "id": "jobkorea:50317339",
+      "via": "search-exposure",
+      "note": "룩캐스트 디자인팀 팀장급 — m검색 '사전과제' 스냅 D-3 노출 생존(마감 12-07)"
+    },
+    {
+      "id": "jobkorea:50317329",
+      "via": "search-exposure",
+      "note": "룩캐스트 디자인팀 과장급 — m검색 '사전과제' 스냅 D-3 노출 생존(마감 12-07)"
+    },
+    {
+      "id": "greeting:musinsa-245715",
+      "via": "list-sweep",
+      "note": "무신사 [AI Agent 전형] Product Engineer (Global Integration) — 그리팅 ATS 101 openings 리스트 잔존(11-20 개시) 생존, [AI Agent 전형] 제3공고 미개시"
+    },
+    {
+      "id": "greeting:musinsa-245220",
+      "via": "list-sweep",
+      "note": "무신사 [AI Agent 전형] Product Engineer (Retention) — 그리팅 ATS 리스트 잔존(11-17 개시) 생존"
+    }
+  ],
+  "sources": [
+    {
+      "id": "queue-consumption",
+      "method": "file",
+      "pages": 0,
+      "result": "queue/2026-12-04(런 내 coldscan 적립) 20후보 소비 — 채택 1(위비티 112705 NEXT GEUMSAN AI 해커톤), 미채택 19. 미채택 상세: [wevity 17] 제2회 달리 그림책·안성시청소년참여위원회·닭도리탕 연말 사진리뷰·빛의소리 영아티스트 오디션·캠퍼스 불편수집소 창업 아이디어·이오북스 로고·부동산경매 낙찰가 맞추기·세븐일레븐 사진·키위웹툰 웹소설·자양복지관 사회복지사 체험·KSDC DB 활용 사례·이상재 디자인·제주중앙여중 학교이름·경찰청 인권 슬로건·경찰대 연구주제·숲속동화 독후감·ASF 외부조사원(전부 비AI·비빌드) [devpost 2] Amherst Flashpoint AI Hackathon('College students only'·'US only'·Amherst College — 지역·소속 제한, Econet Zimbabwe/Kaya AI 선례와 동일 미채택 + 마감 3시간 잔여)·Code of Law: UCL Legal Tech Hackathon('UCL students only'·'Only specific countries/territories included' — 소속·지역 제한 미채택)"
+    },
+    {
+      "id": "coldscan",
+      "method": "fetch",
+      "pages": 0,
+      "result": "wevity gp 전수 1,800ix/120p · devpost open 54/6p(전일 55→54, 1건 자연 이탈) · daker 25 · hn thread 50716606 — 카나리 7/7 OK(wevity 15/p·1,800ix·devpost 54·daker 25·잡코리아 774·30/p·HN 516)"
+    },
+    {
+      "id": "gnews-kr-1",
+      "method": "fetch",
+      "pages": 0,
+      "result": "34건 전부 3일 신선도 미달 — 후보 0"
+    },
+    {
+      "id": "gnews-kr-5-meetup",
+      "method": "fetch",
+      "pages": 0,
+      "result": "100건 중 fresh 15 — 채택 1(아키스케치 AI 세미나 12-08·참가비 1만원·신청 마감 12-04 → ko-0052) · 미채택 14: 배민 외식업 AI 세미나 '성료' 보도 10건(이미 개최된 행사의 결과 보도 — 참여 기회 아님)·공정위·OECD 공동 AI 컨퍼런스(정부 초청 정책 행사 — websearch로 원문 확인, 참여 기회 아님)·UBS 글로벌 기술 AI 컨퍼런스콜(투자자 대상)·동해시 예산 재점검 촉구(정책 노이즈)"
+    },
+    {
+      "id": "gnews-en-meetup",
+      "method": "fetch",
+      "pages": 0,
+      "result": "curl 3회 재시도 전부 0바이트(전일과 동일 증상) → REPL fetch 경로로 복구 성공(200·46KB): 35건 중 fresh 3(전부 과거 행사 보도·에버그린 문서 — 후보 0). 발견: curl 경로만 차단, REPL fetch 정상 — 다음 런부터 REPL fetch 우선"
+    },
+    {
+      "id": "devto-hackathons",
+      "method": "fetch",
+      "pages": 0,
+      "result": "2아티클(hackathon announcement email templates·what is an internal hackathon) — 에버그린 문서, 발견 신호 없음"
+    },
+    {
+      "id": "vercel-atom",
+      "method": "fetch",
+      "pages": 0,
+      "result": "3일 내 16건 전부 제품 changelog(AI Gateway 모델 추가·MCP 등) — 해커톤/챌린지 공지 없음"
+    },
+    {
+      "id": "supabase-rss",
+      "method": "fetch",
+      "pages": 0,
+      "result": "3일 내 신규 발행 0건(최신 11-23)"
+    },
+    {
+      "id": "cloudflare-blog-rss",
+      "method": "fetch",
+      "pages": 0,
+      "result": "3일 내 3건(Project Quantum Leap·Varlock 인수·Post-quantum crypto) — 이벤트 아님"
+    },
+    {
+      "id": "kaggle-api",
+      "method": "fetch",
+      "pages": 0,
+      "result": "활성 21(전일 22 — gemma-4 이탈) — 신규 0, gemma-4(마감 12-03) 활성 리스트 이탈 실측 → 종결"
+    },
+    {
+      "id": "jobkorea-mobile",
+      "method": "fetch",
+      "pages": 0,
+      "result": "m검색 '사전과제' 30건(총 774, 전일 749) — 신규 gno 0(스냅 최대 50459404 < 전일 기준 50474508) · 기존 추적 7건 노출(D-29 여기어때·D-2 한프카·D-2 에스디바이오센서·D-3 아이디스·D-3 룩캐스트 2건·D-7 NC 등)"
+    },
+    {
+      "id": "wanted",
+      "method": "browser",
+      "pages": 2,
+      "result": "'사전과제' 4건 전부 기존 고정(큐피스트 381276·한프카 390319·마인드브이알 399984·언어발전소 356690 — 인터엑스 B2G 이번 스냅 미노출, 랭킹 로테이션) · 'AI 과제' 상위 전부 정부 R&D 과제 PM 노이즈(페르소나에이아이·한국딥러닝·SK AX·엔닷라이트 등) — 신규 0"
+    },
+    {
+      "id": "jumpit",
+      "method": "browser",
+      "pages": 1,
+      "result": "'사전과제' 상위 15건 전부 기술스택 OR 매칭 노이즈(Elasticsearch·AI/인공지능 태그 등) — 신규 0"
+    },
+    {
+      "id": "thinkyou",
+      "method": "browser",
+      "pages": 4,
+      "result": "overdue 재방문 68344(ko-0041 접수중·빌더 플랫폼 12-04 오픈 예정 관측)·68333(ko-0044 마감임박 생존) + '작곡' 검색으로 신규 2건 발견·채택(AMT 제3회 68014 ko-0050·AMT 크리스마스 68441 ko-0051) — 중복 1(사회연대경제 AI뮤직비디오 68427 = 위비티 112616)·비AI 미채택 다수(재무상담 수기·통일공감 창작노래·위즈덤하우스 문학상·영양군 사진·음원 등). T2 전체 스윙은 12-05(토) 예정 — 오늘은 overdue detail 2건+검색 1건 목적"
+    },
+    {
+      "id": "revisit-overdue",
+      "method": "browser",
+      "pages": 7,
+      "result": "overdue detail_needed 7건 전량 처리: global-0015 hack2skill(judging 유지·데모데이 12-04 진행중 top 50 공개) · global-0056 zindi(9 days left 생존) · global-0062 encode bfl-flux(started·apply 가능 생존) · global-0063 encode concordium(started·apply 가능 생존) · global-0064 dorahacks(7 days left 생존) · ko-0041·ko-0044 씽유(생존·위 thinkyou 항목 참조) — 상태·마감 변화 없음, 정책 문구 변화 없음"
+    },
+    {
+      "id": "closure-batch",
+      "method": "fetch",
+      "pages": 0,
+      "result": "12-04 종결 batch 실측 7건: 종결 2(kaggle gemma-4 활성 리스트 이탈 · ko-0034 개최일 경과+페이지 잔존 200) · 생존 5(위비티 112234 D-1·gcontest ko-0048 마감 11:00 잔여·devpost global-0011 open 리스트 잔존·drivendata global-0060 '3 hours left' 잔존·씽유 ko-0044 '마감임박' 마감 18:00 잔여) + D-3 임박 위비티 2건 배지 실측(112565·112519 D-3)"
+    },
+    {
+      "id": "greeting-ats",
+      "method": "fetch",
+      "pages": 0,
+      "result": "감시 목적 부분 fetch(T2 전체 스윙은 12-05): 무신사 101 openings([AI Agent 전형] 2건 245715·245220 유지 — 제3공고 미개시) · 올리브영 190 openings(AI Engineer 추천 213973·Data Scientist AI 추천 213964 게시 유지·11-27 이후 신규 3건[광고운영 계약직 12-01·QA Engineer 광고 11-30·PM US mall 11-27] 전부 'AI 과제' 전형 아님 — 감시 유지)"
+    }
+  ],
+  "notes": "12-04 주 루틴 정상 런(03:00) · validate 6/6 통과 전제 · CANARY 7/7 OK. 신규 공고 0(m검색 신규 gno 0 — 스냅 최대 50459404) / 신규 이벤트 4 — 위비티 112705 [대전] NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회(required·'금산 지역 문제를 AI로 풀어 보는 2일 경진대회'·D-10 12-13 마감·대상 50만원·참가 1순위 중부대 재학생·2순위 금산 청년) + 씽유 AMT 제3회 AI 작곡대회 KILLING DANCE 챌린지(ko-0050 required·SUNO류 AI 작곡 3곡 제출·12-13 마감·총 59만원) + 씽유 AMT 크리스마스 AI 음악 챌린지(ko-0051 required·SUNO AI 음악 1곡+좋아요 예측·접수 12-14~12-20 upcoming·총 100명 커피쿠폰) + 아키스케치 AI 세미나(ko-0052 required·gnews kr-5·12-08 18-21시 성수 오피스·참가비 1만원·신청 12-04 마감) / 정책 변경 0(무신사 [AI Agent 전형] 2건 유지·제3공고 미개시, 올리브영 'AI 과제' 전형 미개시, 매경 AladdinX 3단 마감 변동 없음: 위비티 112660 12-20·고투엑스 50446317 12-14·vibe-x 2027-03-12) / 종결 2(공고 0 · 이벤트 2: kaggle gemma-4 활성 리스트 이탈 실측[마감 12-03·21건 중 부재] · ko-0034 에이전트-F 개최일 12-03 경과+패션비즈 기사 200 잔존 실측) / D-3 임박 16(이벤트 11·공고 5): 이벤트 — global-0011 Kiroween(12-04 당일·devpost 리스트 잔존)·wevity:112234 저상버스(12-04 당일·D-1)·global-0060 GEMS(12-04 '3 hours left')·ko-0044 사운드 오브 어스(12-04 18:00)·ko-0048 로컬브랜드(12-04 11:00)·wevity:112565 K-water(12-06 D-3)·wevity:112519 한전KPS(12-06 D-3)·global-0029 Learn AR with SPECS(12-07)·global-0045 Deck the Pixels(12-07)·global-0047 SLAY HACKS(12-07)·global-0065 Zyrelyx(12-07), 공고 — 50411795 한프카(12-06)·50425293 에스디바이오센서(12-06)·50436083 아이디스(12-07)·50317339·50317329 룩캐스트(12-07) / needs_review 0 · 방문 14/80(씽유 4·hack2skill 1·zindi 1·encode 2·dorahacks 1·원티드 2·점핏 1 — 상세·종결·리스트 실측 대부분 fetch 0페이지) · checked 21건 · overdue detail_needed 7건 전량 실측(변화 없음) · queue 20후보 소비(채택 1·미채택 19) / 특이사항: (1) 씽유 '작곡' 검색에서 AMT 시리즈 3회 발견 — 제3회·크리스마스 신규 채택, 제2회·제1회는 과거 대회 (2) thinkyou 관련목록 사이드바 로테이션 관측(같은 페이지 재방문 시 목록 변동) (3) devpost open 55→54 1건 자연 이탈(gemma 아님 — 정상 churn) (4) gnews-en-meetup curl 경로 2일 연속 0바이트·REPL fetch 경로 정상(46KB) — 네트워크 경로 의존성 발견, 다음 런부터 REPL fetch 우선 (5) 비 마이 에이전트(ko-0041) 빌더 플랫폼 12-04 당일 오픈 예정 관측 (6) global-0015 AI Builder Cup 데모데이 12-04 싱가포르 진행중 — top 50 공개·수상 미발표, 12-05 종결 대상 (7) 올리브영 11-27 이후 신규 3건 전부 'AI 과제' 전형 아님 — 감시 유지. 다음 런 지시: (1) 12-05 종결 batch — wevity:112234(D+ 배지)·ko-0044(씽유 '마감')·ko-0048(gcontest 마감 경과)·global-0011(devpost open 리스트 이탈)·global-0060(drivendata active 이탈)·global-0015(수상 발표 확인 후 종결) (2) 12-05(토) T2 주간 로테이션 필수(직전 7일 내 T2 없음 — 11-28 마지막, active 22종: 씽유·링커리어·DoraHacks·MLH·encode·kisti·dacon·programmers·thinkyou·drivendata·aicrowd·onoffmix·zindi·kakao·hashnode·hf·dorahacks·meetup-com·greeting-ats 등) — 카카오 AI 과제 전형 감시 포함 (3) 12-06 종결 후보: 112565 K-water·112519 한전KPS(마감 12-06)·한프카 50411795·에스디바이오센서 50425293 (4) ko-0051 AMT 크리스마스 12-14 접수 개시 확인 — upcoming→open 전환 (5) ko-0052 아키스케치 세미나 12-08 행사일 경과 후 12-09 종결 (6) HN 12월 스레드(50716606) 월중 재파싱 — 12-15경 (7) gnews-en-meetup은 REPL fetch 사용. 실패 소스: gnews-en-meetup(curl 경로 — REPL fetch로 복구 완료, 반쪽 실패)"
+}

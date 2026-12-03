@@ -1314,7 +1314,7 @@
     ],
     "source": "devpost",
     "first_seen": "2026-10-24",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "review": "confirmed",
     "history": [
@@ -1462,7 +1462,7 @@
     ],
     "source": "google-cloud",
     "first_seen": "2026-10-24",
-    "last_checked": "2026-11-24",
+    "last_checked": "2026-12-04",
     "check_cadence": "archive_candidate",
     "review": "confirmed",
     "history": [
@@ -5045,7 +5045,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -5230,21 +5230,27 @@
     "apply_deadline": "2026-12-03",
     "submit_deadline": null,
     "result_date": null,
-    "status": "open",
+    "status": "closed",
     "url": "https://fashionbiz.co.kr/article/230975",
     "evidence": [
-      "패션비즈 기사(2026-11-12, gnews kr-5 히트): '2026년 12월3일(목) 10:00~11:30 서울 대치동 삼성역 섬유센터' 개최 + '패션비즈 웹사이트와 기사, 인스타그램 프로필 링크를 통해 신청할 수 있다'(구글폼 공개) — 패션 업무 자율수행 AI 에이전트 '에이전트-F' 최초 공식 소개 세미나. 신청 마감일 미표기(행사일 기준)"
+      "패션비즈 기사 실측(2026-12-04, fashionbiz.co.kr/article/230975): HTTP 200 페이지 잔존 — 제목 '패션기업 자율주행 돕는다··· 에이전트-F AI 세미나 신청 오픈' — 개최일 2026-12-03 경과(meetup 종결 규칙: 개최일 경과 + 페이지 잔존 확인)"
     ],
     "source": "gnews-kr-5",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-03",
-    "check_cadence": "daily",
+    "last_checked": "2026-12-04",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-15",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-12-04",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -6269,7 +6275,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-26 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -6300,7 +6306,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-26 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -6384,22 +6390,28 @@
     "hiring_link": false,
     "apply_deadline": null,
     "submit_deadline": "2026-12-03",
-    "status": "open",
+    "status": "closed",
     "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent",
     "evidence": [
-      "Kaggle API(2026-11-28, kaggle_fetch.mjs): category Featured, deadline 2026-12-03, reward 75,000 USD — Google DeepMind 주최 Gemma 4 개발자 에이전트 대회"
+      "kaggle_fetch 실측(2026-12-04): 활성 리스트 21건(전일 22건) — 'Google - The Gemma 4 Developer Agent Comp...' 부재(활성 리스트 이탈 확인) — 마감일 2026-12-03 경과"
     ],
     "source": "kaggle",
     "review": "confirmed",
     "note": "kaggle 백필 판정 1순위(오너 결정) — 원장 11-22 흡수분, D-5 마감",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-03",
-    "check_cadence": "daily",
+    "last_checked": "2026-12-04",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-28",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-12-04",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -6709,7 +6721,7 @@
     "review": "confirmed",
     "note": "T2 drivendata 첫 커밋 판정 — 활성 2건 중 1, D-6",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -6771,7 +6783,7 @@
     "review": "confirmed",
     "note": "T2 zindi 첫 커밋 판정 — 전지구 참여 가능, 최대 상금",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -6896,7 +6908,7 @@
     "review": "confirmed",
     "note": "T2 encode-club 첫 커밋 판정 — 11-30 개시(접수 시작 전), 실제 브리프(RTL·Nura Studios·Studio Babelsberg)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -6933,7 +6945,7 @@
     "review": "confirmed",
     "note": "T2 encode-club 첫 커밋 판정 — AI 에이전트 신뢰성 주제, 75M CCD 그랜트 연계",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -6964,7 +6976,7 @@
     "review": "confirmed",
     "note": "T2 dorahacks — AI 에이전트 챌린지 채택(그 외 웹3 노이즈: HSK Chain Seoul·QDay·Cortensor 등 비AI 미채택)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -6995,7 +7007,7 @@
     "review": "confirmed",
     "note": "씽유 신규 — 과기부·NIA 주최 카카오 주관 AI 에이전트 공모전, 위비티 미등재(씽유 유일)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -7097,7 +7109,7 @@
     "review": "confirmed",
     "note": "씽유 신규 — AI 음원 공모전. gnews 11-27 '제주사회복지협의회 장애인식개선 AI 음원 공모전 개최' 보도와 주체 표기 불일치(동일 행사 추정 — 씽유 상세 기준 추적)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-01",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -7554,7 +7566,7 @@
     "review": "confirmed",
     "note": "씽유 추천 섹션 발견 → websearch 실측 채택 — 11-28 T2 씽유 스윕 미포착분, D-2 임박(마감 12-04 11:00)",
     "first_seen": "2026-12-02",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "check_cadence": "daily",
     "history": [
       {
@@ -7739,6 +7751,126 @@
     "history": [
       {
         "date": "2026-12-03",
+        "event": "created",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "id": "wevity:112705-next-geumsan-ai-hackathon",
+    "type": "hackathon",
+    "title": "[대전] NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
+    "host": "중부대학교 도농복합경제지원센터",
+    "ai_usage": "required",
+    "format": "offline",
+    "team": "1순위 중부대학교 재학생·2순위 금산 청년(청년농 포함), 전공·학년 무관",
+    "prize": "대상 50만원·최우수 30만원 (총 1천만원 이하, TOP 상위 3팀 고도화 멘토링·취업/창업 연계 지원)",
+    "hiring_link": false,
+    "apply_deadline": null,
+    "submit_deadline": "2026-12-13",
+    "result_date": null,
+    "status": "open",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112705",
+    "evidence": [
+      "위비티 상세(2026-12-04, ix 112705): '금산 지역 문제를 AI로 풀어 보는 2일 경진대회입니다. 전공과 학년은 상관없습니다. ■ 참가 대상 - 1순위 중부대학교 재학생 - 2순위 금산 청년 (청년농 포함)' — AI 활용이 대회 주제 자체 · 접수기간 2026-11-17~12-13 D-10 · 시상 대상 50만원·최우수 30만원·우수 1팀·장려 3팀 + '상위 3팀 고도화 멘토링, 취업 및 창업 연계 지원' · 구글폼 접수 · 식사·간식 제공·희망자 숙박 제공(2일 오프라인)"
+    ],
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04",
+    "check_cadence": "daily",
+    "review": "auto",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "event": "created",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "id": "ko-0050",
+    "type": "contest",
+    "title": "2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
+    "host": "(주)프롬프트뱅크 / AI뮤직타운(AMT)",
+    "ai_usage": "required",
+    "format": "online",
+    "team": "AMT(AI Music Town) 회원가입 후 참가 가능 — AI 음악 크리에이터 누구나",
+    "prize": "1위 30만원 상품권 (총 59만원, TOP 10 시상)",
+    "hiring_link": false,
+    "apply_deadline": null,
+    "submit_deadline": "2026-12-13",
+    "result_date": null,
+    "status": "open",
+    "url": "https://www.thinkyou.co.kr/contest/68014",
+    "evidence": [
+      "씽유 상세(2026-12-04, contest/68014, 접수중): 'AI를 활용해 댄스 퍼포먼스에 어울리는 독창적이고 완성도 높은 음악 제작' — AI 활용이 공모 주제 자체 · 대회 기간 2026.11.16~12.13 · 출품 규격 'AI를 활용해 직접 제작한 음원' 총 3곡(예선·본선·결선 각 1곡, 1분 30초~2분) · 심사 일반평가(투표·좋아요·재생)+동료평가 · 총 59만원 상품권(1위 30만원 신세계·2위 10만원·3위 5만원·4~10위 각 2만원) · AMT 챌린지 페이지 참가 신청 후 제출"
+    ],
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04",
+    "check_cadence": "daily",
+    "review": "auto",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "event": "created",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "id": "ko-0051",
+    "type": "contest",
+    "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
+    "host": "(주)프롬프트뱅크 / AI뮤직타운(AMT)",
+    "ai_usage": "required",
+    "format": "online",
+    "team": "SUNO AI 크리에이터 누구나 (참가비 무료, 기존 제작 음원 참가 가능)",
+    "prize": "총 100명 메가커피 쿠폰 (정확히 맞췄상 4장·아차상 2장·일반 당첨 1장)",
+    "hiring_link": false,
+    "apply_deadline": "2026-12-14",
+    "submit_deadline": "2026-12-20",
+    "result_date": "2027-01-04",
+    "status": "upcoming",
+    "url": "https://www.thinkyou.co.kr/contest/68441",
+    "evidence": [
+      "씽유 상세(2026-12-04, contest/68441, 접수예정): 'SUNO AI를 활용해 크리스마스의 설렘과 즐거움을 표현한 음악 제작' — SUNO AI 활용 필수 · 참가 접수 2026.12.14(월)~12.20(일) · 음원 게시 및 좋아요 집계 12.21~12.31 · 당첨자 발표 2027.01.04 · 참가비 무료 · 음악 1곡 제출 + 좋아요 수 예측 참여형 이벤트 · 총 100명 메가커피 쿠폰 · AMT 챌린지 페이지 제출(aimusictown.com)"
+    ],
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04",
+    "check_cadence": "daily",
+    "review": "auto",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "event": "created",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "ko-0052",
+    "type": "conference",
+    "title": "아키스케치 AI 시대 인테리어 상담·계약 전략 세미나",
+    "host": "아키스케치",
+    "ai_usage": "required",
+    "format": "offline",
+    "team": "인테리어 업계 종사자 (참가비 1만원)",
+    "prize": null,
+    "hiring_link": false,
+    "apply_deadline": "2026-12-08",
+    "submit_deadline": null,
+    "result_date": null,
+    "status": "open",
+    "url": "https://news.mtn.co.kr/article/2026120109434578732",
+    "evidence": [
+      "MTN 기사(2026-12-01, gnews kr-5 히트, 재실측 2026-12-04): '이번 세미나는 12월 8일 오후 6시부터 9시까지 아키스케치 성수 오피스에서 진행한다. 참가비는 1만원이며 참가 신청은 12월 4일까지 공식 홈페이지를 통해 가능하다' + '웹 기반 도면 편집 솔루션 아키스케치 CAD와 AI 가구 설계·제작 솔루션 아키스케치 Modular' 현장 시연 — AI 솔루션 실무 활용 세미나(ko-0034 에이전트-F 패션 AI 세미나와 동일 유형) · 행사일 기준 apply_deadline 12-08, 신청 마감은 12-04(당일)"
+    ],
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04",
+    "check_cadence": "daily",
+    "review": "auto",
+    "history": [
+      {
+        "date": "2026-12-04",
         "event": "created",
         "status": "open"
       }
