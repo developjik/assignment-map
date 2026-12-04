@@ -851,7 +851,7 @@
     "note": "본문 미렌더링",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-05",
     "check_cadence": "daily",
     "history": [
       {
@@ -1347,7 +1347,7 @@
     "note": "패션 디자인 직군 사전과제(제안서) — 개발직군 외 AI 과제 확장 사례",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "check_cadence": "daily",
     "history": [
       {
@@ -1381,7 +1381,7 @@
     "note": "50317339 팀장급과 동시 모집",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "check_cadence": "daily",
     "history": [
       {
@@ -1820,7 +1820,7 @@
     "note": "잡코리아 '사전과제' 검색 히트 — 정규직 개발직군 기준 채택, NC 단기계약 아티스트군(11-08 노이즈 판정)과 구분",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-05",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2377,7 +2377,7 @@
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
     "last_checked": "2026-12-02",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "review": "auto",
     "history": [
       {
@@ -2449,7 +2449,7 @@
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "check_cadence": "daily",
     "history": [
       {
@@ -2489,7 +2489,7 @@
     "note": "m검색 '사전과제' 18시간 전 등록 신규",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-05",
     "check_cadence": "daily",
     "history": [
       {
@@ -2604,7 +2604,7 @@
     "note": "m검색 '사전과제' 신규 — VMD 디자인 사전과제 전형",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-05",
     "check_cadence": "daily",
     "history": [
       {
@@ -2640,7 +2640,7 @@
     "note": "m검색 '사전과제' 신규 — 전 게시 50257784(11-09 종결 확인) 이후 재모집, 기구설계 트랙 과제 전형",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "check_cadence": "daily",
     "history": [
       {
@@ -2680,7 +2680,7 @@
     "note": "m검색 '사전과제' 신규 — 영상보안 업체 다부문 수시채용, 과제+AI 도구 경험 우대 병존",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "check_cadence": "daily",
     "history": [
       {
@@ -2834,28 +2834,30 @@
     "policy_raw": "AI 바이브코딩 플랫폼 AladdinX(구 VibeX)로 신규 앱 제작·게시 URL 제출이 과제 내용 — 전형 참가비 무료·제작 크레딧 700X 무상 지원",
     "evidence": [
       {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-29, 50446317): '전형절차: 서류전형 → 실무 경진대회 (과제 전형) → 면접 (생략 가능) → 최종합격' + '경진대회에서 수행한 실무 과제는 채용 과제 전형으로 활용되며, 과제 수행 결과를 바탕으로 후속 채용 전형을 진행합니다' — STEP 01 입사지원·사전등록 접수 2026-11-27~12-14, 선착순 1,000명",
-        "field": "assignment"
-      },
-      {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-29, 50446317): '과제내용: AladdinX를 활용한 신규 앱 제작 및 게시 URL 제출'(STEP 02 1차 실무 전형 2027-01-04~01-17, 진출 100명·각 전형 1·2위 수상 확인서 제출 시 즉시 인턴 채용) — '매일경제 × 고투엑스 AladdinX 창업경진대회'와 연계, AI 바이브코딩 플랫폼 AladdinX 운영사 고투엑스 한국 공식 파트너",
-        "field": "policy"
+        "quote": "잡코리아 m GI_Read 실측(2026-12-05): '[고투엑스코리아] AI 바이브코딩 서비스 기획자·PM 6명 채용 D-15 인턴 채용중 ~12/20(일) 마감' — 마감 12-14→12-20 연장 관측",
+        "field": "assignment+deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446317",
-    "deadline": "2026-12-14",
+    "deadline": "2026-12-20",
     "status": "open",
     "review": "confirmed",
     "note": "m검색 '바이브코딩' 11-27 등록 D-15 — 매경×고투엑스 경진대회 연계 채용. 기존 인턴빌더 공고 50399595(2027-01-18)와 별개 포지션·별개 마감(제목 토큰 포함관계 아님 — dedupe 비병합). 파이널 실무 전형 2027-03-12 매일경제 대강당(3시간 현장 앱 제작)",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29",
-    "last_checked": "2026-12-02",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-11-29",
         "event": "created",
         "ai_policy": "required"
+      },
+      {
+        "date": "2026-12-05",
+        "event": "deadline_changed",
+        "from": "2026-12-14",
+        "to": "2026-12-20"
       }
     ]
   },
