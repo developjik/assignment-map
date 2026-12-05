@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 1800 ix / 120p",
+    "devpost": "ok 58 / 8p",
+    "daker": "ok 25",
+    "kaggle": "ok 21",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 0,
+    "devpost": 1,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 1,
+  "candidates": {
+    "wevity": [],
+    "devpost": [
+      {
+        "id": 32331,
+        "title": "Hack the Waveform",
+        "url": "https://hackthewaveform.devpost.com/",
+        "period": "Dec 04 - 06, 2026",
+        "prize": "$<span data-currency-value>5,000</span>",
+        "org": "Silicon Hills Project",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
