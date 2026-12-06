@@ -270,7 +270,7 @@
     "status": "open",
     "state_raw": "상시 (원티드 진행 중)",
     "first_seen": "2026-10",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "review": "confirmed",
     "history": [
@@ -1347,7 +1347,7 @@
     "note": "패션 디자인 직군 사전과제(제안서) — 개발직군 외 AI 과제 확장 사례",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -1381,7 +1381,7 @@
     "note": "50317339 팀장급과 동시 모집",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -2230,7 +2230,7 @@
     "note": "상시 지원(우수 인재 확보 시 조기 마감). 국내 대기업 계열에서 AI Agent 활용이 전형의 핵심인 'AI Agent 전형' 공식 명명 첫 실측",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2266,7 +2266,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2341,7 +2341,7 @@
     "note": "AI 언급 없음(unspecified). 비개발 직군이나 룩캐스트 패션디자인 선례에 따른 과제전형 수집",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2413,7 +2413,7 @@
     "note": "원티드 '사전과제' 검색 신규 발견(11-21 미노출). 디자인 과제 전형 — 스튜디오리코·아이아이컴바인드(11-21)와 동일 계열",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2438,24 +2438,30 @@
     "policy_raw": "AI 언급 없음(전 게시 50326430 판정 승계)",
     "evidence": [
       {
-        "quote": "잡코리아(2026-11-24, GI_Read/50411795): 제목 '[한국프리미엄카드마케팅] 플랫폼 개발자 경력 채용(사전과제 제출 필수)' — 11/23(월) 등록, 마감 ~12.06(일)",
-        "field": "assignment"
+        "quote": "m GI_Read 실측(2026-12-07): '접수가 마감되었습니다.' + '~12/6(일) 마감' 표기 — 마감 다음날 실측 종결",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411795",
     "deadline": "2026-12-06",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-24",
-    "last_checked": "2026-12-06",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-07",
+    "last_checked": "2026-12-07",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-24",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-07",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ],
     "duplicates": [
@@ -2629,24 +2635,30 @@
     "policy_raw": "AI 언급 없음",
     "evidence": [
       {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-26, 50425293): '* 포트폴리오(PPT 발표자료) 필수 첨부 * 서류 전형 진행 시 별도 사전 과제 진행 (대상자에 한해 개인 메일로 전달' — 11-24 등록, D-10",
-        "field": "assignment"
+        "quote": "m GI_Read 실측(2026-12-07): 제목 영역 DDayTag '마감'(적색 태그) 표기 — 마감 다음날 실측 종결",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50425293",
     "deadline": "2026-12-06",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "m검색 '사전과제' 신규 — 전 게시 50257784(11-09 종결 확인) 이후 재모집, 기구설계 트랙 과제 전형",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-26",
-    "last_checked": "2026-12-06",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-07",
+    "last_checked": "2026-12-07",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-26",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-07",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -2680,7 +2692,7 @@
     "note": "m검색 '사전과제' 신규 — 영상보안 업체 다부문 수시채용, 과제+AI 도구 경험 우대 병존",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -2771,7 +2783,7 @@
     "note": "seed-kr-03 재방문 실측 — 크래프톤 AI Research Div. 과제 전형형 공고(커리어피크 2026-10-29 분석: WAM 2건·Specialized·Generalist가 과제 전형형). 현재 활성은 Specialized Model 인턴뿐(AI Agent Engineer·World Action Models 2건·Generalist Agent는 Greenhouse error=종료). 코테 없이 과제 전형으로 대체하는 국내 게임 대기업 AI 연구 조직 사례",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3198,6 +3210,40 @@
     "history": [
       {
         "date": "2026-12-03",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50482093",
+    "source": "jobkorea",
+    "company": "숲(SOOP)",
+    "title": "[SOOP] 콘텐츠 신고 검토 및 정책 가이드 담당",
+    "positions": [
+      "etc"
+    ],
+    "positions_raw": "콘텐츠 신고 검토 및 정책 가이드 담당(운영·신뢰안전, 비개발)",
+    "assignment_type": "pre_assignment",
+    "ai_policy": "unspecified",
+    "evidence": [
+      {
+        "quote": "m GI_Read 본문(2026-12-07): '실무진 면접 전 사전 과제/테스트가 있을 수 있습니다.' — 사전 과제 가능 명시(조건형 보일러플레이트), AI 정책 언급 없음. 마감일 2026-12-20(D-13), 12/03 등록",
+        "field": "assignment+deadline"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482093",
+    "deadline": "2026-12-20",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 '사전과제' 신규 gno(스냅 최대 50474508 초과) — SOOP 연속 채용 5건째(과거 4건 전원 종결), 넷마블 보안직군과 동일한 조건형 사전과제 문구",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "last_checked": "2026-12-07",
+    "check_cadence": "daily",
+    "history": [
+      {
+        "date": "2026-12-07",
         "event": "created",
         "ai_policy": "unspecified"
       }

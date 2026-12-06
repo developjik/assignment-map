@@ -2510,7 +2510,7 @@
     "source": "devpost",
     "review": "auto",
     "first_seen": "2026-10-26",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -2556,7 +2556,7 @@
     "review": "auto",
     "first_seen": "2026-10-26",
     "last_checked": "2026-12-06",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-10-26",
@@ -5132,7 +5132,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -5547,7 +5547,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -6291,22 +6291,28 @@
     "hiring_link": false,
     "apply_deadline": "2026-12-06",
     "submit_deadline": "2026-12-06",
-    "status": "open",
+    "status": "closed",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112565",
     "evidence": [
-      "위비티 상세(2026-11-26, ix 112565): 접수기간 2026-11-25~12-06 D-10, 분야 웹/모바일, 총상금 1천만원, '전체 누구나 참여' — 제5회 K-water AI 경진대회"
+      "위비티 상세 실측(2026-12-07): 접수기간 '2026-11-25 ~ 2026-12-06 D+0' — 마감 다음날 D+0 배지 관측, 종결"
     ],
     "source": "wevity",
     "review": "confirmed",
     "note": "queue/2026-11-26 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-06",
-    "check_cadence": "daily",
+    "last_checked": "2026-12-07",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-26",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-12-07",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -6322,22 +6328,28 @@
     "hiring_link": false,
     "apply_deadline": "2026-12-06",
     "submit_deadline": "2026-12-06",
-    "status": "open",
+    "status": "closed",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112519",
     "evidence": [
-      "위비티 상세(2026-11-26, ix 112519): 접수기간 2026-11-23~12-06 D-10, 분야 기획/아이디어, 총상금 1천만원, '전체 누구나 참여' — AI 활용 서비스 아이디어 공모전"
+      "위비티 상세 실측(2026-12-07): 접수기간 '2026-11-23 ~ 2026-12-06 D+0' — 마감 다음날 D+0 배지 관측, 종결"
     ],
     "source": "wevity",
     "review": "confirmed",
     "note": "queue/2026-11-26 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-06",
-    "check_cadence": "daily",
+    "last_checked": "2026-12-07",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-26",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-12-07",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -6393,7 +6405,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan kaggle 신규 후보 → 첫 kaggle 채택. kaggle 원장 기준선(11-22 흡수분)은 미판정 흡수 — Gemma 4 Developer Agent($75K·12-03) 등 기존 대회 큐 미노출, 채택 정책 오너 검토 과제",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6461,7 +6473,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 판정 2순위(오너 결정) — $400K 최대 상금",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6529,7 +6541,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — ML 분류 대회",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -6560,7 +6572,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 데이터 분석 대회(빌드형·전지구)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6591,7 +6603,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — AI 게임 대결 주제",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6622,7 +6634,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — LLM 주제",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6653,7 +6665,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 최적화 대회(AI 테마 아님·전지구 판단 채택)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6684,7 +6696,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 연례 산타 시리즈",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6715,7 +6727,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 장기 마감 Playground",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -7505,7 +7517,7 @@
     "review": "confirmed",
     "note": "queue coldscan 12-01 후보 채택 — /rules 자격 제한 문구 미발견(전 지구 대상), AI 에이전트 해커톤",
     "first_seen": "2026-12-02",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -7570,7 +7582,7 @@
     "review": "confirmed",
     "note": "queue coldscan 12-01 후보 채택 — s6e11 후속 시즌(11-03~12-01), s6e11과 동일 패턴 채택",
     "first_seen": "2026-12-02",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "weekly",
     "history": [
       {
@@ -7637,7 +7649,7 @@
       "위비티 상세(2026-12-03, ix 112685): '공모 내용: 생성형 AI를 활용한 더마드라이 브랜드 및 제품 광고 영상 제작' — 생성형 AI 활용이 공모 내용 자체 · 접수기간 2026-12-02~12-20 D-18 · 지원자격 '국내외 대학 재학생 및 휴학생' · 1등 상금 200만원 · 심사 '기획 및 스토리 텔링의 독창성과 AI 기술 활용의 참신함'"
     ],
     "first_seen": "2026-12-03",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -7757,8 +7769,8 @@
       "Devpost API·메인 재실측(2026-12-06): 'Deadline: Dec 5, 2026 @ 5:00pm EST'(=KST 12-06 07:00) · submission_period_dates 'Dec 02 - 05, 2026' · 'about 4 hours left' — 제출 마감 2026-12-08 → 2026-12-06 정정(12-03 채택 시 'Dec 8, 2026 5:00pm EST' 관측과 불일치 — 조기 단축 또는 채택 시 오기) · Hackspire AI 주최 · Online Public · 7 non-cash prizes · 'Dev Winter of Creativity welcomes individuals from diverse educational, professional, and creative backgrounds… Participants are not required to belong to a specific university, institution, organization, or academic discipline' · 트랙 'AI & Data Science: natural language processing, computer vision, automation, recommendation engines, and responsible AI applications'"
     ],
     "first_seen": "2026-12-03",
-    "last_checked": "2026-12-06",
-    "check_cadence": "daily",
+    "last_checked": "2026-12-07",
+    "check_cadence": "archive_candidate",
     "review": "auto",
     "history": [
       {
@@ -7824,7 +7836,7 @@
       "위비티 상세(2026-12-04, ix 112705): '금산 지역 문제를 AI로 풀어 보는 2일 경진대회입니다. 전공과 학년은 상관없습니다. ■ 참가 대상 - 1순위 중부대학교 재학생 - 2순위 금산 청년 (청년농 포함)' — AI 활용이 대회 주제 자체 · 접수기간 2026-11-17~12-13 D-10 · 시상 대상 50만원·최우수 30만원·우수 1팀·장려 3팀 + '상위 3팀 고도화 멘토링, 취업 및 창업 연계 지원' · 구글폼 접수 · 식사·간식 제공·희망자 숙박 제공(2일 오프라인)"
     ],
     "first_seen": "2026-12-04",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -7854,7 +7866,7 @@
       "씽유 상세(2026-12-04, contest/68014, 접수중): 'AI를 활용해 댄스 퍼포먼스에 어울리는 독창적이고 완성도 높은 음악 제작' — AI 활용이 공모 주제 자체 · 대회 기간 2026.11.16~12.13 · 출품 규격 'AI를 활용해 직접 제작한 음원' 총 3곡(예선·본선·결선 각 1곡, 1분 30초~2분) · 심사 일반평가(투표·좋아요·재생)+동료평가 · 총 59만원 상품권(1위 30만원 신세계·2위 10만원·3위 5만원·4~10위 각 2만원) · AMT 챌린지 페이지 참가 신청 후 제출"
     ],
     "first_seen": "2026-12-04",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -7884,7 +7896,7 @@
       "씽유 상세(2026-12-04, contest/68441, 접수예정): 'SUNO AI를 활용해 크리스마스의 설렘과 즐거움을 표현한 음악 제작' — SUNO AI 활용 필수 · 참가 접수 2026.12.14(월)~12.20(일) · 음원 게시 및 좋아요 집계 12.21~12.31 · 당첨자 발표 2027.01.04 · 참가비 무료 · 음악 1곡 제출 + 좋아요 수 예측 참여형 이벤트 · 총 100명 메가커피 쿠폰 · AMT 챌린지 페이지 제출(aimusictown.com)"
     ],
     "first_seen": "2026-12-04",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -7914,7 +7926,7 @@
       "MTN 기사(2026-12-01, gnews kr-5 히트, 재실측 2026-12-04): '이번 세미나는 12월 8일 오후 6시부터 9시까지 아키스케치 성수 오피스에서 진행한다. 참가비는 1만원이며 참가 신청은 12월 4일까지 공식 홈페이지를 통해 가능하다' + '웹 기반 도면 편집 솔루션 아키스케치 CAD와 AI 가구 설계·제작 솔루션 아키스케치 Modular' 현장 시연 — AI 솔루션 실무 활용 세미나(ko-0034 에이전트-F 패션 AI 세미나와 동일 유형) · 행사일 기준 apply_deadline 12-08, 신청 마감은 12-04(당일)"
     ],
     "first_seen": "2026-12-04",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -8011,7 +8023,7 @@
     "review": "confirmed",
     "note": "12-05 devpost open 리스트 신규 — 일반 디자인 해커톤(ai unknown), SLAY HACKS 등 일반 해커톤 채택 전례 준용",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "check_cadence": "daily",
     "history": [
       {
@@ -8268,7 +8280,7 @@
     "note": "T2 씽유 IT/SW 리스트 신규 발견 — Deep Agents 기반 개인 에이전트 해커톤, 후원 한빛앤·Braincrew",
     "first_seen": "2026-12-05",
     "last_checked": "2026-12-05",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-12-05",
@@ -8752,6 +8764,38 @@
     "history": [
       {
         "date": "2026-12-06",
+        "event": "created",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "id": "global-0082",
+    "type": "hackathon",
+    "title": "Hackstead: Winterfest",
+    "host": "Hackstead",
+    "ai_usage": "allowed",
+    "format": "online",
+    "team": "Ages 13 to 18 only · Students only · Team required · 전 국가(표준 예외 국가 제외)",
+    "prize": "$2,830 (1위 $300 현금 + Arcway Pro 등 스폰서상)",
+    "hiring_link": false,
+    "apply_deadline": "2026-12-20",
+    "submit_deadline": "2026-12-20",
+    "result_date": null,
+    "status": "open",
+    "url": "https://hackstead.devpost.com/",
+    "evidence": [
+      "devpost 실측(2026-12-07): themes 'Machine Learning/AI, Beginner Friendly' — 'Build a website or develop an app! The theme for Hackstead: Winterfest is Winter Emergency Services'(AI 필수 요건 아님, ML/AI 테마 태그). Eligibility 'Ages 13 to 18 only / Students only / Team required / All countries/territories, excluding standard exceptions'. Dec 06-20 2026, $2,830, 70 registrations, invite_only=false"
+    ],
+    "source": "devpost",
+    "review": "confirmed",
+    "note": "devpost open 스윕 신규(API id 32161) — 청소년(13-18세 학생) 겨울 비상서비스 테마 해커톤, ZENprep(만 14~26세) 선례 계열로 채택(연령·학생 제한은 기록)",
+    "first_seen": "2026-12-07",
+    "last_checked": "2026-12-07",
+    "check_cadence": "daily",
+    "history": [
+      {
+        "date": "2026-12-07",
         "event": "created",
         "status": "open"
       }

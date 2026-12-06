@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-07",
+  "postings": [
+    {
+      "id": "jobkorea:50482093",
+      "source": "jobkorea",
+      "company": "숲(SOOP)",
+      "title": "[SOOP] 콘텐츠 신고 검토 및 정책 가이드 담당",
+      "positions": ["etc"],
+      "positions_raw": "콘텐츠 신고 검토 및 정책 가이드 담당(운영·신뢰안전, 비개발)",
+      "assignment_type": "pre_assignment",
+      "ai_policy": "unspecified",
+      "evidence": [
+        {
+          "quote": "m GI_Read 본문(2026-12-07): '실무진 면접 전 사전 과제/테스트가 있을 수 있습니다.' — 사전 과제 가능 명시(조건형 보일러플레이트), AI 정책 언급 없음. 마감일 2026-12-20(D-13), 12/03 등록",
+          "field": "assignment+deadline"
+        }
+      ],
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482093",
+      "deadline": "2026-12-20",
+      "status": "open",
+      "review": "confirmed",
+      "note": "m검색 '사전과제' 신규 gno(스냅 최대 50474508 초과) — SOOP 연속 채용 5건째(과거 4건 전원 종결), 넷마블 보안직군과 동일한 조건형 사전과제 문구"
+    },
+    {
+      "id": "jobkorea:50411795",
+      "status": "closed",
+      "deadline": "2026-12-06",
+      "evidence": [
+        {
+          "quote": "m GI_Read 실측(2026-12-07): '접수가 마감되었습니다.' + '~12/6(일) 마감' 표기 — 마감 다음날 실측 종결",
+          "field": "deadline"
+        }
+      ]
+    },
+    {
+      "id": "jobkorea:50425293",
+      "status": "closed",
+      "deadline": "2026-12-06",
+      "evidence": [
+        {
+          "quote": "m GI_Read 실측(2026-12-07): 제목 영역 DDayTag '마감'(적색 태그) 표기 — 마감 다음날 실측 종결",
+          "field": "deadline"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "global-0082",
+      "type": "hackathon",
+      "title": "Hackstead: Winterfest",
+      "host": "Hackstead",
+      "ai_usage": "allowed",
+      "format": "online",
+      "team": "Ages 13 to 18 only · Students only · Team required · 전 국가(표준 예외 국가 제외)",
+      "prize": "$2,830 (1위 $300 현금 + Arcway Pro 등 스폰서상)",
+      "hiring_link": false,
+      "apply_deadline": "2026-12-20",
+      "submit_deadline": "2026-12-20",
+      "result_date": null,
+      "status": "open",
+      "url": "https://hackstead.devpost.com/",
+      "evidence": [
+        "devpost 실측(2026-12-07): themes 'Machine Learning/AI, Beginner Friendly' — 'Build a website or develop an app! The theme for Hackstead: Winterfest is Winter Emergency Services'(AI 필수 요건 아님, ML/AI 테마 태그). Eligibility 'Ages 13 to 18 only / Students only / Team required / All countries/territories, excluding standard exceptions'. Dec 06-20 2026, $2,830, 70 registrations, invite_only=false"
+      ],
+      "source": "devpost",
+      "review": "confirmed",
+      "note": "devpost open 스윕 신규(API id 32161) — 청소년(13-18세 학생) 겨울 비상서비스 테마 해커톤, ZENprep(만 14~26세) 선례 계열로 채택(연령·학생 제한은 기록)"
+    },
+    {
+      "id": "wevity:112565-kwater-ai-5th",
+      "status": "closed",
+      "evidence": [
+        "위비티 상세 실측(2026-12-07): 접수기간 '2026-11-25 ~ 2026-12-06 D+0' — 마감 다음날 D+0 배지 관측, 종결"
+      ]
+    },
+    {
+      "id": "wevity:112519-kepco-kps-ai-idea",
+      "status": "closed",
+      "evidence": [
+        "위비티 상세 실측(2026-12-07): 접수기간 '2026-11-23 ~ 2026-12-06 D+0' — 마감 다음날 D+0 배지 관측, 종결"
+      ]
+    }
+  ],
+  "checked": [
+    { "id": "wevity:112629", "via": "detail", "note": "ko-0043 YBM 수능 영어 부스터 AI영상 공모전 — D-14(마감 12-20) 생존" },
+    { "id": "wevity:112685-dermadry-ai-video-ad", "via": "detail", "note": "더마드라이 — D-14(마감 12-20) 생존" },
+    { "id": "wevity:112705-next-geumsan-ai-hackathon", "via": "detail", "note": "NEXT GEUMSAN — D-7(마감 12-13) 생존" },
+    { "id": "wevity:112660", "via": "list-sweep", "note": "매경 AladdinX — 위비티 gp 스윕 관측, 신규 단계 없음(마감 12-20)" },
+    { "id": "jobkorea:50436083", "via": "detail", "note": "아이디스 — m '오늘마감'(12-07 마감 당일) 생존 — 12-08 종결 대상" },
+    { "id": "jobkorea:50317339", "via": "detail", "note": "룩캐스트 팀장급 — m '오늘마감' 생존 — 12-08 종결 대상" },
+    { "id": "jobkorea:50317329", "via": "detail", "note": "룩캐스트 과장급 — m '오늘마감' 생존 — 12-08 종결 대상" },
+    { "id": "jobkorea:50402639", "via": "search-exposure", "note": "m검색 '사전과제' p1 노출(리스트커버 해소)" },
+    { "id": "global-0067", "via": "list-sweep", "note": "Dev Winter of Creativity — 마감 12-06 경과에도 devpost open 리스트(66건) 잔존 → 종결 보류, 리스트 이탈 실측까지 생존" },
+    { "id": "global-0029", "via": "list-sweep", "note": "Learn AR with SPECS — devpost open 리스트 잔존, 12-07 마감 D-0 생존" },
+    { "id": "global-0045", "via": "list-sweep", "note": "Deck the Pixels — devpost open 리스트 잔존, 12-07 마감 D-0 생존" },
+    { "id": "global-0065", "via": "list-sweep", "note": "Zyrelyx Global AI Hackathon — devpost open 리스트 잔존, 12-07 마감 D-0 생존" },
+    { "id": "global-0070", "via": "list-sweep", "note": "Zero-G Hacks — devpost open 리스트 잔존, 12-07 마감 D-0 생존" },
+    { "id": "global-0050", "via": "list-sweep", "note": "Reddit's Game of the Day — devpost open 리스트 잔존, 12-08 마감 D-1 생존" },
+    { "id": "kaggle:generalist-gaming-agent", "via": "api", "note": "활성 리스트 잔존(마감 2027-03-02)" },
+    { "id": "kaggle:squares-in-squares", "via": "api", "note": "활성 리스트 잔존(2027-07-19)" },
+    { "id": "kaggle:santa-2026", "via": "api", "note": "활성 리스트 잔존(2027-01-29)" },
+    { "id": "kaggle:google-verifiable-quantum-circuit-compilation", "via": "api", "note": "활성 리스트 잔존(2027-01-21)" },
+    { "id": "kaggle:name-that-llm", "via": "api", "note": "활성 리스트 잔존(2027-01-15)" },
+    { "id": "kaggle:the-pokemon-company-ptcg-ai-battle-challenge-playground", "via": "api", "note": "활성 리스트 잔존(2027-01-09)" },
+    { "id": "kaggle:nfl-big-data-bowl-2027", "via": "api", "note": "활성 리스트 잔존(2027-01-07)" },
+    { "id": "kaggle:physical-engineerings-last-exam", "via": "api", "note": "활성 리스트 잔존(2027-01-06)" },
+    { "id": "kaggle:playground-series-s6e12", "via": "api", "note": "활성 리스트 잔존(2027-01-01)" },
+    { "id": "kaggle:enveda-CASMI26-molecule-id-mass-spectra", "via": "api", "note": "활성 리스트 잔존(2026-12-15) — D-8" },
+    { "id": "wanted:wd381276", "via": "api", "note": "큐피스트 브랜드 디자이너 — active·상시(랭킹 로테이션 1석 유지)" },
+    { "id": "krafton:8836426002", "via": "api", "note": "KRAFTON Specialized Model 인턴 — greenhouse 활성(seed-kr-03 주간 확인 충족)" },
+    { "id": "greeting:musinsa-245220", "via": "api", "note": "무신사 [AI Agent 전형] Retention — 그리팅 SSR 관측, 유지" },
+    { "id": "greeting:musinsa-245715", "via": "api", "note": "무신사 [AI Agent 전형] Global Integration — 그리팅 SSR 관측, 유지(제3공고 미개설)" },
+    { "id": "ko-0050", "via": "detail", "note": "AMT 작곡대회 — 씽유 '접수중', 접수기간 11-16~12-13" },
+    { "id": "ko-0051", "via": "detail", "note": "AMT 크리스마스 — 씽유 '접수예정', 접수기간 12-14~12-31" },
+    { "id": "ko-0052", "via": "api", "note": "아키스케치 세미나 — MTN 원문 잔존, 개최일 12-08(종결은 12-09)" },
+    { "id": "seed-kr-07", "via": "search-exposure", "note": "더게임 — websearch 실측: AI 과제 전형 공고 미개설(SAM 영업 12-16 외 전부 마감, 원티드 GOlang·MLOps 과거분) — 불변" }
+  ],
+  "sources": [
+    { "id": "queue-consumption", "method": "file", "pages": 0, "result": "queue/2026-12-07(당일 coldscan) 2후보 소비 — 채택 1(devpost Hackstead: Winterfest), 미채택 1(TechArenaX Vibe Coding Challenge S01 — eligibility 'Only specific countries' = Bangladesh 전용(tooltip 실측), 지역 제한 미채택)" },
+    { "id": "devpost-api", "method": "fetch", "pages": 0, "result": "open 66건/8p(전일 72 → 주말 캠퍼스 스파이크 해소·자연 churn). 신규 2 중 1 채택. devwoc(global-0067) 잔존 확인" },
+    { "id": "daker-api", "method": "fetch", "pages": 0, "result": "25건, 신규 0" },
+    { "id": "hn-algolia-hiring", "method": "fetch", "pages": 0, "result": "stories 516, 12월 스레드 50716606 — 일간 신규 없음" },
+    { "id": "gnews-kr-1", "method": "fetch", "pages": 0, "result": "33건(REPL fetch — curl 0바이트가 kr 피드로 확산 관측) — 올리브영 7월 기존 추적분뿐, 신규 없음" },
+    { "id": "gnews-kr-5-meetup", "method": "fetch", "pages": 0, "result": "98건 — 제주 AI컨퍼런스·SKAI 피지컬AI(기존 미채택 확정분), 배민·에이전트-F '성료'(종료 행사), 고려대의료원·국립특수교육원·네이버커넥트 사내·대상 한정 세미나 — 채택 0" },
+    { "id": "gnews-en-meetup", "method": "fetch", "pages": 0, "result": "76건 — 신규 공개 행사 없음(과거 아카이브·리스트형 기사 위주)" },
+    { "id": "devto-hackathons", "method": "fetch", "pages": 0, "result": "가이드 아티클 2-3개(이메일 템플릿·내부 해커톤 정의) — 이벤트 신호 없음" },
+    { "id": "vercel-atom", "method": "fetch", "pages": 0, "result": "100아이템, hackathon/competition 매치 0" },
+    { "id": "supabase-rss", "method": "fetch", "pages": 0, "result": "450아이템 — LW15 해커톤은 2025년 7-8월 과거분, 신규 0" },
+    { "id": "cloudflare-blog-rss", "method": "fetch", "pages": 0, "result": "20아이템, 매치 0" },
+    { "id": "kaggle-api", "method": "fetch", "pages": 0, "result": "21건(11건 Getting Started 제외 10활성 전부 추적중) — gemma-4-developer-agent·playground-s6e11 활성 리스트 이탈은 기종결 상태와 일치" },
+    { "id": "wevity-fetch", "method": "coldscan", "pages": 0, "result": "120p 스윕·유니크 ix 1,800 — 신규 0(위비티 배지 스냅 추적분 관측)" },
+    { "id": "jobkorea-mobile", "method": "fetch", "pages": 0, "result": "m검색 '사전과제' 733건(전일 758 churn) — 신규 gno 50482093(SOOP) 1건 채택" },
+    { "id": "wanted", "method": "browser", "pages": 1, "result": "'사전과제' 8포지션 — 고정 4(한프카·인터엑스·마인드브이알·큐피스트) + 노이즈 4(언어발전소·엑소시스템즈·아키스케치·윌로그). API 6건 판정: 전부 사전과제 언급 없음(키워드 노이즈). 큐피스트 active" },
+    { "id": "jumpit", "method": "browser", "pages": 1, "result": "'사전과제' 76건(전일 78) — 상위 전부 기술스택 OR 노이즈(기존 패턴)" },
+    { "id": "thinkyou", "method": "browser", "pages": 2, "result": "ko-0050(68014) '접수중'·ko-0051(68441) '접수예정' — 상태 불변" },
+    { "id": "greeting-ats", "method": "fetch", "pages": 0, "result": "무신사 SSR — [AI Agent 전형] 2건 유지(245715·245220), 제3공고 미개설" },
+    { "id": "krafton-greenhouse", "method": "fetch", "pages": 0, "result": "8836426002 Specialized Model 인턴 활성(127KB 콘텐츠 페이지)" },
+    { "id": "mtn-ko0052", "method": "fetch", "pages": 0, "result": "아키스케치 세미나 원문 잔존 — 12-08 개최" }
+  ],
+  "notes": "12-07(월) 정상 런 — T2 미실행(직전 7일 내 12-05 토 실행). 브라우저 4/80(wanted 1·jumpit 1·씽유 2). CANARY 7/7 OK(위비티 15/p·1,800ix·devpost 66[72→66 주말 스파이크 해소·밴드 내]·daker 25·잡코리아 733·30/p·HN 516). news 단서 3건 전부 불채택(트라피스트 에이전트캣 도구 공개·OpenAI 캘리포니아·동서발전 사내 직원 AI 과제 — 공개 참여기회 아님). 특이: global-0067 Dev Winter 마감 12-06 경과에도 devpost open 리스트 잔존 → 종결 보류(12-08 리스트 이탈 재실측), 한프카 50411795 '접수가 마감되었습니다'·에스디바이오센서 50425293 DDayTag '마감' 실측 종결(각 기존 그림자행 50326430·50257784 포함 동기 종결), K-water 112565·한전KPS 112519 D+0 배지 종결. gnews-en 뿐 아니라 gnews-kr curl 0바이트 확산 — REPL fetch 정착 필요. 다음 우선순위: ① 12-08 종결 batch — 위비티 112572 삼색이수·112633 전북(D+0 배지 예상)·global-0050 Reddit(devpost 리스트 이탈 확인)·아이디스 50436083·룩캐스트 50317339·50317329(m '마감' 표기 확인) ② global-0029·0045·0065·0070(12-07 마감 devpost — 리스트 이탈 확인 후 종결)·global-0067(잔존 재확인) ③ ko-0052 아키스케치 개최일 12-08 경과 후 12-09 종결 ④ 12-09 마감: 112549 대구남구·112601 사학연금·112706 한전KPS환경·global-0063 Concordium ⑤ global-0071 Green Rising Methane 12-12 개시 확인(upcoming→open·마감일 확보)·ko-0041 비 마이 에이전트 마감 12-11 15:00(12-11 종결 대상) ⑥ 상시 감시 — 매경 AladdinX 112660 12-20·고투엑스 50446317 12-20(다음 런 m 재실측)·올리브영 AI 과제 전형·무신사 AI Agent 제3공고 ⑦ HN 12월 스레드 50716606 월중 재파싱 12-15경·T3 2027-01-01(hf-hackathons 퇴출 검토) ⑧ gnews kr/en 전부 REPL fetch 사용."
+}
