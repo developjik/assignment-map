@@ -2,20 +2,20 @@
   "schema_version": "0.1",
   "seed_date": "2026-10-24",
   "research_date": "2026-10-11",
-  "last_run": "2026-12-07",
+  "last_run": "2026-12-08",
   "counts": {
     "platforms": 29,
-    "postings": 81,
+    "postings": 84,
     "news": 30,
-    "events": 251
+    "events": 255
   },
-  "note": "daily routine active (P3) — last run 2026-12-07.",
+  "note": "daily routine active (P3) — last run 2026-12-08.",
   "events_breakdown": {
     "status": {
       "judging": 8,
-      "closed": 137,
+      "closed": 140,
       "open": 101,
-      "upcoming": 5
+      "upcoming": 6
     },
     "hiring_link": 6
   }

@@ -117,7 +117,7 @@
     "status": "open",
     "state_raw": "정책 진행 중",
     "first_seen": "2026-08",
-    "last_checked": "2026-11-28",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "review": "confirmed",
     "history": [
@@ -726,8 +726,8 @@
     "note": "잡코리아 신규 상세 UI 본문 미렌더링으로 원문 확인 불가",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-11-29",
-    "check_cadence": "weekly",
+    "last_checked": "2026-12-08",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-10-24",
@@ -851,7 +851,7 @@
     "note": "본문 미렌더링",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-08",
     "check_cadence": "daily",
     "history": [
       {
@@ -973,8 +973,8 @@
     "note": "신입 공고(50232251) 형제 공고 — 동일 사전과제 전형. AI 정책 언급 없음",
     "first_seen": "2026-10-25",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-11-29",
-    "check_cadence": "weekly",
+    "last_checked": "2026-12-08",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-10-25",
@@ -1336,26 +1336,33 @@
     "ai_policy": "unspecified",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-11-07): '② 사전 과제 LOOKAST 를 위한 다음 시즌 핵심 아이템 제안 A4 3~5 페이지 또는 PPT 5 페이지 이내' — 구체적 사전과제 물항 명시. AI 정책 언급 없음. 접수마감 2026-12-07",
-        "field": "assignment+deadline"
+        "quote": "m GI_Read 실측(2026-12-08): 마감 배지 — 마감 다음날 실측 종결. 신규 gno 50456658 재등록(대표행 승격)",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50317339",
     "deadline": "2026-12-07",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "패션 디자인 직군 사전과제(제안서) — 개발직군 외 AI 과제 확장 사례",
     "first_seen": "2026-11-07",
-    "last_seen": "2026-11-07",
-    "last_checked": "2026-12-07",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-07",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
-    ]
+    ],
+    "merged_into": "jobkorea:50456658"
   },
   {
     "id": "jobkorea:50317329",
@@ -1370,26 +1377,33 @@
     "ai_policy": "unspecified",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-11-07): '② 사전 과제 LOOKAST 에 어울리는 SPOT 상품 제안 A4 2~3 페이지 또는 PPT 3 페이지 이내' — 구체적 사전과제 물항 명시. AI 정책 언급 없음. 접수마감 2026-12-07",
-        "field": "assignment+deadline"
+        "quote": "m GI_Read 실측(2026-12-08): 마감 배지 — 마감 다음날 실측 종결. 신규 gno 50456644 재등록(대표행 승격)",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50317329",
     "deadline": "2026-12-07",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "50317339 팀장급과 동시 모집",
     "first_seen": "2026-11-07",
-    "last_seen": "2026-11-07",
-    "last_checked": "2026-12-07",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-07",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
-    ]
+    ],
+    "merged_into": "jobkorea:50456644"
   },
   {
     "id": "jobkorea:50185931",
@@ -1575,7 +1589,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시) — 동일 전형 보일러플레이트",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1609,7 +1623,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1677,7 +1691,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1711,7 +1725,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2230,7 +2244,7 @@
     "note": "상시 지원(우수 인재 확보 시 조기 마감). 국내 대기업 계열에서 AI Agent 활용이 전형의 핵심인 'AI Agent 전형' 공식 명명 첫 실측",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2266,7 +2280,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2341,7 +2355,7 @@
     "note": "AI 언급 없음(unspecified). 비개발 직군이나 룩캐스트 패션디자인 선례에 따른 과제전형 수집",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2376,7 +2390,7 @@
     "note": "AI 언급 없음(unspecified)",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-08",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2413,7 +2427,7 @@
     "note": "원티드 '사전과제' 검색 신규 발견(11-21 미노출). 디자인 과제 전형 — 스튜디오리코·아이아이컴바인드(11-21)와 동일 계열",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2495,7 +2509,7 @@
     "note": "m검색 '사전과제' 18시간 전 등록 신규",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-08",
     "check_cadence": "daily",
     "history": [
       {
@@ -2520,24 +2534,36 @@
     "policy_raw": "AI 언급 없음",
     "evidence": [
       {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-26, 50430527): 제목 'FD스튜디오 콘텐츠디자인 담당자를 채용합니다. (사전과제 있습니다)' — m검색 22시간 전 등록, D-29",
-        "field": "assignment"
+        "quote": "m GI_Read 실측(2026-12-08): 마감 배지 + 접수가 마감 문구 — weekly 8일째 overdue 재방문에서 종결 확인(제목에 사전과제 있습니다 명시 공고)",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50430527",
-    "deadline": "2026-12-25",
-    "status": "open",
+    "deadline": "2026-12-01",
+    "status": "closed",
     "review": "confirmed",
     "note": "m검색 '사전과제' 신규 — 디자인 과제 전형(큐피스트·스튜디오리코·러쉬 계열)",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-26",
-    "last_checked": "2026-11-29",
-    "check_cadence": "weekly",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-26",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": "2026-12-25",
+        "to": "2026-12-01"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -2610,7 +2636,7 @@
     "note": "m검색 '사전과제' 신규 — VMD 디자인 사전과제 전형",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-08",
     "check_cadence": "daily",
     "history": [
       {
@@ -2677,28 +2703,30 @@
     "policy_raw": "AI 도구 활용 경험 우대(전형 필수 아님)",
     "evidence": [
       {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-28, 50436083): '지원서 내 과제파일 다운로드 링크 기재 또는 프로젝트 수행내역 첨부란을 통해 과제 제출) 아래 주제 중 택1 글로벌 CCTV 브랜드 아이디스 / 인공지능 영상 보안 솔루션 아이디스' — m검색 11-27 등록, D-9",
-        "field": "assignment"
-      },
-      {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-28, 50436083): 해외기술지원·영상제작 등 우대조건 'AI 도구를 활용한 문서 작성, 분석, 업무 자동화 경험' + '입사지원 시 아이디스를 주제로 한 모션그래픽(15초 이내) 포트폴리오 제출 필수'",
-        "field": "policy"
+        "quote": "m GI_Read 실측(2026-12-08): 제목 옆 마감 배지 표시 — 마감 다음날 실측 종결(12-07 마감, 12-07 런 오늘마감 생존 확인분)",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436083",
     "deadline": "2026-12-07",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "m검색 '사전과제' 신규 — 영상보안 업체 다부문 수시채용, 과제+AI 도구 경험 우대 병존",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
-    "last_checked": "2026-12-07",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-28",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -2728,7 +2756,7 @@
     "note": "50251589(11-26 마감)의 재등록 — gno 교체로 마감 2개월 연장, 종결된 구 공고 대체",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2857,7 +2885,7 @@
     "note": "m검색 '바이브코딩' 11-27 등록 D-15 — 매경×고투엑스 경진대회 연계 채용. 기존 인턴빌더 공고 50399595(2027-01-18)와 별개 포지션·별개 마감(제목 토큰 포함관계 아님 — dedupe 비병합). 파이널 실무 전형 2027-03-12 매일경제 대강당(3시간 현장 앱 제작)",
     "first_seen": "2026-11-29",
     "last_seen": "2026-12-05",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-08",
     "check_cadence": "daily",
     "history": [
       {
@@ -2945,7 +2973,7 @@
     "note": "m검색 '사전과제' 10시간 전 등록(D-59). 코스닥 상장 의료기기·헬스케어(EMR) 기업 — 사전과제가 AI 활용 방식 자체를 평가하는 required급 정책, 'AI 과제' 채용 확산 패턴의 신규 사례",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3024,7 +3052,7 @@
     "note": "m검색 '사전과제' 19시간 전 등록(D-11). 11-30 종결된 문피아 50328375와 별개 신규 공고(웹툰 PD 직무)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-08",
     "check_cadence": "daily",
     "history": [
       {
@@ -3064,7 +3092,7 @@
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용). AI·클라우드 IT 솔루션 기업의 마케팅 직군 사전과제 전형",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3111,7 +3139,7 @@
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용, 50465380 경력 공고와 쌍둥이 신입 공고)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3166,7 +3194,7 @@
     "note": "m검색 '사전과제'+'바이브코딩' 교차 노출 18시간 전 등록(D-29). 구 gno 50359571(재공고, 마감일 11-30 마감 실측)의 재등록 — 별개 gno 신규 채택",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3204,7 +3232,7 @@
     "status": "open",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -3239,7 +3267,7 @@
     "note": "m검색 '사전과제' 신규 gno(스냅 최대 50474508 초과) — SOOP 연속 채용 5건째(과거 4건 전원 종결), 넷마블 보안직군과 동일한 조건형 사전과제 문구",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "check_cadence": "daily",
     "history": [
       {
@@ -3247,6 +3275,114 @@
         "event": "created",
         "ai_policy": "unspecified"
       }
+    ]
+  },
+  {
+    "id": "jobkorea:50493268",
+    "source": "jobkorea",
+    "company": "엔씨소프트(NC)",
+    "title": "사운드 디자이너(효과음 파트) 모집",
+    "positions": [
+      "etc"
+    ],
+    "positions_raw": "사운드 디자이너(효과음 파트) — 비개발 아트 직군",
+    "assignment_type": "pre_assignment",
+    "ai_policy": "unspecified",
+    "evidence": [
+      {
+        "quote": "m GI_Read 전형절차(2026-12-08): Step 02 사전과제 → 1차 면접 → NC TEST + 2차 면접 → 처우협의 → 최종합격 — 사전과제 전형 단계 명시(정규직), AI 정책 언급 없음. 마감 2026-12-11(D-3)",
+        "field": "assignment+deadline"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493268",
+    "deadline": "2026-12-11",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 p2 스윕에서 gno>50482093 신규 발견(p1 휴리스틱 밖 — p2-p4 확장 스윕으로 포착). NC 정규직 사전과제 전형은 리니지 서버 프로그래머 50262160 선례 계열(아티스트 단기계약 조건부 미채택과 구분)",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "daily",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50456658",
+    "source": "jobkorea",
+    "company": "룩캐스트(LOOKAST)",
+    "title": "디자인팀 팀장급",
+    "positions": [
+      "design"
+    ],
+    "positions_raw": "디자인팀 팀장급 (패션)",
+    "assignment_type": "pre_assignment",
+    "ai_policy": "unspecified",
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-08): ② 사전 과제 LOOKAST를 위한 다음 시즌 핵심 아이템 제안 A4 3~5 페이지 또는 PPT 5 페이지 이내 — 구체적 사전과제 물항 명시, AI 정책 언급 없음. 정규직, 마감 2027-01-07(D-30), 12-07 재등록",
+        "field": "assignment+deadline"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456658",
+    "deadline": "2027-01-07",
+    "status": "open",
+    "review": "confirmed",
+    "note": "구 gno 50317339(12-07 마감 종결분)의 재등록 — 매처 자동 그림화로 신규 gno 대표행 승격(문피아·노아 선례). 과제 문구는 구공고와 동일",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50317339"
+    ]
+  },
+  {
+    "id": "jobkorea:50456644",
+    "source": "jobkorea",
+    "company": "룩캐스트(LOOKAST)",
+    "title": "디자인팀 과장급",
+    "positions": [
+      "design"
+    ],
+    "positions_raw": "디자인팀 과장급 (패션)",
+    "assignment_type": "pre_assignment",
+    "ai_policy": "unspecified",
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-08): ② 사전 과제 LOOKAST에 어울리는 SPOT 상품 제안 A4 2~3 페이지 또는 PPT 3 페이지 이내 — 구체적 사전과제 물항 명시, AI 정책 언급 없음. 정규직, 마감 2027-01-07(D-30), 12-07 재등록",
+        "field": "assignment+deadline"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456644",
+    "deadline": "2027-01-07",
+    "status": "open",
+    "review": "confirmed",
+    "note": "구 gno 50317329(12-07 마감 종결분)의 재등록 — 매처 자동 그림화로 신규 gno 대표행 승격. 과장급은 SPOT 상품 제안으로 과제 내용 상이(팀장급과 물항 다름)",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50317329"
     ]
   }
 ]
