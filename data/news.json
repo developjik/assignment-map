@@ -1,5 +1,41 @@
 [
   {
+    "id": "news-feed-79e9c5ee76",
+    "topic": "AI 공모전",
+    "tag": "정책",
+    "content": "기보, 사내 AI 공모전 열어 우수과제 12건 선정",
+    "date": "2026-12-07",
+    "source": "아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42TXFwQTlQVWJ2N2tFQjRLNGh3alAtYmJ4N0RVWGpKSlpNOU55UkZ3OVczaWlYWm41cjliNV81RnNXTWNRcjhSNE5ZMEc1d19md0doY0Q0eFdHQV8tc2pPdw?oc=5"
+  },
+  {
+    "id": "news-feed-6c6af9d126",
+    "topic": "AI 과제 전형",
+    "tag": "정책",
+    "content": "농협경제지주, 현장형 AI 과제 11건 공개",
+    "date": "2026-12-07",
+    "source": "파이낸셜투데이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03ak41VFRSTlE4VnBiRk5pZElxbDhHSlFGN2RYenB6dVNiOEVCRV9XNUtMb0lkYm1BN2tTcXhxRnFhejNVTFQyUXI5d0pUNDdDN3dqM3k2c0ZleGhlbkF1QzNXY2l3c01UNHfSAW5BVV95cUxQa1NzVkV6dnNNR2pSOUZYRTN6WXdTOFVJVkhVR0ZHZG4yRkdvazRKODYxdlktcVdfbHZTVFNVVDJmeHdnNEdqazJtblJHWG1sQllWOWpNeDR5SnplcnkzZ1ZIWllfNnNFaUFCTllCQQ?oc=5"
+  },
+  {
+    "id": "news-feed-a245a78bc1",
+    "topic": "AI 경진대회",
+    "tag": "업계",
+    "content": "한국 20대 개발팀 ‘바이브릭’, 국제 AI 경진대회 TOP 10 올라",
+    "date": "2026-12-07",
+    "source": "공감신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ga3E0aUpjbHQxVkhBU2V4OFBEMzBMX3B1c3QzZURNUHJfbS1fMTdRTTdiQXlxcGNGS0ljWExxZGlCdDJTYTRBSFJQVkJRVzZ2WDBiNV9TV2dtUnZuTzBxanhjSGFiV3FX?oc=5"
+  },
+  {
+    "id": "news-feed-2b8b7d7696",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "[이화랑 연구할랩(Lab)] ‘AI 채용’, 정말로 객관적일까···교차차별 포착할 법적 장치 필요",
+    "date": "2026-12-06",
+    "source": "이대학보",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3VkN5Wm1kOFJmNEhJY3JZLWFqcWV5MGY3YjhkUUVLQ0ViVGJSeDJrTjN4T3dZcDRhR1hsOUxtenIxSzZiNmZQYlR4aVR4SjJNeUVRM2FuY1lKUWxCeExSSHFBcGQtOXJsd0tfSmFn0gFuQVVfeXFMUDdWQ3labWQ4UmY0SEljclktYWpxZXkwZjdiOGRRRUtDRWJUYlJ4MmtOM3hPd1lwNGFHWGw5TG16cjFLNmI2ZlBiVHhpVHhKMk15RVEzYW5jWUpRbEJ4TFJIcUFwZC05cmx3S19KYWc?oc=5"
+  },
+  {
     "id": "news-feed-118a7be406",
     "topic": "AI 코딩 도구",
     "tag": "업계",
@@ -18,13 +54,13 @@
     "url": "https://openai.com/index/expanding-ai-access-california-government"
   },
   {
-    "id": "news-feed-32e81eeb1b",
-    "topic": "AI 과제 전형",
-    "tag": "정책",
-    "content": "동서발전, 직원 개발 AI 과제로 업무 혁신 확대",
-    "date": "2026-12-04",
-    "source": "천지일보",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XeHpUbHBiZzB4eGxSY2JPYy04WTZDZ1BvcHE1NmVhNWVpcGpJR25ia0szcGszQlEydWFKSjZlc0VIUVdoeEluWjNmRkt6T2psM21LcTNtRTRZMGl4WElQaVpTU3dSNnhOS0E?oc=5"
+    "id": "news-feed-8deecff55d",
+    "topic": "SK",
+    "tag": "업계",
+    "content": "You can’t govern AI agents you can’t explain",
+    "date": "2026-12-03",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4255906/you-cant-govern-ai-agents-you-cant-explain.html"
   },
   {
     "id": "news-feed-052feeeec1",
@@ -34,6 +70,15 @@
     "date": "2026-12-02",
     "source": "CIO",
     "url": "https://www.cio.com/article/4254556/7-agentic-ai-pitfalls-hiding-behind-successful-pilots.html"
+  },
+  {
+    "id": "news-feed-bb2b117cf8",
+    "topic": "AI 코딩 도구",
+    "tag": "정책",
+    "content": "10개의 프로젝트에서 13개의 AI 코딩 에이전트를 관리하는 방법",
+    "date": "2026-12-02",
+    "source": "HackerNoon",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS21MZ2ZQVUtZN0JTcFFROTd4QTVETVQycFVsM1Y5VFJOR0U0aXdWT0NhT3h5SUtfeTVBUVRUMG9BTHFmYVVsNXRodEl1TlZ3MElyM3FqM1lIamVGU1FWUWhzQ0dBVEl4RmxfYnljTFRTRzBfYkQ0WFVQbEtLLWU4RVJzRW9EYk1vVWc?oc=5"
   },
   {
     "id": "news-feed-a7ba952ed8",
@@ -52,15 +97,6 @@
     "date": "2026-12-02",
     "source": "quasa.io",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUQ2bzAyM2NjX3RWQ1p0NEUxYm53NkMyd0JIVTViTVJyOUJFdW9LUGp2MnhHSWFTR0JZSDlrS1RWclo1UWpObjhOY3dRWlhTN214WjJaSXhuWDliTExRTkJ6N1N3VHpvNHFBM2VwcmFZamZ2bU9YbmJ0N2wyOWpxbXhHdlVKczl4cHl0TEVZbzJaLWh3Y1YwaXJDM2YtWHdCTi10VkVn?oc=5"
-  },
-  {
-    "id": "news-feed-bde8e2e9af",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "원스토어, AI 코딩 도구에서 게임 출시까지…개발자용 플러그인 공개",
-    "date": "2026-12-02",
-    "source": "서울경제",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yVEZ4dnZDTXFYYjMyT1JCczZ6Uk1VU2IxODhtUGE4NFpmSWxTNTMyR0lCazFUb0xPTTJWeXFFVDlUd0NIT0Z6VkRjbkI3ZEVYa2fSAVNBVV95cUxQZEV1SGNKWWsxbzI4d04ySlhOQVQ0QmFTVFlWNDMzODVNZGt0X0xRblBjZGJpR1M5LTRBbFZXYVpTWXJjaTFZWWRoc0V6b1FoLWhCNA?oc=5"
   },
   {
     "id": "news-feed-d58b43c783",
@@ -88,42 +124,6 @@
     "date": "2026-11-30",
     "source": "인공지능신문",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TR21DNzNyLWZkSDFSeUFPcXdEX0NnV0hiSnhtSjg2RWZNVFh0OElVdWFYZTlna0J1RU9NTFZHaEQ5UnZsMzFHc3poWXNkUklBeWpVaHF1ZThucXdBaWNVUUtGaGViWTA?oc=5"
-  },
-  {
-    "id": "news-feed-01d898df73",
-    "topic": "SK",
-    "tag": "정책",
-    "content": "SKT, AI 펠로우십 2기 선발... AI 과제 해결로 실무 경험 제공",
-    "date": "2026-11-30",
-    "source": "인공지능신문",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85RTRQZjh4U1lya3BqdkpLakU3aUExeG4wWXZ6VlhLTjZVZTNpWHRnTjVEV1VUbXFzUDhUYjhtOElSUkFjU0lvX2VlVDhDNnRYTll1TnhCXzk3UTVJeGNGWFpWY0RQdXM?oc=5"
-  },
-  {
-    "id": "news-feed-c5903c8754",
-    "topic": "Google",
-    "tag": "업계",
-    "content": "A more tailored Google Search that’s uniquely yours",
-    "date": "2026-11-24",
-    "source": "Google AI",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
-  },
-  {
-    "id": "news-feed-03ca256a4a",
-    "topic": "Google",
-    "tag": "업계",
-    "content": "The Gemini app is now available on lower-memory Android devices.",
-    "date": "2026-11-19",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
-  },
-  {
-    "id": "news-feed-2f821b524e",
-    "topic": "AI 해커톤",
-    "tag": "정책",
-    "content": "AI와 일하는 F&F, AI 해커톤에 패션 과제를 내다 | (주)에프앤에프의 컬쳐 뉴스 | (주)에프앤에프",
-    "date": "2026-11-17",
-    "source": "잡플래닛",
-    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcF9RcHhqWlZLTDljNzhwTFV5NEw1d1ktZXljekVMMkJ6bkkzUjRvOFRDd2VaLVhZUTB2VTh3bHZoWm15a1Y1MEJiZVZDWDVLQjVQdUVMNkc2NGdkZDdrRnItT0o3RUM3RENmLW9hUzlvVWluaFkxazJ3OHZVV0V2V3hNRFhHRzJ4QzRmUGNDci1SYXRKYmJ4bmZJODdoU2VJOTFNNjVMMzFSZUVhZnI0TnJiVmVFd055bmtfYS1kbWw4QTlSeHozbGdGajRBUWZOUEpfZTVzcXZ6d1pjaGlXTjltRW5EaE9yTU9uTkJTQktBMW1pR1lZQW90SUlYT0l2NHM5c25nbXRtX0kzdVdRZ0kwQmt6ZVM3NVZfUjZiVEtNQQ?oc=5"
   },
   {
     "id": "news-policy-01",
