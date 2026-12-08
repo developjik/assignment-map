@@ -1,39 +1,84 @@
 [
   {
-    "id": "news-feed-79e9c5ee76",
-    "topic": "AI 공모전",
-    "tag": "정책",
-    "content": "기보, 사내 AI 공모전 열어 우수과제 12건 선정",
-    "date": "2026-12-07",
-    "source": "아시아경제",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42TXFwQTlQVWJ2N2tFQjRLNGh3alAtYmJ4N0RVWGpKSlpNOU55UkZ3OVczaWlYWm41cjliNV81RnNXTWNRcjhSNE5ZMEc1d19md0doY0Q0eFdHQV8tc2pPdw?oc=5"
-  },
-  {
-    "id": "news-feed-6c6af9d126",
-    "topic": "AI 과제 전형",
-    "tag": "정책",
-    "content": "농협경제지주, 현장형 AI 과제 11건 공개",
-    "date": "2026-12-07",
-    "source": "파이낸셜투데이",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03ak41VFRSTlE4VnBiRk5pZElxbDhHSlFGN2RYenB6dVNiOEVCRV9XNUtMb0lkYm1BN2tTcXhxRnFhejNVTFQyUXI5d0pUNDdDN3dqM3k2c0ZleGhlbkF1QzNXY2l3c01UNHfSAW5BVV95cUxQa1NzVkV6dnNNR2pSOUZYRTN6WXdTOFVJVkhVR0ZHZG4yRkdvazRKODYxdlktcVdfbHZTVFNVVDJmeHdnNEdqazJtblJHWG1sQllWOWpNeDR5SnplcnkzZ1ZIWllfNnNFaUFCTllCQQ?oc=5"
-  },
-  {
-    "id": "news-feed-a245a78bc1",
-    "topic": "AI 경진대회",
+    "id": "news-feed-849623350f",
+    "topic": "바이브코딩",
     "tag": "업계",
-    "content": "한국 20대 개발팀 ‘바이브릭’, 국제 AI 경진대회 TOP 10 올라",
-    "date": "2026-12-07",
-    "source": "공감신문",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ga3E0aUpjbHQxVkhBU2V4OFBEMzBMX3B1c3QzZURNUHJfbS1fMTdRTTdiQXlxcGNGS0ljWExxZGlCdDJTYTRBSFJQVkJRVzZ2WDBiNV9TV2dtUnZuTzBxanhjSGFiV3FX?oc=5"
+    "content": "동의과학대, 바이브코딩으로 전공학습 도구 개발 'AI 챌린지' 성황",
+    "date": "2026-12-08",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CeC1rbFo0OXhIdTB4WUZFWnRQbWRzalJIRTdKc2R2NVEzMzhPVWM4eWpuTnJSVnY4YXVjTDJfUGM1ZmJFWWljb0ZWX2hsTjVWc0RWUHhkYzZld0lqX2JFSnVqMWFpT0Vub0HSAW9BVV95cUxPZFVydm5WU0pCVGNkU3I3YlgxdlFpaXNGUmoxc1VzMGRZLVl3WnpET25IY0dkVTJsSEwzSmoxRDNQOFJZcm8xbjlVZGVzV1MwUUFCVGxOOFdua1VwUjJpOFhILW1VeHk5bmNxemRPV1k?oc=5"
   },
   {
-    "id": "news-feed-2b8b7d7696",
+    "id": "news-feed-4c5d5d4fb2",
     "topic": "AI 채용",
     "tag": "정책",
-    "content": "[이화랑 연구할랩(Lab)] ‘AI 채용’, 정말로 객관적일까···교차차별 포착할 법적 장치 필요",
+    "content": "알바천국, 기업회원 대상 AI 채용 지원 서비스 도입",
+    "date": "2026-12-08",
+    "source": "라이센스뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZFBZY2g3RTB4MmdHWEt1UkdNTXZUcWdUalJjRUtCLUZnX2QzYTM0b1k3OXhNbkt6MEUtelQ2dHBEZ211cko3cXpTb1Y3NU5qN3JJSFFSQWdkMnM0Vk1jd0hYT3ZIa0lTTE5J?oc=5"
+  },
+  {
+    "id": "news-feed-0b6791af27",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "행정안전부 재난안전 AI 해커톤 우수작 3점 선정",
+    "date": "2026-12-08",
+    "source": "디지털포용뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IVERRM1J5VkRRV0pIN0drenNrclhud3doUnUzdHc5OFEyNEdLTzdta3VPZm9lZDNRU2lYa2dlbjRVR3NraGdpNW5Zc0RDUQ?oc=5"
+  },
+  {
+    "id": "news-feed-be4a6b22ba",
+    "topic": "Google",
+    "tag": "업계",
+    "content": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "date": "2026-12-08",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  },
+  {
+    "id": "news-feed-8374fe4c01",
+    "topic": "AI 과제 전형",
+    "tag": "정책",
+    "content": "농협경제지주, 직원 21명이 AI 과제 26건 개발…농업경제사업 혁신 속도",
+    "date": "2026-12-07",
+    "source": "더퍼스트미디어",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aVTJNb0RaVHB3TDEwdnk4SE1jN3d6Q0tKRXlIWWY5ZXJ3NzhwZll3ZEEtamthQ29LX0d3NUhRbFhQMmpDR3NQcXFtQnRId0FjVmZyXzlZcElUZDJ0V0czbFRhUmUxaHN5NVlvMkxhSTRLZ9IBdEFVX3lxTE81U0p6cTBKYkVwSmVlVzl2MUpyQlZiNGxhZmZZWkVQV2dtNDhGU21DZzZyZkxnZ1g5MmJhcW9PSThuTllYTU1JV2lCZ3NpdzByNkx0YjB6M1R5cHVXbjhEZXhvUUtZa09kWGMzMFlQOHFiUy1B?oc=5"
+  },
+  {
+    "id": "news-feed-80414b5177",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "국립한밭대, AI 면접부터 차량 제어까지…학생 417명의 기술 아이디어",
+    "date": "2026-12-07",
+    "source": "타임뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWaE93TThQcVF6WjJXby1PNVItZFM5Zy1iOGhGdmpzWDlGbUliQVB0ZmR1ODdkREhObWFzMVBlX3o0RUFzVGwwcVBLckhZcV9kQXpiUw?oc=5"
+  },
+  {
+    "id": "news-feed-318439cfd4",
+    "topic": "AI 공모전",
+    "tag": "정책",
+    "content": "기보, 사내 AI 공모전서 우수과제 12건 선정",
+    "date": "2026-12-07",
+    "source": "한국금융경제신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93cjRFMU0zT201WkVTTjZuNWZpSzNPZHlDc1ZQMlN5MkZWYUJoQXo1c1hFcHNhMHRQRk9YdTVJYy1BOXNvUy1FeHp5WGtIdWE1SXdxZ3BHQmhDMlBqSnRhMWhTTlQ4N1NfOGxPetIBcEFVX3lxTE9abW1zSUFEQnAzZGY1RnM3MnEzdUlPNmRHckVQeXJwUEQyRzJmVTFrZ0EzZXBzYXl0RGwzVUZwZjYwdzdaYU1tTHhKY29LMDJpalVXVk9xWS1wRnJCdDdaRkx3Nnh6N1Y3ZnBBSXdtTXE?oc=5"
+  },
+  {
+    "id": "news-feed-8a8c8fd3a7",
+    "topic": "SK",
+    "tag": "업계",
+    "content": "SK네트웍스서비스, 시선AI와 AX 협력...폐쇄망 전용 AI 코딩 에이전트 키운다",
+    "date": "2026-12-07",
+    "source": "디지털투데이",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZFpld1dpS29HRjdiZUxmYXFuWmFfWmxlQWpzcTVnbE42QU0wbHlBem9GaHJIMU5qRlRpaXY4Q2VGMFhRRU9DS0pHX3haUy1CNWRiRlQ0bWVMYk9YajlBd3J5MU5RMXd6X0xNeVE0djI1OFU?oc=5"
+  },
+  {
+    "id": "news-feed-3dcf7e5f28",
+    "topic": "AI 경진대회",
+    "tag": "업계",
+    "content": "국립창원대 전국 AI 경진대회 한국인공지능·소프트웨어산업협회장상 수상",
     "date": "2026-12-06",
-    "source": "이대학보",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3VkN5Wm1kOFJmNEhJY3JZLWFqcWV5MGY3YjhkUUVLQ0ViVGJSeDJrTjN4T3dZcDRhR1hsOUxtenIxSzZiNmZQYlR4aVR4SjJNeUVRM2FuY1lKUWxCeExSSHFBcGQtOXJsd0tfSmFn0gFuQVVfeXFMUDdWQ3labWQ4UmY0SEljclktYWpxZXkwZjdiOGRRRUtDRWJUYlJ4MmtOM3hPd1lwNGFHWGw5TG16cjFLNmI2ZlBiVHhpVHhKMk15RVEzYW5jWUpRbEJ4TFJIcUFwZC05cmx3S19KYWc?oc=5"
+    "source": "경남도민신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4OFo5STF2RXlyUnFFNDlFWTBJNjZqZ0tUcm5mbEN5NkNDNm9URjRmU2t3UXZJaFdSU01mZGp1WWdXaEgzXzRjcnZGelBNWFl2NTZ4aG1tWm1rYzlHX1QyeDlwSWNvSzhY?oc=5"
   },
   {
     "id": "news-feed-118a7be406",
@@ -45,6 +90,15 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjM2pUZmdYZFdqSWV4emhFdUtXWUVnbDZvbGpLUnFpQWhSMk1pOU1kTVJjUjdHUTY0aWNSSmVMUTdkWEx0LVVJUzNKcUh6Rm5scy1lQWtINGRTYUhSUW9oTkpXZ1J2MVU?oc=5"
   },
   {
+    "id": "news-feed-819f28e69b",
+    "topic": "OpenAI",
+    "tag": "업계",
+    "content": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "date": "2026-12-05",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  {
     "id": "news-feed-9d20888656",
     "topic": "AI 업계 동향",
     "tag": "통계",
@@ -54,40 +108,13 @@
     "url": "https://openai.com/index/expanding-ai-access-california-government"
   },
   {
-    "id": "news-feed-8deecff55d",
-    "topic": "SK",
-    "tag": "업계",
-    "content": "You can’t govern AI agents you can’t explain",
-    "date": "2026-12-03",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4255906/you-cant-govern-ai-agents-you-cant-explain.html"
-  },
-  {
-    "id": "news-feed-052feeeec1",
-    "topic": "AI 업계 동향",
-    "tag": "업계",
-    "content": "7 agentic AI pitfalls hiding behind successful pilots",
-    "date": "2026-12-02",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4254556/7-agentic-ai-pitfalls-hiding-behind-successful-pilots.html"
-  },
-  {
-    "id": "news-feed-bb2b117cf8",
-    "topic": "AI 코딩 도구",
-    "tag": "정책",
-    "content": "10개의 프로젝트에서 13개의 AI 코딩 에이전트를 관리하는 방법",
-    "date": "2026-12-02",
-    "source": "HackerNoon",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS21MZ2ZQVUtZN0JTcFFROTd4QTVETVQycFVsM1Y5VFJOR0U0aXdWT0NhT3h5SUtfeTVBUVRUMG9BTHFmYVVsNXRodEl1TlZ3MElyM3FqM1lIamVGU1FWUWhzQ0dBVEl4RmxfYnljTFRTRzBfYkQ0WFVQbEtLLWU4RVJzRW9EYk1vVWc?oc=5"
-  },
-  {
-    "id": "news-feed-a7ba952ed8",
+    "id": "news-feed-f8e2edea01",
     "topic": "OpenAI",
     "tag": "업계",
-    "content": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "date": "2026-12-02",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    "content": "Salesforce, OpenAI partner to deliver ChatGPTforce",
+    "date": "2026-12-03",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html"
   },
   {
     "id": "news-feed-6a46874ad8",
@@ -97,33 +124,6 @@
     "date": "2026-12-02",
     "source": "quasa.io",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUQ2bzAyM2NjX3RWQ1p0NEUxYm53NkMyd0JIVTViTVJyOUJFdW9LUGp2MnhHSWFTR0JZSDlrS1RWclo1UWpObjhOY3dRWlhTN214WjJaSXhuWDliTExRTkJ6N1N3VHpvNHFBM2VwcmFZamZ2bU9YbmJ0N2wyOWpxbXhHdlVKczl4cHl0TEVZbzJaLWh3Y1YwaXJDM2YtWHdCTi10VkVn?oc=5"
-  },
-  {
-    "id": "news-feed-d58b43c783",
-    "topic": "AI 채용",
-    "tag": "정책",
-    "content": "웍스피어, AI 채용·청년 취업 지원 성과…지속가능경영 소통대상 3년 연속 수상",
-    "date": "2026-12-01",
-    "source": "이지경제",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VcDZEcElyandPUnZtRUFaUk8wUmcyOTR5VTAxLXJSOHBhWDY5ODdnU0lZWjU3d0VkdlkwV2hTXy1LTlF4SUZDRUxxNUJFOUNieGo4VUEweE9GUnc5ZGRmSHM5bHJfWWhCVFlrTFNR?oc=5"
-  },
-  {
-    "id": "news-feed-939be1a746",
-    "topic": "AI 경진대회",
-    "tag": "정책",
-    "content": "국립목포대 AI부트캠프사업단 전국 AI 경진대회 한국인공지능/소프트웨어산업협회장상 수상.. 채용공고 분석 교육과정 추천 에이전트",
-    "date": "2026-12-01",
-    "source": "베리타스알파",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90WjdfSVVTOGx5bkNaRENydldReUpCOWxMVVJOeExNSzhuMTJUbTRqUi1xOTU4eDRNWi13X29oWFFZSDFCSWI1SHRDTHFHUzd4ZnAyVFNxSkdwZ2RlbGQtNjE5aWt3RnpLaFhQQw?oc=5"
-  },
-  {
-    "id": "news-feed-54b5deac60",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "전자정부 표준프레임워크 5.1 공개…NIA, AI 코딩 에이전트 지원·보안 강화",
-    "date": "2026-11-30",
-    "source": "인공지능신문",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TR21DNzNyLWZkSDFSeUFPcXdEX0NnV0hiSnhtSjg2RWZNVFh0OElVdWFYZTlna0J1RU9NTFZHaEQ5UnZsMzFHc3poWXNkUklBeWpVaHF1ZThucXdBaWNVUUtGaGViWTA?oc=5"
   },
   {
     "id": "news-policy-01",
