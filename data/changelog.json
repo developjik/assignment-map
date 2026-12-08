@@ -4139,17 +4139,26 @@
       "new_postings": [
         "jobkorea:50493268",
         "jobkorea:50456658",
-        "jobkorea:50456644"
+        "jobkorea:50456644",
+        "jobkorea:50460429",
+        "jobkorea:50484545"
       ],
       "policy_changed": [],
       "deadline_changed": [
-        "jobkorea:50430527"
+        "jobkorea:50430527",
+        "jobkorea:50456658",
+        "jobkorea:50456644",
+        "jobkorea:50275870",
+        "jobkorea:50292765"
       ],
       "status_changed": [
         "jobkorea:50436083",
         "jobkorea:50317339",
         "jobkorea:50317329",
-        "jobkorea:50430527"
+        "jobkorea:50430527",
+        "jobkorea:50456658",
+        "jobkorea:50456644",
+        "jobkorea:50292765"
       ],
       "new_events": [
         "global-0083",
@@ -4221,7 +4230,8 @@
         "global-0071",
         "global-0062",
         "global-0064",
-        "ko-0049"
+        "ko-0049",
+        "jobkorea:50399595"
       ],
       "sources": [
         {
@@ -4355,10 +4365,16 @@
           "method": "file",
           "pages": 0,
           "result": "news.json 최근 3일 6항목 — 12-07 아시아경제·파이낸셜투데이·공감신문 3건(시상식·성과 보도 클러스터로 추정 — 12-05~07 미채택 판정 계열과 동일), 12-05 인공지능신문·OpenAI 기존분. 교차 채택 단서 0"
+        },
+        {
+          "id": "assignment-ops-candidate-sweep",
+          "method": "api",
+          "pages": 0,
+          "result": "후보 재확인 5건(잉카인터넷·S2W·비오암·고투엑스 인턴·넷마블 취약점) + 신규 채택 2건(매드업 AI PO 50460429·젝토 AI 에이전트 PM 50484545) + 미채택 15건(바이브코딩 개발 8: 트렌드림·망고스토리·글로벌비전·누리아이·이엔티팩토리·뷰스컴퍼니·빅레그·디에이아이·태화이노베이션 / PO·PM 6: 플레어랩스·도슨티·세컨신드롬·메가존클라우드·스냅컴퍼니·S2W 동일 직무 50328358). 미채택 사유: 과제·AI 포트폴리오 필수 요건 부재, 인턴·단기 계약, 경력 요건 초과(7년·10년), 영업·매출 중심, 콘텐츠 크리에이터 직무. 판독 경로: display.jobkorea.co.kr/v1/jobs/{gno} JSON + S3 본문 HTML (fetch 0페이지, 브라우저 미사용)"
         }
       ],
-      "notes": "12-08(화) 정상 런 — T2 미실행(직전 7일 내 12-05 토 실행). 브라우저 10/80(wanted 1·jumpit 1·씽유 2·zindi 2·encodeclub 2·dorahacks 2). CANARY 7/7 OK(위비티 15/p·1,800ix·devpost 61[66→61 자연 churn]·daker 25·잡코리아 744·30/p·HN 516). 특이 3건: ① PICO Space Program(51,000달러·ML/AI·18+·전국가)이 devpost ledger 등재(173 URL) 후 미편입 상태로 방치 — open 리스트 대조에서 발견해 global-0083로 편입(큐 후보가 아니라 별도 경로 — ledger 등재≠판정 완료 불일치 교훈) ② 잡코리아 m검색 p1-only gno>max 휴리스틱의 사각 — p2-p4 확장 스윕에서 신규 5건+룩캐스트 재등록 2건(gno<max 신규 노출) 포착, p1 휴리스틱만 썼다면 NC 사운드·룩캐스트 2건 누락 ③ 룩캐스트 재등록 50456658/50456644는 구gno 50317339/50317329 마감 다음날 등장 — 마감과 재등록이 같은 날 관측된 첫 사례(위비티 재등록과 유사 패턴). 종결 7(공고 4: 아이디스·룩캐스트 2·마이프랜 / 이벤트 3: Zero-G[devpost 이탈]·Concordium[Registrations Closed 조기]·Anna AI[Submission period ended — 11-29 Register 라이브 관측분의 전환]). 다음 우선순위: ① 12-09 종결 batch — 위비티 112572 삼색이수·112633 전북(D+0 예상)·global-0050 Reddit(devpost 이탈 확인)·코스알렉스 50431394(m 마감)·ko-0052 아키스케치(개최 12-08 경과·페이지 잔존 확인)·global-0062 FLUX(12-11 마감·당일 생존) ② 12-09 마감 임박: 112549 대구남구·112601 사학연금·112706 한전KPS환경 ③ 12-10 마감: 111869 춘천MBC·112568/ko-0045 AI공공데이터·ko-0056 K-Travel ④ 12-11 마감: ko-0041 비 마이 에이전트(15:00)·NC 사운드 50493268·global-0041 AWS MSP·global-0042 AI OpenBuild·global-0051 Relate·ko-0039 밀양 ⑤ global-0071 Green Rising 12-12 개시 확인(upcoming→open·마감일 확보)·global-0064 Agent Arena 12-12 02:00 마감 ⑥ 상시 감시 — 매경 3단(위비티 112660·고투엑스 50446317 마감 12-20·vibe-x 2027-03-12)·올리브영 AI 과제 전형·무신사 AI Agent 제3공고 ⑦ HN 12월 스레드 50716606 월중 재파싱 12-15경·T3 2027-01-01(hf-hackathons 퇴출 검토) ⑧ gnews kr/en 전부 REPL fetch 유지 ⑨ 잡코리아 m검색은 p1-p4(120건) 확장 스윕으로 전환 권장 — gno>max 휴리스틱의 재등록·저순위 신규 사각 방어",
-      "summary": "+3공고 +4이벤트 · 정책변경 0 · 상태변경 7 · 마감변경 1 · 중복병합 2"
+      "notes": "12-08(화) 정상 런 — T2 미실행(직전 7일 내 12-05 토 실행). 브라우저 10/80(wanted 1·jumpit 1·씽유 2·zindi 2·encodeclub 2·dorahacks 2). CANARY 7/7 OK(위비티 15/p·1,800ix·devpost 61[66→61 자연 churn]·daker 25·잡코리아 744·30/p·HN 516). 특이 3건: ① PICO Space Program(51,000달러·ML/AI·18+·전국가)이 devpost ledger 등재(173 URL) 후 미편입 상태로 방치 — open 리스트 대조에서 발견해 global-0083로 편입(큐 후보가 아니라 별도 경로 — ledger 등재≠판정 완료 불일치 교훈) ② 잡코리아 m검색 p1-only gno>max 휴리스틱의 사각 — p2-p4 확장 스윕에서 신규 5건+룩캐스트 재등록 2건(gno<max 신규 노출) 포착, p1 휴리스틱만 썼다면 NC 사운드·룩캐스트 2건 누락 ③ 룩캐스트 재등록 50456658/50456644는 구gno 50317339/50317329 마감 다음날 등장 — 마감과 재등록이 같은 날 관측된 첫 사례(위비티 재등록과 유사 패턴). 종결 7(공고 4: 아이디스·룩캐스트 2·마이프랜 / 이벤트 3: Zero-G[devpost 이탈]·Concordium[Registrations Closed 조기]·Anna AI[Submission period ended — 11-29 Register 라이브 관측분의 전환]). 다음 우선순위: ① 12-09 종결 batch — 위비티 112572 삼색이수·112633 전북(D+0 예상)·global-0050 Reddit(devpost 이탈 확인)·코스알렉스 50431394(m 마감)·ko-0052 아키스케치(개최 12-08 경과·페이지 잔존 확인)·global-0062 FLUX(12-11 마감·당일 생존) ② 12-09 마감 임박: 112549 대구남구·112601 사학연금·112706 한전KPS환경 ③ 12-10 마감: 111869 춘천MBC·112568/ko-0045 AI공공데이터·ko-0056 K-Travel ④ 12-11 마감: ko-0041 비 마이 에이전트(15:00)·NC 사운드 50493268·global-0041 AWS MSP·global-0042 AI OpenBuild·global-0051 Relate·ko-0039 밀양 ⑤ global-0071 Green Rising 12-12 개시 확인(upcoming→open·마감일 확보)·global-0064 Agent Arena 12-12 02:00 마감 ⑥ 상시 감시 — 매경 3단(위비티 112660·고투엑스 50446317 마감 12-20·vibe-x 2027-03-12)·올리브영 AI 과제 전형·무신사 AI Agent 제3공고 ⑦ HN 12월 스레드 50716606 월중 재파싱 12-15경·T3 2027-01-01(hf-hackathons 퇴출 검토) ⑧ gnews kr/en 전부 REPL fetch 유지 ⑨ 잡코리아 m검색은 p1-p4(120건) 확장 스윕으로 전환 권장 — gno>max 휴리스틱의 재등록·저순위 신규 사각 방어 | [Assignment Ops 16:4x 추가] 잡코리아 display API로 취업 과제 후보 재확인·신규 분류 — 비오암 50275870이 상시채용 표기지만 게시 종료 12-29로 확인되어 deadline 보정, 넷마블 취약점 50292765 종결, 매드업·젝토 신규 채택(Linear 후보 이슈 생성 예정).",
+      "summary": "+5공고 +4이벤트 · 정책변경 0 · 상태변경 10 · 마감변경 5 · 중복병합 2"
     }
   ]
 }

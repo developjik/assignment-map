@@ -113,6 +113,119 @@
      "field": "deadline"
     }
    ]
+  },
+  {
+   "id": "jobkorea:50275870",
+   "deadline": "2026-12-29",
+   "evidence": [
+    {
+     "quote": "GI_Read_Comt_Ifrm 본문(2026-11-09): 포지션 'AI Native / 바이브 코딩 기반 개발 — AI 기반 웹·앱 서비스 기획 및 개발, 바이브 코딩을 활용한 신속한 프로토타입 및 MVP 제작' + 지원 시 제출 자료 '실제 개발 및 배포한 프로젝트 포트폴리오', '사용한 AI 개발 도구와 본인의 담당 역할' — AI 도구 활용 산출물·역할 설명 제출 의무(메디씨앤씨 50185931 required 선례와 동일 구조)",
+     "field": "assignment+ai_policy"
+    },
+    {
+     "quote": "잡코리아 display API /v1/jobs/50275870 재실측(2026-12-08): postingEndAt 2026-12-29T23:59:59+09:00 · alwaysHire=true(목록 배지 '상시채용') · m GI_Read 헤더 D-21 — 공고 게시 종료일이 2026-12-29로 확인됨(회사가 연장할 수 있음). 근무지 서울 강남구 논현로133길 12 능원타워 302 · 모집 2명 · 회사 2018년 설립·사원수 10명·매출 30억(전시·방송·공연·페스티벌 기획) · 제출서류 PORTFOLIO+인적성 · 고용 정규직(수습 4개월)·계약직 6개월(정규직 전환 가능)·프리랜서 6개월 · 전형 '서류전형 > 1차면접 > 2차면접 > 임원면접 > 최종합격'",
+     "field": "deadline+assignment"
+    }
+   ]
+  },
+  {
+   "id": "jobkorea:50441614",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-29, 50441614): '※ AI 활용 프로젝트 관련 포트폴리오 제출 필수' — 정보보안 전문기업 잉카인터넷 AI Product Owner(바이브코딩 PO) 채용, m검색 11-27 등록 D-58",
+     "field": "assignment"
+    },
+    {
+     "quote": "잡코리아 display API /v1/jobs/50441614 재실측(2026-12-08): postingEndAt 2027-01-26(D-49) · updatedAt 2026-12-04(공고 수정) · 모집 분야 '경력: 관련 경력 5년 이상'·자격 '솔루션 기획 관련 경력 5년 이상' · 고용 형태 정규직 · 근무지 서울 강서구 마곡중앙14로 53 · '※ AI 활용 프로젝트 관련 포트폴리오 제출 필수'·'※ 이력서 內 최종연봉 작성 필수' 유지 · 전형절차 섹션 없음 · 중소기업(비상장) 51~300명 — 마감·요건 변동 없음",
+     "field": "deadline+assignment"
+    }
+   ]
+  },
+  {
+   "id": "jobkorea:50458008",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-01, 50458008): '합류 여정은 이렇게 진행돼요 01 서류전형 02 사전 과제 03 직무 인터뷰 04 컬처 핏 인터뷰 05 처우 협의 및 입사' + '사전 과제 : 보다 깊이 있는 직무 인터뷰 진행을 위해, 서류 전형 합격자를 대상으로 사전 과제 평가를 진행합니다. 사전 과제 수행 기간은 직군에 따라 1~2주일이며, 당락이 있습니다'",
+     "field": "assignment"
+    },
+    {
+     "quote": "잡코리아 display API /v1/jobs/50458008 재실측(2026-12-08): postingEndAt 2026-12-31(D-23) · updatedAt 2026-12-08 · 모집기간 '~2026.12.31(목)' · 경력 3년+ · 완전 자율출근제+재택 · 자격 '컴퓨터공학 전공자로서 CS 기초를 갖추고, Transformer 아키텍처와 Attention 메커니즘의 동작 원리를 이해하며 이를 모델의 학습·추론 과정과 연결하여 설명할 수 있는 분' + 업무 '데이터 구성, 모델 선택·학습·fine-tuning, 프롬프트, 검색 및 추론 전략을 설계하고, 재현 가능한 비교 실험' + 우대 '주요 국제 학회(Top-tier Conference) … 논문 게재'·'AI 오픈소스 개발·기여 경험' · 동일 직무 공고 50328358(11-09 등록, 게시 종료 2027-01-08, 경력 3~10년, 모집 1명) 병행 중 — 마감·전형 변동 없음",
+     "field": "deadline+assignment"
+    }
+   ]
+  },
+  {
+   "id": "jobkorea:50292765",
+   "status": "closed",
+   "deadline": "2026-12-04",
+   "evidence": [
+    {
+     "quote": "잡코리아 display API /v1/jobs/50292765 실측(2026-12-08): statusType CLOSE · postingEndAt 2026-12-04 · m GI_Read 헤더 '마감' — 12-04 마감 경과 확정(취약점 진단·모의해킹 5년+ · 전형 '서류전형 > AI역량검사 > 1차면접 > 2차면접 > 채용검진 및 처우협의' + '직무에 따라 코딩테스트, 사전과제가 있을 수 있으며 별도 안내 예정')",
+     "field": "deadline"
+    }
+   ]
+  },
+  {
+   "id": "jobkorea:50460429",
+   "source": "jobkorea-mobile",
+   "company": "매드업(MADUP)",
+   "title": "[제품 본부] AI 프로덕트 오너(PO) 채용",
+   "positions": [
+    "pm",
+    "planning",
+    "ai"
+   ],
+   "positions_raw": "AI 프로덕트 오너(PO) — 제품 본부(마케팅 AI 에이전트 LEVER Xpert) 경력 5년+",
+   "assignment_type": "pre_assignment",
+   "process_raw": "서류 전형 → 리크루터 콜 → 1차 인터뷰(케이스 인터뷰) → 2차 인터뷰 → 처우 협의 및 채용 확정 — 진행한 프로젝트 설명이 담긴 포트폴리오 또는 경력기술서 필수 제출",
+   "ai_policy": "required",
+   "policy_raw": "AI/ML 기반 제품 설계·운영 경험 필수 + 생성형 AI 제품 기획·평가 데이터셋 설계 + 프로젝트 포트폴리오/경력기술서 필수 — AI 활용 전제 업무 환경(Claude·Gemini Pro·Cursor 토큰 지원, 바이브코딩 문화)",
+   "evidence": [
+    {
+     "quote": "잡코리아 display API /v1/jobs/50460429 + 본문(2026-12-08): 채용 절차 '서류 전형 → 리크루터 콜 → 1차 인터뷰 → 2차 인터뷰 → 처우 협의 및 채용 확정' + '*진행하신 프로젝트에 대한 자세한 설명이 담겨있는 포트폴리오 또는 경력기술서를 필수로 제출해 주시기 바랍니다' + '*1차 인터뷰 시, 케이스 인터뷰가 진행될 예정입니다' — 프로젝트 포트폴리오 필수 제출(사전과제성, 잉카인터넷 50441614 required 선례와 동일 구조). 게시 2026-12-01~2027-01-03(D-26) · 정규직(수습 3개월) · 경력 5년+ · 서울 강남구 강남대로94길 10(역삼) · 12-08 수정",
+     "field": "assignment"
+    },
+    {
+     "quote": "잡코리아 display API /v1/jobs/50460429 본문(2026-12-08): '5년 이상의 서비스 기획 또는 제품 관리(Product Management) 경험을 보유하신 분' + 'AI/머신러닝 기반 제품 또는 시스템을 설계 및 운영한 경험이 있으신 분' + 업무 '생성형 AI 및 분류·회귀 모델을 활용하여 신규 제품과 서비스를 기획하고 실행합니다'·'AI 서비스 성능 평가를 위한 데이터셋을 정의하고, 품질 관리와 성능 지표 설계·모니터링을 담당합니다' — AI 마케팅 회사 매드업(레버 엑스퍼트) 제품 본부 PO · 전 개발자 Cursor 라이선스·개인 단위 AI 토큰 지원",
+     "field": "policy"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50460429",
+   "deadline": "2027-01-03",
+   "status": "open",
+   "review": "confirmed",
+   "note": "잡코리아 m검색 'AI Product Owner' 히트 — 포트폴리오·경력기술서 필수 제출(사전과제성). 경력 5년 해석(서비스 기획·PM)은 잉카인터넷 50441614와 같은 판단 이슈. 2026-12-08 Assignment Ops 후보 분류 스윕에서 채택"
+  },
+  {
+   "id": "jobkorea:50484545",
+   "source": "jobkorea-mobile",
+   "company": "㈜젝토",
+   "title": "AI 에이전트 서비스 기획 PM 채용 제안",
+   "positions": [
+    "pm",
+    "planning",
+    "ai"
+   ],
+   "positions_raw": "AI 에이전트 서비스 기획 PM — 기업용 AI 에이전트 기획·설계·보안 컨설팅(블록체인 기반 Web3·금융 융합)",
+   "assignment_type": "pre_assignment",
+   "process_raw": "서류전형 → 1차 면접(실무진) → 2차 면접(임원) → 처우 협의 및 레퍼런스 체크 → 최종 합격 — 지원 시 포트폴리오 제출",
+   "ai_policy": "required",
+   "policy_raw": "AI 에이전트·대화형 AI·기업용 AI·업무 자동화 서비스 구축 및 출시 경험 필수 + 포트폴리오 제출 — 경력 연수보다 수행 프로젝트 수준·책임 범위·성과 중시",
+   "evidence": [
+    {
+     "quote": "잡코리아 display API /v1/jobs/50484545 + 본문(2026-12-08): 채용 절차 '서류전형 → 1차 면접(실무진) → 2차 면접(임원) → 처우 협의 및 레퍼런스 체크 → 최종 합격' + submissionDocumentTypes PORTFOLIO + 'AI 에이전트 국내 대기업, 해외 금융기업 대상 … AI에이전트의 기획과 설계 그리고 보안 영역까지 컨설팅하고 제공' — AI 에이전트 서비스 기획 PM(정규직 수습 3개월 · 경력 3년 이상 · 서울 광진구 아차산로 441). 게시 2026-12-04~2027-01-04(D-27)",
+     "field": "assignment"
+    },
+    {
+     "quote": "잡코리아 display API /v1/jobs/50484545 본문(2026-12-08): 자격 'AI 에이전트, 대화형 AI, 기업용 AI 또는 업무 자동화 서비스의 구축 및 출시 경험이 있으신 분' + '제품 책임자로서 개발 우선순위 설정, 주요 의사결정 및 프로젝트 리딩 경험이 있으신 분' + '※ 경력 연수보다 실제 수행한 프로젝트의 수준과 책임 범위, 성과를 중요하게 평가합니다' + 우대 '신규 AI·IT 서비스를 초기 기획부터 개발, 출시, 상용화까지 전 과정을 주도한 경험' — 블록체인 인프라·디지털자산 결제 기업",
+     "field": "policy"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484545",
+   "deadline": "2027-01-04",
+   "status": "open",
+   "review": "confirmed",
+   "note": "잡코리아 m검색 'AI Product Owner' 히트 — AI 에이전트 구축·출시 경험 필수 + 포트폴리오 제출(사전과제성). 2026-12-08 Assignment Ops 후보 분류 스윕에서 채택"
   }
  ],
  "events": [
@@ -501,6 +614,31 @@
    "id": "greeting:musinsa-245220",
    "via": "api",
    "note": "무신사 [AI Agent 전형] Retention — 유지, 제3공고 미개설"
+  },
+  {
+   "id": "jobkorea:50399595",
+   "via": "display-api",
+   "note": "고투엑스코리아 인턴 — 게시 종료 2027-01-18(D-41) 유지, 변동 없음(인턴 제외 규칙으로 Linear 미채택 유지)"
+  },
+  {
+   "id": "jobkorea:50292765",
+   "via": "display-api",
+   "note": "넷마블 취약점 진단 — 12-04 마감 확정 → closed 반영"
+  },
+  {
+   "id": "jobkorea:50275870",
+   "via": "display-api",
+   "note": "비오암 — 게시 종료 12-29 확인(deadline 보정)"
+  },
+  {
+   "id": "jobkorea:50441614",
+   "via": "display-api",
+   "note": "잉카인터넷 — 1-26 마감 유지, 12-04 수정본 재판독"
+  },
+  {
+   "id": "jobkorea:50458008",
+   "via": "display-api",
+   "note": "S2W — 12-31 마감 유지, 12-08 수정본 재판독"
   }
  ],
  "sources": [
@@ -635,7 +773,13 @@
    "method": "file",
    "pages": 0,
    "result": "news.json 최근 3일 6항목 — 12-07 아시아경제·파이낸셜투데이·공감신문 3건(시상식·성과 보도 클러스터로 추정 — 12-05~07 미채택 판정 계열과 동일), 12-05 인공지능신문·OpenAI 기존분. 교차 채택 단서 0"
+  },
+  {
+   "id": "assignment-ops-candidate-sweep",
+   "method": "api",
+   "pages": 0,
+   "result": "후보 재확인 5건(잉카인터넷·S2W·비오암·고투엑스 인턴·넷마블 취약점) + 신규 채택 2건(매드업 AI PO 50460429·젝토 AI 에이전트 PM 50484545) + 미채택 15건(바이브코딩 개발 8: 트렌드림·망고스토리·글로벌비전·누리아이·이엔티팩토리·뷰스컴퍼니·빅레그·디에이아이·태화이노베이션 / PO·PM 6: 플레어랩스·도슨티·세컨신드롬·메가존클라우드·스냅컴퍼니·S2W 동일 직무 50328358). 미채택 사유: 과제·AI 포트폴리오 필수 요건 부재, 인턴·단기 계약, 경력 요건 초과(7년·10년), 영업·매출 중심, 콘텐츠 크리에이터 직무. 판독 경로: display.jobkorea.co.kr/v1/jobs/{gno} JSON + S3 본문 HTML (fetch 0페이지, 브라우저 미사용)"
   }
  ],
- "notes": "12-08(화) 정상 런 — T2 미실행(직전 7일 내 12-05 토 실행). 브라우저 10/80(wanted 1·jumpit 1·씽유 2·zindi 2·encodeclub 2·dorahacks 2). CANARY 7/7 OK(위비티 15/p·1,800ix·devpost 61[66→61 자연 churn]·daker 25·잡코리아 744·30/p·HN 516). 특이 3건: ① PICO Space Program(51,000달러·ML/AI·18+·전국가)이 devpost ledger 등재(173 URL) 후 미편입 상태로 방치 — open 리스트 대조에서 발견해 global-0083로 편입(큐 후보가 아니라 별도 경로 — ledger 등재≠판정 완료 불일치 교훈) ② 잡코리아 m검색 p1-only gno>max 휴리스틱의 사각 — p2-p4 확장 스윕에서 신규 5건+룩캐스트 재등록 2건(gno<max 신규 노출) 포착, p1 휴리스틱만 썼다면 NC 사운드·룩캐스트 2건 누락 ③ 룩캐스트 재등록 50456658/50456644는 구gno 50317339/50317329 마감 다음날 등장 — 마감과 재등록이 같은 날 관측된 첫 사례(위비티 재등록과 유사 패턴). 종결 7(공고 4: 아이디스·룩캐스트 2·마이프랜 / 이벤트 3: Zero-G[devpost 이탈]·Concordium[Registrations Closed 조기]·Anna AI[Submission period ended — 11-29 Register 라이브 관측분의 전환]). 다음 우선순위: ① 12-09 종결 batch — 위비티 112572 삼색이수·112633 전북(D+0 예상)·global-0050 Reddit(devpost 이탈 확인)·코스알렉스 50431394(m 마감)·ko-0052 아키스케치(개최 12-08 경과·페이지 잔존 확인)·global-0062 FLUX(12-11 마감·당일 생존) ② 12-09 마감 임박: 112549 대구남구·112601 사학연금·112706 한전KPS환경 ③ 12-10 마감: 111869 춘천MBC·112568/ko-0045 AI공공데이터·ko-0056 K-Travel ④ 12-11 마감: ko-0041 비 마이 에이전트(15:00)·NC 사운드 50493268·global-0041 AWS MSP·global-0042 AI OpenBuild·global-0051 Relate·ko-0039 밀양 ⑤ global-0071 Green Rising 12-12 개시 확인(upcoming→open·마감일 확보)·global-0064 Agent Arena 12-12 02:00 마감 ⑥ 상시 감시 — 매경 3단(위비티 112660·고투엑스 50446317 마감 12-20·vibe-x 2027-03-12)·올리브영 AI 과제 전형·무신사 AI Agent 제3공고 ⑦ HN 12월 스레드 50716606 월중 재파싱 12-15경·T3 2027-01-01(hf-hackathons 퇴출 검토) ⑧ gnews kr/en 전부 REPL fetch 유지 ⑨ 잡코리아 m검색은 p1-p4(120건) 확장 스윕으로 전환 권장 — gno>max 휴리스틱의 재등록·저순위 신규 사각 방어"
+ "notes": "12-08(화) 정상 런 — T2 미실행(직전 7일 내 12-05 토 실행). 브라우저 10/80(wanted 1·jumpit 1·씽유 2·zindi 2·encodeclub 2·dorahacks 2). CANARY 7/7 OK(위비티 15/p·1,800ix·devpost 61[66→61 자연 churn]·daker 25·잡코리아 744·30/p·HN 516). 특이 3건: ① PICO Space Program(51,000달러·ML/AI·18+·전국가)이 devpost ledger 등재(173 URL) 후 미편입 상태로 방치 — open 리스트 대조에서 발견해 global-0083로 편입(큐 후보가 아니라 별도 경로 — ledger 등재≠판정 완료 불일치 교훈) ② 잡코리아 m검색 p1-only gno>max 휴리스틱의 사각 — p2-p4 확장 스윕에서 신규 5건+룩캐스트 재등록 2건(gno<max 신규 노출) 포착, p1 휴리스틱만 썼다면 NC 사운드·룩캐스트 2건 누락 ③ 룩캐스트 재등록 50456658/50456644는 구gno 50317339/50317329 마감 다음날 등장 — 마감과 재등록이 같은 날 관측된 첫 사례(위비티 재등록과 유사 패턴). 종결 7(공고 4: 아이디스·룩캐스트 2·마이프랜 / 이벤트 3: Zero-G[devpost 이탈]·Concordium[Registrations Closed 조기]·Anna AI[Submission period ended — 11-29 Register 라이브 관측분의 전환]). 다음 우선순위: ① 12-09 종결 batch — 위비티 112572 삼색이수·112633 전북(D+0 예상)·global-0050 Reddit(devpost 이탈 확인)·코스알렉스 50431394(m 마감)·ko-0052 아키스케치(개최 12-08 경과·페이지 잔존 확인)·global-0062 FLUX(12-11 마감·당일 생존) ② 12-09 마감 임박: 112549 대구남구·112601 사학연금·112706 한전KPS환경 ③ 12-10 마감: 111869 춘천MBC·112568/ko-0045 AI공공데이터·ko-0056 K-Travel ④ 12-11 마감: ko-0041 비 마이 에이전트(15:00)·NC 사운드 50493268·global-0041 AWS MSP·global-0042 AI OpenBuild·global-0051 Relate·ko-0039 밀양 ⑤ global-0071 Green Rising 12-12 개시 확인(upcoming→open·마감일 확보)·global-0064 Agent Arena 12-12 02:00 마감 ⑥ 상시 감시 — 매경 3단(위비티 112660·고투엑스 50446317 마감 12-20·vibe-x 2027-03-12)·올리브영 AI 과제 전형·무신사 AI Agent 제3공고 ⑦ HN 12월 스레드 50716606 월중 재파싱 12-15경·T3 2027-01-01(hf-hackathons 퇴출 검토) ⑧ gnews kr/en 전부 REPL fetch 유지 ⑨ 잡코리아 m검색은 p1-p4(120건) 확장 스윕으로 전환 권장 — gno>max 휴리스틱의 재등록·저순위 신규 사각 방어 | [Assignment Ops 16:4x 추가] 잡코리아 display API로 취업 과제 후보 재확인·신규 분류 — 비오암 50275870이 상시채용 표기지만 게시 종료 12-29로 확인되어 deadline 보정, 넷마블 취약점 50292765 종결, 매드업·젝토 신규 채택(Linear 후보 이슈 생성 예정)."
 }

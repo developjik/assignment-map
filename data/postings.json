@@ -1646,24 +1646,36 @@
     "ai_policy": "unspecified",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-11-08): '전형절차 서류전형 ＞ AI역량검사 ＞ 1차면접 ＞ 2차면접 ＞ 채용검진 및 처우협의 ＞ 최종합격 * 직무에 따라 코딩테스트, 사전과제가 있을 수 있으며 별도 안내 예정입니다.' + 우대사항 'AI 기반 분석 스킬 또는 자동화 기술을 보유하신 분' — 조건부 사전과제. 상시채용",
-        "field": "assignment+ai_policy"
+        "quote": "잡코리아 display API /v1/jobs/50292765 실측(2026-12-08): statusType CLOSE · postingEndAt 2026-12-04 · m GI_Read 헤더 '마감' — 12-04 마감 경과 확정(취약점 진단·모의해킹 5년+ · 전형 '서류전형 > AI역량검사 > 1차면접 > 2차면접 > 채용검진 및 처우협의' + '직무에 따라 코딩테스트, 사전과제가 있을 수 있으며 별도 안내 예정')",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50292765",
-    "deadline": null,
-    "status": "open",
+    "deadline": "2026-12-04",
+    "status": "closed",
     "review": "confirmed",
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
-    "last_checked": "2026-11-29",
-    "check_cadence": "weekly",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-08",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": null,
+        "to": "2026-12-04"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -1748,24 +1760,34 @@
     "ai_policy": "required",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-11-09): 포지션 'AI Native / 바이브 코딩 기반 개발 — AI 기반 웹·앱 서비스 기획 및 개발, 바이브 코딩을 활용한 신속한 프로토타입 및 MVP 제작' + 지원 시 제출 자료 '실제 개발 및 배포한 프로젝트 포트폴리오', '사용한 AI 개발 도구와 본인의 담당 역할' — AI 도구 활용 산출물·역할 설명 제출 의무(메디씨앤씨 50185931 required 선례와 동일 구조). 상시채용(2026-10-30~2027-10-29)",
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-11-09): 포지션 'AI Native / 바이브 코딩 기반 개발 — AI 기반 웹·앱 서비스 기획 및 개발, 바이브 코딩을 활용한 신속한 프로토타입 및 MVP 제작' + 지원 시 제출 자료 '실제 개발 및 배포한 프로젝트 포트폴리오', '사용한 AI 개발 도구와 본인의 담당 역할' — AI 도구 활용 산출물·역할 설명 제출 의무(메디씨앤씨 50185931 required 선례와 동일 구조)",
         "field": "assignment+ai_policy"
+      },
+      {
+        "quote": "잡코리아 display API /v1/jobs/50275870 재실측(2026-12-08): postingEndAt 2026-12-29T23:59:59+09:00 · alwaysHire=true(목록 배지 '상시채용') · m GI_Read 헤더 D-21 — 공고 게시 종료일이 2026-12-29로 확인됨(회사가 연장할 수 있음). 근무지 서울 강남구 논현로133길 12 능원타워 302 · 모집 2명 · 회사 2018년 설립·사원수 10명·매출 30억(전시·방송·공연·페스티벌 기획) · 제출서류 PORTFOLIO+인적성 · 고용 정규직(수습 4개월)·계약직 6개월(정규직 전환 가능)·프리랜서 6개월 · 전형 '서류전형 > 1차면접 > 2차면접 > 임원면접 > 최종합격'",
+        "field": "deadline+assignment"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50275870",
-    "deadline": null,
+    "deadline": "2026-12-29",
     "status": "open",
     "review": "confirmed",
     "note": "잡코리아 '바이브코딩' 검색 히트 — 전형절차 자체 과제 단계는 없으나 AI 산출물 포트폴리오 제출이 지원 필수요건",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-09",
-    "last_checked": "2026-11-30",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-11-09",
         "event": "created",
         "ai_policy": "required"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": null,
+        "to": "2026-12-29"
       }
     ]
   },
@@ -2320,7 +2342,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-11-29",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2921,8 +2943,8 @@
         "field": "assignment"
       },
       {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-29, 50441614): 'AI를 기반으로 기존의 제품 개발 방식과 업무 프로세스를 혁신하고자 합니다…AI 기술을 활용하여 제품 기획부터 설계, 개발, 배포, 시장 출시까지 전 과정을 주도할 AI Product Owner를 모집합니다' — 'AI로 상상을 현실로, 아이디어를 제품으로'",
-        "field": "policy"
+        "quote": "잡코리아 display API /v1/jobs/50441614 재실측(2026-12-08): postingEndAt 2027-01-26(D-49) · updatedAt 2026-12-04(공고 수정) · 모집 분야 '경력: 관련 경력 5년 이상'·자격 '솔루션 기획 관련 경력 5년 이상' · 고용 형태 정규직 · 근무지 서울 강서구 마곡중앙14로 53 · '※ AI 활용 프로젝트 관련 포트폴리오 제출 필수'·'※ 이력서 內 최종연봉 작성 필수' 유지 · 전형절차 섹션 없음 · 중소기업(비상장) 51~300명 — 마감·요건 변동 없음",
+        "field": "deadline+assignment"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50441614",
@@ -2931,8 +2953,8 @@
     "review": "confirmed",
     "note": "m검색 '바이브코딩' 발굴 — AI 제약 포트폴리오 필수 제출(사전과제성). 같은 키워드의 이트라이브(AI 결과물 명시 '권유'·인적성 전형)·흰곰 FE/BE·티엔블루는 과제 전형 부재로 미채택",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29",
-    "last_checked": "2026-12-02",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3005,8 +3027,8 @@
         "field": "assignment"
       },
       {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-01, 50458008): 'S2W는 세계경제포럼(WEF)이 100대 기술 선도기업으로 선정한 빅데이터 분석 AI 기업입니다' + 기술스택 '인공지능(AI)·Python·FastAPI·OCR·CLI' — AI 연구직무 사전과제(크래프톤 AI Research Div. 과제 전형 관례와 동일 분류)",
-        "field": "research"
+        "quote": "잡코리아 display API /v1/jobs/50458008 재실측(2026-12-08): postingEndAt 2026-12-31(D-23) · updatedAt 2026-12-08 · 모집기간 '~2026.12.31(목)' · 경력 3년+ · 완전 자율출근제+재택 · 자격 '컴퓨터공학 전공자로서 CS 기초를 갖추고, Transformer 아키텍처와 Attention 메커니즘의 동작 원리를 이해하며 이를 모델의 학습·추론 과정과 연결하여 설명할 수 있는 분' + 업무 '데이터 구성, 모델 선택·학습·fine-tuning, 프롬프트, 검색 및 추론 전략을 설계하고, 재현 가능한 비교 실험' + 우대 '주요 국제 학회(Top-tier Conference) … 논문 게재'·'AI 오픈소스 개발·기여 경험' · 동일 직무 공고 50328358(11-09 등록, 게시 종료 2027-01-08, 경력 3~10년, 모집 1명) 병행 중 — 마감·전형 변동 없음",
+        "field": "deadline+assignment"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50458008",
@@ -3015,8 +3037,8 @@
     "review": "confirmed",
     "note": "m검색 '사전과제' 8시간 전 등록(D-30). 경기 성남 분당·재택근무 가능. AI 직무+사전과제 → krafton:8836426002 판정 관례 적용",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01",
-    "last_checked": "2026-12-02",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3324,24 +3346,60 @@
     "ai_policy": "unspecified",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-08): ② 사전 과제 LOOKAST를 위한 다음 시즌 핵심 아이템 제안 A4 3~5 페이지 또는 PPT 5 페이지 이내 — 구체적 사전과제 물항 명시, AI 정책 언급 없음. 정규직, 마감 2027-01-07(D-30), 12-07 재등록",
-        "field": "assignment+deadline"
+        "quote": "m GI_Read 실측(2026-12-08): 마감 배지 — 마감 다음날 실측 종결. 신규 gno 50456658 재등록(대표행 승격)",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456658",
-    "deadline": "2027-01-07",
-    "status": "open",
+    "deadline": "2026-12-07",
+    "status": "closed",
     "review": "confirmed",
     "note": "구 gno 50317339(12-07 마감 종결분)의 재등록 — 매처 자동 그림화로 신규 gno 대표행 승격(문피아·노아 선례). 과제 문구는 구공고와 동일",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
     "last_checked": "2026-12-08",
-    "check_cadence": "weekly",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-12-08",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": "2027-01-07",
+        "to": "2026-12-07"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": "2026-12-07",
+        "to": "2027-01-07"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "closed",
+        "to": "open"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": "2027-01-07",
+        "to": "2026-12-07"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ],
     "duplicates": [
@@ -3361,15 +3419,96 @@
     "ai_policy": "unspecified",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-08): ② 사전 과제 LOOKAST에 어울리는 SPOT 상품 제안 A4 2~3 페이지 또는 PPT 3 페이지 이내 — 구체적 사전과제 물항 명시, AI 정책 언급 없음. 정규직, 마감 2027-01-07(D-30), 12-07 재등록",
-        "field": "assignment+deadline"
+        "quote": "m GI_Read 실측(2026-12-08): 마감 배지 — 마감 다음날 실측 종결. 신규 gno 50456644 재등록(대표행 승격)",
+        "field": "deadline"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456644",
-    "deadline": "2027-01-07",
-    "status": "open",
+    "deadline": "2026-12-07",
+    "status": "closed",
     "review": "confirmed",
     "note": "구 gno 50317329(12-07 마감 종결분)의 재등록 — 매처 자동 그림화로 신규 gno 대표행 승격. 과장급은 SPOT 상품 제안으로 과제 내용 상이(팀장급과 물항 다름)",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "none",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "event": "created",
+        "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": "2027-01-07",
+        "to": "2026-12-07"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": "2026-12-07",
+        "to": "2027-01-07"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "closed",
+        "to": "open"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "deadline_changed",
+        "from": "2027-01-07",
+        "to": "2026-12-07"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50317329"
+    ]
+  },
+  {
+    "id": "jobkorea:50460429",
+    "source": "jobkorea-mobile",
+    "company": "매드업(MADUP)",
+    "title": "[제품 본부] AI 프로덕트 오너(PO) 채용",
+    "positions": [
+      "pm",
+      "planning",
+      "ai"
+    ],
+    "positions_raw": "AI 프로덕트 오너(PO) — 제품 본부(마케팅 AI 에이전트 LEVER Xpert) 경력 5년+",
+    "assignment_type": "pre_assignment",
+    "process_raw": "서류 전형 → 리크루터 콜 → 1차 인터뷰(케이스 인터뷰) → 2차 인터뷰 → 처우 협의 및 채용 확정 — 진행한 프로젝트 설명이 담긴 포트폴리오 또는 경력기술서 필수 제출",
+    "ai_policy": "required",
+    "policy_raw": "AI/ML 기반 제품 설계·운영 경험 필수 + 생성형 AI 제품 기획·평가 데이터셋 설계 + 프로젝트 포트폴리오/경력기술서 필수 — AI 활용 전제 업무 환경(Claude·Gemini Pro·Cursor 토큰 지원, 바이브코딩 문화)",
+    "evidence": [
+      {
+        "quote": "잡코리아 display API /v1/jobs/50460429 + 본문(2026-12-08): 채용 절차 '서류 전형 → 리크루터 콜 → 1차 인터뷰 → 2차 인터뷰 → 처우 협의 및 채용 확정' + '*진행하신 프로젝트에 대한 자세한 설명이 담겨있는 포트폴리오 또는 경력기술서를 필수로 제출해 주시기 바랍니다' + '*1차 인터뷰 시, 케이스 인터뷰가 진행될 예정입니다' — 프로젝트 포트폴리오 필수 제출(사전과제성, 잉카인터넷 50441614 required 선례와 동일 구조). 게시 2026-12-01~2027-01-03(D-26) · 정규직(수습 3개월) · 경력 5년+ · 서울 강남구 강남대로94길 10(역삼) · 12-08 수정",
+        "field": "assignment"
+      },
+      {
+        "quote": "잡코리아 display API /v1/jobs/50460429 본문(2026-12-08): '5년 이상의 서비스 기획 또는 제품 관리(Product Management) 경험을 보유하신 분' + 'AI/머신러닝 기반 제품 또는 시스템을 설계 및 운영한 경험이 있으신 분' + 업무 '생성형 AI 및 분류·회귀 모델을 활용하여 신규 제품과 서비스를 기획하고 실행합니다'·'AI 서비스 성능 평가를 위한 데이터셋을 정의하고, 품질 관리와 성능 지표 설계·모니터링을 담당합니다' — AI 마케팅 회사 매드업(레버 엑스퍼트) 제품 본부 PO · 전 개발자 Cursor 라이선스·개인 단위 AI 토큰 지원",
+        "field": "policy"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50460429",
+    "deadline": "2027-01-03",
+    "status": "open",
+    "review": "confirmed",
+    "note": "잡코리아 m검색 'AI Product Owner' 히트 — 포트폴리오·경력기술서 필수 제출(사전과제성). 경력 5년 해석(서비스 기획·PM)은 잉카인터넷 50441614와 같은 판단 이슈. 2026-12-08 Assignment Ops 후보 분류 스윕에서 채택",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
     "last_checked": "2026-12-08",
@@ -3378,11 +3517,50 @@
       {
         "date": "2026-12-08",
         "event": "created",
-        "ai_policy": "unspecified"
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50484545",
+    "source": "jobkorea-mobile",
+    "company": "㈜젝토",
+    "title": "AI 에이전트 서비스 기획 PM 채용 제안",
+    "positions": [
+      "pm",
+      "planning",
+      "ai"
+    ],
+    "positions_raw": "AI 에이전트 서비스 기획 PM — 기업용 AI 에이전트 기획·설계·보안 컨설팅(블록체인 기반 Web3·금융 융합)",
+    "assignment_type": "pre_assignment",
+    "process_raw": "서류전형 → 1차 면접(실무진) → 2차 면접(임원) → 처우 협의 및 레퍼런스 체크 → 최종 합격 — 지원 시 포트폴리오 제출",
+    "ai_policy": "required",
+    "policy_raw": "AI 에이전트·대화형 AI·기업용 AI·업무 자동화 서비스 구축 및 출시 경험 필수 + 포트폴리오 제출 — 경력 연수보다 수행 프로젝트 수준·책임 범위·성과 중시",
+    "evidence": [
+      {
+        "quote": "잡코리아 display API /v1/jobs/50484545 + 본문(2026-12-08): 채용 절차 '서류전형 → 1차 면접(실무진) → 2차 면접(임원) → 처우 협의 및 레퍼런스 체크 → 최종 합격' + submissionDocumentTypes PORTFOLIO + 'AI 에이전트 국내 대기업, 해외 금융기업 대상 … AI에이전트의 기획과 설계 그리고 보안 영역까지 컨설팅하고 제공' — AI 에이전트 서비스 기획 PM(정규직 수습 3개월 · 경력 3년 이상 · 서울 광진구 아차산로 441). 게시 2026-12-04~2027-01-04(D-27)",
+        "field": "assignment"
+      },
+      {
+        "quote": "잡코리아 display API /v1/jobs/50484545 본문(2026-12-08): 자격 'AI 에이전트, 대화형 AI, 기업용 AI 또는 업무 자동화 서비스의 구축 및 출시 경험이 있으신 분' + '제품 책임자로서 개발 우선순위 설정, 주요 의사결정 및 프로젝트 리딩 경험이 있으신 분' + '※ 경력 연수보다 실제 수행한 프로젝트의 수준과 책임 범위, 성과를 중요하게 평가합니다' + 우대 '신규 AI·IT 서비스를 초기 기획부터 개발, 출시, 상용화까지 전 과정을 주도한 경험' — 블록체인 인프라·디지털자산 결제 기업",
+        "field": "policy"
       }
     ],
-    "duplicates": [
-      "jobkorea:50317329"
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484545",
+    "deadline": "2027-01-04",
+    "status": "open",
+    "review": "confirmed",
+    "note": "잡코리아 m검색 'AI Product Owner' 히트 — AI 에이전트 구축·출시 경험 필수 + 포트폴리오 제출(사전과제성). 2026-12-08 Assignment Ops 후보 분류 스윕에서 채택",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "event": "created",
+        "ai_policy": "required"
+      }
     ]
   }
 ]
