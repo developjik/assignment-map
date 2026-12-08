@@ -2789,7 +2789,7 @@
     "positions": [
       "ai"
     ],
-    "positions_raw": "AI Research 본부 Specialized Model 연구 인턴(석사 이상, 서울)",
+    "positions_raw": "AI Research 본부 Specialized Model 연구 인턴(2년 이상, 서울)",
     "assignment_type": "assignment",
     "process_raw": "서류 > 사전 인터뷰(Phone) > 과제 전형 > 인성검사 > 직무면접 > 종합면접(2-3회) > 합격",
     "ai_policy": "required",
@@ -2800,7 +2800,7 @@
         "field": "assignment"
       },
       {
-        "quote": "KRAFTON Greenhouse 공고(2026-11-28, 8836426002): AI Research 본부 — '게임 제작에 도움이 될 수 있는 AI 기술 개발…유저와 함께 게임 플레이를 할 수 있는 Multi-modal LLM 기반 Foundation Model 개발' — Specialized Model(딥러닝·LLM 연구) 인턴",
+        "quote": "KRAFTON Greenhouse 공고(2026-12-08 재확인, 8836426002): '[AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴)' — 고용형태 '인턴(6개월)', 필수요건은 'Computer Science, Machine Learning, Artificial Intelligence, Data Science 또는 관련 전공의 학위 또는 이에 준하는 전문 역량과 실무 경험' 및 LLM post-training·평가 체계 경험",
         "field": "policy"
       }
     ],
@@ -2811,7 +2811,7 @@
     "note": "seed-kr-03 재방문 실측 — 크래프톤 AI Research Div. 과제 전형형 공고(커리어피크 2026-10-29 분석: WAM 2건·Specialized·Generalist가 과제 전형형). 현재 활성은 Specialized Model 인턴뿐(AI Agent Engineer·World Action Models 2건·Generalist Agent는 Greenhouse error=종료). 코테 없이 과제 전형으로 대체하는 국내 게임 대기업 AI 연구 조직 사례",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "check_cadence": "weekly",
     "history": [
       {
