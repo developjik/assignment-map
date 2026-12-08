@@ -1879,6 +1879,7 @@
   112716,
   112717,
   112718,
+  112719,
   112722,
   112724,
   112726,
@@ -1900,7 +1901,11 @@
   112762,
   112765,
   112766,
-  112768
+  112768,
+  112769,
+  112771,
+  112772,
+  112774
  ],
  "devpostUrls": [
   "https://305codefestdec2026.devpost.com",
@@ -1933,6 +1938,7 @@
   "https://buildsgiving.devpost.com",
   "https://buildyourownwebsite.devpost.com",
   "https://chaparrals.devpost.com",
+  "https://circuitbreak-2026.devpost.com",
   "https://cloud9.devpost.com",
   "https://code-for-change-global.devpost.com",
   "https://code-for-dfw.devpost.com",
@@ -1992,6 +1998,7 @@
   "https://hacksheffield11.devpost.com",
   "https://hackstead.devpost.com",
   "https://hacksussex-gamejam-2026.devpost.com",
+  "https://hackthefashion-global-26.devpost.com",
   "https://hackthewaveform.devpost.com",
   "https://hackwithaditya.devpost.com",
   "https://idealab-hacks.devpost.com",
@@ -2136,6 +2143,7 @@
   "50716606"
  ],
  "kaggleRefs": [
+  "https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google",
   "https://www.kaggle.com/competitions/connectx",
   "https://www.kaggle.com/competitions/contradictory-my-dear-watson",
   "https://www.kaggle.com/competitions/digit-recognizer",
