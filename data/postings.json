@@ -1222,7 +1222,8 @@
         "from": "open",
         "to": "closed"
       }
-    ]
+    ],
+    "merged_into": "jobkorea:50452134"
   },
   {
     "id": "jobkorea:50251589",
@@ -2266,7 +2267,7 @@
     "note": "상시 지원(우수 인재 확보 시 조기 마감). 국내 대기업 계열에서 AI Agent 활용이 전형의 핵심인 'AI Agent 전형' 공식 명명 첫 실측",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2302,7 +2303,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2449,7 +2450,7 @@
     "note": "원티드 '사전과제' 검색 신규 발견(11-21 미노출). 디자인 과제 전형 — 스튜디오리코·아이아이컴바인드(11-21)와 동일 계열",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2485,7 +2486,7 @@
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
     "last_seen": "2026-12-07",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-09",
     "check_cadence": "none",
     "history": [
       {
@@ -2658,7 +2659,7 @@
     "note": "m검색 '사전과제' 신규 — VMD 디자인 사전과제 전형",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "check_cadence": "daily",
     "history": [
       {
@@ -2708,7 +2709,8 @@
         "from": "open",
         "to": "closed"
       }
-    ]
+    ],
+    "merged_into": "jobkorea:50504435"
   },
   {
     "id": "jobkorea:50436083",
@@ -3323,7 +3325,7 @@
     "note": "m검색 p2 스윕에서 gno>50482093 신규 발견(p1 휴리스틱 밖 — p2-p4 확장 스윕으로 포착). NC 정규직 사전과제 전형은 리니지 서버 프로그래머 50262160 선례 계열(아티스트 단기계약 조건부 미채택과 구분)",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "check_cadence": "daily",
     "history": [
       {
@@ -3558,6 +3560,120 @@
     "history": [
       {
         "date": "2026-12-08",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50452134",
+    "source": "jobkorea",
+    "company": "숲(SOOP)",
+    "title": "[SOOP] AI 기반 개인화 추천 시스템 엔지니어",
+    "positions": [
+      "ai"
+    ],
+    "positions_raw": "AI 기반 개인화 추천 시스템 엔지니어 (Data Tech팀 Recommendation Part)",
+    "assignment_type": "unknown",
+    "process_raw": "채용절차 — 실무진 면접 전 사전 과제/테스트가 있을 수 있습니다",
+    "ai_policy": "unspecified",
+    "policy_raw": "AI 언급 없음",
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-09): 채용절차 — LIVE(비대면) 면접으로 진행될 수도 있습니다. 실무진 면접 전 사전 과제/테스트가 있을 수 있습니다 · 접수기간 2026년 12월 13일까지 — 사전 과제/테스트 조건부 명시, AI 정책 언급 없음",
+        "field": "assignment+deadline"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50452134",
+    "deadline": "2026-12-13",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 p1-p4 확장 스윕에서 기추적 제목과 같은 신규 노출(gno 무관 경로) — 구 50293498(마감 11-15 종결) 재등록, 매처 그림화·신규 gno 대표행 승격 전제(문피아·오로라월드 선례). assignment_type은 구행 분류 상속(사전 과제/테스트 조건부 → unknown)",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "check_cadence": "daily",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50293498"
+    ]
+  },
+  {
+    "id": "jobkorea:50504435",
+    "source": "jobkorea",
+    "company": "에스디바이오센서",
+    "title": "[12월/신입경력/수원] 기구설계 개발자 채용",
+    "positions": [
+      "etc"
+    ],
+    "positions_raw": "기구설계 개발자, 신입·경력, 수원, 포트폴리오(PPT 발표자료) 필수 첨부",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 진행 시 별도 사전 과제 진행 (대상자에 한해 개인 메일로 전달 예정)",
+    "ai_policy": "unspecified",
+    "policy_raw": "AI 언급 없음",
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-09): * 포트폴리오(PPT 발표자료) 필수 첨부 * 서류 전형 진행 시 별도 사전 과제 진행(대상자에 한해 개인 메일로 전달 예정) — 구 50425293 재게시와 동일 조건",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504435",
+    "deadline": "2026-12-20",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 p1-p4 스윕 gno>스냅최대(50499830) 신규 — 구 50425293([11-12월] 12-06 종결)의 월 표기 갱신 재등록, 매처 자동 그림화·신규 gno 승격 전제",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "check_cadence": "daily",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50425293"
+    ]
+  },
+  {
+    "id": "jobkorea:50507615",
+    "source": "jobkorea",
+    "company": "컬리",
+    "title": "컬리 일용직 직소싱 파트 리드 채용",
+    "positions": [
+      "etc"
+    ],
+    "positions_raw": "일용직 직소싱 파트 리드 — 물류센터(안산·평택) 일용직 채용·운영 관리",
+    "assignment_type": "assignment",
+    "process_raw": "합류 여정 — 서류 검토 > AI과제 > 1차 인터뷰 > 직무 적합성 검사 > 2차 인터뷰 > 처우 제안 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "AI과제가 전형 절차의 명시된 단계",
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-09): 합류 여정 · 서류 검토 > AI과제 > 1차 인터뷰 > 직무 적합성 검사 > 2차 인터뷰 > 처우 제안 > 최종 합격 — AI과제가 서류 검토 다음 전형 단계로 명시",
+        "field": "policy+assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507615",
+    "deadline": "2027-02-06",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 p1-p4 스윕 gno>스냬최대 신규(13시간 전 등록급). 컬리 그리팅 ATS 아닌 잡코리아 게시 — AI과제 단계 명시로 required 판정",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-09",
         "event": "created",
         "ai_policy": "required"
       }
