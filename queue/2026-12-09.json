@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-09",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 1800 ix / 120p",
+    "devpost": "ok 60 / 8p",
+    "daker": "ok 25",
+    "kaggle": "ok 22",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 4,
+    "devpost": 1,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 5,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 112796,
+        "title": "2027 부산 시민의 종 타종행사 자원봉사자 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112796",
+        "dday": "D-18",
+        "badge": "접수중",
+        "organ": "부산광역시"
+      },
+      {
+        "ix": 112793,
+        "title": "닥터오라클 인스타그램 서포터즈 1기 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112793",
+        "dday": "D-12",
+        "badge": "접수중",
+        "organ": "오라클코스메틱(주)"
+      },
+      {
+        "ix": 112792,
+        "title": "[해외 사진 전시] 2027 태국 파야오 포토 비엔날레 참여 작가 모집 (후지필름 코리아 글로벌 사진 네트워크)",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112792",
+        "dday": "D-6",
+        "badge": "마감임박",
+        "organ": "후지필름 코리아"
+      },
+      {
+        "ix": 112791,
+        "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112791",
+        "dday": "D-11",
+        "badge": "접수중",
+        "organ": "교육부, 중소벤처기업부, 충청남도, 한국연구재단, 충남앵커센터, 창업진흥원"
+      }
+    ],
+    "devpost": [
+      {
+        "id": 32228,
+        "title": "ConstructEd 2026",
+        "url": "https://constructed-2026.devpost.com/",
+        "period": "Dec 08 - 29, 2026",
+        "prize": "$<span data-currency-value>500</span>",
+        "org": "LeapOn",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
