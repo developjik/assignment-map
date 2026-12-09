@@ -726,7 +726,7 @@
     "note": "잡코리아 신규 상세 UI 본문 미렌더링으로 원문 확인 불가",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -851,7 +851,7 @@
     "note": "본문 미렌더링",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -973,7 +973,7 @@
     "note": "신입 공고(50232251) 형제 공고 — 동일 사전과제 전형. AI 정책 언급 없음",
     "first_seen": "2026-10-25",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -1590,7 +1590,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시) — 동일 전형 보일러플레이트",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1624,7 +1624,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1704,7 +1704,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1738,7 +1738,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1857,7 +1857,7 @@
     "note": "잡코리아 '사전과제' 검색 히트 — 정규직 개발직군 기준 채택, NC 단기계약 아티스트군(11-08 노이즈 판정)과 구분",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2378,7 +2378,7 @@
     "note": "AI 언급 없음(unspecified). 비개발 직군이나 룩캐스트 패션디자인 선례에 따른 과제전형 수집",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2413,7 +2413,7 @@
     "note": "AI 언급 없음(unspecified)",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2532,7 +2532,7 @@
     "note": "m검색 '사전과제' 18시간 전 등록 신규",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -2648,24 +2648,30 @@
     "policy_raw": "AI 언급 없음",
     "evidence": [
       {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-11-26, 50431394): '포트폴리오 제출 必 (본인 기여도 % 기입) ※ 서류 전형 합격자 대상으로 사전 과제가 부여되며, 해당 과제를 기반으(로 면접)' — m검색 21시간 전 등록, D-13",
-        "field": "assignment"
+        "quote": "m GI_Read 실측(2026-12-10): 코스알렉스 VMD 디자인(경력) 제목 옆 '마감' 표기 — 마감일 2026-12-09 경과(12-09 '오늘마감' 생존분의 다음날 종결)",
+        "field": "status"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50431394",
     "deadline": "2026-12-09",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "m검색 '사전과제' 신규 — VMD 디자인 사전과제 전형",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-26",
-    "last_checked": "2026-12-09",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-26",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-10",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -2780,7 +2786,7 @@
     "note": "50251589(11-26 마감)의 재등록 — gno 교체로 마감 2개월 연장, 종결된 구 공고 대체",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2871,7 +2877,7 @@
     "note": "m검색 '사전과제' 재노출(기판정 없음 확인) — 커머스 유니콘 에이블리, 영업직 사전과제 전형",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2997,7 +3003,7 @@
     "note": "m검색 '사전과제' 10시간 전 등록(D-59). 코스닥 상장 의료기기·헬스케어(EMR) 기업 — 사전과제가 AI 활용 방식 자체를 평가하는 required급 정책, 'AI 과제' 채용 확산 패턴의 신규 사례",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3076,7 +3082,7 @@
     "note": "m검색 '사전과제' 19시간 전 등록(D-11). 11-30 종결된 문피아 50328375와 별개 신규 공고(웹툰 PD 직무)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -3116,7 +3122,7 @@
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용). AI·클라우드 IT 솔루션 기업의 마케팅 직군 사전과제 전형",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3163,7 +3169,7 @@
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용, 50465380 경력 공고와 쌍둥이 신입 공고)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3218,7 +3224,7 @@
     "note": "m검색 '사전과제'+'바이브코딩' 교차 노출 18시간 전 등록(D-29). 구 gno 50359571(재공고, 마감일 11-30 마감 실측)의 재등록 — 별개 gno 신규 채택",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3256,7 +3262,7 @@
     "status": "open",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -3291,7 +3297,7 @@
     "note": "m검색 '사전과제' 신규 gno(스냅 최대 50474508 초과) — SOOP 연속 채용 5건째(과거 4건 전원 종결), 넷마블 보안직군과 동일한 조건형 사전과제 문구",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -3325,7 +3331,7 @@
     "note": "m검색 p2 스윕에서 gno>50482093 신규 발견(p1 휴리스틱 밖 — p2-p4 확장 스윕으로 포착). NC 정규직 사전과제 전형은 리니지 서버 프로그래머 50262160 선례 계열(아티스트 단기계약 조건부 미채택과 구분)",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -3591,7 +3597,7 @@
     "note": "m검색 p1-p4 확장 스윕에서 기추적 제목과 같은 신규 노출(gno 무관 경로) — 구 50293498(마감 11-15 종결) 재등록, 매처 그림화·신규 gno 대표행 승격 전제(문피아·오로라월드 선례). assignment_type은 구행 분류 상속(사전 과제/테스트 조건부 → unknown)",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -3630,7 +3636,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냅최대(50499830) 신규 — 구 50425293([11-12월] 12-06 종결)의 월 표기 갱신 재등록, 매처 자동 그림화·신규 gno 승격 전제",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "check_cadence": "daily",
     "history": [
       {
@@ -3669,13 +3675,49 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대 신규(13시간 전 등록급). 컬리 그리팅 ATS 아닌 잡코리아 게시 — AI과제 단계 명시로 required 판정",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-09",
         "event": "created",
         "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50509500",
+    "source": "jobkorea",
+    "company": "엔씨소프트(NC)",
+    "title": "[NC]글로벌 신규시장 발굴 및 사업PM",
+    "positions": [
+      "pm"
+    ],
+    "positions_raw": "글로벌 신규시장 발굴 및 사업PM — 정규직(수습 3개월)",
+    "assignment_type": "pre_assignment",
+    "process_raw": "채용절차 — 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다",
+    "ai_policy": "unspecified",
+    "policy_raw": "AI 언급 없음",
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-10): '전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다' + '정규직 입사 시 3개월의 수습기간이 적용되며' · 접수기간 2026.12.08 ~ 2027.02.07 — 정규직 사전과제 조건부, AI 정책 언급 없음. NC 리니지 서버 프로그래머 50262160 선례 계열(정규직+조건부 = 채택, 단기계약직+조건부 = 미채택과 구분)",
+        "field": "assignment+deadline"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50509500",
+    "deadline": "2027-02-07",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 p1-p4 확장 스윕 gno>스냬최대(50507615) 신규 2건 중 정규직 채택분 — 동시 발견 단기계약직 HR 50509309는 NC 아티스트 단기계약 조건부 미채택 선례 계열로 불채택",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "event": "created",
+        "ai_policy": "unspecified"
       }
     ]
   }

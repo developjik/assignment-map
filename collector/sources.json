@@ -140,11 +140,11 @@
       {
         "id": "supabase-rss",
         "kind": "rss",
-        "url": "https://supabase.com/rss.xml",
+        "url": "https://supabase.com/feed.xml",
         "target": "events",
         "cost": 0,
         "status": "active",
-        "note": "Supabase 공식 블로그 RSS(아이템 448). Hackathon 시리즈를 정기 발표(LW hackathon 등) — 같은 필터."
+        "note": "Supabase 공식 블로그 RSS(아이템 448). Hackathon 시리즈를 정기 발표(LW hackathon 등) — 같은 필터. 2026-12-10 실측: /feed/rss 404 → /feed.xml이 정상 경로(453 타이틀)."
       },
       {
         "id": "cloudflare-blog-rss",
