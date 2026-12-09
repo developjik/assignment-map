@@ -1,12 +1,48 @@
 [
   {
-    "id": "news-feed-849623350f",
-    "topic": "바이브코딩",
+    "id": "news-feed-6c20663a1a",
+    "topic": "Microsoft",
     "tag": "업계",
-    "content": "동의과학대, 바이브코딩으로 전공학습 도구 개발 'AI 챌린지' 성황",
+    "content": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats",
+    "date": "2026-12-09",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html"
+  },
+  {
+    "id": "news-feed-96b047cb33",
+    "topic": "AI 코딩 도구",
+    "tag": "정책",
+    "content": "시선AI ‘인트라젠엑스’, AI 코딩 ‘E2E 평가’서 클로드 코드 근접 성능 구현",
+    "date": "2026-12-09",
+    "source": "테크월드",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yeG1jdW81WGJoRkNDbGItVXJTV2ZiWDFhVFV4WU41MVB1c0QyUnhWQzZxTVhiT29NOEViZDZ5UkNBRS05RmRpcjVwazN6ZTYwVXlKSDdvZXQyWnJsOTV1Rk1uT0JaM2tP?oc=5"
+  },
+  {
+    "id": "news-feed-3dd33facdd",
+    "topic": "구글",
+    "tag": "업계",
+    "content": "AI 코딩 비용 부담 커진다…구글, 고성능 제미나이 API 가격 두 배로",
+    "date": "2026-12-09",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDFpUHJFb1lWM21oUHNubUVjMmdnXzZESUJpaGdNcGlOV3B5Q3JnSDM1eF9WZHBFdmxXRTY4VVJhbndMQUZydUwzM0RxLWFnWHY4SVNNNHc4ZndpSmNNb2JuUXhEcVE4SXhBa2I4dG53NEdsWE8wN1UxREY5eXU5cw?oc=5"
+  },
+  {
+    "id": "news-feed-c6274b4eb0",
+    "topic": "AI 과제 전형",
+    "tag": "통계",
+    "content": "모빌테크, 중기부 피지컬 AI 과제 주관…‘심투리얼 갭’ 5% 미만 도전",
     "date": "2026-12-08",
-    "source": "머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CeC1rbFo0OXhIdTB4WUZFWnRQbWRzalJIRTdKc2R2NVEzMzhPVWM4eWpuTnJSVnY4YXVjTDJfUGM1ZmJFWWljb0ZWX2hsTjVWc0RWUHhkYzZld0lqX2JFSnVqMWFpT0Vub0HSAW9BVV95cUxPZFVydm5WU0pCVGNkU3I3YlgxdlFpaXNGUmoxc1VzMGRZLVl3WnpET25IY0dkVTJsSEwzSmoxRDNQOFJZcm8xbjlVZGVzV1MwUUFCVGxOOFdua1VwUjJpOFhILW1VeHk5bmNxemRPV1k?oc=5"
+    "source": "동아일보",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04QjRNV0p1LVM5Mk9PUDhhcC1yOWtGMEdaeGpFRGw1UmREaU5IMERCSHNRRWZKVHhuMGVremo0dGJISXRiZlc2Zk8wdlVWQVFHZVhrMklhT2QzZHYycWtvV3hVTTQ1cnVzYi1UQjFRWFhHMUpOR2dnenZOalIxZ9IBZkFVX3lxTE9QQXNiRXlYaktXLWVYNXVPOXk0ZEdSS0hfaW1vQWhyMWUyM2s5YkFCYk93SklQQXpBVkRrVzluMzBiMXY1VnhZeGhXX01KUGZrcWhJZE80eGRNMlNsODgwZm5Vd0Nqdw?oc=5"
+  },
+  {
+    "id": "news-feed-9d8294588b",
+    "topic": "OpenAI",
+    "tag": "업계",
+    "content": "Millennium expands access to OpenAI models and expertise",
+    "date": "2026-12-08",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/millennium-expands-openai-access"
   },
   {
     "id": "news-feed-4c5d5d4fb2",
@@ -18,15 +54,6 @@
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZFBZY2g3RTB4MmdHWEt1UkdNTXZUcWdUalJjRUtCLUZnX2QzYTM0b1k3OXhNbkt6MEUtelQ2dHBEZ211cko3cXpTb1Y3NU5qN3JJSFFSQWdkMnM0Vk1jd0hYT3ZIa0lTTE5J?oc=5"
   },
   {
-    "id": "news-feed-0b6791af27",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "행정안전부 재난안전 AI 해커톤 우수작 3점 선정",
-    "date": "2026-12-08",
-    "source": "디지털포용뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IVERRM1J5VkRRV0pIN0drenNrclhud3doUnUzdHc5OFEyNEdLTzdta3VPZm9lZDNRU2lYa2dlbjRVR3NraGdpNW5Zc0RDUQ?oc=5"
-  },
-  {
     "id": "news-feed-be4a6b22ba",
     "topic": "Google",
     "tag": "업계",
@@ -34,15 +61,6 @@
     "date": "2026-12-08",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
-  },
-  {
-    "id": "news-feed-8374fe4c01",
-    "topic": "AI 과제 전형",
-    "tag": "정책",
-    "content": "농협경제지주, 직원 21명이 AI 과제 26건 개발…농업경제사업 혁신 속도",
-    "date": "2026-12-07",
-    "source": "더퍼스트미디어",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aVTJNb0RaVHB3TDEwdnk4SE1jN3d6Q0tKRXlIWWY5ZXJ3NzhwZll3ZEEtamthQ29LX0d3NUhRbFhQMmpDR3NQcXFtQnRId0FjVmZyXzlZcElUZDJ0V0czbFRhUmUxaHN5NVlvMkxhSTRLZ9IBdEFVX3lxTE81U0p6cTBKYkVwSmVlVzl2MUpyQlZiNGxhZmZZWkVQV2dtNDhGU21DZzZyZkxnZ1g5MmJhcW9PSThuTllYTU1JV2lCZ3NpdzByNkx0YjB6M1R5cHVXbjhEZXhvUUtZa09kWGMzMFlQOHFiUy1B?oc=5"
   },
   {
     "id": "news-feed-80414b5177",
@@ -54,15 +72,6 @@
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWaE93TThQcVF6WjJXby1PNVItZFM5Zy1iOGhGdmpzWDlGbUliQVB0ZmR1ODdkREhObWFzMVBlX3o0RUFzVGwwcVBLckhZcV9kQXpiUw?oc=5"
   },
   {
-    "id": "news-feed-318439cfd4",
-    "topic": "AI 공모전",
-    "tag": "정책",
-    "content": "기보, 사내 AI 공모전서 우수과제 12건 선정",
-    "date": "2026-12-07",
-    "source": "한국금융경제신문",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93cjRFMU0zT201WkVTTjZuNWZpSzNPZHlDc1ZQMlN5MkZWYUJoQXo1c1hFcHNhMHRQRk9YdTVJYy1BOXNvUy1FeHp5WGtIdWE1SXdxZ3BHQmhDMlBqSnRhMWhTTlQ4N1NfOGxPetIBcEFVX3lxTE9abW1zSUFEQnAzZGY1RnM3MnEzdUlPNmRHckVQeXJwUEQyRzJmVTFrZ0EzZXBzYXl0RGwzVUZwZjYwdzdaYU1tTHhKY29LMDJpalVXVk9xWS1wRnJCdDdaRkx3Nnh6N1Y3ZnBBSXdtTXE?oc=5"
-  },
-  {
     "id": "news-feed-8a8c8fd3a7",
     "topic": "SK",
     "tag": "업계",
@@ -70,15 +79,6 @@
     "date": "2026-12-07",
     "source": "디지털투데이",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZFpld1dpS29HRjdiZUxmYXFuWmFfWmxlQWpzcTVnbE42QU0wbHlBem9GaHJIMU5qRlRpaXY4Q2VGMFhRRU9DS0pHX3haUy1CNWRiRlQ0bWVMYk9YajlBd3J5MU5RMXd6X0xNeVE0djI1OFU?oc=5"
-  },
-  {
-    "id": "news-feed-3dcf7e5f28",
-    "topic": "AI 경진대회",
-    "tag": "업계",
-    "content": "국립창원대 전국 AI 경진대회 한국인공지능·소프트웨어산업협회장상 수상",
-    "date": "2026-12-06",
-    "source": "경남도민신문",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4OFo5STF2RXlyUnFFNDlFWTBJNjZqZ0tUcm5mbEN5NkNDNm9URjRmU2t3UXZJaFdSU01mZGp1WWdXaEgzXzRjcnZGelBNWFl2NTZ4aG1tWm1rYzlHX1QyeDlwSWNvSzhY?oc=5"
   },
   {
     "id": "news-feed-118a7be406",
@@ -90,15 +90,6 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjM2pUZmdYZFdqSWV4emhFdUtXWUVnbDZvbGpLUnFpQWhSMk1pOU1kTVJjUjdHUTY0aWNSSmVMUTdkWEx0LVVJUzNKcUh6Rm5scy1lQWtINGRTYUhSUW9oTkpXZ1J2MVU?oc=5"
   },
   {
-    "id": "news-feed-819f28e69b",
-    "topic": "OpenAI",
-    "tag": "업계",
-    "content": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "date": "2026-12-05",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-  },
-  {
     "id": "news-feed-9d20888656",
     "topic": "AI 업계 동향",
     "tag": "통계",
@@ -108,15 +99,6 @@
     "url": "https://openai.com/index/expanding-ai-access-california-government"
   },
   {
-    "id": "news-feed-f8e2edea01",
-    "topic": "OpenAI",
-    "tag": "업계",
-    "content": "Salesforce, OpenAI partner to deliver ChatGPTforce",
-    "date": "2026-12-03",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html"
-  },
-  {
     "id": "news-feed-6a46874ad8",
     "topic": "AI 면접",
     "tag": "정책",
@@ -124,6 +106,15 @@
     "date": "2026-12-02",
     "source": "quasa.io",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUQ2bzAyM2NjX3RWQ1p0NEUxYm53NkMyd0JIVTViTVJyOUJFdW9LUGp2MnhHSWFTR0JZSDlrS1RWclo1UWpObjhOY3dRWlhTN214WjJaSXhuWDliTExRTkJ6N1N3VHpvNHFBM2VwcmFZamZ2bU9YbmJ0N2wyOWpxbXhHdlVKczl4cHl0TEVZbzJaLWh3Y1YwaXJDM2YtWHdCTi10VkVn?oc=5"
+  },
+  {
+    "id": "news-feed-c5903c8754",
+    "topic": "Google",
+    "tag": "업계",
+    "content": "A more tailored Google Search that’s uniquely yours",
+    "date": "2026-11-24",
+    "source": "Google AI",
+    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
   },
   {
     "id": "news-policy-01",
