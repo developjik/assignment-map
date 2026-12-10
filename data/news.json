@@ -1,12 +1,102 @@
 [
   {
-    "id": "news-feed-6c20663a1a",
+    "id": "news-feed-153c044e91",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "정부 AI 채용 허용 범위 논의…시민 100명 토론",
+    "date": "2026-12-10",
+    "source": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96cWdaMnh4bldpQk5nTlMzTDBscUVfc29CQWtBa0EzenVybUd6Wl9RM2RjN3dpenFkdXJFR0pIUzNOQmk3djJ3VlhoNA?oc=5"
+  },
+  {
+    "id": "news-feed-223ab9a9fe",
+    "topic": "AI 해커톤",
+    "tag": "정책",
+    "content": "현대위아, 임직원 AI 해커톤 개최…업무 혁신 과제 발굴",
+    "date": "2026-12-10",
+    "source": "로이슈",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FNzRtdUZSVUVmcTBaUXo3Z1dCMjM5Rm1ZY0k5R1N6STJoZ0JFR3dfbU9NTzRIZXlQeDlaM1dsRS1aYjdSQkgwaVFIT2FqZ3FjSl9PeW1XLVUwSHhoS0ZWRTFKRnBHbTExNjZTbzZ2MkQ1Y2NpTEllbHpR?oc=5"
+  },
+  {
+    "id": "news-feed-3af2e6afc8",
     "topic": "Microsoft",
     "tag": "업계",
-    "content": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats",
-    "date": "2026-12-09",
+    "content": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
+    "date": "2026-12-10",
     "source": "CIO",
-    "url": "https://www.cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html"
+    "url": "https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html"
+  },
+  {
+    "id": "news-feed-dce8dd5b5b",
+    "topic": "네이버",
+    "tag": "업계",
+    "content": "“자연어로 AI 서비스 뚝딱”… 한국외대·네이버클라우드, ‘바이브코딩’ 경진대회 성황",
+    "date": "2026-12-10",
+    "source": "스마트경제",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldUFZNDlWcVVEZFpSV0NSVTVraHU2QWRscUpmWmRudlFIVHIwLTh6R0dBa2pqWmtpNms0MGRUMGdVZTNzQllOTWJoTTY1RVZTaGUyMGFoM3ZHcWI4NndEUlZmVVh3WHpVU1ZRNWhEQ00?oc=5"
+  },
+  {
+    "id": "news-feed-689b90c0d3",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "포항상의, 지역 청년 대상 AI 면접·취업 캠프 열어",
+    "date": "2026-12-10",
+    "source": "데일리한국",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGN2VQOXZ6NDRjUXY2YWdoNWRiZ3BHRDk0THhQNWhPX0VsbW1rVFoxMF9ZS3I5QnhHcWRWZjhxMEdPblc2WFNkLWJxZ3VqTVZ0VTFqQlp0OHRBRDIyRWczT3VjaDU0bkhvek1zX180QdIBc0FVX3lxTE04ZTZYdng5ZGVQWWlzVG1qRFhyb0c2TUpmaHZzczFJWU0zbGl5TzA0WF9vb1U1dGJOZ2paMFV0N2hwenVDUDUzRGdBU09LX2x1eG8xcDNObWFLNGlZVXFSR01uN1k0VVlYaVl2N2FHdldWZ3c?oc=5"
+  },
+  {
+    "id": "news-feed-ede7fc8631",
+    "topic": "Google",
+    "tag": "업계",
+    "content": "Try your Google AI Ultra plan in eligible coding agents",
+    "date": "2026-12-10",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  {
+    "id": "news-feed-cb517d005a",
+    "topic": "OpenAI",
+    "tag": "업계",
+    "content": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "date": "2026-12-10",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+  },
+  {
+    "id": "news-feed-b3049690a2",
+    "topic": "SK",
+    "tag": "업계",
+    "content": "Ask HN: How would you verify a developer's skills in the age of AI?",
+    "date": "2026-12-09",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50821360"
+  },
+  {
+    "id": "news-feed-b9b056d586",
+    "topic": "AI 코딩 도구",
+    "tag": "통계",
+    "content": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
+    "date": "2026-12-09",
+    "source": "AI타임스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CX2RuUEhFRjY0VnBxQWJkb2g2UVpVeWZHNTN6T3hlNTcwOEg3dE52VGZxVXV4Q2trTUYtVm8tbTd6cGx2Z0hiU0RpdjZzbWlCLWpJU2tablkteUZLcGZwUTJBRlVjWFdZeXc?oc=5"
+  },
+  {
+    "id": "news-feed-e76431827b",
+    "topic": "AI 업계 동향",
+    "tag": "업계",
+    "content": "How much water and electricity does AI use?",
+    "date": "2026-12-09",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+    "id": "news-feed-3559ccc3ec",
+    "topic": "AI 경진대회",
+    "tag": "업계",
+    "content": "서울시립대 학생팀, 전국 AI 경진대회서 KIAT 원장상 … 중장년·경단녀 재취업 돕는 'AI 비서' 구현",
+    "date": "2026-12-09",
+    "source": "뉴데일리 경제",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWTRPcEEzNUl6V3pxdUVjeWIwcXNGMll3eWJDbnh4ai1UbmFURTFsUk1FeDA1SGR1by1DaFdhd1h3RlNQVWczM3czTkNPc09aLXlMX18tQUpTRFN5WUgxWjlVZUpEV2ROUnQzZFJ6bWdwUTZEcFJhcFdaYlVRQ2Q5a9IBgAFBVV95cUxQWTRPcEEzNUl6V3pxdUVjeWIwcXNGMll3eWJDbnh4ai1UbmFURTFsUk1FeDA1SGR1by1DaFdhd1h3RlNQVWczM3czTkNPc09aLXlMX18tQUpTRFN5WUgxWjlVZUpEV2ROUnQzZFJ6bWdwUTZEcFJhcFdaYlVRQ2Q5aw?oc=5"
   },
   {
     "id": "news-feed-96b047cb33",
@@ -18,40 +108,13 @@
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yeG1jdW81WGJoRkNDbGItVXJTV2ZiWDFhVFV4WU41MVB1c0QyUnhWQzZxTVhiT29NOEViZDZ5UkNBRS05RmRpcjVwazN6ZTYwVXlKSDdvZXQyWnJsOTV1Rk1uT0JaM2tP?oc=5"
   },
   {
-    "id": "news-feed-3dd33facdd",
-    "topic": "구글",
-    "tag": "업계",
-    "content": "AI 코딩 비용 부담 커진다…구글, 고성능 제미나이 API 가격 두 배로",
-    "date": "2026-12-09",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDFpUHJFb1lWM21oUHNubUVjMmdnXzZESUJpaGdNcGlOV3B5Q3JnSDM1eF9WZHBFdmxXRTY4VVJhbndMQUZydUwzM0RxLWFnWHY4SVNNNHc4ZndpSmNNb2JuUXhEcVE4SXhBa2I4dG53NEdsWE8wN1UxREY5eXU5cw?oc=5"
-  },
-  {
-    "id": "news-feed-c6274b4eb0",
+    "id": "news-feed-10010bd2de",
     "topic": "AI 과제 전형",
     "tag": "통계",
     "content": "모빌테크, 중기부 피지컬 AI 과제 주관…‘심투리얼 갭’ 5% 미만 도전",
     "date": "2026-12-08",
     "source": "동아일보",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04QjRNV0p1LVM5Mk9PUDhhcC1yOWtGMEdaeGpFRGw1UmREaU5IMERCSHNRRWZKVHhuMGVremo0dGJISXRiZlc2Zk8wdlVWQVFHZVhrMklhT2QzZHYycWtvV3hVTTQ1cnVzYi1UQjFRWFhHMUpOR2dnenZOalIxZ9IBZkFVX3lxTE9QQXNiRXlYaktXLWVYNXVPOXk0ZEdSS0hfaW1vQWhyMWUyM2s5YkFCYk93SklQQXpBVkRrVzluMzBiMXY1VnhZeGhXX01KUGZrcWhJZE80eGRNMlNsODgwZm5Vd0Nqdw?oc=5"
-  },
-  {
-    "id": "news-feed-9d8294588b",
-    "topic": "OpenAI",
-    "tag": "업계",
-    "content": "Millennium expands access to OpenAI models and expertise",
-    "date": "2026-12-08",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/millennium-expands-openai-access"
-  },
-  {
-    "id": "news-feed-4c5d5d4fb2",
-    "topic": "AI 채용",
-    "tag": "정책",
-    "content": "알바천국, 기업회원 대상 AI 채용 지원 서비스 도입",
-    "date": "2026-12-08",
-    "source": "라이센스뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZFBZY2g3RTB4MmdHWEt1UkdNTXZUcWdUalJjRUtCLUZnX2QzYTM0b1k3OXhNbkt6MEUtelQ2dHBEZ211cko3cXpTb1Y3NU5qN3JJSFFSQWdkMnM0Vk1jd0hYT3ZIa0lTTE5J?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6eXNTcm54VnVLZmpmRGRoclZGTEJXLWxiUUp0M21Ob1J1cjUzSjdPdHNkWWFseE1TMFFTbFdjVTdxdHItbzllT3ZLRVdCTDhYNTlseVRfbG1rTVlkekx4M2xZZTNjcXdseFVQSEx2TV90ZG4yS3BJVnBQZkRYd9IBZkFVX3lxTE9QQXNiRXlYaktXLWVYNXVPOXk0ZEdSS0hfaW1vQWhyMWUyM2s5YkFCYk93SklQQXpBVkRrVzluMzBiMXY1VnhZeGhXX01KUGZrcWhJZE80eGRNMlNsODgwZm5Vd0Nqdw?oc=5"
   },
   {
     "id": "news-feed-be4a6b22ba",
@@ -61,60 +124,6 @@
     "date": "2026-12-08",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
-  },
-  {
-    "id": "news-feed-80414b5177",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "국립한밭대, AI 면접부터 차량 제어까지…학생 417명의 기술 아이디어",
-    "date": "2026-12-07",
-    "source": "타임뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWaE93TThQcVF6WjJXby1PNVItZFM5Zy1iOGhGdmpzWDlGbUliQVB0ZmR1ODdkREhObWFzMVBlX3o0RUFzVGwwcVBLckhZcV9kQXpiUw?oc=5"
-  },
-  {
-    "id": "news-feed-8a8c8fd3a7",
-    "topic": "SK",
-    "tag": "업계",
-    "content": "SK네트웍스서비스, 시선AI와 AX 협력...폐쇄망 전용 AI 코딩 에이전트 키운다",
-    "date": "2026-12-07",
-    "source": "디지털투데이",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZFpld1dpS29HRjdiZUxmYXFuWmFfWmxlQWpzcTVnbE42QU0wbHlBem9GaHJIMU5qRlRpaXY4Q2VGMFhRRU9DS0pHX3haUy1CNWRiRlQ0bWVMYk9YajlBd3J5MU5RMXd6X0xNeVE0djI1OFU?oc=5"
-  },
-  {
-    "id": "news-feed-118a7be406",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "AI 코딩 에이전트 사용량부터 리셋 시점까지 한눈에…트라피스트, 로컬 기반 무료 모니터링 도구 ‘에이전트캣’ 공개",
-    "date": "2026-12-05",
-    "source": "인공지능신문",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjM2pUZmdYZFdqSWV4emhFdUtXWUVnbDZvbGpLUnFpQWhSMk1pOU1kTVJjUjdHUTY0aWNSSmVMUTdkWEx0LVVJUzNKcUh6Rm5scy1lQWtINGRTYUhSUW9oTkpXZ1J2MVU?oc=5"
-  },
-  {
-    "id": "news-feed-9d20888656",
-    "topic": "AI 업계 동향",
-    "tag": "통계",
-    "content": "Expanding AI access for California’s public servants",
-    "date": "2026-12-05",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/expanding-ai-access-california-government"
-  },
-  {
-    "id": "news-feed-6a46874ad8",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "Flowmingo – AI 채용 플랫폼, 맞춤형 면접 및 지원자 평가",
-    "date": "2026-12-02",
-    "source": "quasa.io",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUQ2bzAyM2NjX3RWQ1p0NEUxYm53NkMyd0JIVTViTVJyOUJFdW9LUGp2MnhHSWFTR0JZSDlrS1RWclo1UWpObjhOY3dRWlhTN214WjJaSXhuWDliTExRTkJ6N1N3VHpvNHFBM2VwcmFZamZ2bU9YbmJ0N2wyOWpxbXhHdlVKczl4cHl0TEVZbzJaLWh3Y1YwaXJDM2YtWHdCTi10VkVn?oc=5"
-  },
-  {
-    "id": "news-feed-c5903c8754",
-    "topic": "Google",
-    "tag": "업계",
-    "content": "A more tailored Google Search that’s uniquely yours",
-    "date": "2026-11-24",
-    "source": "Google AI",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
   },
   {
     "id": "news-policy-01",
