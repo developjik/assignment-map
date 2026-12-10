@@ -1890,6 +1890,7 @@
   112730,
   112731,
   112732,
+  112734,
   112736,
   112737,
   112739,
@@ -1927,7 +1928,11 @@
   112808,
   112812,
   112815,
-  112817
+  112817,
+  112820,
+  112821,
+  112823,
+  112828
  ],
  "devpostUrls": [
   "https://305codefestdec2026.devpost.com",
@@ -2047,6 +2052,7 @@
   "https://loohacks.devpost.com",
   "https://mca-2026-projects.devpost.com",
   "https://meltdown-hacks.devpost.com",
+  "https://miami-ai-hackathon.devpost.com",
   "https://minearena-1-0.devpost.com",
   "https://minimum-hack.devpost.com",
   "https://ml-build-challenge-4.devpost.com",
@@ -2071,6 +2077,7 @@
   "https://relate.devpost.com",
   "https://revolution-mty2026.devpost.com",
   "https://rt-audit-hack-777.devpost.com",
+  "https://ryzehacks.devpost.com",
   "https://safespace-hacks.devpost.com",
   "https://sapiens-hackathon.devpost.com",
   "https://scope-ai-thon-2026.devpost.com",

@@ -4894,6 +4894,281 @@
       ],
       "notes": "12-10(목) 정상 런 — T2 미실행(직전 12-05 토 실행 후 7일 내·다음 토 12-12 실행). 브라우저 16/80(원티드 1·점핏 1·올리브영 1·씽유 3·zindi 5·encodeclub 2·dorahacks 2·kaggle 0 — kaggle_fetch로 리스트 관측 대체). CANARY 7/7 OK(위비티 15/p·1,800ix·devpost 59·daker 25·잡코리아 741·30/p·HN 516). 특이 5건: ① 잡코리아 m검색 페이지네이션 파라미터 실측 — Page=2는 무시되고 PageNo=2가 정확(첫 시도에서 4페이지 전부 p1 복제 반환 → PageNo 재수집). ② devpost global-0013 DeveloperWeek 2027이 open 리스트 이탈했으나 종결 아님 — API status=upcoming 재분류(submission period Jan 25 - Feb 11, 2027 재조정)로 open→upcoming 상태 갱신. ③ global-0050 Reddit은 open 리스트 이탈+페이지 'This hackathon has ended'로 종결 확정(nominal 12-08+실질 마감+1일 패턴 최종 실측) — 0067 Dev Winter는 여전히 잔존·timeLeft 4시간(nominal+1일 패턴 3일째 관측, 12-11 이탈 확인). ④ 잡코리아 신규 2건이 같은 NC에서 동시 등록 — 정규직 사업PM 50509500 채택·단기계약직 HR 50509309 불채택(NC 아티스트 단기계약 조건부 선례 적용, '정규직+조건부 채택' 규칙 명문화). ⑤ supabase-rss URL 드리프트(/feed/rss 404 → /feed.xml 정상) — sources.json 갱신. ⑥ queue/2026-12-09.json이 12-09 런 소비 후 Actions 봇 저녁 콜드스탠바이로 재생성돼 있었음(wevity 4+devpost ConstructEd) — 당일분과 합쳐 12후보 소비·채택 3, ConstructEd는 GIL 계열(Students only·All countries·13+) 채택으로 global-0085 편입. 종결 5(공고 1·이벤트 4: 코스알렉스 m '마감'·Reddit devpost 이탈+페이지 종료·위비티 3건 gp1-15 이탈). 기한/상태 변경 1(DeveloperWeek 2027 open→upcoming). 신규 공고 1(NC 사업PM)·신규 이벤트 2(천안 AI 경진대회·ConstructEd 2026). needs_review 신규 0(레거시 11건 잔존). 다음 런 우선순위: ① 12-11 종결 batch — global-0041 AWS MSP·0042 AI OpenBuild·0051 Relate(devpost 이탈 확인)·ko-0045 AI공공데이터(씽유 12-10 24:00 마감 — '마감' 표기 확인·위비티 쌍둥이 112568도 D+1 종결)·111869 춘천MBC·112568(gp1-15 이탈)·ko-0056 K-Travel(meetup 개최일 경과+페이지 잔존)·NC 사운드 50493268(m D-0 '마감' 표기)·112708 KRIHS(D-1 생존 후)·ko-0039 밀양·ko-0041 비 마이 에이전트(15:00)·global-0062 FLUX(encodeclub Ended 표기·마감 12-11)·global-0067 Dev Winter(이탈 여부 최종 확인) ② 12-12 마감: global-0064 Agent Arena(02:00)·global-0081 BUILD 4 ALL·ko-0057 AI Adoption Talk·global-0071 Green Rising 개시 확인(upcoming→open) ③ 12-13 마감 대비: VIVID RE:PLAY×2·AI x Seoul·사회연대·aigameart·NEXT GEUMSAN·global-0056 zindi·ko-0050 AMT ④ 12-12 토 T2 실행(직전 12-05 후 7일 — dorahacks·encode-club·mlh·kisti·씽유·linkareer·greeting·meetup·drivendata·aicrowd·onoffmix·zindi·kakao·hashnode·hf 로테이션 + zindi 회색대역 재검토 예산) ⑤ 상시 감시 — 매경 3단(위비티 112660 D-11·고투엑스 50446317 마감 12-20·vibe-x 2027-03-12)·올리브영 AI 과제 전형·무신사 AI Agent 전형 제3공고(2건 유지) ⑥ HN 12월 스레드 50716606 월중 재파싱 12-15경 ⑦ gnews kr·en REPL fetch 유지 ⑧ daker 도메인 daker.ai ⑨ 잡코리아 스냬최대 50509500 기준 갱신 ⑩ 잡코리아 p2-p4는 PageNo 파라미터(2026-12-10 실측 — Page는 무시됨)",
       "summary": "+1공고 +2이벤트 · 정책변경 0 · 상태변경 5 · 마감변경 0 · 중복병합 0"
+    },
+    {
+      "date": "2026-12-11",
+      "new_postings": [
+        "jobkorea:50520220"
+      ],
+      "policy_changed": [],
+      "deadline_changed": [],
+      "status_changed": [],
+      "new_events": [
+        "wevity:112817-aidea-awards",
+        "wevity:112815-nuclear-ai-bootcamp",
+        "global-0086",
+        "global-0087",
+        "global-0088",
+        "global-0089",
+        "global-0090",
+        "global-0091",
+        "global-0092"
+      ],
+      "event_status_changed": [
+        "wevity:111869-chuncheon-mbc-ai",
+        "ko-0045"
+      ],
+      "event_deadline_changed": [
+        "ko-0056"
+      ],
+      "updated_postings": 0,
+      "updated_events": 4,
+      "merged_postings": [],
+      "merged_events": [],
+      "checked": [
+        "jobkorea:50493268",
+        "jobkorea:50452134",
+        "jobkorea:50459404",
+        "jobkorea:50418981",
+        "jobkorea:50172427",
+        "jobkorea:50509500",
+        "jobkorea:50507615",
+        "jobkorea:50262160",
+        "jobkorea:50482093",
+        "jobkorea:50474508",
+        "jobkorea:50457086",
+        "jobkorea:50442219",
+        "jobkorea:50459972",
+        "jobkorea:50405264",
+        "jobkorea:50402639",
+        "jobkorea:50232251",
+        "jobkorea:50232412",
+        "jobkorea:50292966",
+        "jobkorea:50292919",
+        "jobkorea:50292866",
+        "jobkorea:50293072",
+        "jobkorea:50465380",
+        "jobkorea:50465374",
+        "jobkorea:50394136",
+        "jobkorea:50504435",
+        "jobkorea:50446317",
+        "greeting:musinsa-245220",
+        "greeting:musinsa-245715",
+        "wanted:wd381276",
+        "global-0030",
+        "global-0038",
+        "global-0039",
+        "global-0040",
+        "global-0041",
+        "global-0042",
+        "global-0046",
+        "global-0047",
+        "global-0048",
+        "global-0051",
+        "global-0052",
+        "global-0053",
+        "global-0054",
+        "global-0065",
+        "global-0066",
+        "global-0067",
+        "global-0068",
+        "global-0069",
+        "global-0077",
+        "global-0078",
+        "global-0079",
+        "global-0080",
+        "global-0081",
+        "global-0082",
+        "global-0083",
+        "global-0084",
+        "global-0085",
+        "kaggle:generalist-gaming-agent",
+        "kaggle:physical-engineerings-last-exam",
+        "kaggle:enveda-CASMI26-molecule-id-mass-spectra",
+        "kaggle:nfl-big-data-bowl-2027",
+        "kaggle:the-pokemon-company-ptcg-ai-battle-challenge-playground",
+        "kaggle:name-that-llm",
+        "kaggle:google-verifiable-quantum-circuit-compilation",
+        "kaggle:santa-2026",
+        "kaggle:squares-in-squares",
+        "kaggle:playground-series-s6e12",
+        "ko-0001",
+        "ko-0049",
+        "ko-0057",
+        "wevity:112708-krihs-data-story",
+        "wevity:112660-maekyung-aladdinx-ai-startup",
+        "wevity:112021-vivid-replay",
+        "wevity:112505-ai-seoul-content",
+        "wevity:112616-gb-social-ai-musicvideo",
+        "wevity:112675-aigameart-festa-digitalart",
+        "wevity:112705-next-geumsan-ai-hackathon",
+        "ko-0039",
+        "wevity:112805-cheonan-ai-basic-society-idea",
+        "ko-0041",
+        "global-0062",
+        "global-0071",
+        "global-0064"
+      ],
+      "sources": [
+        {
+          "id": "queue-consumption",
+          "method": "file",
+          "pages": 0,
+          "result": "queue/2026-12-10(Actions 봇 저녁 재생성 12후보: wevity 4·devpost 8) + queue/2026-12-11(당일 coldscan 7후보: wevity 5·devpost 2) = 19후보 소비 — 채택 9(wevity 아르콘 AI디어 어워즈·원자력 AI 부트캠프, devpost GIL 3종·Arioron Think·Meltdown Hacks·AI in Finance·Ryze Hacks), 미채택 10. 미채택 상세: [12-10 큐] Team Ocean 청소년 해양 112812(청소년 한정·비AI)·종로구의회 홍보캐릭터 112730(비AI)·Tether Caribe Hack 32367(마감 잔여 4시간 — 실질 참여 불가)·Hack City GDGC BATNA 32366(open 리스트 이탈 — 미편입 상태 종료) [12-11 큐] YG AUDITION 112828(오디션)·캐릭터 네이밍 공모 112823(참가비·비AI)·GIO CREW 112821(브랜드 크루)·학교폭력 멘토 112820(인력 모집)·국민연금 패널조사 연구계획서 112734(비AI 학술)·Mel AI Demo Day 32373(단일일·마감 잔여 6시간)"
+        },
+        {
+          "id": "coldscan",
+          "method": "fetch",
+          "pages": 0,
+          "result": "wevity 1800 ix/120p·devpost 64/8p·daker 25·kaggle skip(인증 없음 표기 — 런 내 kaggle_fetch 2 별도 실행 22 items 정상)·hn thread 50716606 — 신규 7(wevity 5·devpost 2) → queue/2026-12-11.json 즉시 소비"
+        },
+        {
+          "id": "devpost-api",
+          "method": "fetch",
+          "pages": 0,
+          "result": "open 8p 스윕 64건 — 추적 27 open 이벤트 전수 매칭(이탈 0·마감 12-11 3건 D-0 생존·Dev Winter nominal+1 패턴 4일째). 신규 7 채택(GIL 3·Arioron·Meltdown·AI in Finance·Ryze)+마감임박 2 불채택"
+        },
+        {
+          "id": "wevity-fetch",
+          "method": "fetch",
+          "pages": 0,
+          "result": "gp1-15 배지 스냅 225아이템(15/p) — 종결 2(111869 춘천MBC·112568 AI공공데이터 쌍둥이 이탈), KRIHS D-1·매경 D-10·VIVID×2·AI x Seoul·사회연대·aigameart·NEXT GEUMSAN D-3 마감임박 생존, 신규 상세 2건(112817 아르콘 채택·112815 원자력 부트캠프 채택)"
+        },
+        {
+          "id": "jobkorea-mobile",
+          "method": "fetch",
+          "pages": 0,
+          "result": "m검색 '사전과제' p1-p4(PageNo 파라미터) 120아이템·total 735(전일 741) — gno 스냬최대 50520569 갱신(50509500→). 신규 4 중 컬리 핀테크 FE 50520220 채택, 슈프리마·아워홈×2 불채택. 추적 28건 노출·NC 사운드 '오늘마감' D-0 생존"
+        },
+        {
+          "id": "jobkorea-detail",
+          "method": "fetch",
+          "pages": 0,
+          "result": "고투엑스 50446317 GI_Read_Comt_Ifrm 본문 재실측(생존·변동 없음). 컬리 50520220은 iframe Next.js 셸(본문 없음) — 컬리 그리팅 ATS(213543) SSR fetch로 본문 확보"
+        },
+        {
+          "id": "greeting-ats",
+          "method": "fetch",
+          "pages": 0,
+          "result": "무신사 109 openings([AI Agent 전형] 2건 유지·제3공고 없음)·컬리 71 openings(핀테크 FE 213543 상세 — 사전과제+생성형 AI 확인)"
+        },
+        {
+          "id": "meetup-com",
+          "method": "fetch",
+          "pages": 0,
+          "result": "ko-0056 K-Travel SSR — 개최 12-12 10:00 실측(12-10은 등록마감·submit_deadline 12-12 갱신), ko-0057 AI Adoption Talk ACTIVE 12-12 12:00 D-1 생존"
+        },
+        {
+          "id": "kaggle-api",
+          "method": "fetch",
+          "pages": 0,
+          "result": "kaggle_fetch 2 — 22 items 인증 정상·추적 10 open 전수 관측"
+        },
+        {
+          "id": "daker-api",
+          "method": "fetch",
+          "pages": 0,
+          "result": "public-list 25건 — ko-0001 KIC published(judging 유지)·ko-0049 published"
+        },
+        {
+          "id": "gnews-kr-1",
+          "method": "fetch",
+          "pages": 0,
+          "result": "'AI 과제 전형' 33건 — 최근 3일 0건(올리브영 7월 보도 지속 노출만)"
+        },
+        {
+          "id": "gnews-kr-5-meetup",
+          "method": "fetch",
+          "pages": 0,
+          "result": "100건 중 최근 3일 4건 전부 불채택(충남대 국방 피지컬AI 세미나=교육소식·커넥트재단 특수교육=교사 행사 후기·다나와=광고·에스넷=B2B 고객 세미나)"
+        },
+        {
+          "id": "gnews-en-meetup",
+          "method": "fetch",
+          "pages": 0,
+          "result": "77건 중 최근 3일 2건 전부 불채택(Fortune 기사·Times of India 인용 기사 — 행사 아님)"
+        },
+        {
+          "id": "devto-hackathons",
+          "method": "fetch",
+          "pages": 0,
+          "result": "SSR 64KB — 이번 스냅 아티클 슬러그 0(발견 신호 없음)"
+        },
+        {
+          "id": "vercel-atom",
+          "method": "fetch",
+          "pages": 0,
+          "result": "100타이틀 중 hackathon/competition/challenge 필터 0건"
+        },
+        {
+          "id": "supabase-rss",
+          "method": "fetch",
+          "pages": 0,
+          "result": "feed.xml 455타이틀 — 해커톤 타이틀은 과거분(LW15·YC 2025)만, 신규 공지 0"
+        },
+        {
+          "id": "cloudflare-blog-rss",
+          "method": "fetch",
+          "pages": 0,
+          "result": "21타이틀 중 Developer Challenge 계열 0건"
+        },
+        {
+          "id": "hn-algolia-hiring",
+          "method": "fetch",
+          "pages": 0,
+          "result": "nbHits 516·최신 스레드 12월(50716606) — 신규 스레드 없음(월중 재파싱은 12-15경 예정)"
+        },
+        {
+          "id": "thinkyou",
+          "method": "browser",
+          "pages": 2,
+          "result": "ko-0045 '마감' 표기 종결·ko-0041 마감임박 D-0 생존(15:00 마감·overdue 해소)"
+        },
+        {
+          "id": "wanted",
+          "method": "browser",
+          "pages": 1,
+          "result": "'사전과제' 검색 — 포지션 9건 고정 패턴(추적 4 노출·오탐 5·신규 0)"
+        },
+        {
+          "id": "jumpit",
+          "method": "browser",
+          "pages": 1,
+          "result": "'사전과제' 검색 포지션 80건(전일 82) — 상위 전부 기술스택 OR 노이즈, 채택 0"
+        },
+        {
+          "id": "jobkorea-browser",
+          "method": "browser",
+          "pages": 1,
+          "result": "컬리 50520220 GI_Read 렌더 — 모집요약(정규직·경력 7년+·접수 12-10~2027-02-08·홈페이지 접수) 확인, 본문은 ATS로 이동"
+        },
+        {
+          "id": "oliveyoung",
+          "method": "browser",
+          "pages": 1,
+          "result": "career.oliveyoung.com/ko/apply — AI Engineering·AI Engineer(추천)·Data Scientist(AI 추천)·검색 플랫폼 FE 등 개발직 리스트 유지, 신규 AI 과제 전형 공고 0(추적 seed 전부 closed)"
+        },
+        {
+          "id": "encode-club",
+          "method": "browser",
+          "pages": 2,
+          "result": "FLUX: In Production — programmes 리스트 Active 잔존(D-0 생존·Past&Archived 미편입). 상세 페이지는 셸(기존 관측과 동일)"
+        },
+        {
+          "id": "zindi-competitions",
+          "method": "browser",
+          "pages": 1,
+          "result": "Green Rising — Starting soon 8 days to launch(Start 18 Dec)·upcoming 유지·개시일 정정(12-11→12-18)"
+        },
+        {
+          "id": "dorahacks",
+          "method": "browser",
+          "pages": 1,
+          "result": "Agent Arena — 22 hours left(Deadline 12-12 02:00 UTC+9)·7,250달러·D-1 생존"
+        }
+      ],
+      "notes": "12-11(금) 정상 런(03:00 KST 트리거) — T2 미실행(직전 12-05 토 이후 6일·내일 12-12 토 실행). 브라우저 10/80(씽유 2·원티드 1·점핏 1·잡코리아 1·올리브영 1·encodeclub 2·zindi 1·dorahacks 1). CANARY 7/7 OK(위비티 15/p·1,800ix·devpost 64·daker 25·잡코리아 735·30/p·HN 516). 신규 10(공고 1·이벤트 9)·종결 3(공고 0·이벤트 3)·갱신 1(ko-0056 개최일 정정). 특이 ①컬리 사전과제+생성형 AI 공고 발견(핀테크 FE 50520220) — 잡코리아 JD 본문이 Next.js 셸이라 그리팅 ATS(kurly 213543) SSR 본문으로 판정, '직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제' 명시(ai_policy required) ②devpost GIL 시리즈 3종 동시 개시(Future Materials·Smart Infrastructure·Computational Science·Dec 10-26·Students only·All countries — ConstructEd 0085 계열 확장, AI 트랙 각 1개로 allowed) ③위비티 신규 2 채택 — 아르콘 AI디어 어워즈(컴투스·AI 제작 작품 필수·총상금 1,000만원·12-31)·원자력 AI 부트캠프(한국원자력협력재단·ML 대리모델 개발 주제·무료·경진대회 2027-01-29·마감 12-20) ④ko-0056 K-Travel 개최일 12-12 정정(12-10은 등록 마감·meetup dateTime 실측) ⑤12-11 마감 D-0 전부 생존(AWS MSP·AI OpenBuild·Relate 1day/11h·FLUX Active·Dev Winter 5h 잔존 — nominal+1 패턴 4일째·NC 사운드 '오늘마감'·비 마이 에이전트 마감임박 15:00) ⑥queue 19후보 소비(12-10 봇재생성 12+당일 coldscan 7·채택 9·미채택 10) ⑦m검색 total 741→735·스냬최대 50520569 ⑧Tether Caribe·Mel AI Demo Day는 마감 잔여 수 시간으로 불채택, Hack City GDGC Batna는 open 리스트 이탈로 미편입 종료. D-3 임박(12-11~14): 공고 5(NC 사운드 12-11·SOOP 12-13·문피아 12-13·러쉬코리아 12-13·펜타시큐리티 12-14)·이벤트 위비티 D-3 7건(VIVID×2·AI x Seoul·사회연대·aigameart·NEXT GEUMSAN 12-13·KRIHS 12-12)+global-0064(12-12 02:00)+ko-0057(12-12)+global-0081(12-12)+global-0062(12-11). needs_review 신규 0(레거시 11건 잔존). 다음 런(12-12 토) 우선순위: ① 12-12 종결 batch — global-0041 AWS MSP·0042 AI OpenBuild·0051 Relate(devpost open 리스트 이탈 확인·D+1)·global-0067 Dev Winter(이탈 최종 확인·nominal+1일 패턴 5일째)·ko-0041 비 마이 에이전트(씽유 '마감'·15:00 경과)·ko-0039 밀양(위비티 D+0·gp1-15 이탈)·NC 사운드 50493268(m '마감' 표기)·112708 KRIHS(D+0 이탈)·global-0062 FLUX(encodeclub Ended 카드 편입)·global-0064 Agent Arena(02:00 마감·dorahacks)·ko-0056 K-Travel(개최 12-12 13:00 종료 후)·ko-0057 AI Adoption Talk(12-12 14:00 종료 후) ② 12-12 토 T2 실행(직전 12-05 이후 7일 — dorahacks·encode-club·mlh·kisti·씽유·linkareer·greeting·meetup·drivendata·aicrowd·onoffmix·zindi·kakao·hashnode·hf 로테이션 + zindi 회색대역 재검토 예산) ③ 12-13 마감 대비 — VIVID RE:PLAY 112021·112343(같은 제목 2행·종결 시 대표행/그림자 확인)·112505 AI x Seoul·112616 사회연대·112675 aigameart·112705 NEXT GEUMSAN·global-0056 zindi·ko-0050 AMT ④ 12-14 마감: 펜타시큐리티 50172427 ⑤ 상시 감시 — 매경 3단(위비티 112660 D-9·고투엑스 50446317 마감 12-20·vibe-x 2027-03-12)·컬리 50520220(마감 2027-02-08·주간 재방문)·올리브영 AI 과제 전형·무신사 AI Agent 전형 제3공고 ⑥ HN 12월 스레드(50716606) 월중 재파싱 — 12-15경 ⑦ global-0071 Green Rising 개시 12-18(upcoming→open 확인) ⑧ gnews kr·en REPL fetch 유지 ⑨ 잡코리아 스냬최대 50520569 기준 ⑩ T3 월간 다음 실행 2027-01-01(hf-hackathons 소멸 퇴출 검토)",
+      "summary": "+1공고 +9이벤트 · 정책변경 0 · 상태변경 2 · 마감변경 1 · 중복병합 0"
     }
   ]
 }

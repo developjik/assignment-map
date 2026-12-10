@@ -726,7 +726,7 @@
     "note": "잡코리아 신규 상세 UI 본문 미렌더링으로 원문 확인 불가",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -851,7 +851,7 @@
     "note": "본문 미렌더링",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -973,7 +973,7 @@
     "note": "신입 공고(50232251) 형제 공고 — 동일 사전과제 전형. AI 정책 언급 없음",
     "first_seen": "2026-10-25",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -1590,7 +1590,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시) — 동일 전형 보일러플레이트",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1624,7 +1624,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1704,7 +1704,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1738,7 +1738,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1857,7 +1857,7 @@
     "note": "잡코리아 '사전과제' 검색 히트 — 정규직 개발직군 기준 채택, NC 단기계약 아티스트군(11-08 노이즈 판정)과 구분",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2267,7 +2267,7 @@
     "note": "상시 지원(우수 인재 확보 시 조기 마감). 국내 대기업 계열에서 AI Agent 활용이 전형의 핵심인 'AI Agent 전형' 공식 명명 첫 실측",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2303,7 +2303,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2378,7 +2378,7 @@
     "note": "AI 언급 없음(unspecified). 비개발 직군이나 룩캐스트 패션디자인 선례에 따른 과제전형 수집",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2413,7 +2413,7 @@
     "note": "AI 언급 없음(unspecified)",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2450,7 +2450,7 @@
     "note": "원티드 '사전과제' 검색 신규 발견(11-21 미노출). 디자인 과제 전형 — 스튜디오리코·아이아이컴바인드(11-21)와 동일 계열",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2532,7 +2532,7 @@
     "note": "m검색 '사전과제' 18시간 전 등록 신규",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -2786,7 +2786,7 @@
     "note": "50251589(11-26 마감)의 재등록 — gno 교체로 마감 2개월 연장, 종결된 구 공고 대체",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2877,7 +2877,7 @@
     "note": "m검색 '사전과제' 재노출(기판정 없음 확인) — 커머스 유니콘 에이블리, 영업직 사전과제 전형",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2915,7 +2915,7 @@
     "note": "m검색 '바이브코딩' 11-27 등록 D-15 — 매경×고투엑스 경진대회 연계 채용. 기존 인턴빌더 공고 50399595(2027-01-18)와 별개 포지션·별개 마감(제목 토큰 포함관계 아님 — dedupe 비병합). 파이널 실무 전형 2027-03-12 매일경제 대강당(3시간 현장 앱 제작)",
     "first_seen": "2026-11-29",
     "last_seen": "2026-12-05",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -3003,7 +3003,7 @@
     "note": "m검색 '사전과제' 10시간 전 등록(D-59). 코스닥 상장 의료기기·헬스케어(EMR) 기업 — 사전과제가 AI 활용 방식 자체를 평가하는 required급 정책, 'AI 과제' 채용 확산 패턴의 신규 사례",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3082,7 +3082,7 @@
     "note": "m검색 '사전과제' 19시간 전 등록(D-11). 11-30 종결된 문피아 50328375와 별개 신규 공고(웹툰 PD 직무)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -3122,7 +3122,7 @@
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용). AI·클라우드 IT 솔루션 기업의 마케팅 직군 사전과제 전형",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3169,7 +3169,7 @@
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용, 50465380 경력 공고와 쌍둥이 신입 공고)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3224,7 +3224,7 @@
     "note": "m검색 '사전과제'+'바이브코딩' 교차 노출 18시간 전 등록(D-29). 구 gno 50359571(재공고, 마감일 11-30 마감 실측)의 재등록 — 별개 gno 신규 채택",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3262,7 +3262,7 @@
     "status": "open",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -3297,7 +3297,7 @@
     "note": "m검색 '사전과제' 신규 gno(스냅 최대 50474508 초과) — SOOP 연속 채용 5건째(과거 4건 전원 종결), 넷마블 보안직군과 동일한 조건형 사전과제 문구",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -3331,7 +3331,7 @@
     "note": "m검색 p2 스윕에서 gno>50482093 신규 발견(p1 휴리스틱 밖 — p2-p4 확장 스윕으로 포착). NC 정규직 사전과제 전형은 리니지 서버 프로그래머 50262160 선례 계열(아티스트 단기계약 조건부 미채택과 구분)",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -3597,7 +3597,7 @@
     "note": "m검색 p1-p4 확장 스윕에서 기추적 제목과 같은 신규 노출(gno 무관 경로) — 구 50293498(마감 11-15 종결) 재등록, 매처 그림화·신규 gno 대표행 승격 전제(문피아·오로라월드 선례). assignment_type은 구행 분류 상속(사전 과제/테스트 조건부 → unknown)",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -3636,7 +3636,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냅최대(50499830) 신규 — 구 50425293([11-12월] 12-06 종결)의 월 표기 갱신 재등록, 매처 자동 그림화·신규 gno 승격 전제",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "daily",
     "history": [
       {
@@ -3675,7 +3675,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대 신규(13시간 전 등록급). 컬리 그리팅 ATS 아닌 잡코리아 게시 — AI과제 단계 명시로 required 판정",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3711,13 +3711,49 @@
     "note": "m검색 p1-p4 확장 스윕 gno>스냬최대(50507615) 신규 2건 중 정규직 채택분 — 동시 발견 단기계약직 HR 50509309는 NC 아티스트 단기계약 조건부 미채택 선례 계열로 불채택",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10",
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-10",
         "event": "created",
         "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50520220",
+    "source": "jobkorea",
+    "company": "㈜컬리",
+    "title": "핀테크 프론트엔드 개발자 (결제)",
+    "positions": [
+      "frontend"
+    ],
+    "positions_raw": "핀테크 프론트엔드 개발자 (결제) — 정규직(수습 3개월)·경력 7년 이상·서울 강남구",
+    "assignment_type": "pre_assignment",
+    "process_raw": "합류 여정 — 지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 사전 과제",
+    "evidence": [
+      {
+        "quote": "그리팅 상세 실측(2026-12-11, kurly.career.greetinghr.com/ko/o/213543): *직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다 + 합류 여정 지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격 — 잡코리아 교차등록(gno 50520220·12-10 등록·접수 2026-12-10 ~ 2027-02-08)으로 발견, JD 본문은 컬리 ATS에 위치. JD 본문에 AI 코드 리뷰 등 AI 도구로 개발 생산성을 높입니다도 명시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520220",
+    "deadline": "2027-02-08",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 p1-p4 스윕 gno>스냬최대(50509500) 신규 4건 중 유일 채택 — 잡코리아 GI_Read_Comt_Ifrm이 Next.js 셸(본문 없음)이라 잡코리아 렌더 후 요약만 확인, 본문은 컬리 그리팅 ATS(213543) SSR fetch로 실측. 나머지 신규 3건(슈프리마 공시 50520507·아워홈 안전관리 50520537/50520569)은 사전과제 무관 노이즈",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "last_checked": "2026-12-11",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "event": "created",
+        "ai_policy": "required"
       }
     ]
   }
