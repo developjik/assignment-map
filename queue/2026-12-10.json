@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-10",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 1800 ix / 120p",
+    "devpost": "ok 65 / 8p",
+    "daker": "ok 25",
+    "kaggle": "ok 22",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 4,
+    "devpost": 8,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 12,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 112817,
+        "title": "아르콘의 AI디어 어워즈",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112817",
+        "dday": "D-21",
+        "badge": "접수중",
+        "organ": "컴투스"
+      },
+      {
+        "ix": 112815,
+        "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112815",
+        "dday": "D-10",
+        "badge": "접수중",
+        "organ": "한국원자력협력재단"
+      },
+      {
+        "ix": 112812,
+        "title": "2027년 국립청소년해양센터 참여지원사업 Team Ocean 참가자 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112812",
+        "dday": "D-31",
+        "badge": "접수예정",
+        "organ": "국립청소년해양센터"
+      },
+      {
+        "ix": 112730,
+        "title": "종로구의회 홍보캐릭터 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112730",
+        "dday": "D-19",
+        "badge": "접수중",
+        "organ": "종로구의회"
+      }
+    ],
+    "devpost": [
+      {
+        "id": 32370,
+        "title": "Future Materials",
+        "url": "https://future-materials.devpost.com/",
+        "period": "Dec 10 - 26, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "GlobalInnovationLeague",
+        "invite_only": false
+      },
+      {
+        "id": 32372,
+        "title": "Smart Infrastructure",
+        "url": "https://smart-infrastructure.devpost.com/",
+        "period": "Dec 10 - 26, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "GlobalInnovationLeague",
+        "invite_only": false
+      },
+      {
+        "id": 32369,
+        "title": "Computational Science Challenge",
+        "url": "https://computational-science.devpost.com/",
+        "period": "Dec 10 - 26, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "GlobalInnovationLeague",
+        "invite_only": false
+      },
+      {
+        "id": 32066,
+        "title": "Arioron Think 2026",
+        "url": "https://arioron-think-2026.devpost.com/",
+        "period": "Dec 10 - 17, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "Arioron",
+        "invite_only": false
+      },
+      {
+        "id": 32339,
+        "title": "Meltdown Hacks",
+        "url": "https://meltdown-hacks.devpost.com/",
+        "period": "Dec 10 - 16, 2026",
+        "prize": "$CAD <span data-currency-value>0</span>",
+        "org": "Markham Hackers",
+        "invite_only": false
+      },
+      {
+        "id": 32367,
+        "title": "Tether Caribe Hack 2026",
+        "url": "https://tether-caribe-hack-2026.devpost.com/",
+        "period": "Dec 09 - 10, 2026",
+        "prize": "$<span data-currency-value>1,500</span>",
+        "org": "Tether Caribe Hackathon",
+        "invite_only": false
+      },
+      {
+        "id": 32343,
+        "title": "AI in Finance: Investing & Financial Decisions",
+        "url": "https://ai-in-finance-investing.devpost.com/",
+        "period": "Dec 10, 2026 - Jan 10, 2027",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "Open Health AI Collective",
+        "invite_only": false
+      },
+      {
+        "id": 32366,
+        "title": "Hack City – GDGC BATNA",
+        "url": "https://hack-city-gdgc-batna.devpost.com/",
+        "period": "Dec 09 - 10, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "GDGC Batna",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
