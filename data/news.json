@@ -1,12 +1,30 @@
 [
   {
-    "id": "news-feed-153c044e91",
-    "topic": "AI 채용",
+    "id": "news-feed-e1bf584a63",
+    "topic": "AI 과제 전형",
     "tag": "정책",
-    "content": "정부 AI 채용 허용 범위 논의…시민 100명 토론",
-    "date": "2026-12-10",
-    "source": "재경일보",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96cWdaMnh4bldpQk5nTlMzTDBscUVfc29CQWtBa0EzenVybUd6Wl9RM2RjN3dpenFkdXJFR0pIUzNOQmk3djJ3VlhoNA?oc=5"
+    "content": "기업 현장서 AI 과제 65건 검증…울산정보산업진흥원, 전문인력 291명 양성",
+    "date": "2026-12-11",
+    "source": "브릿지경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IU0xPNU1QeDM5Wm1NVnphWjJuUFpqNnRELTVUTWFQNWRyYW9obHV6bTd5Tk1vbzY2bkV3TF9qd3JLLWhkcEVibUY2bGtrMm1rY3VRMWpTRkROQQ?oc=5"
+  },
+  {
+    "id": "news-feed-f1983d4468",
+    "topic": "AI 경진대회",
+    "tag": "업계",
+    "content": "500만 국민 참여한 전 국민 AI 경진대회…내년 AI 에이전트·피지컬 AI로 확대",
+    "date": "2026-12-11",
+    "source": "인공지능신문",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5bjJyUGJNQnhmc2dyelJxNm5jTV90dUxxcTlPR09wcy1zaEgySzk1Y3FIT2pQak10RUxHVkFORG52RXJITXZNWk9kYndwVzA3QVNxbDJsekhUczlFZVR3Y0h2MW5GejA?oc=5"
+  },
+  {
+    "id": "news-feed-9ac171d2fd",
+    "topic": "바이브코딩",
+    "tag": "업계",
+    "content": "세종사이버대 컴퓨터/AI공학과 '바이브코딩 활용 후기' 공모전 수상작 공개.. 'AI 활용부터 검증 역량까지'",
+    "date": "2026-12-11",
+    "source": "베리타스알파",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pV3dWN1AyUnJ6N3czaUcyLVM3RUtnZ3pCZUlLTDJLVkZqclljTVFTLUx4NXpYNGphYUZDcHJUbDBzSlk5U2gxNnRySXo4UU9JbHl0Sy1UOFJBempIM29TUU1ETl9QeUJ6a1FzSA?oc=5"
   },
   {
     "id": "news-feed-223ab9a9fe",
@@ -90,33 +108,6 @@
     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
   },
   {
-    "id": "news-feed-3559ccc3ec",
-    "topic": "AI 경진대회",
-    "tag": "업계",
-    "content": "서울시립대 학생팀, 전국 AI 경진대회서 KIAT 원장상 … 중장년·경단녀 재취업 돕는 'AI 비서' 구현",
-    "date": "2026-12-09",
-    "source": "뉴데일리 경제",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWTRPcEEzNUl6V3pxdUVjeWIwcXNGMll3eWJDbnh4ai1UbmFURTFsUk1FeDA1SGR1by1DaFdhd1h3RlNQVWczM3czTkNPc09aLXlMX18tQUpTRFN5WUgxWjlVZUpEV2ROUnQzZFJ6bWdwUTZEcFJhcFdaYlVRQ2Q5a9IBgAFBVV95cUxQWTRPcEEzNUl6V3pxdUVjeWIwcXNGMll3eWJDbnh4ai1UbmFURTFsUk1FeDA1SGR1by1DaFdhd1h3RlNQVWczM3czTkNPc09aLXlMX18tQUpTRFN5WUgxWjlVZUpEV2ROUnQzZFJ6bWdwUTZEcFJhcFdaYlVRQ2Q5aw?oc=5"
-  },
-  {
-    "id": "news-feed-96b047cb33",
-    "topic": "AI 코딩 도구",
-    "tag": "정책",
-    "content": "시선AI ‘인트라젠엑스’, AI 코딩 ‘E2E 평가’서 클로드 코드 근접 성능 구현",
-    "date": "2026-12-09",
-    "source": "테크월드",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yeG1jdW81WGJoRkNDbGItVXJTV2ZiWDFhVFV4WU41MVB1c0QyUnhWQzZxTVhiT29NOEViZDZ5UkNBRS05RmRpcjVwazN6ZTYwVXlKSDdvZXQyWnJsOTV1Rk1uT0JaM2tP?oc=5"
-  },
-  {
-    "id": "news-feed-10010bd2de",
-    "topic": "AI 과제 전형",
-    "tag": "통계",
-    "content": "모빌테크, 중기부 피지컬 AI 과제 주관…‘심투리얼 갭’ 5% 미만 도전",
-    "date": "2026-12-08",
-    "source": "동아일보",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6eXNTcm54VnVLZmpmRGRoclZGTEJXLWxiUUp0M21Ob1J1cjUzSjdPdHNkWWFseE1TMFFTbFdjVTdxdHItbzllT3ZLRVdCTDhYNTlseVRfbG1rTVlkekx4M2xZZTNjcXdseFVQSEx2TV90ZG4yS3BJVnBQZkRYd9IBZkFVX3lxTE9QQXNiRXlYaktXLWVYNXVPOXk0ZEdSS0hfaW1vQWhyMWUyM2s5YkFCYk93SklQQXpBVkRrVzluMzBiMXY1VnhZeGhXX01KUGZrcWhJZE80eGRNMlNsODgwZm5Vd0Nqdw?oc=5"
-  },
-  {
     "id": "news-feed-be4a6b22ba",
     "topic": "Google",
     "tag": "업계",
@@ -124,6 +115,15 @@
     "date": "2026-12-08",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  },
+  {
+    "id": "news-feed-79e9c5ee76",
+    "topic": "AI 공모전",
+    "tag": "정책",
+    "content": "기보, 사내 AI 공모전 열어 우수과제 12건 선정",
+    "date": "2026-12-07",
+    "source": "아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42TXFwQTlQVWJ2N2tFQjRLNGh3alAtYmJ4N0RVWGpKSlpNOU55UkZ3OVczaWlYWm41cjliNV81RnNXTWNRcjhSNE5ZMEc1d19md0doY0Q0eFdHQV8tc2pPdw?oc=5"
   },
   {
     "id": "news-policy-01",
