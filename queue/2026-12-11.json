@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 1800 ix / 120p",
+    "devpost": "ok 57 / 8p",
+    "daker": "ok 25",
+    "kaggle": "ok 22",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 3,
+    "devpost": 0,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 3,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 112846,
+        "title": "[Jansport] Young Creator Crew",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112846",
+        "dday": "D-12",
+        "badge": "접수중",
+        "organ": "잔스포츠"
+      },
+      {
+        "ix": 112845,
+        "title": "[DICKIES] 디키즈 스타일 챌린저스(DICKIES STYLE CHALLENGERS) 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112845",
+        "dday": "D-16",
+        "badge": "접수중",
+        "organ": "잔스포츠"
+      },
+      {
+        "ix": 112840,
+        "title": "계란공룡 동화 리메이크 스토리 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112840",
+        "dday": "D-35",
+        "badge": "접수중",
+        "organ": "계란공룡"
+      }
+    ],
+    "devpost": [],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
