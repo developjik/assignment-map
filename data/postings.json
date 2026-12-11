@@ -851,7 +851,7 @@
     "note": "본문 미렌더링",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "daily",
     "history": [
       {
@@ -1858,7 +1858,7 @@
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
     "last_checked": "2026-12-11",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-11-09",
@@ -2267,7 +2267,7 @@
     "note": "상시 지원(우수 인재 확보 시 조기 마감). 국내 대기업 계열에서 AI Agent 활용이 전형의 핵심인 'AI Agent 전형' 공식 명명 첫 실측",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2303,7 +2303,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2450,7 +2450,7 @@
     "note": "원티드 '사전과제' 검색 신규 발견(11-21 미노출). 디자인 과제 전형 — 스튜디오리코·아이아이컴바인드(11-21)와 동일 계열",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2475,19 +2475,19 @@
     "policy_raw": "AI 언급 없음(전 게시 50326430 판정 승계)",
     "evidence": [
       {
-        "quote": "m GI_Read 실측(2026-12-07): '접수가 마감되었습니다.' + '~12/6(일) 마감' 표기 — 마감 다음날 실측 종결",
-        "field": "deadline"
+        "quote": "원티드 API 실측(2026-12-12, /api/v4/jobs/390319): status=active + JD '본 포지션은 직무 역량확인을 위한 사전과제 제출이 필수입니다.'(+사전과제 상세 bit.ly/4is1IJx) — closed 상태에서 재활성(한국프리미엄카드마케팅 재등록 계열 — jobkorea 50326430·50411795 선례), 경력 5-11년",
+        "field": "status"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411795",
     "deadline": "2026-12-06",
-    "status": "closed",
+    "status": "open",
     "review": "confirmed",
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-07",
-    "last_checked": "2026-12-09",
-    "check_cadence": "none",
+    "last_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "check_cadence": "archive_candidate",
     "history": [
       {
         "date": "2026-11-24",
@@ -2499,6 +2499,12 @@
         "event": "status_changed",
         "from": "open",
         "to": "closed"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "status_changed",
+        "from": "closed",
+        "to": "open"
       }
     ],
     "duplicates": [
@@ -2532,7 +2538,7 @@
     "note": "m검색 '사전과제' 18시간 전 등록 신규",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "daily",
     "history": [
       {
@@ -2915,7 +2921,7 @@
     "note": "m검색 '바이브코딩' 11-27 등록 D-15 — 매경×고투엑스 경진대회 연계 채용. 기존 인턴빌더 공고 50399595(2027-01-18)와 별개 포지션·별개 마감(제목 토큰 포함관계 아님 — dedupe 비병합). 파이널 실무 전형 2027-03-12 매일경제 대강당(3시간 현장 앱 제작)",
     "first_seen": "2026-11-29",
     "last_seen": "2026-12-05",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "daily",
     "history": [
       {
@@ -3082,7 +3088,7 @@
     "note": "m검색 '사전과제' 19시간 전 등록(D-11). 11-30 종결된 문피아 50328375와 별개 신규 공고(웹툰 PD 직무)",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "daily",
     "history": [
       {
@@ -3320,24 +3326,30 @@
     "ai_policy": "unspecified",
     "evidence": [
       {
-        "quote": "m GI_Read 전형절차(2026-12-08): Step 02 사전과제 → 1차 면접 → NC TEST + 2차 면접 → 처우협의 → 최종합격 — 사전과제 전형 단계 명시(정규직), AI 정책 언급 없음. 마감 2026-12-11(D-3)",
-        "field": "assignment+deadline"
+        "quote": "m GI_Read 실측(2026-12-12, gno 50493268): '~12/11(금) 마감' + 지원정보 '접수가 마감되었습니다.' — 마감일 12-11 경과 다음날 종결(12-11 '오늘마감' 생존분). 채용단계 Step 02 사전과제 포함 공고(사운드 디자이너 효과음 파트)",
+        "field": "status"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493268",
     "deadline": "2026-12-11",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "m검색 p2 스윕에서 gno>50482093 신규 발견(p1 휴리스틱 밖 — p2-p4 확장 스윕으로 포착). NC 정규직 사전과제 전형은 리니지 서버 프로그래머 50262160 선례 계열(아티스트 단기계약 조건부 미채택과 구분)",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "last_checked": "2026-12-11",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-12-08",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-12",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -3597,7 +3609,7 @@
     "note": "m검색 p1-p4 확장 스윕에서 기추적 제목과 같은 신규 노출(gno 무관 경로) — 구 50293498(마감 11-15 종결) 재등록, 매처 그림화·신규 gno 대표행 승격 전제(문피아·오로라월드 선례). assignment_type은 구행 분류 상속(사전 과제/테스트 조건부 → unknown)",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "daily",
     "history": [
       {
@@ -3747,13 +3759,229 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대(50509500) 신규 4건 중 유일 채택 — 잡코리아 GI_Read_Comt_Ifrm이 Next.js 셸(본문 없음)이라 잡코리아 렌더 후 요약만 확인, 본문은 컬리 그리팅 ATS(213543) SSR fetch로 실측. 나머지 신규 3건(슈프리마 공시 50520507·아워홈 안전관리 50520537/50520569)은 사전과제 무관 노이즈",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-11",
         "event": "created",
         "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50523082",
+    "source": "jobkorea",
+    "company": "엔씨소프트(NC)",
+    "title": "[NC][AION2] 배경 컨셉 아티스트 모집",
+    "positions": [
+      "design"
+    ],
+    "positions_raw": "[AION2] 배경 컨셉 아티스트 — 정규직·경력",
+    "assignment_type": "pre_assignment",
+    "process_raw": "전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다",
+    "ai_policy": "unspecified",
+    "policy_raw": null,
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-12, gno 50523082): '전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다' + '정규직 전형에서 불합격하신 경우, 후보자 동의하에 계약직 전형을 제안드릴 수 있습니다'(근무형태 정규직) — NC 조건부 사전과제 문구 + 정규직 → 채택(리니지 50262160·사업PM 50509500 계열). m검색 D-50·12-11 등록",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50523082",
+    "deadline": "2027-01-31",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 p1-p4 스윕 gno>스냬최대(50520569) 신규 4건 중 채택 1 — AION2 배경 컨셉 아티스트(정규직). 동일 신규 중 50523220 NC 단기계약직 Recruiting Coordinator는 단기계약직 미채택(NC 판정 규칙)",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50527716",
+    "source": "jobkorea",
+    "company": "숲(SOOP)",
+    "title": "[SOOP] 스튜디오 현장 기술 운영/관리",
+    "positions": [
+      "etc"
+    ],
+    "positions_raw": "스튜디오 현장 기술 운영/관리 — 정규직(수습 3개월)·프릭업스튜디오(테헤란로)",
+    "assignment_type": "pre_assignment",
+    "process_raw": "채용절차: LIVE(비대면) 면접 가능 · 실무진 면접 전 사전 과제/테스트가 있을 수 있습니다",
+    "ai_policy": "unspecified",
+    "policy_raw": null,
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-12, gno 50527716): '채용절차 ... 실무진 면접 전 사전 과제/테스트가 있을 수 있습니다.' — SOOP 조건형 사전과제 보일러플레이트(50452134·50482093 선례) · 근무 형태 정규직(수습 3개월) · m검색 D-15(마감 2026-12-27)·12-11 등록",
+        "field": "assignment+deadline"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50527716",
+    "deadline": "2026-12-27",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 신규 SOOP 2건 연속 채용(기추적 50452134·50482093에 이어 5·6번째) — 같은 사전과제 보일러플레이트",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50527885",
+    "source": "jobkorea",
+    "company": "숲(SOOP)",
+    "title": "[SOOP] 보안솔루션 운영 및 취약점 진단",
+    "positions": [
+      "security"
+    ],
+    "positions_raw": "보안솔루션 운영 및 취약점 진단 — 정규직(수습 3개월)·성남 분당(판교)",
+    "assignment_type": "pre_assignment",
+    "process_raw": "채용절차: LIVE(비대면) 면접 가능 · 실무진 면접 전 사전 과제/테스트가 있을 수 있습니다",
+    "ai_policy": "unspecified",
+    "policy_raw": null,
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-12, gno 50527885): '채용절차 ... 실무진 면접 전 사전 과제/테스트가 있을 수 있습니다.' — SOOP 조건형 사전과제 보일러플레이트 · 근무 형태 정규직(수습 3개월) · m검색 D-15(마감 2026-12-27)·12-11 등록",
+        "field": "assignment+deadline"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50527885",
+    "deadline": "2026-12-27",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 신규 SOOP — 보안 직군(침해예방 중심 정보보호 운영 체계 구축)",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "kakao:P-14559",
+    "source": "kakao",
+    "company": "카카오",
+    "title": "LLM Research Engineer (Pre-training) (신입/경력)",
+    "positions": [
+      "ai"
+    ],
+    "positions_raw": "LLM Research Engineer (Pre-training) — 정규직·판교 · Language Model Training팀(자체 LLM Kanana)",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원프로세스: 서류전형(CV 첨부 필수) > 코딩테스트 > 사전인터뷰 > 1차 인터뷰(사전과제) > 2차 인터뷰 > 처우 협의 > 최종 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": null,
+    "evidence": [
+      {
+        "quote": "careers.kakao.com 상세 실측(2026-12-12, P-14559): '◆ 지원프로세스 서류전형(CV 첨부 필수) > 코딩테스트 > 사전인터뷰 > 1차 인터뷰(사전과제) > 2차 인터뷰 > 처우 협의 > 최종 합격 및 입사' — 1차 인터뷰에 사전과제 명시 · 영입종료시(마감일 없음) · 링커리어 '사전과제' 검색 노출로 발견(T2)",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://careers.kakao.com/jobs/P-14559",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "kakao-careers T2 첫 채택 — 카카오 자체 ATS 지원프로세스에 사전과제 명시. seed-kr-13 no_hiring 표기 이후 첫 카카오 사전과제 공고 확인",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "kakao:P-14558",
+    "source": "kakao",
+    "company": "카카오",
+    "title": "LLM Research Engineer (Post-training) (신입/경력)",
+    "positions": [
+      "ai"
+    ],
+    "positions_raw": "LLM Research Engineer (Post-training) — 정규직·판교",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원프로세스: 서류전형(CV 첨부 필수) > 코딩테스트 > 사전인터뷰 > 1차 인터뷰(사전과제) > 인성검사 및 2차 인터뷰 > 처우 협의 > 최종 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": null,
+    "evidence": [
+      {
+        "quote": "careers.kakao.com 상세 실측(2026-12-12, P-14558): '◆ 지원프로세스 서류전형(CV 첨부 필수) > 코딩테스트 > 사전인터뷰 > 1차 인터뷰(사전과제) > 인성검사 및 2차 인터뷰 > 처우 협의 > 최종 합격 및 입사' — 1차 인터뷰에 사전과제 명시 · 영입종료시 · 링커리어 '사전과제' 검색 노출",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://careers.kakao.com/jobs/P-14558",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "P-14559 형제 공고 — 동일 사전과제 전형",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "kakao:P-14581",
+    "source": "kakao",
+    "company": "카카오",
+    "title": "생성형 모델 Research Engineer (Post-training) (신입/경력)",
+    "positions": [
+      "ai"
+    ],
+    "positions_raw": "생성형 모델 Research Engineer (Post-training) — 정규직·판교",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원프로세스: 서류전형(CV 첨부 필수) > 코딩테스트 > 사전인터뷰 > 1차 인터뷰(사전과제) > 인성검사 및 2차 인터뷰 > 처우 협의 > 최종 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": null,
+    "evidence": [
+      {
+        "quote": "careers.kakao.com 상세 실측(2026-12-12, P-14581): '◆ 지원프로세스 서류전형(CV 첨부 필수) > 코딩테스트 > 사전인터뷰 > 1차 인터뷰(사전과제) > 인성검사 및 2차 인터뷰 > 처우 협의 > 최종 합격 및 입사' — 1차 인터뷰에 사전과제 명시 · 영입종료시 · 국문 타이틀 생성형 모델 포지션",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://careers.kakao.com/jobs/P-14581",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "P-14558·P-14559와 동일 전형의 LLM 계열 3종 — 나머지 테크 공고(Multimodal·Data Scientist·인턴 2·AI Research Search&Agent·Data Analytics)는 상세 미검증(다음 T2 여지)",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "event": "created",
+        "ai_policy": "unspecified"
       }
     ]
   }

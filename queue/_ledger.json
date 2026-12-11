@@ -1926,6 +1926,9 @@
   112802,
   112805,
   112808,
+  112809,
+  112810,
+  112811,
   112812,
   112815,
   112817,
@@ -1935,7 +1938,11 @@
   112828,
   112840,
   112845,
-  112846
+  112846,
+  112850,
+  112851,
+  112852,
+  112853
  ],
  "devpostUrls": [
   "https://305codefestdec2026.devpost.com",
@@ -1961,6 +1968,7 @@
   "https://awspartnerautomation.devpost.com",
   "https://bc-hacks-26.devpost.com",
   "https://biodiscovery.devpost.com",
+  "https://bitsxlamarato-2026.devpost.com",
   "https://blackout-2026.devpost.com",
   "https://bostonhacks-2026.devpost.com",
   "https://build-a-working-ai-support-bot.devpost.com",
