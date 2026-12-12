@@ -1,12 +1,12 @@
 [
   {
-    "id": "news-feed-e1bf584a63",
-    "topic": "AI 과제 전형",
+    "id": "news-feed-cc8ff8ab54",
+    "topic": "AI 코딩 도구",
     "tag": "정책",
-    "content": "기업 현장서 AI 과제 65건 검증…울산정보산업진흥원, 전문인력 291명 양성",
-    "date": "2026-12-11",
-    "source": "브릿지경제",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IU0xPNU1QeDM5Wm1NVnphWjJuUFpqNnRELTVUTWFQNWRyYW9obHV6bTd5Tk1vbzY2bkV3TF9qd3JLLWhkcEVibUY2bGtrMm1rY3VRMWpTRkROQQ?oc=5"
+    "content": "AI 코딩 에이전트 보안 강화...코드 변경 주체·승인자 검증, 정책 위반 사전 차단",
+    "date": "2026-12-12",
+    "source": "지티티코리아",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RlhiT1oxRkdFMWp6dEI4eDU1QjliX01YNjRzbC1NX0ZEZVdJM2d2M1ZVaDZhQ1Ztd1Z0UXd4QlJBTEF1S1YyU3J4YzdLa083YkNUelFZTmhkSXY3NGFXeHJWRDJPd21IWHc?oc=5"
   },
   {
     "id": "news-feed-f1983d4468",
@@ -27,13 +27,13 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pV3dWN1AyUnJ6N3czaUcyLVM3RUtnZ3pCZUlLTDJLVkZqclljTVFTLUx4NXpYNGphYUZDcHJUbDBzSlk5U2gxNnRySXo4UU9JbHl0Sy1UOFJBempIM29TUU1ETl9QeUJ6a1FzSA?oc=5"
   },
   {
-    "id": "news-feed-223ab9a9fe",
+    "id": "news-feed-df3d0024e4",
     "topic": "AI 해커톤",
-    "tag": "정책",
-    "content": "현대위아, 임직원 AI 해커톤 개최…업무 혁신 과제 발굴",
+    "tag": "업계",
+    "content": "현대위아, 임직원 대상 AI 해커톤 개최…업무 혁신 나서",
     "date": "2026-12-10",
-    "source": "로이슈",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FNzRtdUZSVUVmcTBaUXo3Z1dCMjM5Rm1ZY0k5R1N6STJoZ0JFR3dfbU9NTzRIZXlQeDlaM1dsRS1aYjdSQkgwaVFIT2FqZ3FjSl9PeW1XLVUwSHhoS0ZWRTFKRnBHbTExNjZTbzZ2MkQ1Y2NpTEllbHpR?oc=5"
+    "source": "매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80VVdiQTZQYmZWSlQzSW5CeTBTeW96VEQ4MFIxRGFtREo5MGZhaExzRUxPQklhRk0wOXR0R0xpd2xUN21Kc0FKTElHWGtZT0pmS0lLYmFWNzUwMnJ1bzV5Nl80Q2s?oc=5"
   },
   {
     "id": "news-feed-3af2e6afc8",
@@ -43,15 +43,6 @@
     "date": "2026-12-10",
     "source": "CIO",
     "url": "https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html"
-  },
-  {
-    "id": "news-feed-dce8dd5b5b",
-    "topic": "네이버",
-    "tag": "업계",
-    "content": "“자연어로 AI 서비스 뚝딱”… 한국외대·네이버클라우드, ‘바이브코딩’ 경진대회 성황",
-    "date": "2026-12-10",
-    "source": "스마트경제",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldUFZNDlWcVVEZFpSV0NSVTVraHU2QWRscUpmWmRudlFIVHIwLTh6R0dBa2pqWmtpNms0MGRUMGdVZTNzQllOTWJoTTY1RVZTaGUyMGFoM3ZHcWI4NndEUlZmVVh3WHpVU1ZRNWhEQ00?oc=5"
   },
   {
     "id": "news-feed-689b90c0d3",
@@ -108,15 +99,6 @@
     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
   },
   {
-    "id": "news-feed-be4a6b22ba",
-    "topic": "Google",
-    "tag": "업계",
-    "content": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "date": "2026-12-08",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
-  },
-  {
     "id": "news-feed-79e9c5ee76",
     "topic": "AI 공모전",
     "tag": "정책",
@@ -124,6 +106,24 @@
     "date": "2026-12-07",
     "source": "아시아경제",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42TXFwQTlQVWJ2N2tFQjRLNGh3alAtYmJ4N0RVWGpKSlpNOU55UkZ3OVczaWlYWm41cjliNV81RnNXTWNRcjhSNE5ZMEc1d19md0doY0Q0eFdHQV8tc2pPdw?oc=5"
+  },
+  {
+    "id": "news-feed-118a7be406",
+    "topic": "AI 코딩 도구",
+    "tag": "업계",
+    "content": "AI 코딩 에이전트 사용량부터 리셋 시점까지 한눈에…트라피스트, 로컬 기반 무료 모니터링 도구 ‘에이전트캣’ 공개",
+    "date": "2026-12-05",
+    "source": "인공지능신문",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjM2pUZmdYZFdqSWV4emhFdUtXWUVnbDZvbGpLUnFpQWhSMk1pOU1kTVJjUjdHUTY0aWNSSmVMUTdkWEx0LVVJUzNKcUh6Rm5scy1lQWtINGRTYUhSUW9oTkpXZ1J2MVU?oc=5"
+  },
+  {
+    "id": "news-feed-6a46874ad8",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "Flowmingo – AI 채용 플랫폼, 맞춤형 면접 및 지원자 평가",
+    "date": "2026-12-02",
+    "source": "quasa.io",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUQ2bzAyM2NjX3RWQ1p0NEUxYm53NkMyd0JIVTViTVJyOUJFdW9LUGp2MnhHSWFTR0JZSDlrS1RWclo1UWpObjhOY3dRWlhTN214WjJaSXhuWDliTExRTkJ6N1N3VHpvNHFBM2VwcmFZamZ2bU9YbmJ0N2wyOWpxbXhHdlVKczl4cHl0TEVZbzJaLWh3Y1YwaXJDM2YtWHdCTi10VkVn?oc=5"
   },
   {
     "id": "news-policy-01",
