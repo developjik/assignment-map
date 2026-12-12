@@ -5486,6 +5486,317 @@
       ],
       "notes": "12-12(토) 정상 런(06:00 KST 트리거 — 03:00 스폰 실패 후 첫 재시도 성공) + T2 주간 로테이션 실행(직전 12-05 이후 7일, active 17종 소스 스윕). validate 6/6 통과. 신규 14(공고 6·이벤트 8)·종결 7(공고 1·이벤트 6)·갱신 1(wd390319 closed→open 재활성). 특이 ①카카오 첫 사전과제 공고 발견 — careers.kakao.com 지원프로세스 '1차 인터뷰(사전과제)' 명시 LLM Research 3종 채택(링커리어 '사전과제' 검색 교차발견 → 카카오 ATS 상세 실측. seed-kr-13 no_hiring 이후 첫 관측) ②GIL 계열 미판정 보완 — coldscan ledger 관찰만 되고 런 판정 누락이었던 STEM For Tomorrow·Innovate for Impact·UrbanForge 3종 채택(12-11 GIL 룰 소급 적용) ③drivendata T2 신규 2(Speaking Fast and Slow·Data to Discovery $380K NASA) ④zindi 회색대역 FarmEdge TinyML(ITU·Open to all) 채택 ⑤씽유 T2 칼로클립 AI 숏폼 공모전 채택(D-3) ⑥queue 11후보 소비(채택 1·무신사 AI 필름 112853) ⑦m검색 total 735→722·스냬최대 50527885 갱신·NC AION2 배경 컨셉 아티스트(정규직 조건부 사전과제)·SOOP 2종(현장기술·보안솔루션) 채택 ⑧12-12 종결 batch 7건 중 5건 종결+NC 사운드(공고 1) 확정 — Relate(0051)·Dev Winter(0067)·FLUX(0062)는 리스트 잔존으로 생존 유지, ko-0056·ko-0057 meetup은 개채 전(개쎘이지 10:00·12:00 개최)이라 다음 런으로 이월. D-3 임박(12-12~15): 공고 4(SOOP 50452134·문피아 50459404·러쉬코리아 50418981 전부 12-13 D-1·펜타시큐리티 50172427 12-14 D-2) + SOOP 신규 2종 12-27·NC AION2 12-31 · 이벤트 12-13 마감 8(VIVID 112021·112343·AI x Seoul 112505·사회연대 112616·aigameart 112675·NEXT GEUMSAN 112705·global-0056 zindi GenAI·ko-0050 AMT 작곡) + 12-14 4(112299 국가시범도시·112627 선봄·112695 SNU ANCHOR·ko-0055 경남관광) + global-0072~0075 zindi 4종 12-14 + 12-15 4(112632 RAYPLE·112711 해양안전·칼로클립 ko-0058·ko-0051 AMT 개시) · global-0081 BUILD 4 ALL 12-12 D-0. needs_review 신규 0. 방문 31/80(씽유 7·링커리어 6·카카오 4·mlh 2·zindi 2·hashnode 2·dorahacks 1·encodeclub 1·kisti 1·programmers 1·원티드 1·점핏 1·올리브영 1·hf 1) · checked 62 · CANARY 7/7 OK(위비티 15/p·1,800ix·devpost 58·daker 25·잡코리아 722·30/p·HN 516). 다음 런(12-13 일) 우선순위: ① 12-13 종결 batch — VIVID 112021·112343(대표행/그림자 확인)·112505·112616·112675·112705(전부 12-13 마감 D+1)·SOOP 50452134·문피아 50459404·러쉬코리아 50418981(m '마감')·ko-0050 AMT(m 마감 표기)·global-0056 zindi GenAI(12-13)·ko-0055 경남관광(씽유 12-14 마감 D-1 생존) ② 12-14 마감 — 펜타시큐리티 50172427·112299·112627·112695·global-0072~0075 ③ ko-0056·ko-0057 meetup 종결 실측(개최 12-12 종료 후 잔존·dateTime 필드) ④ Relate(0051)·Dev Winter(0067) devpost 이탈 최종 확인·FLUX(0062) encodeclub Ended 편입 확인 ⑤ global-0081 BUILD 4 ALL(12-12 D+1 이탈 확인) ⑥ 12-15 마감 대비 — 칼로클립 ko-0058·112632·112711·에스넷류 마감 ⑦ 상시 감시 — 매경 112660(D-9·12-20)·고투엑스 50446317(12-20)·컬리 50520220(2027-02-08)·올리브영 AI 과제 전형·무신사 AI Agent 전형 제3공고 ⑧ global-0071 Green Rising 개시 12-18(upcoming→open)·HN 12월 스레드 월중 재파싱 12-15경 ⑨ 잡코리아 스냬최대 50527885 기준 ⑩ gnews kr·en REPL fetch 유지.",
       "summary": "+6공고 +8이벤트 · 정책변경 0 · 상태변경 8 · 마감변경 0 · 중복병합 0"
+    },
+    {
+      "date": "2026-12-13",
+      "new_postings": [
+        "kakao:P-14402",
+        "kakao:P-14276",
+        "kakao:P-14595"
+      ],
+      "policy_changed": [],
+      "deadline_changed": [],
+      "status_changed": [
+        "jobkorea:50465380",
+        "jobkorea:50465374"
+      ],
+      "new_events": [
+        "wevity:112816-jindo-miracle-sea-road-ai-song-video",
+        "global-0099",
+        "global-0100",
+        "global-0101",
+        "global-0102"
+      ],
+      "event_status_changed": [
+        "global-0051",
+        "ko-0056",
+        "ko-0057",
+        "ko-0053",
+        "wevity:112066-storyleague-ai-trailer",
+        "wevity:112589-newtake-ai-video",
+        "wevity:112755-flower-delivery-ai-cm-contest"
+      ],
+      "event_deadline_changed": [
+        "wevity:112755-flower-delivery-ai-cm-contest"
+      ],
+      "updated_postings": 2,
+      "updated_events": 7,
+      "merged_postings": [],
+      "merged_events": [],
+      "checked": [
+        "jobkorea:50232251",
+        "jobkorea:50172427",
+        "jobkorea:50232412",
+        "jobkorea:50292966",
+        "jobkorea:50292919",
+        "jobkorea:50292866",
+        "jobkorea:50293072",
+        "jobkorea:50275870",
+        "jobkorea:50262160",
+        "greeting:musinsa-245220",
+        "greeting:musinsa-245715",
+        "jobkorea:50399595",
+        "jobkorea:50402639",
+        "jobkorea:50405264",
+        "wanted:wd381276",
+        "jobkorea:50411795",
+        "jobkorea:50418981",
+        "jobkorea:50442219",
+        "krafton:8836426002",
+        "jobkorea:50394136",
+        "jobkorea:50446317",
+        "jobkorea:50441614",
+        "jobkorea:50457086",
+        "jobkorea:50458008",
+        "jobkorea:50459404",
+        "jobkorea:50459972",
+        "jobkorea:50474508",
+        "jobkorea:50482093",
+        "jobkorea:50460429",
+        "jobkorea:50484545",
+        "jobkorea:50452134",
+        "jobkorea:50504435",
+        "jobkorea:50507615",
+        "jobkorea:50509500",
+        "jobkorea:50520220",
+        "jobkorea:50523082",
+        "jobkorea:50527716",
+        "jobkorea:50527885",
+        "kakao:P-14559",
+        "kakao:P-14558",
+        "kakao:P-14581",
+        "global-0013",
+        "global-0030",
+        "global-0039",
+        "global-0038",
+        "global-0040",
+        "global-0046",
+        "global-0047",
+        "global-0048",
+        "global-0052",
+        "global-0053",
+        "global-0054",
+        "global-0065",
+        "global-0066",
+        "global-0067",
+        "global-0068",
+        "global-0069",
+        "global-0077",
+        "global-0078",
+        "global-0079",
+        "global-0080",
+        "global-0081",
+        "global-0082",
+        "global-0083",
+        "global-0084",
+        "global-0085",
+        "global-0086",
+        "global-0087",
+        "global-0088",
+        "global-0089",
+        "global-0090",
+        "global-0091",
+        "global-0092",
+        "global-0095",
+        "global-0096",
+        "global-0097",
+        "wevity:111800-ai-play-content",
+        "wevity:111713-korea-culture-ai-video-12th",
+        "wevity:112021-vivid-replay",
+        "wevity:111222-nexmuse-ai-mv-2027",
+        "wevity:112295-busan-future-job-ai-video",
+        "wevity:112285-sejongcyber-ai-bulssi",
+        "wevity:112319-scene-ai-shortdrama",
+        "wevity:112277-saaskr-ai-webgame-awards",
+        "wevity:112299-national-pilot-city-ai-idea",
+        "wevity:112528-ai-video-china",
+        "wevity:112508-siadaff-ai-ad-film",
+        "wevity:112505-ai-seoul-content",
+        "ko-0043",
+        "wevity:112632-rayple-ai-content",
+        "wevity:112627-seonbom-ai-expo",
+        "wevity:112616-gb-social-ai-musicvideo",
+        "wevity:112660-maekyung-aladdinx-ai-startup",
+        "wevity:112685-dermadry-ai-video-ad",
+        "wevity:112682-kvic-startup-wings-ai-video",
+        "wevity:112675-aigameart-festa-digitalart",
+        "wevity:112705-next-geumsan-ai-hackathon",
+        "wevity:112736-zenprep-ai-marketing",
+        "wevity:112696-cube-ai-drug-design",
+        "wevity:112695-snu-anchor-drone-challenge",
+        "wevity:112698-gling-xmas-scenario",
+        "wevity:112742-sme-shortform-video",
+        "wevity:112766-communityversity-ai-contest",
+        "wevity:112711-marine-safety-mileage-app-contest",
+        "wevity:112785-bomnalen-ai-taste-contest",
+        "wevity:112723-adobaro-ai-shortform-contest",
+        "wevity:112771-jardin-matcha-shortform-contest",
+        "wevity:112805-cheonan-ai-basic-society-idea",
+        "wevity:112817-aidea-awards",
+        "wevity:112815-nuclear-ai-bootcamp",
+        "wevity:112853-musinsa-studio-ai-film",
+        "ko-0001",
+        "ko-0049",
+        "kaggle:generalist-gaming-agent",
+        "kaggle:physical-engineerings-last-exam",
+        "kaggle:enveda-CASMI26-molecule-id-mass-spectra",
+        "kaggle:nfl-big-data-bowl-2027",
+        "kaggle:the-pokemon-company-ptcg-ai-battle-challenge-playground",
+        "kaggle:name-that-llm",
+        "kaggle:google-verifiable-quantum-circuit-compilation",
+        "kaggle:santa-2026",
+        "kaggle:squares-in-squares",
+        "kaggle:playground-series-s6e12",
+        "kaggle:5-day-ai-evaluation-intensive-course-with-google",
+        "global-0056",
+        "global-0057",
+        "global-0058",
+        "global-0059",
+        "global-0071",
+        "global-0072",
+        "global-0073",
+        "global-0074",
+        "global-0075",
+        "global-0098",
+        "ko-0050",
+        "ko-0055",
+        "ko-0058",
+        "ko-0051",
+        "global-0076",
+        "global-0062",
+        "ko-0002",
+        "ko-0014"
+      ],
+      "sources": [
+        {
+          "id": "queue-coldscan",
+          "method": "fetch",
+          "pages": 0,
+          "result": "queue/2026-12-12.json 3후보 소비(삭제 완료·_ledger 유지): 채택 1(위비티 112816 진도신비의바닷길축제 AI 창작 노래 영상 공모전)·미채택 2(devpost 32378 잔여 13시간 실질 참여 불가·32239 SpyHack 12-12 마감 종결)"
+        },
+        {
+          "id": "wevity-fetch",
+          "method": "fetch",
+          "pages": 0,
+          "result": "gp1-15 개별 파싱 225건(15/p) + 전수 스윕 130p·1,950ix(120p 기준 1,800ix). 신규 채택 1(112816)·미채택 1(112818 AI 온이음 DREAM 챌린지 — 참여 고등학생 한정)·upcoming→open 3(112066·112589·112755)·12-13 마감 6건 전부 D-1 마감임박 생존"
+        },
+        {
+          "id": "devpost-api",
+          "method": "fetch",
+          "pages": 0,
+          "result": "open 59건(8p)·upcoming 18건(2p). 종결 1(global-0051 Relate open 이탈+메인 ended 투표 단계)·생존 34+upcoming 1(global-0067 4h left·global-0081 10h left 잔존)·미추적 전수 감사 신규 채택 4(HETIC AI Agents 0099·305 CodeFest 0100·AccessED Hacks 0101·Hack4Service 0102)·미채택 12(Teens in AI 18세 미만·HackOut/hack::peel/Westlake 고교·Inceptrix 뱅갈루루 오프라인·CSAI US 한정·Perceive 비AI·ECWoC 오픈소스 프로그램·AI Sprouts TBD·InnovateHER 마감임박 비현금 등)"
+        },
+        {
+          "id": "daker-api",
+          "method": "fetch",
+          "pages": 0,
+          "result": "25건(published 2건 전부 기추적: 월간 해커톤·KIC judging) — 신규 0"
+        },
+        {
+          "id": "hn-algolia-hiring",
+          "method": "fetch",
+          "pages": 0,
+          "result": "nbHits 516 · 최신 12월 스레드 50716606(월중 재파싱 12-15 예정) — 신규 0"
+        },
+        {
+          "id": "kaggle-api",
+          "method": "fetch",
+          "pages": 0,
+          "result": "22건(2p) — 기추적 11건 전부 생존·비-Getting Started 미추적 0"
+        },
+        {
+          "id": "signal-feeds",
+          "method": "fetch",
+          "pages": 0,
+          "result": "devto 2아티클(템플릿/사내 해커톤)·vercel 101·supabase 458·cloudflare 22 — 신규 해커톤 신호 0"
+        },
+        {
+          "id": "gnews",
+          "method": "fetch",
+          "pages": 0,
+          "result": "REPL fetch 정상(kr-1 33KB/0건·kr-5 106KB/최근 3건 전부 보도·과거 세미나·en-meetup 98KB/0건) — 신규 0"
+        },
+        {
+          "id": "jobkorea-mobile",
+          "method": "fetch",
+          "pages": 0,
+          "result": "m검색 '사전과제' p1-p4(total 715·30/p·스냬최대 50528533) + '바이브코딩' p1-p2(total 169). 신규 50528533(오픈갤러리 AX 개발자 — 사전 질문+시연, 과제 없음)·바이브코딩 4건(SI/강사, 과제 없음) 미채택. 종결 2(클라우드네트웍스 50465380·50465374 m GI_Read '접수가 마감되었습니다'). 12-13 마감 3건(50418981·50459404·50452134) 전부 '오늘마감' 생존"
+        },
+        {
+          "id": "greeting-ats",
+          "method": "fetch",
+          "pages": 0,
+          "result": "무신사 107건([AI Agent 전형] 2건 생존·제3공고 없음)·컬리 70건(213543 결제 FE 생존)"
+        },
+        {
+          "id": "meetup-com",
+          "method": "fetch",
+          "pages": 0,
+          "result": "ko-0056·ko-0057 SSR status=PAST(12-12 개최 종료) 2건 종결 확정"
+        },
+        {
+          "id": "onoffmix-events",
+          "method": "fetch+browser",
+          "pages": 1,
+          "result": "ko-0053(354488) 온오프믹스 '참여 신청이 마감되었습니다' + hackon.kr/e/d0c8a7e5 '끝남 · 10/26-12/12 · 끝난 대회입니다 · 39개 작품' 종결 확정"
+        },
+        {
+          "id": "wanted",
+          "method": "browser+api",
+          "pages": 2,
+          "result": "'사전과제' 9건(추적 wd381276·wd390319 API active 생존 + 국책과제 7건) · 'AI 과제' 비-R&D 11건 API 전수 확인 결과 사전과제 0건"
+        },
+        {
+          "id": "jumpit",
+          "method": "browser",
+          "pages": 1,
+          "result": "'사전과제' 80건 상위 전부 기술스택/정부과제 노이즈 — 변동 없음"
+        },
+        {
+          "id": "kakao-careers",
+          "method": "browser",
+          "pages": 11,
+          "result": "테크 9공고 중 미검증 6공고 전수 상세 실측 — 신규 3건 채택(P-14402 Multimodal LLM 경력·P-14276 Data Analytics 과제전형·P-14595 Multimodal Application 인턴), 3건 미채택(P-14324·P-14519·P-14593 과제 없음). 기추적 3건(P-14559·P-14558·P-14581) 리스트 생존"
+        },
+        {
+          "id": "oliveyoung-careers",
+          "method": "browser",
+          "pages": 1,
+          "result": "career.oliveyoung.com/ko/apply — AI 과제 전형 재개 없음(일반 AI/ML·개발 공고만)"
+        },
+        {
+          "id": "dorahacks",
+          "method": "browser",
+          "pages": 1,
+          "result": "overdue global-0076(T3 Build+Scale Grant) 상세 실측 — 11 days left(12-25 마감) 생존"
+        },
+        {
+          "id": "encode-club",
+          "method": "browser",
+          "pages": 3,
+          "result": "/programmes Active Programmes 카드에 FLUX: In Production 잔존(Past & Archived 미편입) — 생존 유지"
+        },
+        {
+          "id": "zindi-competitions",
+          "method": "browser",
+          "pages": 1,
+          "result": "Open Challenges 10종 전부 기추적 생존(global-0056·0072~0075 1 day left 마감임박 생존·global-0071 6 days to launch upcoming 유지)"
+        },
+        {
+          "id": "thinkyou",
+          "method": "browser",
+          "pages": 4,
+          "result": "추적 4건 상세 실측 — ko-0050(12-13 마감임박 생존)·ko-0055(12-14 마감임박 생존)·ko-0058(12-15 마감임박 생존)·ko-0051(12-14 개시 접수예정 유지)"
+        },
+        {
+          "id": "overdue-revisit",
+          "method": "fetch+browser",
+          "pages": 0,
+          "result": "2026-12-13 기준 초과 postings 7건(list_covered 7) + events 17건(detail 3·list_covered 14) 전량 관측 해소 + news.json 최근 3일 교차 점검(추적 기업 정책 뉴스 0건) + krafton Greenhouse API 생존 확인"
+        }
+      ],
+      "notes": "12-13(일) 정상 런(03:00 KST 1차 트리거 성공 · 일상 T0+T1). 신규 8(공고 3·이벤트 5)·종결 6(공고 2·이벤트 4)·갱신 3(위비티 upcoming→open 3건). 특이 ①카카오 테크 잔여 6공고 전수 상세 검증으로 사전과제 공고 3종 추가 채택(P-14402 Multimodal LLM 경력·P-14276 Data Analytics 과제전형·P-14595 Multimodal Application 인턴 — 카카오 사전과제 공고 총 6종 확보) ②클라우드네트웍스 잡코리아 상시공고 2종(50465380·50465374) m GI_Read '접수가 마감되었습니다' 종결 ③12-13 종결 batch 실측 결과: 위비티 6건(112021·112343·112505·112616·112675·112705 D-1 마감임박)·잡코리아 3건(50418981·50459404·50452134 오늘마감)·씽유 ko-0050(마감임박)·zindi global-0056(1 day left) 전부 마감 당일 생존 규칙으로 12-14 종결 이월 ④12-12 마감분 4건 종결 확정: Relate(global-0051 devpost open 이탈+ended)·meetup ko-0056/ko-0057(SSR status=PAST)·HACK:ON ko-0053(온오프믹스 신청마감+hackon.kr '끝난 대회입니다') ⑤devpost open 미추적 전수 감사에서 4건 신규 채택(HETIC AI Agents 1,000 EUR 0099·305 CodeFest Session B 0100·AccessED Hacks 225달러 0101·Hack4Service 35달러 0102) ⑥queue/2026-12-12.json 3후보 소비(채택 1 진도신비의바닷길축제 112816·미채택 2) ⑦위비티 upcoming→open 3건 전환(112066·112589·112755, 112755 apply_deadline 개시일 오기 정정) ⑧잡코리아 m검색 total 722→715·스냬최대 50528533 갱신(오픈갤러리 AX 개발자는 사전 질문+시연으로 과제 없음 미채택). 방문 25/80(카카오 11·씽유 4·encodeclub 3·원티드 2·점핏 1·올리브영 1·dorahacks 1·zindi 1·hackon 1) · checked 144 · CANARY 7/7 OK(위비티 15/p·1,800ix@120p/1,950ix@130p·devpost 59·daker 25·잡코리아 715·30/p·HN 516) · 실패 소스 없음. 다음 런(12-14 월) 우선순위: ① 12-13 마감 대규모 종결 batch(최대 11건) — 위비티 112021·112343(VIVID 대표/중복 동시 확인)·112505·112616·112675·112705(gp1-15 이탈/D+0) · 잡코리아 50418981·50459404·50452134(m '마감') · 씽유 ko-0050('마감') · zindi global-0056(Open 이탈/Past 편입) ② 12-14 마감 당일 생존/12-15 종결 대비 — 펜타시큐리티 50172427·위비티 112299·112627·112695·씽유 ko-0055·zindi global-0072~0075 ③ 12-14 개시 upcoming→open 2건 확인 — 위비티 112853 무신사 AI 필름 · 씽유 ko-0051 AMT 크리스마스 ④ devpost 연장 잔존 최종 확인 — Dev Winter(0067 4h left)·BUILD 4 ALL(0081 10h left) 이탈 종결 + FLUX(0062) encodeclub Ended 편입 확인 ⑤ 12-15 마감 대비 — 칼로클립 ko-0058·112632 RAYPLE·112711 해양안전·global-0040 QNX·global-0048 Silicon Valley·kaggle enveda-CASMI26 ⑥ HN 12월 스레드(50716606) 월중 재파싱(12-15경) · global-0071 Green Rising 개시 12-18 ⑦ 잡코리아 스냬최대 50528533 기준 · 상시 감시(매경 112660·고투엑스 50446317·컬리 50520220·올리브영·무신사 제3공고).",
+      "summary": "+3공고 +5이벤트 · 정책변경 0 · 상태변경 9 · 마감변경 1 · 중복병합 0"
     }
   ]
 }
