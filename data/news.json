@@ -27,13 +27,13 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pV3dWN1AyUnJ6N3czaUcyLVM3RUtnZ3pCZUlLTDJLVkZqclljTVFTLUx4NXpYNGphYUZDcHJUbDBzSlk5U2gxNnRySXo4UU9JbHl0Sy1UOFJBempIM29TUU1ETl9QeUJ6a1FzSA?oc=5"
   },
   {
-    "id": "news-feed-df3d0024e4",
+    "id": "news-feed-223ab9a9fe",
     "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "현대위아, 임직원 대상 AI 해커톤 개최…업무 혁신 나서",
+    "tag": "정책",
+    "content": "현대위아, 임직원 AI 해커톤 개최…업무 혁신 과제 발굴",
     "date": "2026-12-10",
-    "source": "매일일보",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80VVdiQTZQYmZWSlQzSW5CeTBTeW96VEQ4MFIxRGFtREo5MGZhaExzRUxPQklhRk0wOXR0R0xpd2xUN21Kc0FKTElHWGtZT0pmS0lLYmFWNzUwMnJ1bzV5Nl80Q2s?oc=5"
+    "source": "로이슈",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FNzRtdUZSVUVmcTBaUXo3Z1dCMjM5Rm1ZY0k5R1N6STJoZ0JFR3dfbU9NTzRIZXlQeDlaM1dsRS1aYjdSQkgwaVFIT2FqZ3FjSl9PeW1XLVUwSHhoS0ZWRTFKRnBHbTExNjZTbzZ2MkQ1Y2NpTEllbHpR?oc=5"
   },
   {
     "id": "news-feed-3af2e6afc8",
@@ -43,6 +43,15 @@
     "date": "2026-12-10",
     "source": "CIO",
     "url": "https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html"
+  },
+  {
+    "id": "news-feed-effe8e0d9b",
+    "topic": "네이버",
+    "tag": "업계",
+    "content": "한국외대, 네이버클라우드와 ‘AI 바이브코딩 경진대회’ 개최",
+    "date": "2026-12-10",
+    "source": "이뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGc2kwUXF5SE94UHpSOVM4dmwtb3hyeGx6ejB5X1dyVjVjMDlUVUV2VXVaeXhLUGRRS3RRZkc0RVdYVlIwamlXZUp3OXdKN3d5WXY0MGozRU1oaWpZNHRxNzc0YjIxSURpX1NfdVcwRUjSAXRBVV95cUxQWEFSNG5Dajd4NmhKSm1HcTlRbl9oUWRtY213bWZHbU1KTDZwRnlheE9pOFpCYi1qN2h4c0JtUi1TSTlfamg3c2ZiR3Y0eDFjcWlwZkViVzZOS3RYWFcxdEY0MmpYVUc2SkNEcEVIQ2ttTDBsTw?oc=5"
   },
   {
     "id": "news-feed-689b90c0d3",
@@ -106,15 +115,6 @@
     "date": "2026-12-07",
     "source": "아시아경제",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42TXFwQTlQVWJ2N2tFQjRLNGh3alAtYmJ4N0RVWGpKSlpNOU55UkZ3OVczaWlYWm41cjliNV81RnNXTWNRcjhSNE5ZMEc1d19md0doY0Q0eFdHQV8tc2pPdw?oc=5"
-  },
-  {
-    "id": "news-feed-118a7be406",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "AI 코딩 에이전트 사용량부터 리셋 시점까지 한눈에…트라피스트, 로컬 기반 무료 모니터링 도구 ‘에이전트캣’ 공개",
-    "date": "2026-12-05",
-    "source": "인공지능신문",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjM2pUZmdYZFdqSWV4emhFdUtXWUVnbDZvbGpLUnFpQWhSMk1pOU1kTVJjUjdHUTY0aWNSSmVMUTdkWEx0LVVJUzNKcUh6Rm5scy1lQWtINGRTYUhSUW9oTkpXZ1J2MVU?oc=5"
   },
   {
     "id": "news-feed-6a46874ad8",
