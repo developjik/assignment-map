@@ -726,7 +726,7 @@
     "note": "잡코리아 신규 상세 UI 본문 미렌더링으로 원문 확인 불가",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -851,7 +851,7 @@
     "note": "본문 미렌더링",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -973,7 +973,7 @@
     "note": "신입 공고(50232251) 형제 공고 — 동일 사전과제 전형. AI 정책 언급 없음",
     "first_seen": "2026-10-25",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -1590,7 +1590,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시) — 동일 전형 보일러플레이트",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1624,7 +1624,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1704,7 +1704,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1738,7 +1738,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1776,7 +1776,7 @@
     "note": "잡코리아 '바이브코딩' 검색 히트 — 전형절차 자체 과제 단계는 없으나 AI 산출물 포트폴리오 제출이 지원 필수요건",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1857,7 +1857,7 @@
     "note": "잡코리아 '사전과제' 검색 히트 — 정규직 개발직군 기준 채택, NC 단기계약 아티스트군(11-08 노이즈 판정)과 구분",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -2267,7 +2267,7 @@
     "note": "상시 지원(우수 인재 확보 시 조기 마감). 국내 대기업 계열에서 AI Agent 활용이 전형의 핵심인 'AI Agent 전형' 공식 명명 첫 실측",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2303,7 +2303,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2343,7 +2343,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2378,7 +2378,7 @@
     "note": "AI 언급 없음(unspecified). 비개발 직군이나 룩캐스트 패션디자인 선례에 따른 과제전형 수집",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2413,7 +2413,7 @@
     "note": "AI 언급 없음(unspecified)",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2450,7 +2450,7 @@
     "note": "원티드 '사전과제' 검색 신규 발견(11-21 미노출). 디자인 과제 전형 — 스튜디오리코·아이아이컴바인드(11-21)와 동일 계열",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2486,7 +2486,7 @@
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -2527,24 +2527,30 @@
     "policy_raw": "AI 언급 없음",
     "evidence": [
       {
-        "quote": "잡코리아 상세(2026-11-24, GI_Read/50418981 iframe): '* 2차 면접 시 사전과제 및 PT 발표 진행' — 접수기간 2026-11-23(월)~12-13(일)",
-        "field": "assignment"
+        "quote": "www GI_Read 실측(2026-12-14, gno 50418981): 접수기간·방법 '마감되었습니다. 시작일 2026.12.11(금) 마감일 2026.12.13(일)' + m검색 p1-p4 이탈(m 상단 캐시만 '오늘마감' 잔존) — ㈜러쉬코리아 샵 디자이너 마감 종결",
+        "field": "status"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50418981",
     "deadline": "2026-12-13",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "m검색 '사전과제' 18시간 전 등록 신규",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-24",
-    "last_checked": "2026-12-13",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-24",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-14",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -2792,7 +2798,7 @@
     "note": "50251589(11-26 마감)의 재등록 — gno 교체로 마감 2개월 연장, 종결된 구 공고 대체",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2847,7 +2853,7 @@
     "note": "seed-kr-03 재방문 실측 — 크래프톤 AI Research Div. 과제 전형형 공고(커리어피크 2026-10-29 분석: WAM 2건·Specialized·Generalist가 과제 전형형). 현재 활성은 Specialized Model 인턴뿐(AI Agent Engineer·World Action Models 2건·Generalist Agent는 Greenhouse error=종료). 코테 없이 과제 전형으로 대체하는 국내 게임 대기업 AI 연구 조직 사례",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2883,7 +2889,7 @@
     "note": "m검색 '사전과제' 재노출(기판정 없음 확인) — 커머스 유니콘 에이블리, 영업직 사전과제 전형",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2921,7 +2927,7 @@
     "note": "m검색 '바이브코딩' 11-27 등록 D-15 — 매경×고투엑스 경진대회 연계 채용. 기존 인턴빌더 공고 50399595(2027-01-18)와 별개 포지션·별개 마감(제목 토큰 포함관계 아님 — dedupe 비병합). 파이널 실무 전형 2027-03-12 매일경제 대강당(3시간 현장 앱 제작)",
     "first_seen": "2026-11-29",
     "last_seen": "2026-12-05",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -2968,7 +2974,7 @@
     "note": "m검색 '바이브코딩' 발굴 — AI 제약 포트폴리오 필수 제출(사전과제성). 같은 키워드의 이트라이브(AI 결과물 명시 '권유'·인적성 전형)·흰곰 FE/BE·티엔블루는 과제 전형 부재로 미채택",
     "first_seen": "2026-11-29",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3009,7 +3015,7 @@
     "note": "m검색 '사전과제' 10시간 전 등록(D-59). 코스닥 상장 의료기기·헬스케어(EMR) 기업 — 사전과제가 AI 활용 방식 자체를 평가하는 required급 정책, 'AI 과제' 채용 확산 패턴의 신규 사례",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3052,7 +3058,7 @@
     "note": "m검색 '사전과제' 8시간 전 등록(D-30). 경기 성남 분당·재택근무 가능. AI 직무+사전과제 → krafton:8836426002 판정 관례 적용",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3077,24 +3083,30 @@
     "policy_raw": "사전과제 전형 존재(서류 합격자 대상), AI 언급 없음",
     "evidence": [
       {
-        "quote": "잡코리아 GI_Read_Comt_Ifrm(2026-12-02, 50459404): '전형절차 ㆍ서류전형 > 사전 과제 > 1차면접(기업문화적합도 검사) > 2차면접 > 최종합격' + '사전과제 서류 전형 합격 후 사전과제가 진행됩니다'",
-        "field": "assignment"
+        "quote": "m GI_Read 실측(2026-12-14, gno 50459404): '마감 · ~12/13(일) 마감 · 접수가 마감되었습니다' + m검색 p1-p4 이탈 — ㈜문피아 웹툰 PD 마감 종결",
+        "field": "status"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50459404",
     "deadline": "2026-12-13",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "m검색 '사전과제' 19시간 전 등록(D-11). 11-30 종결된 문피아 50328375와 별개 신규 공고(웹툰 PD 직무)",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
-    "last_checked": "2026-12-13",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-12-02",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-14",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ],
     "duplicates": [
@@ -3234,7 +3246,7 @@
     "note": "m검색 '사전과제'+'바이브코딩' 교차 노출 18시간 전 등록(D-29). 구 gno 50359571(재공고, 마감일 11-30 마감 실측)의 재등록 — 별개 gno 신규 채택",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3272,7 +3284,7 @@
     "status": "open",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -3307,7 +3319,7 @@
     "note": "m검색 '사전과제' 신규 gno(스냅 최대 50474508 초과) — SOOP 연속 채용 5건째(과거 4건 전원 종결), 넷마블 보안직군과 동일한 조건형 사전과제 문구",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -3535,7 +3547,7 @@
     "note": "잡코리아 m검색 'AI Product Owner' 히트 — 포트폴리오·경력기술서 필수 제출(사전과제성). 경력 5년 해석(서비스 기획·PM)은 잉카인터넷 50441614와 같은 판단 이슈. 2026-12-08 Assignment Ops 후보 분류 스윕에서 채택",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3577,7 +3589,7 @@
     "note": "잡코리아 m검색 'AI Product Owner' 히트 — AI 에이전트 구축·출시 경험 필수 + 포트폴리오 제출(사전과제성). 2026-12-08 Assignment Ops 후보 분류 스윕에서 채택",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3602,24 +3614,30 @@
     "policy_raw": "AI 언급 없음",
     "evidence": [
       {
-        "quote": "GI_Read_Comt_Ifrm 본문(2026-12-09): 채용절차 — LIVE(비대면) 면접으로 진행될 수도 있습니다. 실무진 면접 전 사전 과제/테스트가 있을 수 있습니다 · 접수기간 2026년 12월 13일까지 — 사전 과제/테스트 조건부 명시, AI 정책 언급 없음",
-        "field": "assignment+deadline"
+        "quote": "m/www GI_Read 실측(2026-12-14, gno 50452134): m 상단 '마감' + www '마감되었습니다. 시작일 2026.11.30(월) 마감일 2026.12.13(일)' + m검색 p1-p4 이탈 — 숲(SOOP) AI 기반 개인화 추천 시스템 엔지니어 마감 종결",
+        "field": "status"
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50452134",
     "deadline": "2026-12-13",
-    "status": "open",
+    "status": "closed",
     "review": "confirmed",
     "note": "m검색 p1-p4 확장 스윕에서 기추적 제목과 같은 신규 노출(gno 무관 경로) — 구 50293498(마감 11-15 종결) 재등록, 매처 그림화·신규 gno 대표행 승격 전제(문피아·오로라월드 선례). assignment_type은 구행 분류 상속(사전 과제/테스트 조건부 → unknown)",
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
-    "last_checked": "2026-12-13",
-    "check_cadence": "daily",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-12-09",
         "event": "created",
         "ai_policy": "unspecified"
+      },
+      {
+        "date": "2026-12-14",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ],
     "duplicates": [
@@ -3652,7 +3670,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냅최대(50499830) 신규 — 구 50425293([11-12월] 12-06 종결)의 월 표기 갱신 재등록, 매처 자동 그림화·신규 gno 승격 전제",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -3691,7 +3709,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대 신규(13시간 전 등록급). 컬리 그리팅 ATS 아닌 잡코리아 게시 — AI과제 단계 명시로 required 판정",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3727,7 +3745,7 @@
     "note": "m검색 p1-p4 확장 스윕 gno>스냬최대(50507615) 신규 2건 중 정규직 채택분 — 동시 발견 단기계약직 HR 50509309는 NC 아티스트 단기계약 조건부 미채택 선례 계열로 불채택",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3763,7 +3781,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대(50509500) 신규 4건 중 유일 채택 — 잡코리아 GI_Read_Comt_Ifrm이 Next.js 셸(본문 없음)이라 잡코리아 렌더 후 요약만 확인, 본문은 컬리 그리팅 ATS(213543) SSR fetch로 실측. 나머지 신규 3건(슈프리마 공시 50520507·아워홈 안전관리 50520537/50520569)은 사전과제 무관 노이즈",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3799,7 +3817,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대(50520569) 신규 4건 중 채택 1 — AION2 배경 컨셉 아티스트(정규직). 동일 신규 중 50523220 NC 단기계약직 Recruiting Coordinator는 단기계약직 미채택(NC 판정 규칙)",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3835,7 +3853,7 @@
     "note": "m검색 신규 SOOP 2건 연속 채용(기추적 50452134·50482093에 이어 5·6번째) — 같은 사전과제 보일러플레이트",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -3871,7 +3889,7 @@
     "note": "m검색 신규 SOOP — 보안 직군(침해예방 중심 정보보호 운영 체계 구축)",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "daily",
     "history": [
       {
@@ -3907,7 +3925,7 @@
     "note": "kakao-careers T2 첫 채택 — 카카오 자체 ATS 지원프로세스에 사전과제 명시. seed-kr-13 no_hiring 표기 이후 첫 카카오 사전과제 공고 확인",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3943,7 +3961,7 @@
     "note": "P-14559 형제 공고 — 동일 사전과제 전형",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3979,7 +3997,7 @@
     "note": "P-14558·P-14559와 동일 전형의 LLM 계열 3종 — 나머지 테크 공고(Multimodal·Data Scientist·인턴 2·AI Research Search&Agent·Data Analytics)는 상세 미검증(다음 T2 여지)",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4015,7 +4033,7 @@
     "note": "12-12 런 다음 우선순위(카카오 테크 잔여 6공고 상세 전수 검증) 채택 1/3 — 멀티모달 Kanana 모델 연구개발 정규직",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4051,7 +4069,7 @@
     "note": "카카오 테크 잔여 6공고 상세 전수 검증 채택 2/3 — 제품분석엔지니어링팀 데이터 분석 엔지니어 정규직(독립 과제 전형 단계)",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4087,11 +4105,804 @@
     "note": "카카오 테크 잔여 6공고 상세 전수 검증 채택 3/3 — 멀티모달 LLM/VLM·RLCD 연구 인턴(필수 사전과제 명시). 잔여 3공고(P-14324 Data Scientist·P-14519 Search&Agent·P-14593 Foundation Model 인턴)는 과제 단계 없어 미채택",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-13",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-243220",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "커머스 iOS 개발자 (iOS Developer)",
+    "positions": [
+      "mobile"
+    ],
+    "positions_raw": "커머스 iOS 개발자 (iOS Developer) — 정규직(수습 3개월)·경력 5년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 > 사전과제 > 1차 직무적합성 인터뷰 > 2차 종합 인터뷰 > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 사전과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/243220): '합류 여정: 지원서 제출 > 사전과제 > 1차 직무적합성 인터뷰 > 2차 종합 인터뷰 > 처우 협의 > 최종 합격' · '*과제: 생성형 AI를 활용하는 사전과제가 진행됩니다.' — 테크/개발·경력 5년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/243220",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-170984",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "커머스 백엔드 개발자 (상품/주문/회원/파트너)",
+    "positions": [
+      "backend"
+    ],
+    "positions_raw": "커머스 백엔드 개발자 (상품/주문/회원/파트너) — 정규직(수습 3개월)·경력 5~12년·서울 강남구 역삼",
+    "assignment_type": "assignment",
+    "process_raw": "지원서 제출 > 인터뷰 프로세스(생성형 AI 활용 과제전형 포함) > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 과제전형(사전과제 또는 코딩테스트)",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/170984): '* 생성형 AI를 활용하는 과제전형(사전과제 또는 코딩테스트)이 진행됩니다.' · '지원서 제출 > 인터뷰 프로세스(*상세 하단 참고) > 처우 협의 > 최종 합격' — 테크/개발·경력 5~12년·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/170984",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-198009",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "핀테크 백엔드 개발자 (결제)",
+    "positions": [
+      "backend"
+    ],
+    "positions_raw": "핀테크 백엔드 개발자 (결제) — 정규직(수습 3개월)·경력 8년 이상·서울 강남구 역삼",
+    "assignment_type": "assignment",
+    "process_raw": "지원서 제출 > 인터뷰 프로세스(생성형 AI 활용 과제전형 포함) > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 과제전형(사전과제 또는 코딩테스트)",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/198009): '* 생성형 AI를 활용하는 과제전형(사전과제 또는 코딩테스트)이 진행됩니다.' · '지원서 제출 > 인터뷰 프로세스(*상세 하단 참고) > 처우 협의 > 최종 합격' — 테크/개발·경력 8년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/198009",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-248029",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "핀테크 백엔드 개발자 (정산)",
+    "positions": [
+      "backend"
+    ],
+    "positions_raw": "핀테크 백엔드 개발자 (정산) — 정규직(수습 3개월)·경력 7년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/248029): '합류 여정: 지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격' · '직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' — 테크/개발·경력 7년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/248029",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-245870",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "QA 엔지니어 (커머스/물류)",
+    "positions": [
+      "qa"
+    ],
+    "positions_raw": "QA 엔지니어 (커머스/물류) — 정규직(수습 3개월)·경력 5년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 직무적합성 인터뷰(생성형 AI 활용 사전과제) → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/245870): '*직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다.' · 'AI를 활용한 QA 방식을 실무에 정착' — 테크/QA·경력 5년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/245870",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-241537",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "IT 네트워크 엔지니어",
+    "positions": [
+      "devops",
+      "security"
+    ],
+    "positions_raw": "IT 네트워크 엔지니어 — 정규직(수습 3개월)·경력 10년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/241537): '합류 여정: 지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 종합 인터뷰 → 처우 협의 → 최종 합격' · '직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' — 인프라·경력 10년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/241537",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-233233",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "Product Manager (그로스 제품)",
+    "positions": [
+      "pm"
+    ],
+    "positions_raw": "Product Manager (그로스 제품) — 정규직(수습 3개월)·경력 7년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 직무적합성 인터뷰(생성형 AI 활용 사전과제) → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/233233): '*직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다.' — 테크/프로덕트 매니지먼트·경력 7년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/233233",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-245372",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "광고 PM(Product Manager)",
+    "positions": [
+      "pm"
+    ],
+    "positions_raw": "광고 PM(Product Manager) — 정규직(수습 3개월)·경력 7년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 직무적합성 인터뷰(생성형 AI 활용 사전과제) → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/245372): '*직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' — 커머스/프로덕트 매니지먼트·경력 7년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/245372",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-233276",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "커머스 Product Manager (상품)",
+    "positions": [
+      "pm"
+    ],
+    "positions_raw": "커머스 Product Manager (상품) — 정규직(수습 3개월)·경력 5년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 직무적합성 인터뷰(생성형 AI 활용 사전과제) → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/233276): '*직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다.' — 테크/프로덕트 매니지먼트·경력 5년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/233276",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-242155",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "커머스 Product Manager (패션·뷰티)",
+    "positions": [
+      "pm"
+    ],
+    "positions_raw": "커머스 Product Manager (패션·뷰티) — 정규직(수습 3개월)·경력 7년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 직무적합성 인터뷰(생성형 AI 활용 사전과제) → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/242155): '*직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다.' — 테크/프로덕트 매니지먼트·경력 7년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/242155",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-242524",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "커머스 Product Manager (프로모션)",
+    "positions": [
+      "pm"
+    ],
+    "positions_raw": "커머스 Product Manager (프로모션) — 정규직(수습 3개월)·경력 7년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 직무적합성 인터뷰(생성형 AI 활용 사전과제) → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/242524): '*직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다.' — 테크/프로덕트 매니지먼트·경력 7년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/242524",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-230124",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "개인정보보호 담당자",
+    "positions": [
+      "security"
+    ],
+    "positions_raw": "개인정보보호 담당자 — 정규직(수습 3개월)·경력 6년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "서류접수 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/230124): '합류 여정: 서류접수 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우협의 → 최종 합격' · '직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' — 테크/보안·경력 6년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/230124",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-232314",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "네트워크 보안 솔루션 운영 담당자",
+    "positions": [
+      "security"
+    ],
+    "positions_raw": "네트워크 보안 솔루션 운영 담당자 — 정규직(수습 3개월)·경력 6년 이상·서울 강남구 역삼",
+    "assignment_type": "assignment",
+    "process_raw": "지원서 제출 → 직무적합성 인터뷰(생성형 AI 활용 과제) → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/232314): '직무적합성 인터뷰: 생성형 AI를 활용하는 과제가 함께 진행됩니다.' — 테크/보안·경력 6년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/232314",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-248052",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "레드팀(모의해킹 및 취약점 대응) 담당자",
+    "positions": [
+      "security"
+    ],
+    "positions_raw": "레드팀(모의해킹 및 취약점 대응) 담당자 — 정규직(수습 3개월)·경력 10년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/248052): '합류 여정: 지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격' · '직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' — 테크/보안·경력 10년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/248052",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-230127",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "정보보호 정책 담당자",
+    "positions": [
+      "security"
+    ],
+    "positions_raw": "정보보호 정책 담당자 — 정규직(수습 3개월)·경력 8년 이상·서울 강남구 역삼",
+    "assignment_type": "pre_assignment",
+    "process_raw": "서류접수 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 사전 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/230127): '합류 여정: 서류접수 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우협의 → 최종 합격' · '직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' — 테크/보안·경력 8년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/230127",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-229393",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "핀테크 정보보호 담당자",
+    "positions": [
+      "security"
+    ],
+    "positions_raw": "핀테크 정보보호 담당자 — 정규직(수습 3개월)·경력 7년 이상·서울 강남구 역삼",
+    "assignment_type": "assignment",
+    "process_raw": "지원서 제출 → 직무적합성 인터뷰(생성형 AI 활용 과제) → 종합 인터뷰 → 처우 협의 → 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용하는 과제",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/229393): '직무적합성 인터뷰: 생성형 AI를 활용하는 과제가 함께 진행됩니다.' — 테크/보안·경력 7년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/229393",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-216524",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "커머스 시니어 프론트엔드 개발자",
+    "positions": [
+      "frontend"
+    ],
+    "positions_raw": "커머스 시니어 프론트엔드 개발자 — 정규직(수습 3개월)·경력 8년 이상·서울 강남구 역삼",
+    "assignment_type": "coding_test",
+    "process_raw": "지원서 제출 > 1차 직무적합성 인터뷰(생성형 AI 활용 코딩테스트 병행) > 2차 종합 인터뷰 > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 코딩테스트",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/216524): '* 1차 직무적합성 인터뷰에서는 생성형 AI를 활용한 코딩테스트가 함께 진행됩니다.' — 테크/개발·경력 8년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/216524",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-216526",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "커머스 주니어 프론트엔드 개발자",
+    "positions": [
+      "frontend"
+    ],
+    "positions_raw": "커머스 주니어 프론트엔드 개발자 — 정규직(수습 3개월)·경력 4년 이상·서울 강남구 역삼",
+    "assignment_type": "coding_test",
+    "process_raw": "지원서 제출 > 1차 직무적합성 인터뷰(생성형 AI 활용 코딩테스트 병행) > 2차 종합 인터뷰 > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 코딩테스트",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/216526): '* 1차 직무적합성 인터뷰에서는 생성형 AI를 활용한 코딩테스트가 함께 진행됩니다.' — 테크/개발·경력 4년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/216526",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-168026",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "풀필먼트 백엔드 개발자",
+    "positions": [
+      "backend"
+    ],
+    "positions_raw": "풀필먼트 백엔드 개발자 — 정규직(수습 3개월)·경력 5년 이상·서울 강남구 역삼",
+    "assignment_type": "coding_test",
+    "process_raw": "지원서 제출 > 직무적합성 인터뷰(생성형 AI 활용 코딩테스트 병행) > 종합 인터뷰 > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 코딩테스트",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/168026): '* 1차 직무적합성 인터뷰에서는 생성형 AI를 활용한 코딩테스트가 함께 진행됩니다.' — 테크/개발·경력 5년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/168026",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-215236",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "풀필먼트 시니어 프론트엔드 개발자",
+    "positions": [
+      "frontend"
+    ],
+    "positions_raw": "풀필먼트 시니어 프론트엔드 개발자 — 정규직(수습 3개월)·경력 8년 이상·서울 강남구 역삼",
+    "assignment_type": "coding_test",
+    "process_raw": "지원서 제출 > 1차 직무적합성 인터뷰(생성형 AI 활용 코딩테스트 병행) > 2차 종합 인터뷰 > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 코딩테스트",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/215236): '* 1차 직무적합성 인터뷰에서는 생성형 AI를 활용한 코딩테스트가 함께 진행됩니다.' — 테크/개발·경력 8년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/215236",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-215234",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "풀필먼트 주니어 프론트엔드 개발자",
+    "positions": [
+      "frontend"
+    ],
+    "positions_raw": "풀필먼트 주니어 프론트엔드 개발자 — 정규직(수습 3개월)·경력 4년 이상·서울 강남구 역삼",
+    "assignment_type": "coding_test",
+    "process_raw": "지원서 제출 > 1차 직무적합성 인터뷰(생성형 AI 활용 코딩테스트 병행) > 2차 종합 인터뷰 > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "생성형 AI를 활용한 코딩테스트",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-14, /ko/o/215234): '* 1차 직무적합성 인터뷰에서는 생성형 AI를 활용한 코딩테스트가 함께 진행됩니다.' — 테크/개발·경력 4년 이상·정규직·상시",
+        "field": "assignment+policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/215234",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:musinsa-246067",
+    "source": "greeting-ats",
+    "company": "무신사(MUSINSA)",
+    "title": "브랜드 디자이너 (29CM)",
+    "positions": [
+      "design"
+    ],
+    "positions_raw": "브랜드 디자이너 (29CM) — 정규직(수습 3개월)·경력 8년 이상·무신사 성수 오피스",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 - 과제 전형 - 1차 인터뷰 - 2차 인터뷰 - 처우 협의 - 최종합격",
+    "ai_policy": "unspecified",
+    "policy_raw": null,
+    "evidence": [
+      {
+        "quote": "무신사 그리팅 ATS 상세 실측(2026-12-14, /ko/o/246067): '전형 절차 : 서류 전형 - 과제 전형 - 1차 인터뷰 - 2차 인터뷰 - 처우 협의 - 최종합격 · 포지션 특성에 따라 추가 기획 과제가 주어질 수 있습니다.' — 29CM Brand Design·경력 8년 이상·정규직·상시지원",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://musinsa.career.greetinghr.com/ko/o/246067",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "무신사 그리팅 ATS(107건 중 테크·프로덕트·디자인 56건 상세 실측) 명시적 과제 전형 채택 — AI 언급 없음",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-14",
         "event": "created",
         "ai_policy": "unspecified"
       }
