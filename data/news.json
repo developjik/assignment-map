@@ -1,12 +1,57 @@
 [
   {
-    "id": "news-feed-cc8ff8ab54",
-    "topic": "AI 코딩 도구",
+    "id": "news-feed-70a452b99d",
+    "topic": "AI 경진대회",
+    "tag": "업계",
+    "content": "전국민 AI 경진대회 500만 명 참여…인공지능 활용 능력이 새로운 사회 경쟁력으로",
+    "date": "2026-12-14",
+    "source": "얼리어답터뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TMGhDNVBxNnRKTXlrTG1nVjRibkdocWs3Yk92ZEpzVVpMNjdJeEhJT043VUU4b29SVkstMTI3aVVaWHBLNzBIcENB?oc=5"
+  },
+  {
+    "id": "news-feed-0f63150263",
+    "topic": "앤트로픽",
+    "tag": "업계",
+    "content": "앤트로픽 “사회과학 연구서 AI 코딩 에이전트 활용 2배 증가”",
+    "date": "2026-12-14",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Tb0JnWmQ3bEZKa0tyZVdmUkpxRUo2NUhiRE40NHQ0V1M1UThpRzNMZFRfSVNNa0c4NC1HcGVUU2JuQnJvNFNIaXFRZzFWQQ?oc=5"
+  },
+  {
+    "id": "news-feed-428bfa438f",
+    "topic": "구글",
+    "tag": "업계",
+    "content": "“AI 코딩 기업 비용 부담 커졌다”..구글, 제미나이 API 요금 인상",
+    "date": "2026-12-14",
+    "source": "데일리카",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUGcyNUNnQjk1X1lyajU3WjNnMURrOVlNdU84cXlPb3VWbWdLR0RLMTFKWTRTdmdvUkNmYlE2cEtYOURFMk1uWWlkRnplei1zbFJnZ3hEUHJmQ2lyMWllbUtGY3Fubnc0dVJFbmdPazRPQ3ZMUWc?oc=5"
+  },
+  {
+    "id": "news-feed-22206b4331",
+    "topic": "AI 과제 전형",
     "tag": "정책",
-    "content": "AI 코딩 에이전트 보안 강화...코드 변경 주체·승인자 검증, 정책 위반 사전 차단",
-    "date": "2026-12-12",
-    "source": "지티티코리아",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RlhiT1oxRkdFMWp6dEI4eDU1QjliX01YNjRzbC1NX0ZEZVdJM2d2M1ZVaDZhQ1Ztd1Z0UXd4QlJBTEF1S1YyU3J4YzdLa083YkNUelFZTmhkSXY3NGFXeHJWRDJPd21IWHc?oc=5"
+    "content": "AI가 바꾸는 일과 연구, 의료…MS가 꼽은 2027년 AI 과제 7가지",
+    "date": "2026-12-14",
+    "source": "www.cio.com",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOZTFfdEVrQ2xfTXN0TXR4Rzd6czhpT1hyMTlaZzliVHZkcGhIVmlKNk03eXlqXzBEZDVtakNFeF8xQlpCVEFGQzlVMzlIMi1FZUU0b2s5b1d0Y1NzRjA3N21oMjBBZ0doazU3cmFNaXFsV0pSdmZ1QngtWDcxNnlmdkFaMllLcFdyVk9jZmxPdmFkODRfMm9IVTR2RHlVak0xWWQ0T0lDWEktMi1jbnkwOFh2VkpxR3RoTFB3a2t6SmsycGtTUm9CenJPSk1aS3VPRkVES1gyTHlweEhLcUVBZlRza01wVGxwaHUyYWZZOUxQRmVjdTlQMDJ5N2FTMzFOellmUjNMRjEwYTl1SU5DdF9iUTMtVHZ1X2lMcHRZd1BKZ2VsLVcwRlJLNlo0dFNLdWk0QXVYNHBPR04zWlZ5TjNkdXZNQQ?oc=5"
+  },
+  {
+    "id": "news-feed-41fd4b79dd",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "AI 채용, 지원자는 평가 기준을 얼마나 알 수 있나",
+    "date": "2026-12-14",
+    "source": "한국IT산업뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pVjlxVXVjNzZFbXBPTXhiWEJMbGp6bFh0QnVkb05FeHZ2dW1nU0pEWldoUmVMYkZhZms0ZHFqN0trUWw0dURyc1Qxb1prUQ?oc=5"
+  },
+  {
+    "id": "news-feed-38ec804ff2",
+    "topic": "AI 코딩 도구",
+    "tag": "업계",
+    "content": "Show GN: CodeVibe 2.0 - 여러 AI 코딩 에이전트가 함께 개발하고 서로의 코드를 리뷰하는 도구",
+    "date": "2026-12-14",
+    "source": "GeekNews",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jMU9mWUdKa283VlZyNkhtSXlaR3ZabHQ0dnZqYlItY0kwdkRLcnZVWXAyQ3B1MDVnTjZ2SVVIYUtkYm1VTHFXVjZ6NA?oc=5"
   },
   {
     "id": "news-feed-f1983d4468",
@@ -45,15 +90,6 @@
     "url": "https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html"
   },
   {
-    "id": "news-feed-effe8e0d9b",
-    "topic": "네이버",
-    "tag": "업계",
-    "content": "한국외대, 네이버클라우드와 ‘AI 바이브코딩 경진대회’ 개최",
-    "date": "2026-12-10",
-    "source": "이뉴스투데이",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGc2kwUXF5SE94UHpSOVM4dmwtb3hyeGx6ejB5X1dyVjVjMDlUVUV2VXVaeXhLUGRRS3RRZkc0RVdYVlIwamlXZUp3OXdKN3d5WXY0MGozRU1oaWpZNHRxNzc0YjIxSURpX1NfdVcwRUjSAXRBVV95cUxQWEFSNG5Dajd4NmhKSm1HcTlRbl9oUWRtY213bWZHbU1KTDZwRnlheE9pOFpCYi1qN2h4c0JtUi1TSTlfamg3c2ZiR3Y0eDFjcWlwZkViVzZOS3RYWFcxdEY0MmpYVUc2SkNEcEVIQ2ttTDBsTw?oc=5"
-  },
-  {
     "id": "news-feed-689b90c0d3",
     "topic": "AI 면접",
     "tag": "정책",
@@ -88,42 +124,6 @@
     "date": "2026-12-09",
     "source": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50821360"
-  },
-  {
-    "id": "news-feed-b9b056d586",
-    "topic": "AI 코딩 도구",
-    "tag": "통계",
-    "content": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
-    "date": "2026-12-09",
-    "source": "AI타임스",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CX2RuUEhFRjY0VnBxQWJkb2g2UVpVeWZHNTN6T3hlNTcwOEg3dE52VGZxVXV4Q2trTUYtVm8tbTd6cGx2Z0hiU0RpdjZzbWlCLWpJU2tablkteUZLcGZwUTJBRlVjWFdZeXc?oc=5"
-  },
-  {
-    "id": "news-feed-e76431827b",
-    "topic": "AI 업계 동향",
-    "tag": "업계",
-    "content": "How much water and electricity does AI use?",
-    "date": "2026-12-09",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-  },
-  {
-    "id": "news-feed-79e9c5ee76",
-    "topic": "AI 공모전",
-    "tag": "정책",
-    "content": "기보, 사내 AI 공모전 열어 우수과제 12건 선정",
-    "date": "2026-12-07",
-    "source": "아시아경제",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42TXFwQTlQVWJ2N2tFQjRLNGh3alAtYmJ4N0RVWGpKSlpNOU55UkZ3OVczaWlYWm41cjliNV81RnNXTWNRcjhSNE5ZMEc1d19md0doY0Q0eFdHQV8tc2pPdw?oc=5"
-  },
-  {
-    "id": "news-feed-6a46874ad8",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "Flowmingo – AI 채용 플랫폼, 맞춤형 면접 및 지원자 평가",
-    "date": "2026-12-02",
-    "source": "quasa.io",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUQ2bzAyM2NjX3RWQ1p0NEUxYm53NkMyd0JIVTViTVJyOUJFdW9LUGp2MnhHSWFTR0JZSDlrS1RWclo1UWpObjhOY3dRWlhTN214WjJaSXhuWDliTExRTkJ6N1N3VHpvNHFBM2VwcmFZamZ2bU9YbmJ0N2wyOWpxbXhHdlVKczl4cHl0TEVZbzJaLWh3Y1YwaXJDM2YtWHdCTi10VkVn?oc=5"
   },
   {
     "id": "news-policy-01",
