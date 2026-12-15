@@ -123,6 +123,17 @@ const maxOr = (values, fallback) => {
   return vs.length ? vs[vs.length - 1] : fallback;
 };
 
+// 재등록 구 공고(2026-12-16): 마감일이 대표행보다 이른 dup 은 '마감 후 새 gno·ix 로 재등록된
+// 옛 게시물'이다(룩캐스트·펜타시큐리티 오종결 실측 — 그림자행 18개 감사에서 마감 이른 13개는
+// 전부 재등록, 같은 마감 5개는 이중 게재·시드였다). merge.mjs 의 리다이렉트 가드와 이 판정을
+// 공유하고, 여기서는 이 행의 확인·발견 날짜를 대표행에 합산하지 않는다 — 구 gno 를 본 것이
+// 재등록 공고를 확인한 것은 아니어서, 합산하면 재등록 대표행이 재방문 감시에서 빠진다.
+const deadlineOfRow = (r) => r.deadline || r.submit_deadline || r.apply_deadline || '';
+export const isStaleDup = (rep, dup) => {
+  const a = deadlineOfRow(dup), b = deadlineOfRow(rep);
+  return Boolean(a && b && a < b);
+};
+
 // AI 정책 등급(F2): 결정적일수록 높다. banned·restricted 등 POLICY_RANK 밖 등급은
 // 데이터드리븐 정책이라 병합 승격의 rep·dup 어느 방향에도 대상이 되지 않는다(R2 가드) —
 // 일상 루틴의 policy_changed 감사 경로가 따로 관리한다.
@@ -186,7 +197,11 @@ const dedupeRows = (rows, same, opts, forced = []) => {
     for (const d of dups) d.merged_into = rep.id;
     // 대표행 병합: 확인·발견 최댓값(dateFields), 스칼라는 대표값이 비었을 때만 채운다(mergeFields).
     // deadline·마감(apply/submit_deadline)은 어느 쪽에도 없다(F1·R3) — dup 의 마감이 rep 의 값(null 포함)을 건드리지 않는다.
-    for (const f of opts.dateFields) rep[f] = maxOr([rep[f], ...dups.map((d) => d[f])], rep[f] || null);
+    // 확인·발견 날짜 합산에서는 재등록 구 공고(dup 마감 < 대표 마감)를 뺀다. 정책 승격(F2)은
+    // 그대로 둔다 — 정책은 직무의 속성이라 구 공고의 근거 있는 판정이 재등록 행에도 필요하다
+    // (오로라월드 선례가 정확히 이 경우). 상태·마감은 게시물의 속성이라 대표행으로 흘리지 않는다.
+    const fresh = dups.filter((d) => !isStaleDup(rep, d));
+    for (const f of opts.dateFields) rep[f] = maxOr([rep[f], ...fresh.map((d) => d[f])], rep[f] || null);
     for (const f of opts.mergeFields) {
       if (!rep[f]) { const hit = dups.find((d) => d[f]); if (hit) rep[f] = hit[f]; }
     }

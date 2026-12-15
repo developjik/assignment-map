@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { asEvidence, asStringArray } from './evidence.mjs';
-import { dedupePostings, dedupeEvents, metaNote } from './dedupe.mjs';
+import { dedupePostings, dedupeEvents, metaNote, isStaleDup } from './dedupe.mjs';
 
 const repo = path.resolve(import.meta.dirname, '..');
 // 사람 강제 병합 규칙(data/dedupe_overrides.json) — 매처가 못 잡는 중복을 오너 판단으로
@@ -79,14 +79,13 @@ const applyCheckedTo = (rows) => {
 // (12-08 오기록 → 12-16 발견, 8일간 오종결). 이 경우 갱신은 그림자행 자체에 남는다:
 // 열린 대표행이 자기 소스의 다음 확인까지 늦게 닫히는 비용 < 살아 있는 공고가 닫히는 비용.
 // 마감일이 같은 이중 게재(같은 공고 두 게시·교차 소스)는 기존대로 대표행으로 흐른다.
-const deadlineOf = (r) => r.deadline || r.submit_deadline || r.apply_deadline || '';
+// 판정(isStaleDup)과 합산 제외 규칙은 dedupe.mjs 가 단일 공급원이다.
 const resolveTarget = (byId, id) => {
   const direct = byId.get(id);
   if (!direct || !direct.merged_into) return direct;
   const rep = byId.get(direct.merged_into);
-  if (!rep) return direct;
-  const stale = deadlineOf(direct) && deadlineOf(rep) && deadlineOf(direct) < deadlineOf(rep);
-  return stale ? direct : rep;
+  if (!rep || isStaleDup(rep, direct)) return direct;
+  return rep;
 };
 // 갱신이 재등록 구 공고(그림자행)에 머물렀는가 — 상태·마감·정책 변경을 대표행 몫으로
 // 보고(changelog)하지 않고, history 에 왜 묵혔는지 남긴다.
@@ -116,6 +115,10 @@ for (const inc of run.postings || []) {
   const shadowed = keptOnShadow(pById, inc.id, ex);
   const via = shadowed ? { note: '재등록 구공고 — 대표행 미전파' } : {};
   const fields = postingFields(inc);
+  // 이중 게재(리다이렉트)로 마감이 대표행에 반영되면 그림자행도 같은 마감으로 맞춘다 —
+  // 한쪽만 바뀐 날짜 차이를 다음 런이 재등록으로 오판해, 뒤따르는 진짜 종결을 막는 일 방지.
+  const direct = pById.get(inc.id);
+  if (direct && direct !== ex && inc.deadline) direct.deadline = inc.deadline;
   if (!ex) {
     pById.set(inc.id, { ...fields, first_seen: date, last_seen: date, last_checked: date,
       check_cadence: cadence([inc.deadline], date), review: inc.review || 'auto',
@@ -174,6 +177,8 @@ for (const inc of run.events || []) {
   const shadowed = keptOnShadow(eById, inc.id, ex);
   const via = shadowed ? { note: '재등록 구공고 — 대표행 미전파' } : {};
   const fields = eventFields(inc);
+  const direct = eById.get(inc.id);   // 이중 게재 마감 동기화(postings 와 같은 이유)
+  if (direct && direct !== ex) for (const f of ['apply_deadline', 'submit_deadline']) if (inc[f]) direct[f] = inc[f];
   if (!ex) {
     eById.set(inc.id, { ...fields, first_seen: date, last_checked: date,
       check_cadence: cadence([inc.apply_deadline, inc.submit_deadline], date), review: inc.review || 'auto',

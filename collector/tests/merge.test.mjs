@@ -639,3 +639,44 @@ test('F5: 같은 날 재병합이 첫 런의 sources·notes 를 지우지 않는
   assert.deepEqual(entry.sources.map((x) => x.id), ['wevity-fetch'], 'sources 유실 없음');
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test('merge: 이중 게재에서 그림자행 쪽 마감 연장은 두 행에 같이 반영된다 — 연장 뒤 종결이 대표행에 닿는다 (리뷰 지적 회귀)', () => {
+  const dir = sandbox();
+  node(dir, 'merge.mjs', 'runs/2026-11-16.json');
+  node(dir, 'merge.mjs', 'runs/2026-11-18.json');
+  const file = path.join(dir, 'data/postings.json');
+  const rows = JSON.parse(fs.readFileSync(file, 'utf8'));
+  rows.find((p) => p.id === 'soop:repost').deadline = '2026-11-01';   // 이중 게재(마감 동일)
+  fs.writeFileSync(file, JSON.stringify(rows, null, 2) + '\n');
+  const run = (name, inc) => {
+    fs.writeFileSync(path.join(dir, `runs/${name}.json`), JSON.stringify({ date: '2026-11-' + name, postings: [inc], events: [] }));
+    node(dir, 'merge.mjs', `runs/${name}.json`);
+  };
+  run('20', { id: 'soop:orig', company: '숲(SOOP)', title: '[SOOP] LIVE 방송 서버 개발', deadline: '2026-11-25', evidence: '그림자행 출처의 연장 실측' });
+  run('26', { id: 'soop:orig', company: '숲(SOOP)', title: '[SOOP] LIVE 방송 서버 개발', status: 'gone', deadline: '2026-11-25' });
+  const byId = new Map(readJSON(dir, 'data/postings.json').map((p) => [p.id, p]));
+  assert.equal(byId.get('soop:repost').deadline, '2026-11-25', '연장이 대표행에 반영');
+  assert.equal(byId.get('soop:orig').deadline, '2026-11-25', '그림자행도 같은 마감 — 코드가 스스로 만든 날짜 차이가 없다');
+  assert.equal(byId.get('soop:repost').status, 'gone', '연장 뒤 종결이 대표행에 닿는다');
+  assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('merge: 재등록 구 공고를 확인해도 재등록 대표행의 last_checked 가 갱신되지 않는다 — 재방문 감시 유지 (리뷰 지적 회귀)', () => {
+  const dir = sandbox();
+  node(dir, 'merge.mjs', 'runs/2026-11-16.json');
+  node(dir, 'merge.mjs', 'runs/2026-11-18.json');   // soop:repost(11-15, 대표) ← soop:orig(11-01, 구 공고)
+  const repBefore = readJSON(dir, 'data/postings.json').find((p) => p.id === 'soop:repost');
+  assert.equal(repBefore.last_checked, '2026-11-18');
+  for (const day of ['20', '21']) {   // 20일: 구 gno 를 checked 로 확인 · 21일: 구 gno 상세 갱신(합산보다 먼저 옴)
+    fs.writeFileSync(path.join(dir, `runs/lc-${day}.json`), JSON.stringify({ date: `2026-11-${day}`, checked: [{ id: 'soop:orig' }],
+      postings: day === '21' ? [{ id: 'soop:orig', company: '숲(SOOP)', title: '[SOOP] LIVE 방송 서버 개발', evidence: '구 공고 상세 재실측' }] : [], events: [] }));
+    node(dir, 'merge.mjs', `runs/lc-${day}.json`);
+  }
+  const byId = new Map(readJSON(dir, 'data/postings.json').map((p) => [p.id, p]));
+  assert.equal(byId.get('soop:orig').last_checked, '2026-11-21', '구 공고 행은 갱신');
+  assert.equal(byId.get('soop:repost').last_checked, '2026-11-18', '대표행은 자기 확인 날짜를 유지 — 합산되지 않는다');
+  assert.equal(byId.get('soop:repost').status, 'open');
+  assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
