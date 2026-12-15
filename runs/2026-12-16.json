@@ -1,0 +1,1736 @@
+{
+  "date": "2026-12-16",
+  "postings": [
+    {
+      "id": "jobkorea:50545672",
+      "source": "jobkorea-mobile",
+      "company": "펜타시큐리티㈜",
+      "title": "보안 네트워크 개발자(경력)",
+      "positions": [
+        "security"
+      ],
+      "positions_raw": "보안 네트워크 개발자(경력) — Linux 커널 모듈 개발·네트워크 TCP/IP 스택 엔진 개발·경력·학력무관",
+      "assignment_type": "assignment",
+      "process_raw": "서류전형 > 사전과제 > 면접 전형 > 합격",
+      "ai_policy": "unspecified",
+      "policy_raw": "사전과제 전형 존재, AI 언급 없음",
+      "evidence": [
+        {
+          "quote": "GI_Read_Comt_Ifrm 본문 실측(2026-12-16, gno 50545672): '합류 여정은 이렇게 진행돼요 ㆍ서류전형 > 사전과제 > 면접 전형 > 합격 ㆍ면접일정은 추후 통보됩니다' + m검색 'D-59'(10시간 전 등록) — 12-14 마감 50172427(보안 네트워크 개발자)의 재등록",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545672",
+      "deadline": "2027-02-13",
+      "status": "open",
+      "review": "confirmed",
+      "note": "m검색 '사전과제' gno>스냅최대(50539110) 신규 11건 상세 스캔 채택 1 — 12-14 마감 50172427 재등록(신규 gno 대표행 승격). 펜타시큐리티 사전과제 공고 4종째(50251589→50442219→50172427→50545672)"
+    },
+    {
+      "id": "jobkorea:50545994",
+      "source": "jobkorea-mobile",
+      "company": "펜타시큐리티㈜",
+      "title": "시스템 소프트웨어 개발자",
+      "positions": [
+        "backend",
+        "security"
+      ],
+      "positions_raw": "시스템 소프트웨어 개발자 — Linux 기반 보안 어플라이언스 설치·패치 스크립트 개발·배포판 호환성 검증·취약점 영향 분석",
+      "assignment_type": "assignment",
+      "process_raw": "서류전형 > 사전과제 > 1차 / 2차면접 > CEO 면접 > 최종합격",
+      "ai_policy": "unspecified",
+      "policy_raw": "사전과제 전형 존재, AI 언급 없음",
+      "evidence": [
+        {
+          "quote": "GI_Read_Comt_Ifrm 본문 실측(2026-12-16, gno 50545994): '합류 여정은 이렇게 진행돼요 ㆍ서류전형 > 사전과제> 1차 / 2차면접 > CEO 면접 > 최종합격 ㆍ면접일정은 추후 통보됩니다' + m검색 'D-59'(10시간 전 등록)",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545994",
+      "deadline": "2027-02-13",
+      "status": "open",
+      "review": "confirmed",
+      "note": "신규 직무(시스템 소프트웨어·보안 어플라이언스) — 펜타시큐리티 사전과제 공고 5종째(50251589·50442219·50172427→50545672·50538740에 이어 신규 개설)"
+    },
+    {
+      "id": "jobkorea:50540677",
+      "source": "jobkorea-mobile",
+      "company": "엔씨소프트(NC)",
+      "title": "[NC][AION2] 던전 디자이너 모집",
+      "positions": [
+        "design"
+      ],
+      "positions_raw": "[AION2] 던전 디자이너 — 정규직(수습 3개월)·경력 5년↑·경기 성남(분당)·포트폴리오 필수",
+      "assignment_type": "pre_assignment",
+      "process_raw": "전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다",
+      "ai_policy": "unspecified",
+      "policy_raw": null,
+      "evidence": [
+        {
+          "quote": "GI_Read_Comt_Ifrm 본문(2026-12-16, gno 50540677): '전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다' + '접수기간 : 2026.12.10 ~ 2027.01.29'(단기계약직 표기 없음 = 정규직) — NC 조건부 사전과제 문구 + 정규직 → 채택(50523082·50509500·50262160 계열). m GI_Read 'D-44·~1/29(금) 마감·정규직(수습 3개월)'",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50540677",
+      "deadline": "2027-01-29",
+      "status": "open",
+      "review": "confirmed",
+      "note": "m검색 '사전과제' 신규 5건(정규직 1·단기계약직 3) 중 정규직 채택 1 — 동시 신규 NC 단기계약직 3건(50540609 리니지2 3D 배경모델러·50540655 리니지W 배경 에셋·50540618 리니지2M 3D 캐릭터 아티스트)은 NC 판정 규칙으로 미채택"
+    },
+    {
+      "id": "krafton:8524447002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Frontier Div.] AI Native Full Stack Engineer (10년 이상)",
+      "positions": [
+        "fullstack"
+      ],
+      "positions_raw": "AI Frontier Div. 테크 — AI 기반 제품 E2E 개발(프롬프트 설계·RAG·MCP·에이전트 오케스트레이션)·경력 10년 이상·포트폴리오 필수",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + AI를 '핵심 개발 파트너'로 활용하는 AI Native Engineer — Claude Code·OpenAI Codex·Cursor 등 코딩 에이전트 일상 활용·CLAUDE.md·AGENTS.md 컨텍스트 설계 경험 요건(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8524447002): 전형 과정 '서류 전형 > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 '우리가 찾는 AI Native Engineer는 AI를 단순한 보조 도구가 아닌 핵심 개발 파트너' / 'Claude Code, OpenAI Codex, Cursor 등 코딩 에이전트를 일상적인 개발 도구로 활용' · 게시 2026-05-06·갱신 2026-10-30",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8524447002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8815857002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Frontier Div.] AI Native Full Stack Engineer (5년 이상)",
+      "positions": [
+        "fullstack"
+      ],
+      "positions_raw": "AI Frontier Div. 테크 — AI 기반 제품 개발·배포·운영·모델 추론 파이프라인·경력 5년 이상·포트폴리오 필수",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + AI를 '핵심 개발 파트너'로 활용하는 AI Native Engineer — Claude Code·OpenAI Codex·Google Antigravity·Cursor 등 AI 코딩 도구 적극 활용 요건(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8815857002): 전형 과정 '서류 전형 > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 '우리가 찾는 AI Native Engineer는 AI를 단순한 보조 도구가 아닌 핵심 개발 파트너' / 'Claude Code, OpenAI Codex, Google Antigravity, Cursor 등 AI 코딩 도구를 개발 과정에서 적극적으로' · 게시 2026-09-16·갱신 2026-10-30",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8815857002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8862959002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Transformation Dept.] AX Platform Engineer (7년 이상)",
+      "positions": [
+        "backend"
+      ],
+      "positions_raw": "AI Transformation Dept. 테크 — LLM Gateway·AI Platform 아키텍처 설계·개발·경력 7년 이상·2026-12-01 신규 게시",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 자격요건에 코딩 에이전트(Claude Code·Codex) 활용·개발 경험 명시 — AI Platform(LLM Gateway·Enterprise AI Connectivity) 구축 직무(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8862959002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'LLM, RAG, AI Agent 파이프라인 또는 코딩 에이전트(Claude Code, Codex 등) 활용·개발 경험' / 'AI Agent가 엔지니어링 업무를 직접 수행할 수 있도록 AI-assisted / Autonomous Software Engineering 환경으로 고도화' · 게시 2026-12-01·갱신 2026-12-08",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8862959002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8908462002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[PUBG STUDIOS] DevOps Engineer - Mobile Server Unit (5년 이상)",
+      "positions": [
+        "devops"
+      ],
+      "positions_raw": "PUBG STUDIOS 테크 — Kubernetes 기반 공통 플랫폼·클라우드 인프라 운영·IaC·GitOps·경력 5년 이상·2026-11-13 신규 게시",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 업무·자격요건에 'AI 도구를 코드·설정 검토·장애 분석·문서화·운영 자동화에 활용' 및 '생성된 결과의 정확성·안전성 검증' 명시(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8908462002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'AI 도구를 코드·설정 검토, 장애 분석, 문서화와 운영 자동화에 활용합니다' / 'AI 도구를 코드·설정 검토, 기술 문서 작성 또는 장애 분석에 활용한 경험이 있고, 생성된 결과의 정확성과 안전성을 공식 문서·테스트·실행 결과 등으로 검증할 수 있는 분' · 게시 2026-11-13·갱신 2026-11-13",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8908462002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8754084002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[Studio Support Div.] Sr. Client Engineer (7년 이상)",
+      "positions": [
+        "backend"
+      ],
+      "positions_raw": "Studio Support Div. 테크 — 게임 클라이언트(Unreal/Unity) 성능 진단·최적화·엔진 레이어·경력 7년 이상",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "unspecified",
+      "policy_raw": "AI 언급 없음(전형·직무 모두)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8754084002): 전형 과정 '서류 전형 > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD에 AI 문구 없음 · 게시 2026-08-27·갱신 2026-10-30",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8754084002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8931495002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[Infra Div.] 위협 대응 엔지니어 (5~8년)",
+      "positions": [
+        "security"
+      ],
+      "positions_raw": "Infra Div. IT 인프라(보안) — EDR·EPP·SIEM 운영·Threat Hunting·경력 5~8년·2026-11-08 신규 게시",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 자격요건에 '생성형 AI 또는 AI 코딩 도구를 활용해 실무 과제 해결·개선 경험'·'AI가 생성한 결과의 정확성 검증' 명시 — '보안 업무 전반에 AI를 적극 활용'(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8931495002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'LLM·AI 도구를 활용한 이벤트 분류, 탐지 룰·쿼리 작성 및 반복 업무 자동화' / '생성형 AI 또는 AI 코딩 도구를 활용해 보안 분석, 탐지 룰·쿼리 작성, 자동화 스크립트 개발 등 실무 과제를 해결하거나 개선한 경험이 있는 분' · 게시 2026-11-08·갱신 2026-11-08",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8931495002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8931497002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[Infra Div.] 클라우드·네트워크 보안 대응 엔지니어 (5~8년)",
+      "positions": [
+        "security"
+      ],
+      "positions_raw": "Infra Div. IT 인프라(보안) — 클라우드·네트워크 침해 대응·방화벽·IPS·WAF 운영·경력 5~8년·2026-11-08 신규 게시",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 자격요건에 '생성형 AI 또는 AI 코딩 도구를 활용해 실무 과제 해결·개선 경험' 명시 — '보안 업무 전반에 AI를 적극 활용'(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8931497002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'Playbook·SOAR 및 LLM·AI 도구를 활용한 대응 자동화' / '생성형 AI 또는 AI 코딩 도구를 활용해 로그 분석, 정책·쿼리 작성, 자동화 스크립트 개발 등 실무 과제를 해결하거나 개선한 경험이 있는 분' · 게시 2026-11-08·갱신 2026-11-08",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8931497002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8931501002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[Infra Div.] 웹·API 취약점 진단 엔지니어 (4~8년)",
+      "positions": [
+        "security"
+      ],
+      "positions_raw": "Infra Div. IT 인프라(보안) — 웹·API 모의해킹·취약점 진단·경력 4~8년·2026-11-08 신규 게시",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 업무 'LLM·AI 에이전트를 활용한 진단 도구 개발'·자격요건 'LLM·AI 도구를 보안 진단에 활용한 경험…재현·검증' 명시(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8931501002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'LLM·AI 에이전트를 활용한 진단 도구 개발 및 반복 점검·분석·보고 업무 자동화' / 'LLM·AI 도구를 보안 진단에 활용한 경험이 있으며 활용 효과를 설명하고 결과를 직접 재현·검증할 수 있는 분' · 게시 2026-11-08·갱신 2026-11-08",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8931501002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8931503002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[Infra Div.] DevSecOps/공급망 보안 엔지니어 (5~8년)",
+      "positions": [
+        "security",
+        "devops"
+      ],
+      "positions_raw": "Infra Div. IT 인프라(보안) — DevSecOps·CI/CD 보안 통합·공급망 보안·SBOM·경력 5~8년·2026-11-08 신규 게시",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 업무 'LLM·AI 에이전트를 활용한 탐지 결과 분류·조치 가이드 생성'·자격요건 'LLM·AI 도구를 보안 업무에 활용한 경험…재현·검증' 명시(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8931503002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'LLM·AI 에이전트를 활용한 탐지 결과 분류, 조치 가이드 생성 및 반복 점검·분석·보고 업무 자동화' / 'LLM·AI 도구를 보안 업무에 활용한 경험이 있으며, 활용 효과를 설명하고 결과를 직접 재현·검증할 수 있는 분' · 게시 2026-11-08·갱신 2026-11-08",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8931503002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8682261002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Research Div.] ML Infrastructure Engineer (5년 이하)",
+      "positions": [
+        "ai",
+        "devops"
+      ],
+      "positions_raw": "AI Research Div. 데이터/ML 인프라 — Kubernetes·GPU 인프라 운영·경력 5년 이하·updated 2026-11-26",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 업무에 'AI 도구(LLM, 코드 어시스턴트)를 활용한 반복 운영 업무의 자동화 및 문서화' 명시(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8682261002): 전형 과정 '서류 전형 > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'GitOps 기반 배포 체계와 AI 도구(LLM, 코드 어시스턴트)를 활용한 반복 운영 업무의 자동화 및 문서화' · 게시 2026-08-17·갱신 2026-11-26",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8682261002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8883198002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Research Div.] AI Infra Engineer Lead (8년 이상)",
+      "positions": [
+        "ai",
+        "devops"
+      ],
+      "positions_raw": "AI Research Div. 데이터/ML 인프라 — 대규모 GPU 인프라·Kubernetes ML 플랫폼·경력 8년 이상",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 우대요건에 '생성형 AI, LLM 기반 도구, 코드 어시스턴트 등을 활용해 운영 효율과 자동화 생산성을 높여본 경험' 명시(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8883198002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 '생성형 AI, LLM 기반 도구, 코드 어시스턴트 등을 활용해 운영 효율과 자동화 생산성' · 게시 2026-10-21·갱신 2026-10-30",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8883198002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8503653002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Transformation Dept.] Sr. AI Data Pipeline Specialist (7년 이상)",
+      "positions": [
+        "data"
+      ],
+      "positions_raw": "AI Transformation Dept. 데이터 — 사내 시스템 데이터 수집·가공 파이프라인·비정형 데이터 처리·경력 7년 이상",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "unspecified",
+      "policy_raw": "과제의 AI 규칙 언급 없음 — 직무는 LLM·RAG 서비스용 데이터 파이프라인(Databricks) 설계·구축(AI는 데이터 도메인)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8503653002): 전형 과정 '서류 전형 > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD에 AI 문구 없음 · 게시 2026-06-26·갱신 2026-11-23",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8503653002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8819357002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Transformation Dept.] Sr. Data Analytics Specialist (7년 이상)",
+      "positions": [
+        "data"
+      ],
+      "positions_raw": "AI Transformation Dept. 데이터 — 도메인별 데이터 관리·Ontology 설계·거버넌스·경력 7년 이상",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "unspecified",
+      "policy_raw": "과제의 AI 규칙 언급 없음 — 직무는 AI(LLM·AI Agent) 활용용 Ontology·데이터 거버넌스 설계(AI는 데이터 도메인)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8819357002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD에 AI 문구 없음 · 게시 2026-10-11·갱신 2026-10-30",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8819357002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8931514002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Frontier Div.] Head of AI Product Dev Chapter Dept. (10년 이상)",
+      "positions": [
+        "pm"
+      ],
+      "positions_raw": "AI Frontier Div. 개발 챕터 리드 — 제품 기술 의사결정·AI 기술 PoC·개발 환경·경력 10년 이상·2026-11-06 신규 게시",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 업무에 'AI 기반 개발 생산성: AI 코딩 도구가 …반복 작업을 맡을 수 있도록 개발 환경을 갖춥니다'·자격 '코딩 에이전트를 실제 개발에 활용' 명시(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8931514002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'AI 기반 개발 생산성: AI 코딩 도구가 코드베이스와 제품의 맥락, 개발 규칙을 이해하고 테스트 작성·배포 설정 같은 반복 작업을 맡을 수 있도록 개발 환경을 갖춥니다' / '코딩 에이전트를 실제 개발에 활용하며' · 게시 2026-11-06·갱신 2026-11-06",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8931514002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8931512002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[AI Frontier Div.] Senior Product Designer (10년 이상)",
+      "positions": [
+        "design"
+      ],
+      "positions_raw": "AI Frontier Div. UX/UI — AI 제품 UX 디자인 의사결정 리드·AI 프로토타이핑·경력 10년 이상·2026-12-01 신규 게시",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "allowed",
+      "policy_raw": "과제 전형 존재 + 업무에 'AI 프로토타이핑 및 가설 검증: AI 도구로 실제 동작하는 프로토타입을 빠르게 제작'·'반복 업무를 AI로 자동화' 명시(과제 자체의 AI 규칙 문구는 미명시)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8931512002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD AI 문구 'AI 프로토타이핑 및 가설 검증 : AI 도구로 실제 동작하는 프로토타입을 빠르게 제작하고' / 'AI 기반 워크플로우 자동화 및 시스템 설계 : 리서치, 디자인 제작, 문서화, 검수 등 반복 업무를 AI로 자동화하고' · 게시 2026-12-01·갱신 2026-12-01",
+          "field": "assignment+policy"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8931512002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8503503002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[Art Dept.] Technical Art (5년 이상 / 계약직)",
+      "positions": [
+        "design"
+      ],
+      "positions_raw": "Art Dept. 테크니컬 아티스트(계약직) — 렌더링·셰이더·에셋 파이프라인·성능 최적화·경력 5년 이상",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 과제 전형 > 직무면접 (Technical Fit Interview) > 종합면접 (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "unspecified",
+      "policy_raw": "AI 언급 없음(전형·직무 모두)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8503503002): 전형 과정 '서류 전형 > *과제 전형 > 직무면접 (Technical Fit Interview) > 종합면접 (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD에 AI 문구 없음 · 게시 2026-04-17·갱신 2026-10-30",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8503503002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "krafton:8783635002",
+      "source": "krafton-greenhouse",
+      "company": "크래프톤(KRAFTON)",
+      "title": "[Studio Support Div.] Head of Visual Production Support Dept. (15년 이상)",
+      "positions": [
+        "design"
+      ],
+      "positions_raw": "Studio Support Div. 부서장(Visual Production Support) — VR&D·Mocap·에셋 관리·Art Management 총괄·경력 15년 이상",
+      "assignment_type": "assignment",
+      "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+      "ai_policy": "unspecified",
+      "policy_raw": "과제의 AI 규칙 언급 없음 — 부서 미션에 'AI 활용 내재화: 생성형·제작 AI를 도구와 서비스에 결합'(우대요건: 생성형·제작 AI 도구 실제 적용 경험)",
+      "evidence": [
+        {
+          "quote": "KRAFTON Greenhouse JD 실측(2026-12-16, job 8783635002): 전형 과정 '서류 전형 > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다. 상시 채용으로 채용 완료 시 조기 마감될 수 있습니다.' · JD에 AI 문구 없음 · 게시 2026-09-10·갱신 2026-10-30",
+          "field": "assignment"
+        }
+      ],
+      "url": "https://job-boards.greenhouse.io/krafton/jobs/8783635002",
+      "deadline": null,
+      "status": "open",
+      "review": "confirmed",
+      "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보"
+    },
+    {
+      "id": "jobkorea:50456658",
+      "status": "open",
+      "deadline": "2027-01-07",
+      "evidence": [
+        {
+          "quote": "m GI_Read 실측(2026-12-16, gno 50456658): 'D-22' 배지·'마감' 표기 없음 + m검색 '사전과제' p1 재노출(12/08 등록) — 12-08 종결(마감일 12-07 오기록)은 오판, 실제 마감 2027-01-07 재공고 생존으로 복원",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "jobkorea:50456644",
+      "status": "open",
+      "deadline": "2027-01-07",
+      "evidence": [
+        {
+          "quote": "m GI_Read 실측(2026-12-16, gno 50456644): 'D-22' 배지·'마감' 표기 없음 + m검색 '사전과제' p1 재노출(12/08 등록) — 12-08 종결(마감일 12-07 오기록)은 오판, 실제 마감 2027-01-07 재공고 생존으로 복원",
+          "field": "status"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "type": "hackathon",
+      "format": "online",
+      "source": "devpost",
+      "review": "auto",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "result_date": null,
+      "id": "global-0119",
+      "title": "Innovation AI: Innovate. Build. Ship with AI",
+      "host": "Butt Networks",
+      "ai_usage": "required",
+      "team": "Ages 13+ · All countries/territories, excluding standard exceptions",
+      "prize": "비현금(6 non-cash prizes)",
+      "submit_deadline": "2027-01-22",
+      "status": "upcoming",
+      "url": "https://innovation-ai.devpost.com/",
+      "evidence": [
+        "devpost 메인 실측(2026-12-16): Who can participate 'Ages 13+ only All countries/territories, excluding standard exceptions' · Online Public · Jan 15 – 22, 2027 · 6 non-cash prizes · 18 participants + 본문 'Innovation AI is a global, week-long online hackathon hosted by Butt Networks (Jan 15 – 22, 2027).' / 'Build a functional AI-powered app, tool, or product that solves a real problem.'"
+      ],
+      "note": "devpost upcoming 미판정분 전수 상세 실측(12-16 — 페이지 상한 너머 96건 전수) 채택 — 1주일 온라인 AI 제품 빌드, 개시 1-15"
+    },
+    {
+      "type": "hackathon",
+      "format": "online",
+      "source": "devpost",
+      "review": "auto",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "result_date": null,
+      "id": "global-0120",
+      "title": "Larpathon",
+      "host": "Ronak Sarda",
+      "ai_usage": "required",
+      "team": "Ages 16 to 22 only · Students only · Companies/professional organizations excluded from participation · All countries/territories, excluding standard exceptions",
+      "prize": "비현금(2 non-cash prizes)",
+      "submit_deadline": "2026-12-22",
+      "status": "upcoming",
+      "url": "https://larpathon1.devpost.com/",
+      "evidence": [
+        "devpost 메인 실측(2026-12-16): Who can participate 'Ages 16 to 22 only Students only Companies/professional organizations excluded from participation All countries/territories, excluding standard exceptions' · Online Public · Dec 22, 2026 · 2 non-cash prizes · 14 participants + 본문 'LARPATHON is a 6-hour online AI build sprint on December 22, 2026 (12:00 PM to 6:00 PM IST) on Discord and Devpost where only working code counts.'"
+      ],
+      "note": "단일일 6시간 온라인 AI 빌드 스프린트(IST 12:00~18:00 = KST 15:30~21:30) — 16~22세 학생 대상(청소년 한정 미채택 기준과 구분: 고교생만은 아님)"
+    },
+    {
+      "type": "hackathon",
+      "format": "online",
+      "source": "devpost",
+      "review": "auto",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "result_date": null,
+      "id": "global-0121",
+      "title": "12 days of AI",
+      "host": "Westwood AI Club",
+      "ai_usage": "required",
+      "team": "Ages 13+ · Students only · Companies/professional organizations excluded from participation · All countries/territories, excluding standard exceptions",
+      "prize": "비현금(12 non-cash prizes)",
+      "submit_deadline": "2027-01-13",
+      "status": "upcoming",
+      "url": "https://12-days-of-ai.devpost.com/",
+      "evidence": [
+        "devpost 메인 실측(2026-12-16): Who can participate 'Ages 13+ only Students only Companies/professional organizations excluded from participation All countries/territories, excluding standard exceptions' · Online Public · Dec 25, 2026 – Jan 13, 2027 · 12 non-cash prizes · 3 participants + 본문 'Welcome to the 12 Days of AI Hackathon , hosted by Westwood High School's AI Club!' / 'The hackathon is fully virtual , with a 16-day submission period . (Dec 26th - Jan 13th)'"
+      ],
+      "note": "고교 AI 동아리 주최이나 자격은 Ages 13+·Students only·전 국가(고교생 한정 아님) — 청소년 한정 미채택 5종과 구분해 채택"
+    },
+    {
+      "type": "hackathon",
+      "format": "online",
+      "source": "devpost",
+      "review": "auto",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "result_date": null,
+      "id": "global-0122",
+      "title": "SS Hacker Team Cybersecurity & AI Global Challenge 2.0",
+      "host": "SS Hacker Team",
+      "ai_usage": "required",
+      "team": "Above legal age of majority · Team required: 3 to 6 members · All countries/territories, excluding standard exceptions",
+      "prize": "비현금(3 non-cash prizes — 주최 주장 총 상금풀 33,000달러 상당)",
+      "submit_deadline": "2027-04-30",
+      "status": "upcoming",
+      "url": "https://ss-hacker-team-2-0.devpost.com/",
+      "evidence": [
+        "devpost 메인 실측(2026-12-16): Who can participate 'Above legal age of majority in country of residence Team required: 3 to 6 members All countries/territories, excluding standard exceptions' · Online(Global Online virtual) Public · Apr 24 – 30, 2027 · 3 non-cash prizes · 1 participant + 본문 'an international deep-tech hackathon uniting 2,000+ ethical hackers, AI researchers, red-teamers, and student builders across India and 23+ countries!' / 'Build autonomous AI cyber-defense, anti-fraud, and privacy prototypes'"
+      ],
+      "note": "1.0 에디션 미추적 — 2.0 신규 채택(인도 MSME 등록 주최·GeeksforGeeks 등 9 파트너). 등록자 1명·개시 4개월여 전이라 신뢰도 낮음 — 개시 전 재실측 대상"
+    },
+    {
+      "type": "competition",
+      "format": "online",
+      "source": "devpost",
+      "review": "auto",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "result_date": null,
+      "id": "global-0123",
+      "title": "Knightlytics (UCF Datathon)",
+      "host": "UCF",
+      "ai_usage": "unknown",
+      "team": "Above legal age of majority · College students only · Companies/professional organizations excluded from participation · All countries/territories, excluding standard exceptions",
+      "prize": "100달러(in cash)",
+      "submit_deadline": "2027-04-11",
+      "status": "upcoming",
+      "url": "https://knightlytics.devpost.com/",
+      "evidence": [
+        "devpost 메인 실측(2026-12-16): Who can participate 'Above legal age of majority in country of residence College students only Companies/professional organizations excluded from participation All countries/territories, excluding standard exceptions' · Online Public · Apr 9 – 11, 2027 · $ 100 in cash · 21 participants + 본문 'About the challenge UCF Datathon'(개요 미기재)"
+      ],
+      "note": "UCF 주최 온라인 데이터톤 — 본문·상금 구성 미기재(ai_usage unknown) → 개요 보강 시 재판정"
+    },
+    {
+      "type": "hackathon",
+      "format": "online",
+      "source": "devpost",
+      "review": "auto",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "result_date": null,
+      "id": "global-0124",
+      "title": "WiCS Hackathon",
+      "host": "MLH",
+      "ai_usage": "unknown",
+      "team": "Above legal age of majority · Students only · Companies/professional organizations excluded from participation · All countries/territories, excluding standard exceptions",
+      "prize": "비현금(1 non-cash prize)",
+      "submit_deadline": "2027-03-02",
+      "status": "upcoming",
+      "url": "https://wics-hackathon.devpost.com/",
+      "evidence": [
+        "devpost 메인 실측(2026-12-16): Who can participate 'Above legal age of majority in country of residence Students only Companies/professional organizations excluded from participation All countries/territories, excluding standard exceptions' · Online Public · Feb 28 – Mar 2, 2027 · 1 non-cash prize · 25 participants + 본문 'Women in Computing Sciences'(규칙·일정 상세 미기재)"
+      ],
+      "note": "MLH 주최 온라인 학생 해커톤 — 제목·한 줄 개요만 공개(ai_usage unknown) → 개요 보강 시 재판정"
+    },
+    {
+      "type": "competition",
+      "format": "online",
+      "source": "thinkyou",
+      "review": "confirmed",
+      "hiring_link": false,
+      "apply_deadline": "2027-01-07",
+      "result_date": "2027-03-29",
+      "id": "ko-0059",
+      "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+      "host": "과학기술정보통신부",
+      "ai_usage": "required",
+      "team": "개인 또는 팀(최대 6명) — 국내·외 누구나, 팀 대표는 한국 국적자 / Track1 대표는 신진연구자(박사 취득 7년 이내) 또는 이공계 학·석·박사, Track2는 도메인 연구자+AI 전문가 팀 구성 원칙",
+      "prize": "총상금 3,200만원(Track1 6팀 1,200만원·Track2 10팀 2,000만원 + 업스테이지 크레딧 1,000달러)",
+      "submit_deadline": "2027-03-05",
+      "status": "open",
+      "url": "https://thinkyou.co.kr/contest/68590/",
+      "evidence": [
+        "씽유 상세 실측(2026-12-16, contest/68590): 주최 과학기술정보통신부·주관 국가과학기술연구회(NST)·KIST·후원 한국연구재단·KISTI·LG AI연구원·SK텔레콤·업스테이지 — '참가 접수: 2026년 12월 11일(금) 13:00 ~ 2027년 1월 7일(목) 18:00' · 'Track1: AI 활용 과학기술 문제해결 (지정주제)' / 'Track2: 과학기술 연구개발을 위한 도메인 특화 AI Agent 개발 (자유주제)' · 참여자격 '공통: 국내·외 누구나, 개인 또는 팀(대표 포함 최대 6명)' · Track2 본선 '2027년 2월 1일(월) ~ 3월 5일(금) 18:00' · 최종 결과 발표 2027-03-29 · 접수처 aifactory.space/ko/competitions/9332·9333"
+      ],
+      "note": "씽유 IT/SW 리스트 신규 발견(new) — AI 팩토리 접수·온라인 본선(시상식 4-9 KINTEX). 이공계 학·석·박사 이상 대상이라 청소년 한정 미채택과 구분"
+    },
+    {
+      "type": "hackathon",
+      "format": "online",
+      "source": "kaggle",
+      "host": "PetFinder.my",
+      "ai_usage": "required",
+      "team": "Kaggle 전체 공개(국가 제한 없음)",
+      "title": "PetFinder.my - AI Fur Good",
+      "id": "kaggle:petfinder-ai-fur-good",
+      "prize": "$50,000",
+      "hiring_link": false,
+      "apply_deadline": null,
+      "submit_deadline": "2027-02-28",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+      "evidence": [
+        "Kaggle API(2026-12-16, kaggle_fetch.mjs): category Research, deadline 2027-03-01(UTC 종료 시각 표기), reward 50,000 USD + 개요 실측 'Use AI to help PetFinder.my, shelters, and rescuers fundraise online' · Timeline 'December 15, 2026 - Start Date.' / 'February 28, 2027 - Final Submission Deadline.' / 'April 30, 2027 - Anticipated Winners Announcement*' · Prizes & Awards $50,000 · 84 Entrants"
+      ],
+      "review": "confirmed",
+      "note": "queue/2026-12-15 coldscan kaggle 신규 후보 → 채택. PetFinder.my 동물보호 후원 디지털 펀드레이징 시스템 구축(웹·앱·플러그인) — Writeup+공개 노트북+라이브 데모 링크 제출, 상금 5만달러"
+    },
+    {
+      "id": "wevity:112632-rayple-ai-content",
+      "status": "closed",
+      "evidence": [
+        "위비티 gp1-119 리스트 스냅 실측(2026-12-16, ix 112632): 배지 '마감' D+0 — 마감일 2026-12-15 경과 종결 확정"
+      ]
+    },
+    {
+      "id": "wevity:112711-marine-safety-mileage-app-contest",
+      "status": "closed",
+      "evidence": [
+        "위비티 gp1-119 리스트 스냅 실측(2026-12-16, ix 112711): 배지 '마감' D+0 — 마감일 2026-12-15 경과 종결 확정"
+      ]
+    },
+    {
+      "id": "ko-0058",
+      "status": "closed",
+      "evidence": [
+        "씽유 상세 실측(2026-12-16, contest/68497): 헤더 '칼로클립 AI 숏폼 공모전 마감' — 접수기간 2026-11-23 ~ 2026-12-15 경과 종결 확정(당첨자 2026-12-23 개별통보)"
+      ]
+    },
+    {
+      "id": "kaggle:enveda-CASMI26-molecule-id-mass-spectra",
+      "status": "closed",
+      "evidence": [
+        "Kaggle 개요 실측(2026-12-16): Timeline 'December 14, 2026 - Final Submission Deadline'(11:59 PM UTC) 경과 — 헤더 'Late Submission' 전환 + kaggle API 활성 목록(2p·22건) 이탈로 종결 확정"
+      ]
+    },
+    {
+      "id": "global-0067",
+      "status": "open",
+      "submit_deadline": "2026-12-15",
+      "evidence": [
+        "devpost API 스윕(2026-12-09): Dev Winter of Creativity period Dec 02 - 09, 2026 · timeLeft 1 day left — 기존 기록 12-06에서 12-09로 연장 실측",
+        "Devpost API+메인 실측(2026-12-14, devwoc.devpost.com): open API 잔존(Dec 02 - 14, 2026 · 1 day left) + 메인 'Deadline: Dec 14, 2026 @ 5:00pm EST' — 마감 12-09→12-14 재연장 확인",
+        "Devpost API+메인 실측(2026-12-16, devwoc.devpost.com): open API 잔존(Dec 02 - 15, 2026 · about 4 hours left) + 메인 'Deadline: Dec 15, 2026 @ 5:00pm EST' — 마감 12-14→12-15 1일 3차 연장(12-16 07:00 KST 마감 예정, 다음 런 종결 대상)"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "id": "wevity:111800-ai-play-content",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-16 — open 유지"
+    },
+    {
+      "id": "wevity:111713-korea-culture-ai-video-12th",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-22 — open 유지"
+    },
+    {
+      "id": "wevity:111912-cj-hetbahn-ai",
+      "via": "list-sweep",
+      "note": "배지 '마감' D+32 — judging 유지"
+    },
+    {
+      "id": "wevity:112065-sourcinginmarket-ai-ad",
+      "via": "list-sweep",
+      "note": "배지 '마감' D+37 — judging 유지"
+    },
+    {
+      "id": "wevity:112066-storyleague-ai-trailer",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-46 — open 유지"
+    },
+    {
+      "id": "wevity:111087-uiuc-ai-idea",
+      "via": "list-sweep",
+      "note": "배지 '마감' D+37 — judging 유지"
+    },
+    {
+      "id": "wevity:111222-nexmuse-ai-mv-2027",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-13 — open 유지"
+    },
+    {
+      "id": "wevity:112295-busan-future-job-ai-video",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-8 — open 유지"
+    },
+    {
+      "id": "wevity:112285-sejongcyber-ai-bulssi",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-5 — open 유지"
+    },
+    {
+      "id": "wevity:112319-scene-ai-shortdrama",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-16 — open 유지"
+    },
+    {
+      "id": "wevity:112277-saaskr-ai-webgame-awards",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-5 — open 유지"
+    },
+    {
+      "id": "wevity:112528-ai-video-china",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-1 — open 유지"
+    },
+    {
+      "id": "wevity:112508-siadaff-ai-ad-film",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-23 — open 유지"
+    },
+    {
+      "id": "wevity:112589-newtake-ai-video",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-21 — open 유지"
+    },
+    {
+      "id": "wevity:112629-ybm-ai-video",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-5 — open 유지"
+    },
+    {
+      "id": "wevity:112660-maekyung-aladdinx-ai-startup",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-5 — open 유지"
+    },
+    {
+      "id": "wevity:112685-dermadry-ai-video-ad",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-5 — open 유지"
+    },
+    {
+      "id": "wevity:112682-kvic-startup-wings-ai-video",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-14 — open 유지"
+    },
+    {
+      "id": "wevity:112736-zenprep-ai-marketing",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-18 — open 유지"
+    },
+    {
+      "id": "wevity:112696-cube-ai-drug-design",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-16 — open 유지"
+    },
+    {
+      "id": "wevity:112698-gling-xmas-scenario",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-8 — open 유지"
+    },
+    {
+      "id": "wevity:112742-sme-shortform-video",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-9 — open 유지"
+    },
+    {
+      "id": "wevity:112766-communityversity-ai-contest",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-7 — open 유지"
+    },
+    {
+      "id": "wevity:112755-flower-delivery-ai-cm-contest",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-26 — open 유지"
+    },
+    {
+      "id": "wevity:112785-bomnalen-ai-taste-contest",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-16 — open 유지"
+    },
+    {
+      "id": "wevity:112723-adobaro-ai-shortform-contest",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-26 — open 유지"
+    },
+    {
+      "id": "wevity:112771-jardin-matcha-shortform-contest",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-12 — open 유지"
+    },
+    {
+      "id": "wevity:112805-cheonan-ai-basic-society-idea",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-18 — open 유지"
+    },
+    {
+      "id": "wevity:112817-aidea-awards",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-16 — open 유지"
+    },
+    {
+      "id": "wevity:112815-nuclear-ai-bootcamp",
+      "via": "list-sweep",
+      "note": "배지 '마감임박' D-5 — open 유지"
+    },
+    {
+      "id": "wevity:112853-musinsa-studio-ai-film",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-31 — open 유지"
+    },
+    {
+      "id": "wevity:112816-jindo-miracle-sea-road-ai-song-video",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-75 — open 유지"
+    },
+    {
+      "id": "wevity:112867-woholmate-promo-video",
+      "via": "list-sweep",
+      "note": "배지 '접수중' D-16 — open 유지"
+    },
+    {
+      "id": "global-0013",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 729"
+    },
+    {
+      "id": "global-0030",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '5 days left' · 등록 2411"
+    },
+    {
+      "id": "global-0039",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '7 days left' · 등록 10793"
+    },
+    {
+      "id": "global-0038",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '11 days left' · 등록 1558"
+    },
+    {
+      "id": "global-0040",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft 'about 1 hour left' · 등록 5412 · 메인 마감 Dec 15 @ 2:00pm EST(12-16 04:00 KST) 임박 생존"
+    },
+    {
+      "id": "global-0046",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '27 days left' · 등록 6526"
+    },
+    {
+      "id": "global-0047",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '10 days left' · 등록 1451"
+    },
+    {
+      "id": "global-0048",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft 'about 11 hours left' · 등록 730 · 메인 마감 Dec 15 @ 11:45pm EST(12-16 13:45 KST) 임박 생존"
+    },
+    {
+      "id": "global-0052",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '28 days left' · 등록 3512"
+    },
+    {
+      "id": "global-0053",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '18 days left' · 등록 485"
+    },
+    {
+      "id": "global-0054",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '6 months left' · 등록 55"
+    },
+    {
+      "id": "global-0065",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '16 days left' · 등록 953"
+    },
+    {
+      "id": "global-0066",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft 'about 1 month left' · 등록 4294"
+    },
+    {
+      "id": "global-0068",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft 'about 2 months left' · 등록 54"
+    },
+    {
+      "id": "global-0069",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '9 days left' · 등록 384"
+    },
+    {
+      "id": "global-0077",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '12 days left' · 등록 192"
+    },
+    {
+      "id": "global-0078",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '11 days left' · 등록 170"
+    },
+    {
+      "id": "global-0079",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '12 days left' · 등록 163"
+    },
+    {
+      "id": "global-0080",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '11 days left' · 등록 150"
+    },
+    {
+      "id": "global-0082",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '5 days left' · 등록 224"
+    },
+    {
+      "id": "global-0083",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft 'about 2 months left' · 등록 1222"
+    },
+    {
+      "id": "global-0084",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '16 days left' · 등록 427"
+    },
+    {
+      "id": "global-0085",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '13 days left' · 등록 281"
+    },
+    {
+      "id": "global-0086",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '11 days left' · 등록 59"
+    },
+    {
+      "id": "global-0087",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '11 days left' · 등록 59"
+    },
+    {
+      "id": "global-0088",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '11 days left' · 등록 72"
+    },
+    {
+      "id": "global-0089",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '2 days left' · 등록 28"
+    },
+    {
+      "id": "global-0090",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '1 day left' · 등록 61"
+    },
+    {
+      "id": "global-0091",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '26 days left' · 등록 53"
+    },
+    {
+      "id": "global-0092",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '3 days left' · 등록 645"
+    },
+    {
+      "id": "global-0095",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '4 days left' · 등록 354"
+    },
+    {
+      "id": "global-0096",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '3 days left' · 등록 225"
+    },
+    {
+      "id": "global-0097",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '13 days left' · 등록 176"
+    },
+    {
+      "id": "global-0099",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '3 days left' · 등록 939"
+    },
+    {
+      "id": "global-0100",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '17 days left' · 등록 100"
+    },
+    {
+      "id": "global-0101",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '5 days left' · 등록 481"
+    },
+    {
+      "id": "global-0102",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft '3 days left' · 등록 177"
+    },
+    {
+      "id": "global-0103",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 812"
+    },
+    {
+      "id": "global-0104",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 181"
+    },
+    {
+      "id": "global-0105",
+      "via": "api",
+      "note": "open 리스트 생존 · timeLeft 'about 1 month left' · 등록 491"
+    },
+    {
+      "id": "global-0106",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 2991"
+    },
+    {
+      "id": "global-0107",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 74"
+    },
+    {
+      "id": "global-0108",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 110"
+    },
+    {
+      "id": "global-0109",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 200"
+    },
+    {
+      "id": "global-0110",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 120"
+    },
+    {
+      "id": "global-0111",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 313"
+    },
+    {
+      "id": "global-0112",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 56"
+    },
+    {
+      "id": "global-0113",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 178"
+    },
+    {
+      "id": "global-0114",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 49"
+    },
+    {
+      "id": "global-0115",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 138"
+    },
+    {
+      "id": "global-0116",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 30"
+    },
+    {
+      "id": "global-0117",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 177"
+    },
+    {
+      "id": "global-0118",
+      "via": "api",
+      "note": "upcoming 리스트 생존 · timeLeft 'Upcoming' · 등록 70"
+    },
+    {
+      "id": "kaggle:generalist-gaming-agent",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:physical-engineerings-last-exam",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:nfl-big-data-bowl-2027",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:the-pokemon-company-ptcg-ai-battle-challenge-playground",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:name-that-llm",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:google-verifiable-quantum-circuit-compilation",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:santa-2026",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:squares-in-squares",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:playground-series-s6e12",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "kaggle:5-day-ai-evaluation-intensive-course-with-google",
+      "via": "api",
+      "note": "활성 목록(2p·22건) 생존"
+    },
+    {
+      "id": "ko-0001",
+      "via": "api",
+      "note": "daker public-list status=published 생존(judging 유지)"
+    },
+    {
+      "id": "ko-0049",
+      "via": "api",
+      "note": "daker public-list status=published 생존(registration_deadline 2027-01-04)"
+    },
+    {
+      "id": "jobkorea:50232251",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-6"
+    },
+    {
+      "id": "jobkorea:50232412",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-6"
+    },
+    {
+      "id": "jobkorea:50292966",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · 상시채용"
+    },
+    {
+      "id": "jobkorea:50292919",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · 상시채용"
+    },
+    {
+      "id": "jobkorea:50292866",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · 상시채용"
+    },
+    {
+      "id": "jobkorea:50293072",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · 상시채용"
+    },
+    {
+      "id": "jobkorea:50275870",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · 상시채용"
+    },
+    {
+      "id": "jobkorea:50262160",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-10"
+    },
+    {
+      "id": "jobkorea:50399595",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-33"
+    },
+    {
+      "id": "jobkorea:50402639",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-4"
+    },
+    {
+      "id": "jobkorea:50405264",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-3"
+    },
+    {
+      "id": "jobkorea:50411795",
+      "via": "api",
+      "note": "m검색 미노출(자체 마감 12-06 경과)·중복행 원티드 wd390319 API status=active로 대표행 open 유지"
+    },
+    {
+      "id": "jobkorea:50442219",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-41"
+    },
+    {
+      "id": "jobkorea:50394136",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-33"
+    },
+    {
+      "id": "jobkorea:50446317",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-4"
+    },
+    {
+      "id": "jobkorea:50441614",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-41"
+    },
+    {
+      "id": "jobkorea:50457086",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-44"
+    },
+    {
+      "id": "jobkorea:50458008",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4 미노출(검색 순위 이탈 — 종결 근거 아님)"
+    },
+    {
+      "id": "jobkorea:50459972",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-15"
+    },
+    {
+      "id": "jobkorea:50474508",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-17"
+    },
+    {
+      "id": "jobkorea:50482093",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-4"
+    },
+    {
+      "id": "jobkorea:50460429",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-18"
+    },
+    {
+      "id": "jobkorea:50484545",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4 미노출(검색 순위 이탈 — 종결 근거 아님)"
+    },
+    {
+      "id": "jobkorea:50504435",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-4"
+    },
+    {
+      "id": "jobkorea:50507615",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-52"
+    },
+    {
+      "id": "jobkorea:50509500",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-52"
+    },
+    {
+      "id": "jobkorea:50520220",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-54"
+    },
+    {
+      "id": "jobkorea:50523082",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-46"
+    },
+    {
+      "id": "jobkorea:50527716",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-11"
+    },
+    {
+      "id": "jobkorea:50527885",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-11"
+    },
+    {
+      "id": "jobkorea:50538740",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-58"
+    },
+    {
+      "id": "jobkorea:50531776",
+      "via": "search-exposure",
+      "note": "m검색 p1-p4(사전과제 716·바이브코딩 164) 노출 생존 · D-11"
+    },
+    {
+      "id": "wanted:wd381276",
+      "via": "api",
+      "note": "원티드 /api/v4/jobs status=active + JD 사전과제 문구 생존('온라인 사전과제 전형이 진행됩니다')"
+    },
+    {
+      "id": "wanted:wd390319",
+      "via": "api",
+      "note": "원티드 /api/v4/jobs status=active + JD 사전과제 문구 생존('사전과제 제출이 필수')"
+    },
+    {
+      "id": "greeting:musinsa-245220",
+      "via": "list-sweep",
+      "note": "무신사 105공고 리스트 생존"
+    },
+    {
+      "id": "greeting:musinsa-245715",
+      "via": "list-sweep",
+      "note": "무신사 105공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-243220",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-170984",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-198009",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-248029",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-245870",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-241537",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-233233",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-245372",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-233276",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-242155",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-242524",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-230124",
+      "via": "detail",
+      "note": "리스트(69→68) 이탈이나 상세 실측 status OPEN·'지원하기' 버튼 생존 — 종결 아님"
+    },
+    {
+      "id": "greeting:kurly-232314",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-248052",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-230127",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-229393",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-216524",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-216526",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-168026",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-215236",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:kurly-215234",
+      "via": "list-sweep",
+      "note": "컬리 68공고 리스트 생존"
+    },
+    {
+      "id": "greeting:musinsa-246067",
+      "via": "list-sweep",
+      "note": "무신사 105공고 리스트 생존"
+    },
+    {
+      "id": "kakao:P-14559",
+      "via": "list-sweep",
+      "note": "careers.kakao.com/jobs 테크 9공고 변동 없음(P-코드 9종 동일)"
+    },
+    {
+      "id": "kakao:P-14558",
+      "via": "list-sweep",
+      "note": "careers.kakao.com/jobs 테크 9공고 변동 없음(P-코드 9종 동일)"
+    },
+    {
+      "id": "kakao:P-14581",
+      "via": "list-sweep",
+      "note": "careers.kakao.com/jobs 테크 9공고 변동 없음(P-코드 9종 동일)"
+    },
+    {
+      "id": "kakao:P-14402",
+      "via": "list-sweep",
+      "note": "careers.kakao.com/jobs 테크 9공고 변동 없음(P-코드 9종 동일)"
+    },
+    {
+      "id": "kakao:P-14276",
+      "via": "list-sweep",
+      "note": "careers.kakao.com/jobs 테크 9공고 변동 없음(P-코드 9종 동일)"
+    },
+    {
+      "id": "kakao:P-14595",
+      "via": "list-sweep",
+      "note": "careers.kakao.com/jobs 테크 9공고 변동 없음(P-코드 9종 동일)"
+    },
+    {
+      "id": "ko-0051",
+      "via": "detail",
+      "note": "씽유 68441 '접수중' — 본문 참가 접수 12.14~12.20·당첨자 발표 2027-01-04 유지"
+    },
+    {
+      "id": "ko-0054",
+      "via": "detail",
+      "note": "씽유 68464 '마감임박' — 제출 마감 12/21 20:00·심사 결과 12-24 유지"
+    },
+    {
+      "id": "global-0057",
+      "via": "list-sweep",
+      "note": "Zindi Open Challenges 5종 생존(도메인 zindi.africa → zindi.world 리다이렉트)"
+    },
+    {
+      "id": "global-0058",
+      "via": "list-sweep",
+      "note": "Zindi Open Challenges 5종 생존(도메인 zindi.africa → zindi.world 리다이렉트)"
+    },
+    {
+      "id": "global-0059",
+      "via": "list-sweep",
+      "note": "Zindi Open Challenges 5종 생존(도메인 zindi.africa → zindi.world 리다이렉트)"
+    },
+    {
+      "id": "global-0071",
+      "via": "list-sweep",
+      "note": "Zindi Open Challenges 5종 생존(도메인 zindi.africa → zindi.world 리다이렉트)"
+    },
+    {
+      "id": "global-0098",
+      "via": "list-sweep",
+      "note": "Zindi Open Challenges 5종 생존(도메인 zindi.africa → zindi.world 리다이렉트)"
+    },
+    {
+      "id": "global-0062",
+      "via": "list-sweep",
+      "note": "encodeclub /programmes Active Programmes에 'FLUX: In Production' 잔존 — Past & Archived 미편입, judging 유지"
+    },
+    {
+      "id": "seed-kr-03",
+      "via": "api",
+      "note": "크래프톤 Greenhouse 활성 67건 전수 실측 — 과제 전형 명시 42건(테크·빌더 17건 신규 채택·비빌더 24건 유보), 8836426002 active 유지, weekly 8일 해소"
+    },
+    {
+      "id": "krafton:8836426002",
+      "via": "api",
+      "note": "Greenhouse JD active(updated 2026-10-30) · 과제 전형 문구 유지 · AI Research Div. 신규 과제 전형 공고 없음(AI Infra Engineer Lead·ML Infra는 별도 신규 채택)"
+    },
+    {
+      "id": "ko-0013",
+      "via": "detail",
+      "note": "시빅테크 devcontest-digitalsolveup.kr — 수상결과 메뉴 2025년까지(2026 게재 전), '본선·시상식 26.12 중' judging 유지"
+    }
+  ],
+  "sources": [
+    {
+      "id": "queue-coldscan",
+      "method": "fetch",
+      "pages": 0,
+      "result": "queue/2026-12-15.json 8후보 소비(삭제·_ledger 유지): 채택 1(kaggle petfinder-ai-fur-good — Research·5만달러·12-15 개시) · 미채택 7(위비티 112927 JST공유대학 드림업 — 참여대학 재학생 한정 · 112925 양동시장 슬로건 · 112825 청소년 영상 · 112929 자원봉사·112917 바로알림단·112911 기자단·112908 장학생 모집). 런 중 coldscan 재실행(원장 동기화) → queue/2026-12-16.json 2후보 즉시 소비: 위비티 112932 모찌가드 딴짓 변명대회(인스타 피드·댓글 이벤트·네이버페이 5만원 1명·AI 언급 없음)·112930 아트링커 7기 모집(스태프) 전부 미채택"
+    },
+    {
+      "id": "wevity-fetch",
+      "method": "fetch",
+      "pages": 0,
+      "result": "gp1-120 전수 스윕 1,800ix(119p·15/p 빈 페이지까지). 종결 2(112632 RAYPLE·112711 해양안전 전부 D+0 '마감') · 12-16 마감 당일 생존 1(112528 AI 영상 중국 D-1 마감임박·제목 '(내용변경)' 표기) · D-5 '마감임박' 5건(112629 YBM·112660 매경·112685 더마드라이·112277 saaskr·112285 세종사이버·112815 원자력 부트캠프 중 12-20 마감군) · judging 3건 '마감' 유지 · 최신 등록 ix 112932(모찌가드)·112930(아트링커) 신규 판정 완료"
+    },
+    {
+      "id": "devpost-api",
+      "method": "fetch+curl",
+      "pages": 0,
+      "result": "open 53건(6p)·upcoming 96건(11p — 이전 런 페이지 상한 4p=36건 너머 60건 포함 전수). 종결 0(0040 QNX 'about 1 hour left'·0048 Silicon Valley 'about 11 hours left' 12-15 EST 마감건 당일 생존 → 12-17 종결 대상 · 0067 Dev Winter 'about 4 hours left'로 open 잔존, 메인 'Deadline: Dec 15 @ 5:00pm EST' 1일 3차 연장 갱신) · 기추적 54건 전부 open/upcoming 리스트 생존 · 미추적 전수 감사(open 15·upcoming 80) 상세 curl 실측: 신규 채택 6 — upcoming 0119 Innovation AI(Ages 13+·All countries·Online)·0120 Larpathon(16~22세 학생·All countries·Online)·0121 12 days of AI(Ages 13+·Students only·All countries·Online)·0122 SS Hacker Team 2.0(팀 3~6·All countries·Online)·0123 Knightlytics UCF Datathon(College students only·All countries·Online)·0124 WiCS Hackathon MLH(Students only·All countries·Online) · 미채택 74 = 기판정 재노출 18(12-15 판정분: checkpoint 1·evensonarisnord·AI for Human Impact·Brewing Codes 4.0·Tech to Treasure·HackTCNJ·HackStorm 3.0·FrostByte·BearHacks·Interloop·Hoya·H.A.R.D.·CrackleHacks·Vibe Code Animated Maps·Decisions Modeling·DevNetwork·NTU·DragonHacks) + invite 6(VisionHacks·ai-content-engine·SVC·Hack The Herd·iNTUition·FemmeHacks) + 청소년 한정 14(CSAIC Hack-AI-Thon·HackTheCure(초청)·JanHacks 13-18·Students in AI·checkpoint x lineage·Steel City Codes·checkpoint journeys hanoi·Business Battlefield 14-18·hack55·Firebird·BISV·Haxiom·DHPMCC·checkpoint 2) + 현장·국가·대학·전문가 한정 35(Hook Em Austin·DeFy VIT Chennai·GoatHacks WPI·Forgehacks UBC·Moss Bengaluru·RebelHacks UNLV·ATM Toronto 전문가·HenHacks UD·Civic Hacks BU·Columbia DevFest·SpartaHack US·U-Tec Nepal·Agora HCM·MOROCCO·nwHacks UBC·KHE Kent·SC Quantathon Clemson·BisonHacks US·EagleHacks US·AdaHacks·KeanU US·HackVA NVCC·Hack the Galaxy SFU·LumaHacks Orlando·WiCS Geaux US·CruzHacks UCSC·Build for Illinois·HackUNCP US·VandyHacks·Build305 Miami·NSH RPI US·Ticket to Hack UVA·QuackHacks Stevens·LancerHacks) + 저품질 1(hacks test 'N/A')"
+    },
+    {
+      "id": "daker-api",
+      "method": "fetch",
+      "pages": 0,
+      "result": "25건(published 2건 기추적 생존: ko-0049 HUMAN IN THE LOOP·ko-0001 KIC judging) — 신규 0"
+    },
+    {
+      "id": "hn-algolia-hiring",
+      "method": "fetch",
+      "pages": 0,
+      "result": "nbHits 516 유지 · 최신 스레드 50716606(December 2026) 동일 — 신규 월 스레드 없음, 일간 신규 체크만(월중 재파싱은 12-15 실행분으로 갈음)"
+    },
+    {
+      "id": "kaggle-api",
+      "method": "fetch",
+      "pages": 0,
+      "result": "22건(2p·비-Getting Started 11→10건 전부 기추적 생존) — 종결 1: enveda-CASMI26 활성 목록 이탈+개요 Late Submission · 신규 채택 1: petfinder-ai-fur-good(큐 후보)"
+    },
+    {
+      "id": "signal-feeds",
+      "method": "fetch",
+      "pages": 0,
+      "result": "vercel 101타이틀·cloudflare 22타이틀 키워드 히트 0 · supabase 459타이틀 히트 26(기존 시리즈와 동수) · devto 아티클 2(해커톤 가이드류) — 신규 해커톤 신호 0"
+    },
+    {
+      "id": "gnews",
+      "method": "fetch",
+      "pages": 0,
+      "result": "REPL fetch 정상(kr-1 32KB/28건·최근 3일 0 · kr-5 105KB/100건·최근 3일 6 = SKAI 제조 피지컬AI 컨퍼런스·성동구 2026 AI 컨퍼런스 개최/성료 보도 — 참가 모집 아님 · en-meetup 91KB/69건·최근 1 = 학부모 대상 무료 온라인 AI 워크숍 지역 보도) — 신규 0 · news.json 최근 3일 10건 교차(추적 기업 정책 뉴스 0: 보건복지부 AI 해커톤 수상·SK하이닉스 협력사 AI 채용 플랫폼·한전KDN AI 면접 지원 등 비추적)"
+    },
+    {
+      "id": "jobkorea-mobile",
+      "method": "fetch",
+      "pages": 0,
+      "result": "m검색 '사전과제' p1-p4(total 702→716·30/p) + '바이브코딩' p1-p4(total 162→164). gno>스냅최대 50539110 신규 16건 상세 스캔 → 채택 3: 펜타시큐리티 50545672 보안 네트워크 개발자(D-59·'서류전형 > 사전과제 > 면접 전형 > 합격' — 50172427 재등록)·50545994 시스템 소프트웨어 개발자(D-59·'서류전형 > 사전과제> 1차/2차면접 > CEO 면접')·NC 50540677 AION2 던전 디자이너(D-44·정규직 조건부 사전과제 문구) · 미채택 13: NC 단기계약직 3(50540609·50540655·50540618)·비나우 3(해외영업 아시아/북미·채널MD — '디자인·BM 직무는 사전 과제 부여 가능' 예시라 해당 없음)·컬리 50546144 재고 데이터 운영(비빌더·과제 문구 없음)·키이스트 50545185 재무회계·클라우드네트웍스 50541733 AI 솔루션 엔지니어(상시·전형 문구 없음)·정소프트 50547024·한국종합교육원 50546394·이엠피서비스 50540046 GEO 마케팅 인턴·네비웍스 50546976(코딩테스트만). 스냅최대 50539110→50547024 갱신 · 재공고 복원 2: 룩캐스트 50456658·50456644(12-08 종결 오판 — D-22·마감 2027-01-07 생존) · open 32건 중 29건 노출 생존"
+    },
+    {
+      "id": "greeting-ats",
+      "method": "fetch",
+      "pages": 0,
+      "result": "컬리 69→68공고(기추적 21건 중 20건 리스트 생존 + 230124 개인정보보호 담당자는 리스트 이탈이나 상세 status OPEN·지원 버튼 생존) · 무신사 104→105공고(기추적 3건 생존) — 신규 기술·기획 공고 248261 Program Manager (AI Native)·233126 ML Engineer·245270 Security Engineering Lead 상세 실측: 전형에 과제 없음(서류-1차-2차 인터뷰 / 서류-Live Coding-System Design) → 신규 채택 0"
+    },
+    {
+      "id": "wanted",
+      "method": "browser+api",
+      "pages": 2,
+      "result": "'사전과제' 8건(고정 패턴: 큐피스트 wd381276·한프카 wd390319 API active 생존 + 국책과제 노이즈 6) + 'AI 과제' 20건 JD API 전수 스캔(detail 5필드) — 사전과제 문구 0(한국딥러닝·리얼티쓰 포트폴리오 제출은 과제 전형 아님) · 신규 0"
+    },
+    {
+      "id": "jumpit",
+      "method": "browser",
+      "pages": 1,
+      "result": "'사전과제' 포지션 79건(81→79) 상위 16카드 전부 기술스택 노이즈 — 신규 0"
+    },
+    {
+      "id": "kakao-careers",
+      "method": "browser",
+      "pages": 1,
+      "result": "careers.kakao.com/jobs 테크 9공고 변동 없음(P-코드 9종 동일) — 기추적 사전과제 6건 전부 리스트 생존"
+    },
+    {
+      "id": "oliveyoung-careers",
+      "method": "browser",
+      "pages": 1,
+      "result": "career.oliveyoung.com/ko/apply — '과제' 문구 0건, AI 과제 전형 재개 없음(IT 공고 QA Engineer·TPM·ML Engineer·SRE·Data·Front/Back-end Engineer (광고) 일반 공고만)"
+    },
+    {
+      "id": "thinkyou",
+      "method": "browser",
+      "pages": 6,
+      "result": "IT/SW 분야 필터 리스트 28건 대조 + 상세 4건 실측: 68590 AI Co-Scientist Challenge Korea 2027 신규 채택(ko-0059 — 과기정통부·NST·KIST, 접수 ~2027-01-07) · 68497 ko-0058 '마감' 종결 · 68441 ko-0051 '접수중' 참가 접수 12.14~12.20 유지 · 68464 ko-0054 '마감임박' 12/21 20:00 마감 유지. 리스트 신규 'new' 중 비AI(예원예술대 인권·제주 교명·양동시장 슬로건·YCU 숏폼·K-IBC·위티배너·월홀메이트=기추적·주거복지·중환자·계란공룡·LH 아이디어·문학고을·현대키즈모터쇼·웨이크원 오디션·CRAMONG·호서대 러닝랩·SBS 극본) 전부 미채택"
+    },
+    {
+      "id": "zindi-competitions",
+      "method": "browser",
+      "pages": 1,
+      "result": "Open Challenges 5종(AMD 0057·TelcoRetrieve 0059·AI Agents for RAN 0058·FarmEdge 0098·Green Rising 0071 'Starting soon! (3 days to launch)') 전부 기추적 생존 · Past Challenges 524(미추적 종결분 신규 노출 3 — Reveal coming soon·Under code review, 채택 대상 아님) · 도메인 zindi.africa → zindi.world 리다이렉트 확인(기존 URL 유효)"
+    },
+    {
+      "id": "encode-club",
+      "method": "browser",
+      "pages": 2,
+      "result": "/programmes Active Programmes 4종(FLUX: In Production·Solana Bootcamp December·Concordium Trusted Agents(0063 기종결)·Encode x Solana Accelerator) — global-0062 FLUX Past & Archived 미편입으로 judging 유지(Finale 12-16 이후 편입 감시)"
+    },
+    {
+      "id": "official-civic",
+      "method": "browser",
+      "pages": 1,
+      "result": "ko-0013 시빅테크 devcontest-digitalsolveup.kr/summary — 수상결과 메뉴가 2025년까지(2026 게재 전), '본선·시상식 26.12 중' 진행 → judging 유지"
+    },
+    {
+      "id": "krafton-greenhouse",
+      "method": "fetch",
+      "pages": 0,
+      "result": "boards-api.greenhouse.io/v1/boards/krafton/jobs?content=true 실측 — 활성 67건 중 전형 라인 '*과제 전형' 42건(각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다'·'필요 시 인터뷰 및 직무 테스트 추가'). 테크·빌더 17건 채택: allowed 12(AI Native Full Stack 8524447002·8815857002 / AX Platform 8862959002 / DevOps 8908462002 / Infra 보안 8931495002·8931497002·8931501002·8931503002 / ML Infra 8682261002 / AI Infra Lead 8883198002 / AI 제품개발 챕터장 8931514002 / Senior Product Designer 8931512002) + unspecified 5(Sr. Client 8754084002·AI Data Pipeline 8503653002·Data Analytics 8819357002·Technical Art 8503503002·Visual Production 지원 부서장 8783635002) · 비빌더 유보 24(24건: BD·PO·운영·기획·법무·HR·재무·홍보·안전·마케팅·IT 지원·로컬라이제이션 등) · 기존 8836426002 active 유지"
+    },
+    {
+      "id": "overdue-revisit",
+      "method": "fetch",
+      "pages": 0,
+      "result": "런 시작 overdue 감사 0건 → 1차 merge 후 1건(seed-kr-03 크래프톤 weekly 8일) 발생 → data/ 원복 후 Greenhouse API 재실측으로 해소(테크·빌더 17건 신규 채택으로 이어짐, merge 재실행 1회) · T2 주간 로테이션은 미실행(직전 12-12 토요일 실행, 다음 토요일 12-19 예정 — 7일 공백 규칙 미해당)"
+    }
+  ],
+  "notes": "12-16(수) 정상 런(03:00 KST 1차 트리거 성공 · 일상 T0+T1, T2는 12-19 토요일 예정). 신규 공고 20 — 잡코리아 3(펜타시큐리티 50545672 보안 네트워크 개발자 재등록·50545994 시스템 소프트웨어 개발자·NC 50540677 AION2 던전 디자이너 정규직, 전원 unspecified) + 크래프톤 17(Greenhouse 과제 전형 테크·빌더 일괄 — AI Native Full Stack 2·AX Platform·DevOps·Sr. Client·Infra 보안 4·ML/AI 인프라 2·데이터 2·AI 제품개발 챕터장·Senior Product Designer·Technical Art·Visual Production 지원 부서장, allowed 12·unspecified 5) + 재공고 복원 2(룩캐스트 50456658·50456644 — 12-08 종결이 마감일 오판, D-22·마감 2027-01-07 생존) · 신규 이벤트 8(devpost upcoming 6: 0119 Innovation AI·0120 Larpathon·0121 12 days of AI·0122 SS Hacker Team 2.0·0123 Knightlytics·0124 WiCS Hackathon + 씽유 ko-0059 AI Co-Scientist Challenge Korea 2027 + kaggle petfinder-ai-fur-good) · 종결 4(이벤트: 위비티 112632 RAYPLE·112711 해양안전 D+0 / 씽유 ko-0058 칼로클립 '마감' / kaggle enveda-CASMI26 Late Submission) · 갱신 1(global-0067 Dev Winter 12-14→12-15 1일 3차 연장). 특이 ①devpost upcoming 리스트가 이전 런 페이지 상한(4p=36건) 너머 96건까지 존재 — 11p 전수 + 미추적 80건 상세 curl 전수 실측으로 미판정 0 정리(채택 6·미채택 74) ②QNX 0040(12-16 04:00 KST)·SV Buildathon 0048(13:45 KST)·Dev Winter 0067(07:00 KST)는 12-15 EST 마감건으로 스냅 시점 생존 → 12-17 종결 대상 ③씽유 IT/SW 리스트에서 'AI Co-Scientist Challenge Korea 2027'(과기정통부·접수 ~1-7·총상금 3,200만원) 신규 포착 ④룩캐스트 2건은 12-08 런이 재등록 공고를 구 공고 마감일(12-07)로 잘못 기록·종결했던 것을 m GI_Read D-22 재노출로 발견·복원 ⑤12-16 마감 당일 생존: 위비티 112528 AI 영상 중국(D-1) ⑥잡코리아 m검색 total 702→716·스냅최대 50547024 갱신 · 컬리 68·무신사 105(신규 기술·기획 공고 과제 전형 없음) · 카카오 9·올리브영 '과제' 0 · 원티드 '사전과제' 8·'AI 과제' 20 JD 사전과제 0 · 점핏 79 노이즈 · 씽유 ko-0051(12-20)·ko-0054(12-21) 유지 · Zindi Open 5(0071 Green Rising 12-18 개시 임박) · FLUX judging · 시빅테크 수상결과 미게재 ⑦Zindi 도메인 zindi.world 리다이렉트 확인(기존 URL 유효). ⑧seed-kr-03 크래프톤 overdue 재방문에서 Greenhouse JD 전형 라인 '*과제 전형'이 활성 67건 중 42건에 상시 명시된 사실 확인 — 11-28·12-08 판정은 AI Research Div. 일부 직무만 '과제 전형형'으로 봤던 것을 정정, 컬리 12-14 선례(테크·빌더 채택·비빌더 유보)로 17건 일괄 채택. queue 2일분 소비(12-15: 채택 1·미채택 7 / 12-16 coldscan: 미채택 2). 방문 17/80(Kaggle 2·씽유 6·zindi 1·원티드 2·점핏 1·카카오 1·올리브영 1·encodeclub 2·시빅테크 1) · checked 173 · CANARY 7/7 OK(위비티 15/p·1,800ix@119p·devpost open 53·daker 25·잡코리아 716·30/p·HN 516) · 실패 소스 없음. 다음 런(12-17 목) 우선순위: ① 12-15 EST 마감 3건 종결 batch — devpost global-0040 QNX(Dec 15 @ 2pm EST)·global-0048 Silicon Valley Buildathon(@ 11:45pm EST) open 리스트 이탈 실측 · global-0067 Dev Winter(@ 5pm EST = 12-16 07:00 KST, 3차 연장 선례 — 이탈 실측 전까지 종결 금지) ② 12-16 마감 위비티 112528 AI 영상 중국 D+0 확인 ③ upcoming→open 전환 감시: 0104 OVO·Zindi 0071 Green Rising 12-18 · 0106 Cosmo·0107 CodeTheCure·global-0095 STEM(마감) 12-19 · 0103 ForgeHacks·0108 GIL FinTech 12-20 · 위비티 12-20 마감 6건(112629 YBM·112660 매경·112685 더마드라이·112277 saaskr·112285 세종사이버·112815 원자력)·씽유 ko-0051 AMT(12-20 → 12-21 종결) ④ ko-0013 시빅테크 수상결과 게재 후 closed 여부 · global-0062 FLUX Past&Archived 편입 감시 ⑤ 잡코리아 스냅최대 50547024 기준 · 컬리 230124 리스트 재수록 여부 · 0122 SS Hacker Team 2.0·0123 Knightlytics·0124 WiCS는 개요 미기재 — 개시 전 재실측 ⑥ devpost upcoming은 11p 전수(96건) 기준으로 스윕 — 4p 상한 폐기 ⑦ 크래프톤 비빌더 유보 24건(BD·PO·운영·기획·법무·HR·재무·홍보·안전·마케팅·IT 지원 등, 전원 과제 전형)과 allowed 12건의 AI 정책(과제 자체 규칙 미명시·직무 AI 활용 요건)은 오너 판단 과제 — 신규 게시 공시마다 boards-api로 재실측."
+}
