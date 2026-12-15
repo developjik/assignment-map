@@ -273,10 +273,15 @@ test('normalize: 원문 없는 시드 url 을 명시적 seed 표기로 바꾼다
   fs.rmSync(dir, { recursive: true, force: true });
 });
 
-test('merge: 병합된 id 로 들어온 갱신은 대표행으로 흐른다', () => {
+test('merge: 같은 마감일 이중 게재 — 그림자행 id 로 들어온 갱신은 대표행으로 흐른다', () => {
   const dir = sandbox();
   node(dir, 'merge.mjs', 'runs/2026-11-16.json');
   node(dir, 'merge.mjs', 'runs/2026-11-18.json');   // soop:orig → soop:repost 병합 표시
+  // 같은 공고의 이중 게재(마감일 동일)로 맞춘다 — 마감 연장 재게시는 아래 별도 케이스
+  const file = path.join(dir, 'data/postings.json');
+  const rows = JSON.parse(fs.readFileSync(file, 'utf8'));
+  rows.find((p) => p.id === 'soop:repost').deadline = '2026-11-01';
+  fs.writeFileSync(file, JSON.stringify(rows, null, 2) + '\n');
   node(dir, 'merge.mjs', 'runs/2026-11-19.json');   // 원본 id 갱신(gone) 도착
 
   const postings = readJSON(dir, 'data/postings.json');
@@ -285,8 +290,56 @@ test('merge: 병합된 id 로 들어온 갱신은 대표행으로 흐른다', ()
   assert.equal(repost.status, 'gone', '원본 id 갱신이 대표행 상태를 바꾼다');
   assert.ok(repost.history.some((h) => h.event === 'status_changed' && h.to === 'gone'),
     '대표행 history 에 기록된다');
-  assert.equal(orig.status, 'closed', '숨겨진 중복 행은 건드리지 않는다');
+  assert.equal(orig.status, 'closed', '이미 종결된 그림자행은 건드리지 않는다');
   assert.equal(orig.merged_into, 'soop:repost');
+  assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('merge: 마감 연장 재게시 — 구 공고(그림자행)의 종결·구 마감일이 재등록 대표행을 덮지 않는다 (펜타 11-28·룩캐스트 12-08 사고)', () => {
+  const dir = sandbox();
+  node(dir, 'merge.mjs', 'runs/2026-11-16.json');
+  node(dir, 'merge.mjs', 'runs/2026-11-18.json');   // soop:orig(11-01 마감) → soop:repost(11-15 마감 연장)
+  const before = readJSON(dir, 'data/postings.json').find((p) => p.id === 'soop:repost');
+  assert.equal(before.status, 'open'); assert.equal(before.deadline, '2026-11-15');
+
+  const stdout = node(dir, 'merge.mjs', 'runs/2026-11-19.json');   // 구 공고 id 로 종결(gone) 도착
+  const S = JSON.parse(stdout.slice(stdout.indexOf('{')));
+  const byId = new Map(readJSON(dir, 'data/postings.json').map((p) => [p.id, p]));
+  const repost = byId.get('soop:repost'), orig = byId.get('soop:orig');
+  assert.equal(repost.status, 'open', '살아 있는 재등록 대표행은 닫히지 않는다');
+  assert.equal(repost.deadline, '2026-11-15', '구 마감일이 대표행을 덮지 않는다');
+  assert.equal(orig.status, 'gone', '종결은 그림자행(구 공고)에만 남는다');
+  assert.ok(orig.history.some((h) => h.event === 'status_changed' && h.to === 'gone' && /대표행 미전파/.test(h.note || '')), 'history 에 보관 근거');
+  assert.ok(!S.status_changed.includes('soop:repost'), '대표행 상태변경으로 보고되지 않는다');
+  node(dir, 'merge.mjs', 'runs/2026-11-19.json');                  // 재병합(멱등): 여전히 열림
+  assert.equal(readJSON(dir, 'data/postings.json').find((p) => p.id === 'soop:repost').status, 'open');
+  assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('merge(events): 재등록(마감 연장) 구 게시물의 종결이 새 대표 게시물을 닫지 않는다', () => {
+  const dir = sandbox();
+  node(dir, 'merge.mjs', 'runs/2026-11-16.json');
+  node(dir, 'merge.mjs', 'runs/2026-11-18.json');   // 매경 재게시 그룹 형성
+  const file = path.join(dir, 'data/events.json');
+  const events = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const m1 = events.find((e) => e.id === 'wevity:m1'), m2 = events.find((e) => e.id === 'wevity:m2');
+  // m2(먼저 게시된 구 게시물, 마감 11-01)가 m1(재등록, 마감 11-30)의 그림자행이라고 맞춘다
+  m2.merged_into = 'wevity:m1'; m2.status = 'open'; m2.submit_deadline = '2026-11-01'; m2.apply_deadline = '2026-11-01';
+  m1.status = 'open'; delete m1.merged_into; delete m1.duplicates;
+  fs.writeFileSync(file, JSON.stringify(events, null, 2) + '\n');
+  fs.writeFileSync(path.join(dir, 'runs/run-rereg.json'), JSON.stringify({
+    date: '2026-11-20', postings: [], checked: [{ id: 'wevity:m2' }],
+    events: [{ id: 'wevity:m2', type: 'contest', title: '[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상', host: '매경미디어(매일경제)', ai_usage: 'allowed', status: 'closed', submit_deadline: '2026-11-01', evidence: ['구 게시물 마감 실측'] }],
+  }));
+  const stdout = node(dir, 'merge.mjs', 'runs/run-rereg.json');
+  const S = JSON.parse(stdout.slice(stdout.indexOf('{')));
+  const after = readJSON(dir, 'data/events.json');
+  const rep = after.find((e) => e.id === 'wevity:m1'), shadow = after.find((e) => e.id === 'wevity:m2');
+  assert.equal(rep.status, 'open', '재등록 대표 게시물은 열려 있다');
+  assert.equal(shadow.status, 'closed', '구 게시물만 닫힌다');
+  assert.ok(!S.event_status_changed.includes('wevity:m1'), '대표행 상태변경으로 보고되지 않는다');
   assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
   fs.rmSync(dir, { recursive: true, force: true });
 });
