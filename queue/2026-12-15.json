@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-15",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 1800 ix / 120p",
+    "devpost": "ok 53 / 7p",
+    "daker": "ok 25",
+    "kaggle": "ok 22",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 7,
+    "devpost": 0,
+    "daker": 0,
+    "kaggle": 1,
+    "hn": 0
+  },
+  "total_candidates": 8,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 112929,
+        "title": "한국AI융합사회복지평생교육협회 자원봉사자(경기북부) 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112929",
+        "dday": "D-47",
+        "badge": "접수예정",
+        "organ": "한국AI융합사회복지평생교육협회"
+      },
+      {
+        "ix": 112927,
+        "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112927",
+        "dday": "D-12",
+        "badge": "접수중",
+        "organ": "JST공유대학(전북대학교)"
+      },
+      {
+        "ix": 112925,
+        "title": "양동시장 브랜드슬로건 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112925",
+        "dday": "D-6",
+        "badge": "접수예정",
+        "organ": "(재)광주광역시경제진흥상생일자리재단"
+      },
+      {
+        "ix": 112917,
+        "title": "[문화체육관광부] 대한민국 바로알림단 22기 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112917",
+        "dday": "D-30",
+        "badge": "접수중",
+        "organ": "문화체육관광부"
+      },
+      {
+        "ix": 112911,
+        "title": "제 16기 한국환경공단 대학생 기자단 푸루미(美) 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112911",
+        "dday": "D-19",
+        "badge": "접수중",
+        "organ": "한국환경공단"
+      },
+      {
+        "ix": 112908,
+        "title": "2027년 DB김준기문화재단 장학생 드림리더 4기 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112908",
+        "dday": "D-23",
+        "badge": "접수중",
+        "organ": "DB김준기문화재단"
+      },
+      {
+        "ix": 112825,
+        "title": "청소년 60초 영상 챌린지",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112825",
+        "dday": "D-4",
+        "badge": "마감임박",
+        "organ": "민주평화통일자문회의 오렌지샌디에고협의회"
+      }
+    ],
+    "devpost": [],
+    "daker": [],
+    "kaggle": [
+      {
+        "ref": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+        "title": "PetFinder.my - AI Fur Good",
+        "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+        "category": "Research"
+      }
+    ],
+    "hn": []
+  }
+}
