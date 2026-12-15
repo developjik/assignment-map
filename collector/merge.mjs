@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { asEvidence, asStringArray } from './evidence.mjs';
-import { dedupePostings, dedupeEvents, metaNote } from './dedupe.mjs';
+import { dedupePostings, dedupeEvents, metaNote, isStaleDup } from './dedupe.mjs';
 
 const repo = path.resolve(import.meta.dirname, '..');
 // 사람 강제 병합 규칙(data/dedupe_overrides.json) — 매처가 못 잡는 중복을 오너 판단으로
@@ -66,18 +66,31 @@ const applyCheckedTo = (rows) => {
   for (const c of run.checked || []) {
     const direct = byId.get(c.id);
     if (!direct) continue;                       // 다른 종류(postings/events)일 수 있다
-    const target = direct.merged_into ? (byId.get(direct.merged_into) || direct) : direct;
+    const target = resolveTarget(byId, c.id);    // 재등록 구 공고의 확인은 그 행 자체에 남는다
     if (target.last_checked !== date) { target.last_checked = date; S.checked.push(target.id); }
   }
 };
 
 // 병합 표시가 붙은 id 로 갱신이 들어오면 대표행에게 적용한다(merge 가 dedupe 를 매번
-// 다시 계산하므로, 숨겨진 중복 행이 스크린 대표행보다 새로워지는 일을 막는다)
+// 다시 계산하므로, 숨겨진 중복 행이 스크린 대표행보다 새로워지는 일을 막는다).
+// 단, 재등록 구 공고는 제외다(2026-12-16): 마감일이 대표행보다 이른 그림자행은 '마감 후
+// 새 gno·ix 로 재등록된 옛 공고'다. 구 공고로 들어오는 종결·구 마감일·evidence 를 대표행으로
+// 흘리면 살아 있는 재등록 공고가 닫힌다 — 펜타시큐리티(11-28, D-58 생존), 룩캐스트 2건
+// (12-08 오기록 → 12-16 발견, 8일간 오종결). 이 경우 갱신은 그림자행 자체에 남는다:
+// 열린 대표행이 자기 소스의 다음 확인까지 늦게 닫히는 비용 < 살아 있는 공고가 닫히는 비용.
+// 마감일이 같은 이중 게재(같은 공고 두 게시·교차 소스)는 기존대로 대표행으로 흐른다.
+// 판정(isStaleDup)과 합산 제외 규칙은 dedupe.mjs 가 단일 공급원이다.
 const resolveTarget = (byId, id) => {
   const direct = byId.get(id);
   if (!direct || !direct.merged_into) return direct;
-  return byId.get(direct.merged_into) || direct;
+  const rep = byId.get(direct.merged_into);
+  if (!rep || isStaleDup(rep, direct)) return direct;
+  return rep;
 };
+// 갱신이 재등록 구 공고(그림자행)에 머물렀는가 — 상태·마감·정책 변경을 대표행 몫으로
+// 보고(changelog)하지 않고, history 에 왜 묵혔는지 남긴다.
+const keptOnShadow = (byId, id, ex) => { const d = byId.get(id); return Boolean(d && d.merged_into && ex === d); };
+const staleKept = [];
 
 // 대표행 종결 전파(2026-12-01 매경 사고): 그림자행(merged_into)을 가진 대표행이
 // closed/gone 되면 그림자행도 동기 종결한다 — 안 하면 다음 dedupe 재계산의 pickRep 가
@@ -99,7 +112,13 @@ const pById = new Map(postings.map(p => [p.id, p]));
 for (const inc of run.postings || []) {
   if (!inc.id) continue;
   const ex = resolveTarget(pById, inc.id);
+  const shadowed = keptOnShadow(pById, inc.id, ex);
+  const via = shadowed ? { note: '재등록 구공고 — 대표행 미전파' } : {};
   const fields = postingFields(inc);
+  // 이중 게재(리다이렉트)로 마감이 대표행에 반영되면 그림자행도 같은 마감으로 맞춘다 —
+  // 한쪽만 바뀐 날짜 차이를 다음 런이 재등록으로 오판해, 뒤따르는 진짜 종결을 막는 일 방지.
+  const direct = pById.get(inc.id);
+  if (direct && direct !== ex && inc.deadline) direct.deadline = inc.deadline;
   if (!ex) {
     pById.set(inc.id, { ...fields, first_seen: date, last_seen: date, last_checked: date,
       check_cadence: cadence([inc.deadline], date), review: inc.review || 'auto',
@@ -108,17 +127,17 @@ for (const inc of run.postings || []) {
   }
   const hist = [...(ex.history || [])];
   if (inc.ai_policy && inc.ai_policy !== ex.ai_policy) {
-    hist.push({ date, event: 'policy_changed', from: ex.ai_policy, to: inc.ai_policy, evidence: fields.evidence[0]?.quote || '' });
-    ex.ai_policy = inc.ai_policy; S.policy_changed.push(ex.id);
+    hist.push({ date, event: 'policy_changed', from: ex.ai_policy, to: inc.ai_policy, evidence: fields.evidence[0]?.quote || '', ...via });
+    ex.ai_policy = inc.ai_policy; if (!shadowed) S.policy_changed.push(ex.id);
   }
   if (inc.deadline && inc.deadline !== ex.deadline) {
-    hist.push({ date, event: 'deadline_changed', from: ex.deadline, to: inc.deadline });
-    ex.deadline = inc.deadline; S.deadline_changed.push(ex.id);
+    hist.push({ date, event: 'deadline_changed', from: ex.deadline, to: inc.deadline, ...via });
+    ex.deadline = inc.deadline; if (!shadowed) S.deadline_changed.push(ex.id);
   }
   if (inc.status && inc.status !== ex.status) {
-    hist.push({ date, event: 'status_changed', from: ex.status, to: inc.status });
-    ex.status = inc.status; S.status_changed.push(ex.id);
-    propagateClosure(pById, ex, inc.status, date);
+    hist.push({ date, event: 'status_changed', from: ex.status, to: inc.status, ...via });
+    ex.status = inc.status;
+    if (shadowed) staleKept.push(`${inc.id}(${ex.merged_into})`); else { S.status_changed.push(ex.id); propagateClosure(pById, ex, inc.status, date); }
   }
   ex.history = hist; ex.last_seen = date; ex.last_checked = date;
   if (fields.evidence.length) ex.evidence = fields.evidence;
@@ -155,7 +174,11 @@ const eById = new Map(events.map(e => [e.id, e]));
 for (const inc of run.events || []) {
   if (!inc.id) continue;
   const ex = resolveTarget(eById, inc.id);
+  const shadowed = keptOnShadow(eById, inc.id, ex);
+  const via = shadowed ? { note: '재등록 구공고 — 대표행 미전파' } : {};
   const fields = eventFields(inc);
+  const direct = eById.get(inc.id);   // 이중 게재 마감 동기화(postings 와 같은 이유)
+  if (direct && direct !== ex) for (const f of ['apply_deadline', 'submit_deadline']) if (inc[f]) direct[f] = inc[f];
   if (!ex) {
     eById.set(inc.id, { ...fields, first_seen: date, last_checked: date,
       check_cadence: cadence([inc.apply_deadline, inc.submit_deadline], date), review: inc.review || 'auto',
@@ -164,9 +187,9 @@ for (const inc of run.events || []) {
   }
   const hist = [...(ex.history || [])];
   if (inc.status && inc.status !== ex.status) {
-    hist.push({ date, event: 'status_changed', from: ex.status, to: inc.status });
-    ex.status = inc.status; S.event_status_changed.push(ex.id);
-    propagateClosure(eById, ex, inc.status, date);
+    hist.push({ date, event: 'status_changed', from: ex.status, to: inc.status, ...via });
+    ex.status = inc.status;
+    if (shadowed) staleKept.push(`${inc.id}(${ex.merged_into})`); else { S.event_status_changed.push(ex.id); propagateClosure(eById, ex, inc.status, date); }
   }
   if (inc.hiring_link !== undefined && inc.hiring_link !== ex.hiring_link) {
     hist.push({ date, event: 'hiring_link_changed', from: ex.hiring_link, to: inc.hiring_link });
@@ -174,8 +197,8 @@ for (const inc of run.events || []) {
   }
   for (const f of ['apply_deadline', 'submit_deadline'])
     if (inc[f] && inc[f] !== ex[f]) {
-      hist.push({ date, event: 'deadline_changed', field: f, from: ex[f], to: inc[f] });
-      ex[f] = inc[f]; S.event_deadline_changed.push(ex.id);
+      hist.push({ date, event: 'deadline_changed', field: f, from: ex[f], to: inc[f], ...via });
+      ex[f] = inc[f]; if (!shadowed) S.event_deadline_changed.push(ex.id);
     }
   for (const f of ['result_date', 'prize', 'title', 'url'])
     if (inc[f] !== undefined && inc[f] !== null) ex[f] = inc[f];
@@ -195,6 +218,7 @@ applyCheckedTo(mergedEvents);
   if (unknown.length) console.error(`merge: checked 미확인 id ${unknown.length}건 스킵 — ${unknown.join(', ')}`);
 }
 write('events.json', mergedEvents);
+if (staleKept.length) console.error(`merge: 재등록 구공고 상태변경 ${staleKept.length}건 그림자행에 보관(대표행 미전파) — ${staleKept.join(', ')}`);
 
 // ---- changelog / meta ----
 const cl = read('changelog.json');
