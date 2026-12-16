@@ -132,7 +132,19 @@ const maxOr = (values, fallback) => {
 // 상시채용 재등록(2026-12-17 클라우드네트웍스: 닫힌 구 gno 의 옛 allowed 라벨이 매 병합마다 승격되어
 // 오너 재표기를 되돌렸다). 대표행 종결 동기로 닫힌 행(note '종결 동기')은 대표행과 같은 운명이라 제외.
 const deadlineOfRow = (r) => r.deadline || r.submit_deadline || r.apply_deadline || '';
-const closedOn = (r) => (r.history || []).find((h) => h.event === 'status_changed' && (h.to === 'closed' || h.to === 'gone') && !/종결 동기/.test(h.note || ''))?.date || '';
+// 대표행 등장 시점(당일 포함)에 그 행이 닫혀 있었는가 — 첫 종결만 보면 그 뒤 재개장한 행을
+// '닫힌 채로 있었다'로 오판한다. 상태 이력을 순서대로 따라가 마지막 상태로 판정한다.
+const wasClosedBy = (r, day) => {
+  let closed = null;
+  for (const h of r.history || []) {
+    if (h.event !== 'status_changed' || !h.date) continue;
+    if (day && h.date > day) break;
+    if (/종결 동기/.test(h.note || '')) continue;
+    if (h.to === 'closed' || h.to === 'gone') closed = h.date;
+    else if (h.to === 'open' || h.to === 'upcoming' || h.to === 'judging') closed = null;
+  }
+  return closed;
+};
 const platformOf = (id) => (String(id || '').match(PLATFORM_ID) || [null])[0]?.toLowerCase() || '';
 export const isStaleDup = (rep, dup) => {
   const a = deadlineOfRow(dup), b = deadlineOfRow(rep);
@@ -140,9 +152,9 @@ export const isStaleDup = (rep, dup) => {
   // ② 대표행 등장 전 종결 — 같은 플랫폼 안의 재등록(구 gno·ix)에만. 교차 소스 쌍(wanted↔jobkorea)
   // 은 같은 공고의 이중 게재라, 한쪽 행이 대표행 등장 전에 닫혀 있었어도 살아 있는 채널일 수
   // 있다(한프카 wd390319: 10-26 종결 뒤 12-12 재활성으로 대표행을 연 실측). 그 쪽은 기존대로 흐른다.
-  const c = closedOn(dup);
+  const c = rep.first_seen ? wasClosedBy(dup, rep.first_seen) : null;
   const samePlatform = platformOf(rep.id) && platformOf(rep.id) === platformOf(dup.id);
-  return Boolean(samePlatform && c && rep.first_seen && c <= rep.first_seen);
+  return Boolean(samePlatform && c);
 };
 
 // AI 정책 등급(F2): 결정적일수록 높다. banned·restricted 등 POLICY_RANK 밖 등급은

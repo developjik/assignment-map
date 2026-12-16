@@ -689,6 +689,10 @@ test('isStaleDup: 마감 연장 재등록·대표행 등장 전에 닫힌 구 �
   assert.equal(isStaleDup({ id: 'jobkorea:9102', deadline: '2026-12-06', first_seen: '2026-11-24' }, { id: 'wanted:wd1', deadline: null, history: [{ event: 'status_changed', to: 'closed', date: '2026-10-26' }] }), false, '교차 소스 이중 게재(wanted↔jobkorea)는 재등록 규칙 밖 — 대표행 등장 전에 닫혔어도 살아 있는 채널일 수 있다');
   assert.equal(isStaleDup(rep, { deadline: '2027-01-07', history: [{ event: 'status_changed', to: 'closed', date: '2027-01-10' }] }), false, '같은 마감·대표행 등장 뒤 종결 = 이중 게재');
   assert.equal(isStaleDup(rep, { deadline: null, history: [] }), false, '판단 근거 없음 = 기존 동작 유지');
+  // 대표행 등장 '시점'의 실제 상태로 판정 — 그 전에 재개장했다면 닫힌 채로 있던 게 아니다
+  const repNov = { id: 'jobkorea:9302', deadline: null, first_seen: '2026-12-02' };
+  assert.equal(isStaleDup(repNov, { id: 'jobkorea:9301', deadline: null, history: [{ event: 'status_changed', to: 'closed', date: '2026-11-26' }, { event: 'status_changed', to: 'open', date: '2026-11-28' }] }), false, '종결 뒤 대표행 등장 전에 재개장 → 살아 있던 채널');
+  assert.equal(isStaleDup(repNov, { id: 'jobkorea:9300', deadline: null, history: [{ event: 'status_changed', to: 'closed', date: '2026-11-26' }, { event: 'status_changed', to: 'open', date: '2026-11-28' }, { event: 'status_changed', to: 'closed', date: '2026-11-30' }] }), true, '재개장 뒤 다시 닫힘 → 등장 시점에 닫혀 있었다');
 });
 
 test('merge: 마감일 없는 재등록(상시채용) — 대표행 등장 전에 닫힌 구 공고의 갱신·옛 정책 라벨이 대표행에 닿지 않는다 (클라우드네트웍스 12-17 재승격 사고)', () => {

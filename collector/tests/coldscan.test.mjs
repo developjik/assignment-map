@@ -95,3 +95,13 @@ test('전멸 가드: 4소스 전부 fail일 때만 참 (부분 실패·정상은
   assert.equal(allSourcesFailed(fail(0)), false, '전멸 아니면 거짓');
   assert.equal(allSourcesFailed({}), false, '빈 상태(이론상 없음)도 거짓');
 });
+
+test('diffCandidates: 위비티 [삭제] 게시물은 후보로 내보내지 않는다 (삭제 게시물의 마감임박 잔재 — 12-17 큐 7건 실측)', () => {
+  const seen = { wevityIxs: new Set(), devpostUrls: new Set(), dakerTitles: new Set(), dakerSlugs: new Set(), kaggleRefs: new Set(), hnIds: new Set() };
+  const out = diffCandidates(seen, { wevity: { items: [
+    { ix: 1, title: '[삭제] 2026 제7회 전국 문해력 대상', dday: 'D-1', badge: '마감임박' },
+    { ix: 2, title: '  ​[삭제] 2026 제2회 제천전국학생백일장', dday: 'D-1', badge: '마감임박' },
+    { ix: 3, title: '2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전', dday: 'D-30', badge: '접수중' },
+  ] } });
+  assert.deepEqual(out.wevity.map((i) => i.ix), [3]);
+});

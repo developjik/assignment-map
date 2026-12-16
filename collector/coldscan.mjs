@@ -36,6 +36,8 @@ export const COLDSCAN_SOURCES = ['wevity', 'devpost', 'daker', 'hn'];
 export const allSourcesFailed = (statuses) =>
   COLDSCAN_SOURCES.every((k) => String(statuses[k] || '').startsWith('fail'));
 
+// '[삭제]' 는 주최측이 삭제한 게시물(앞에 zero-width space 가 붙기도 한다) — 후보도, 라이브 깊이도 아니다.
+const isDeleted = (i) => /^[\s\u200b]*\[삭제\]/.test(String(i.title || ''));
 const normUrl = (u) => String(u || '').replace(/\/+$/, '').toLowerCase();
 
 /** events.json 전수에서 소스별 기추적 키를 뽑는다(순수 함수 — 테스트 대상). */
@@ -76,8 +78,10 @@ export const saveLedger = (file, ledger) => {
 /** 소스별 파싱 결과 → 새 후보만(기추적·원장 제외). 순수 함수 — 테스트 대상. */
 export function diffCandidates(seen, parsed) {
   const out = {};
+  // '[삭제]' 는 주최측이 삭제한 게시물이다 — 리스트에는 '마감임박 D-1' 로 남아 있어도 기회가 아니다
+  // (2026-12-17 실측: p219~281 에 7건). 원장에는 흡수되므로 다시 후보가 되지 않는다.
   out.wevity = (parsed.wevity?.items || [])
-    .filter((i) => !seen.wevityIxs.has(i.ix))
+    .filter((i) => !seen.wevityIxs.has(i.ix) && !isDeleted(i))
     .map((i) => ({ ix: i.ix, title: i.title, url: `https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=${i.ix}`, dday: i.dday, badge: i.badge, organ: i.organ }));
   out.devpost = (parsed.devpost?.items || [])
     .filter((i) => !seen.devpostUrls.has(normUrl(i.url)))
@@ -141,7 +145,7 @@ async function sweep() {
       if (!r.count) break;                              // 리스트 끝
       pages++;
       items.push(...r.items);
-      if (r.items.some((i) => i.badge && i.badge !== '마감' && !/^\[삭제\]/.test(String(i.title || '').trim()))) liveDepth = gp;
+      if (r.items.some((i) => i.badge && i.badge !== '마감' && !isDeleted(i))) liveDepth = gp;
       await new Promise((ok) => setTimeout(ok, 300));
     }
     parsed.wevity = { items, pages };

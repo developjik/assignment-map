@@ -9,13 +9,13 @@
     "hn": "ok thread 50716606"
   },
   "counts": {
-    "wevity": 12,
+    "wevity": 6,
     "devpost": 1,
     "daker": 0,
     "kaggle": 0,
     "hn": 0
   },
-  "total_candidates": 13,
+  "total_candidates": 7,
   "candidates": {
     "wevity": [
       {
@@ -59,60 +59,12 @@
         "organ": "예원예술대학교"
       },
       {
-        "ix": 108071,
-        "title": "[삭제] 2026 자립공감 스토리 영상 공모전",
-        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=108071",
-        "dday": "D-1",
-        "badge": "마감임박",
-        "organ": "장애인주거전환지원센터"
-      },
-      {
-        "ix": 107955,
-        "title": "[삭제] 제4회 퀴즈노스 AI 영상 광고 챌린지",
-        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107955",
-        "dday": "D-1",
-        "badge": "마감임박",
-        "organ": "(주) 유썸"
-      },
-      {
-        "ix": 107676,
-        "title": "[삭제] 1st Rising Star 뮤지컬·연기 모의 실기고사",
-        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107676",
-        "dday": "D-1",
-        "badge": "마감임박",
-        "organ": "청강문화산업대학교"
-      },
-      {
         "ix": 107417,
         "title": "2026 예비청소년지도사 청소년기관 현장실습 참가대학생 모집",
         "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107417",
         "dday": "D-1",
         "badge": "마감임박",
         "organ": "부천시청소년센터"
-      },
-      {
-        "ix": 107123,
-        "title": "[삭제] 2026 제2회 제천전국학생백일장",
-        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107123",
-        "dday": "D-1",
-        "badge": "마감임박",
-        "organ": "한국문인협회 제천지부"
-      },
-      {
-        "ix": 107083,
-        "title": "[삭제] 2026 부여군 AI 영상 공모전",
-        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107083",
-        "dday": "D-1",
-        "badge": "마감임박",
-        "organ": "부여군청"
-      },
-      {
-        "ix": 106828,
-        "title": "[삭제] ​2026 제7회 전국 문해력 대상",
-        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=106828",
-        "dday": "D-1",
-        "badge": "마감임박",
-        "organ": "(재)한국교육문화재단"
       }
     ],
     "devpost": [
