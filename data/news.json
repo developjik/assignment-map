@@ -1,21 +1,48 @@
 [
   {
-    "id": "news-feed-49241b5f36",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투",
-    "date": "2026-12-15",
-    "source": "AI타임스",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZajhfM3NocXQtTGp0elJwNHhwYVpJMmFmb3pjZTRubjdnTlFLUG15QzBZNWNYQVhxX0dOSlljeXVjbU1ibjZqdjJsMXRWNy01aUg1bVczdVh0WHpmaXZMbTBmTmRyODNiUnc?oc=5"
-  },
-  {
-    "id": "news-feed-eb834d62e5",
+    "id": "news-feed-55173f3f6f",
     "topic": "AI 해커톤",
     "tag": "업계",
-    "content": "[포토] 보건복지부 첫 AI 해커톤 경진대회 수상자들",
+    "content": "보건복지부, '2026 제1회 AI 해커톤 경진대회' 개최",
+    "date": "2026-12-16",
+    "source": "메디파나뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13RE80czFRMFpaRDJ5Rng5X3d3TlBBNmxzcEt1TzdDelhLRmpkZGRqQnJwci1DVlI1TV9xX3BUN0ZSTDJFQTBCQlluT2R3c3EybHJHUjZESTBDaENyR3BrdTd1d01FYmZPMkxN?oc=5"
+  },
+  {
+    "id": "news-feed-1446eb80ac",
+    "topic": "AI 코딩 도구",
+    "tag": "업계",
+    "content": "AI 코딩 에이전트가 악성코드 퍼뜨린다…신종 공급망 공격 등장",
+    "date": "2026-12-16",
+    "source": "디일렉",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QN0VVM0I0Rm9POE5PWWZ1WDJ6WTBraVFZYURzWXZteUFfYVk4TUtwYUJwTGlpRGpfSEVtREVEQUVodXliVjFCQ3Fwa2dkeWF2dTJuV0VrWnpvQkVjdGEwM0x3N2hmQQ?oc=5"
+  },
+  {
+    "id": "news-feed-bfbe24167e",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "사람인, '인재풀 에이전트' 선봬…AI 채용 전 과정 지원",
+    "date": "2026-12-16",
+    "source": "신아일보",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kbkhMM0FCMDE4aTVnM2RPVXhqUi1fTHhMb2llTmN2NjBvQnZoRkRhMHotQUtxQi1sVTdLZ3MwWm55em1BS3FGMXdwSnhjR3N1MHJqTXNJa2oxMndJMDUzZkRkajJyLVZmTklQRUZaQzI?oc=5"
+  },
+  {
+    "id": "news-feed-a4534d5435",
+    "topic": "Google",
+    "tag": "업계",
+    "content": "How scientists really use AI, according to new data",
+    "date": "2026-12-16",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+  },
+  {
+    "id": "news-feed-b998739adf",
+    "topic": "SK",
+    "tag": "업계",
+    "content": "How Meesho lets AI clear low-risk pull requests",
     "date": "2026-12-15",
-    "source": "파이낸스투데이",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVWFmRUJ6VExmLUtBWndQUS11UTZzbkI2VFl3TUZndi1jZWRVNWFXZ1hWdmJQTTduS1QwZlhVdlpIYTZPQVYwNmNUZlp6NFZUbm1ya1ZaY1VaM0Y1Um5JVHFFazVVbDBnYTNlRw?oc=5"
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
   },
   {
     "id": "news-feed-09a2a6ca99",
@@ -36,6 +63,15 @@
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CcnVZZ0hRMjNFeDFPLWkza2NKVF9fUVhsNThIWGV4S1JBMldacDVLOVpHVGw2eGVsSUlhTVQxVjEwN0xNWkthS3BJWG1yZmFUazN3eUJKaGNBNkNLdmtDdA?oc=5"
   },
   {
+    "id": "news-feed-6276ecf027",
+    "topic": "AI 업계 동향",
+    "tag": "업계",
+    "content": "AI use is accelerating. So is the gap between companies.",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  {
     "id": "news-feed-b453ddeabf",
     "topic": "SK",
     "tag": "정책",
@@ -43,24 +79,6 @@
     "date": "2026-12-15",
     "source": "글로벌이코노믹",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2owamZFYjRkeTNOMWsyMjdGLU9nTnFlcXJvZW1GYS1CQVFSSkhIQnI1TUJWcFI4amlmWGpEdjVmOV9GVkNiS2hhaHlwaEJQX1JpNTR0MG44N3ZVamNFUXNJV2EzV0gxY0VRMU1kRkpaTDhDNDZRYWx3b01oUHVLSkhjZWo?oc=5"
-  },
-  {
-    "id": "news-feed-596894ac2d",
-    "topic": "OpenAI",
-    "tag": "업계",
-    "content": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "date": "2026-12-15",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/norad-tracks-santa-2026"
-  },
-  {
-    "id": "news-feed-cd5a60b786",
-    "topic": "AI 채용",
-    "tag": "정책",
-    "content": "암묵지 활용 특강부터 AI 채용 에이전트 구축까지…서울청년센터 마포서 사흘간 청년 교육",
-    "date": "2026-12-14",
-    "source": "퍼블릭뉴스통신",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPT2FxSUVQenh4T25YdFhZYzNMbXQ2bV9LUkw5el9XRTV4RGhaOHEwOWJHcDRVc01Sd1gxa3RDNWYtM2Y4dTVUUDlZclE5QlRHUjdxcU90SU01TXJCZ3p2WUxodGVubzBhcWc?oc=5"
   },
   {
     "id": "news-feed-0f63150263",
@@ -72,22 +90,13 @@
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Tb0JnWmQ3bEZKa0tyZVdmUkpxRUo2NUhiRE40NHQ0V1M1UThpRzNMZFRfSVNNa0c4NC1HcGVUU2JuQnJvNFNIaXFRZzFWQQ?oc=5"
   },
   {
-    "id": "news-feed-428bfa438f",
-    "topic": "구글",
+    "id": "news-feed-864cc6c2e2",
+    "topic": "AI 코딩 도구",
     "tag": "업계",
-    "content": "“AI 코딩 기업 비용 부담 커졌다”..구글, 제미나이 API 요금 인상",
+    "content": "유라클, ‘솔라 미니 4.5’ 탑재 AI 코딩 에이전트로 금융·공공 공략",
     "date": "2026-12-14",
-    "source": "데일리카",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUGcyNUNnQjk1X1lyajU3WjNnMURrOVlNdU84cXlPb3VWbWdLR0RLMTFKWTRTdmdvUkNmYlE2cEtYOURFMk1uWWlkRnplei1zbFJnZ3hEUHJmQ2lyMWllbUtGY3Fubnc0dVJFbmdPazRPQ3ZMUWc?oc=5"
-  },
-  {
-    "id": "news-feed-e7d1442e16",
-    "topic": "AI 업계 동향",
-    "tag": "업계",
-    "content": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "date": "2026-12-14",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    "source": "데이터넷",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSdlY5ZWhqQjhONldxOUdLazItSEZGendWT19iRFpfdUI5YXZyXzA5Q2hjclBCU24wVHhhZkRNYVF4QnN2UXBZSVBjcThCTFhuR0QtYURyUXoxcWVWY2IzSlR6T19tY0c3LVFkVg?oc=5"
   },
   {
     "id": "news-feed-f1983d4468",
@@ -115,15 +124,6 @@
     "date": "2026-12-11",
     "source": "CIO",
     "url": "https://www.cio.com/article/4259355/ai-strategy-3-steps-to-build-proprietary-intelligence-rivals-cant-rent.html"
-  },
-  {
-    "id": "news-feed-4b19a5899d",
-    "topic": "Microsoft",
-    "tag": "업계",
-    "content": "Why your AI agent permission model might fail, and how we rebuilt ours twice",
-    "date": "2026-12-10",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4258618/why-your-ai-agent-permission-model-might-fail-and-how-we-rebuilt-ours-twice.html"
   },
   {
     "id": "news-policy-01",
