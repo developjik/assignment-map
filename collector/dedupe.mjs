@@ -128,10 +128,33 @@ const maxOr = (values, fallback) => {
 // 전부 재등록, 같은 마감 5개는 이중 게재·시드였다). merge.mjs 의 리다이렉트 가드와 이 판정을
 // 공유하고, 여기서는 이 행의 확인·발견 날짜를 대표행에 합산하지 않는다 — 구 gno 를 본 것이
 // 재등록 공고를 확인한 것은 아니어서, 합산하면 재등록 대표행이 재방문 감시에서 빠진다.
+// ② 대표행이 처음 관측된 날(당일 포함) 전에 이미 닫힌 게시물도 재등록 구 공고다 — 마감일이 없는
+// 상시채용 재등록(2026-12-17 클라우드네트웍스: 닫힌 구 gno 의 옛 allowed 라벨이 매 병합마다 승격되어
+// 오너 재표기를 되돌렸다). 대표행 종결 동기로 닫힌 행(note '종결 동기')은 대표행과 같은 운명이라 제외.
 const deadlineOfRow = (r) => r.deadline || r.submit_deadline || r.apply_deadline || '';
+// 대표행 등장 시점(당일 포함)에 그 행이 닫혀 있었는가 — 첫 종결만 보면 그 뒤 재개장한 행을
+// '닫힌 채로 있었다'로 오판한다. 상태 이력을 순서대로 따라가 마지막 상태로 판정한다.
+const wasClosedBy = (r, day) => {
+  let closed = null;
+  for (const h of r.history || []) {
+    if (h.event !== 'status_changed' || !h.date) continue;
+    if (day && h.date > day) break;
+    if (/종결 동기/.test(h.note || '')) continue;
+    if (h.to === 'closed' || h.to === 'gone') closed = h.date;
+    else if (h.to === 'open' || h.to === 'upcoming' || h.to === 'judging') closed = null;
+  }
+  return closed;
+};
+const platformOf = (id) => (String(id || '').match(PLATFORM_ID) || [null])[0]?.toLowerCase() || '';
 export const isStaleDup = (rep, dup) => {
   const a = deadlineOfRow(dup), b = deadlineOfRow(rep);
-  return Boolean(a && b && a < b);
+  if (a && b && a < b) return true;                            // ① 마감 연장 재등록
+  // ② 대표행 등장 전 종결 — 같은 플랫폼 안의 재등록(구 gno·ix)에만. 교차 소스 쌍(wanted↔jobkorea)
+  // 은 같은 공고의 이중 게재라, 한쪽 행이 대표행 등장 전에 닫혀 있었어도 살아 있는 채널일 수
+  // 있다(한프카 wd390319: 10-26 종결 뒤 12-12 재활성으로 대표행을 연 실측). 그 쪽은 기존대로 흐른다.
+  const c = rep.first_seen ? wasClosedBy(dup, rep.first_seen) : null;
+  const samePlatform = platformOf(rep.id) && platformOf(rep.id) === platformOf(dup.id);
+  return Boolean(samePlatform && c);
 };
 
 // AI 정책 등급(F2): 결정적일수록 높다. banned·restricted 등 POLICY_RANK 밖 등급은
@@ -197,15 +220,16 @@ const dedupeRows = (rows, same, opts, forced = []) => {
     for (const d of dups) d.merged_into = rep.id;
     // 대표행 병합: 확인·발견 최댓값(dateFields), 스칼라는 대표값이 비었을 때만 채운다(mergeFields).
     // deadline·마감(apply/submit_deadline)은 어느 쪽에도 없다(F1·R3) — dup 의 마감이 rep 의 값(null 포함)을 건드리지 않는다.
-    // 확인·발견 날짜 합산에서는 재등록 구 공고(dup 마감 < 대표 마감)를 뺀다. 정책 승격(F2)은
-    // 그대로 둔다 — 정책은 직무의 속성이라 구 공고의 근거 있는 판정이 재등록 행에도 필요하다
-    // (오로라월드 선례가 정확히 이 경우). 상태·마감은 게시물의 속성이라 대표행으로 흘리지 않는다.
+    // 재등록 구 공고(isStaleDup)는 대표행에 어떤 사실도 보내지 않는다: 확인·발견 날짜 합산과
+    // 정책 승격(F2)에서 뺀다(12-17 클라우드네트웍스 실측 — 닫힌 구 공고의 옛 라벨이 매 병합마다
+    // 승격되어 오너 재표기를 되돌렸다). 이중 게재(같은 기회)의 승격은 그대로다(F2 오로라월드
+    // 테스트 조건). 구 게시물의 정책·근거는 어차피 그 행에 보존된다.
     const fresh = dups.filter((d) => !isStaleDup(rep, d));
     for (const f of opts.dateFields) rep[f] = maxOr([rep[f], ...fresh.map((d) => d[f])], rep[f] || null);
     for (const f of opts.mergeFields) {
       if (!rep[f]) { const hit = dups.find((d) => d[f]); if (hit) rep[f] = hit[f]; }
     }
-    if (opts.policyField) promotePolicy(rep, dups, opts.policyField);
+    if (opts.policyField) promotePolicy(rep, fresh, opts.policyField);
     rep.duplicates = dups.map((d) => d.id);
     groups.push({ rep: rep.id, dups: rep.duplicates });
   }

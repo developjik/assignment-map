@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { dedupePostings, dedupeEvents } from '../dedupe.mjs';
+import { dedupePostings, dedupeEvents, isStaleDup } from '../dedupe.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..', '..');
 
@@ -677,6 +677,76 @@ test('merge: 재등록 구 공고를 확인해도 재등록 대표행의 last_ch
   assert.equal(byId.get('soop:orig').last_checked, '2026-11-21', '구 공고 행은 갱신');
   assert.equal(byId.get('soop:repost').last_checked, '2026-11-18', '대표행은 자기 확인 날짜를 유지 — 합산되지 않는다');
   assert.equal(byId.get('soop:repost').status, 'open');
+  assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('isStaleDup: 마감 연장 재등록·대표행 등장 전에 닫힌 구 게시물은 stale, 같은 마감의 이중 게재는 아니다', () => {
+  const rep = { deadline: '2027-01-07', first_seen: '2026-12-08' };
+  assert.equal(isStaleDup(rep, { deadline: '2026-12-07' }), true, '마감이 이른 구 공고');
+  assert.equal(isStaleDup({ ...rep, id: 'jobkorea:9202' }, { id: 'jobkorea:9201', deadline: null, history: [{ event: 'status_changed', to: 'closed', date: '2026-12-08' }] }), true, '대표행 등록 당일에 닫힌 구 공고');
+  assert.equal(isStaleDup({ id: 'jobkorea:9002', deadline: null, first_seen: '2026-12-02' }, { id: 'jobkorea:9001', deadline: null, history: [{ event: 'status_changed', to: 'closed', date: '2026-11-26' }] }), true, '마감일 없는 재등록(상시채용) — 같은 플랫폼');
+  assert.equal(isStaleDup({ id: 'jobkorea:9102', deadline: '2026-12-06', first_seen: '2026-11-24' }, { id: 'wanted:wd1', deadline: null, history: [{ event: 'status_changed', to: 'closed', date: '2026-10-26' }] }), false, '교차 소스 이중 게재(wanted↔jobkorea)는 재등록 규칙 밖 — 대표행 등장 전에 닫혔어도 살아 있는 채널일 수 있다');
+  assert.equal(isStaleDup(rep, { deadline: '2027-01-07', history: [{ event: 'status_changed', to: 'closed', date: '2027-01-10' }] }), false, '같은 마감·대표행 등장 뒤 종결 = 이중 게재');
+  assert.equal(isStaleDup(rep, { deadline: null, history: [] }), false, '판단 근거 없음 = 기존 동작 유지');
+  // 대표행 등장 '시점'의 실제 상태로 판정 — 그 전에 재개장했다면 닫힌 채로 있던 게 아니다
+  const repNov = { id: 'jobkorea:9302', deadline: null, first_seen: '2026-12-02' };
+  assert.equal(isStaleDup(repNov, { id: 'jobkorea:9301', deadline: null, history: [{ event: 'status_changed', to: 'closed', date: '2026-11-26' }, { event: 'status_changed', to: 'open', date: '2026-11-28' }] }), false, '종결 뒤 대표행 등장 전에 재개장 → 살아 있던 채널');
+  assert.equal(isStaleDup(repNov, { id: 'jobkorea:9300', deadline: null, history: [{ event: 'status_changed', to: 'closed', date: '2026-11-26' }, { event: 'status_changed', to: 'open', date: '2026-11-28' }, { event: 'status_changed', to: 'closed', date: '2026-11-30' }] }), true, '재개장 뒤 다시 닫힘 → 등장 시점에 닫혀 있었다');
+});
+
+test('merge: 마감일 없는 재등록(상시채용) — 대표행 등장 전에 닫힌 구 공고의 갱신·옛 정책 라벨이 대표행에 닿지 않는다 (클라우드네트웍스 12-17 재승격 사고)', () => {
+  const dir = sandbox();
+  const file = path.join(dir, 'data/postings.json');
+  const rows = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const base = { company: '클라우드테스트', title: 'B2B 신입 마케터', positions: ['marketing'], deadline: null, review: 'auto' };
+  rows.push(
+    { ...base, id: 'jobkorea:9002', url: 'https://example.com/9002', ai_policy: 'unspecified', status: 'open',
+      evidence: [{ quote: '신규 gno: 사전과제 전형 존재', field: 'assignment' }],
+      first_seen: '2026-12-02', last_seen: '2026-12-02', last_checked: '2026-12-02', check_cadence: 'weekly', history: [{ date: '2026-12-02', event: 'created' }] },
+    { ...base, id: 'jobkorea:9001', url: 'https://example.com/9001', ai_policy: 'allowed', status: 'closed',
+      evidence: [{ quote: "구 gno: 지원자격 'AI 툴 활용 역량'(옛 표기)", field: 'policy' }],
+      first_seen: '2026-11-09', last_seen: '2026-11-26', last_checked: '2026-11-26', check_cadence: 'none',
+      history: [{ date: '2026-11-09', event: 'created' }, { date: '2026-11-26', event: 'status_changed', from: 'open', to: 'closed' }] },
+  );
+  fs.writeFileSync(file, JSON.stringify(rows, null, 2) + '\n');
+  const run = (name, r) => { fs.writeFileSync(path.join(dir, `runs/${name}.json`), JSON.stringify(r)); return node(dir, 'merge.mjs', `runs/${name}.json`); };
+  run('r1', { date: '2026-12-17', postings: [], events: [] });   // 병합 표시 형성 — 이 시점의 dedupe 승격이 문제였다
+  let byId = new Map(readJSON(dir, 'data/postings.json').map((p) => [p.id, p]));
+  assert.equal(byId.get('jobkorea:9001').merged_into, 'jobkorea:9002', '열린 재등록 행이 대표');
+  assert.equal(byId.get('jobkorea:9002').ai_policy, 'unspecified', '닫힌 구 공고의 옛 allowed 라벨이 대표행으로 승격되지 않는다');
+  run('r2', { date: '2026-12-18', checked: [{ id: 'jobkorea:9001' }], events: [],
+    postings: [{ id: 'jobkorea:9001', company: '클라우드테스트', title: 'B2B 신입 마케터', status: 'gone', evidence: [{ quote: '구 gno 페이지 삭제 실측', field: 'status' }] }] });
+  byId = new Map(readJSON(dir, 'data/postings.json').map((p) => [p.id, p]));
+  assert.equal(byId.get('jobkorea:9002').status, 'open', '구 gno 의 gone 이 재등록 대표행을 닫지 않는다');
+  assert.equal(byId.get('jobkorea:9001').status, 'gone', '종결은 그림자행에만 남는다');
+  assert.equal(byId.get('jobkorea:9002').last_checked, '2026-12-02', '구 gno 확인이 대표행 확인 날짜를 갱신하지 않는다');
+  assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('merge: 교차 소스 이중 게재(wanted↔jobkorea) — 재개장이 대표행에 전파된 뒤, 그 채널의 종결도 대표행에 닿는다 (한프카 wd390319 선례, 리뷰 지적 회귀)', () => {
+  const dir = sandbox();
+  const file = path.join(dir, 'data/postings.json');
+  const rows = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const base = { company: '한카', title: '플랫폼 개발자', positions: ['backend'], review: 'auto' };
+  rows.push(
+    { ...base, id: 'jobkorea:9102', url: 'https://example.com/jk9102', ai_policy: 'required', status: 'closed', deadline: '2026-12-06',
+      evidence: [{ quote: '잡코리아: 사전과제 제출 필수', field: 'assignment' }], duplicates: ['wanted:wd1'],
+      first_seen: '2026-11-24', last_seen: '2026-11-24', last_checked: '2026-11-24', check_cadence: 'none', history: [{ date: '2026-11-24', event: 'created' }, { date: '2026-12-01', event: 'status_changed', from: 'open', to: 'closed' }] },
+    { ...base, id: 'wanted:wd1', url: 'https://example.com/wd1', ai_policy: 'required', status: 'closed', deadline: null,
+      evidence: [{ quote: '원티드: 사전과제 제출이 필수', field: 'assignment' }],
+      first_seen: '2026-10-24', last_seen: '2026-10-26', last_checked: '2026-10-26', check_cadence: 'none', history: [{ date: '2026-10-24', event: 'created' }, { date: '2026-10-26', event: 'status_changed', from: 'open', to: 'closed' }] },
+  );
+  fs.writeFileSync(file, JSON.stringify(rows, null, 2) + '\n');
+  const run = (name, r) => { fs.writeFileSync(path.join(dir, `runs/${name}.json`), JSON.stringify(r)); return node(dir, 'merge.mjs', `runs/${name}.json`); };
+  run('x1', { date: '2026-12-17', postings: [], events: [] });
+  const byId = () => new Map(readJSON(dir, 'data/postings.json').map((p) => [p.id, p]));
+  assert.equal(byId().get('jobkorea:9102').duplicates?.[0], 'wanted:wd1', '잡코리아 행이 대표');
+  run('x2', { date: '2026-12-18', events: [], postings: [{ id: 'wanted:wd1', company: '한카', title: '플랫폼 개발자', status: 'open', evidence: [{ quote: '원티드 렌더 재활성 실측', field: 'status' }] }] });
+  assert.equal(byId().get('jobkorea:9102').status, 'open', '원티드 재개장이 대표행을 연다');
+  run('x3', { date: '2026-12-19', events: [], postings: [{ id: 'wanted:wd1', company: '한카', title: '플랫폼 개발자', status: 'closed', evidence: [{ quote: '원티드 마감 실측', field: 'status' }] }] });
+  assert.equal(byId().get('jobkorea:9102').status, 'closed', '살아 있는 마지막 채널의 종결이 대표행을 닫는다');
   assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
   fs.rmSync(dir, { recursive: true, force: true });
 });
