@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-17",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 4500 ix / 300p · live≤p121 (12-17 원장 재동기화 실행분: 연내 누적 리스트 300p 전수 스윕, 큐는 살아 있는 12건만 유지. 현행 코드 상한은 160p·'[삭제]' 잔재 제외 기준)",
+    "devpost": "ok 51 / 7p",
+    "daker": "ok 25",
+    "kaggle": "skip: 인증 없음",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 12,
+    "devpost": 1,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 13,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 112913,
+        "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112913",
+        "dday": "D-30",
+        "badge": "접수중",
+        "organ": "부산앵커센터"
+      },
+      {
+        "ix": 112912,
+        "title": "파워그래핀동전패치 단상자 디자인 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112912",
+        "dday": "D-14",
+        "badge": "접수중",
+        "organ": "금산패드"
+      },
+      {
+        "ix": 112909,
+        "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112909",
+        "dday": "D-50",
+        "badge": "접수중",
+        "organ": "한솔제지"
+      },
+      {
+        "ix": 112907,
+        "title": "YCU 숏폼 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112907",
+        "dday": "D-9",
+        "badge": "접수중",
+        "organ": "영진사이버대학교"
+      },
+      {
+        "ix": 112906,
+        "title": "예원예술대학교 2026 인권 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112906",
+        "dday": "D-15",
+        "badge": "접수중",
+        "organ": "예원예술대학교"
+      },
+      {
+        "ix": 108071,
+        "title": "[삭제] 2026 자립공감 스토리 영상 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=108071",
+        "dday": "D-1",
+        "badge": "마감임박",
+        "organ": "장애인주거전환지원센터"
+      },
+      {
+        "ix": 107955,
+        "title": "[삭제] 제4회 퀴즈노스 AI 영상 광고 챌린지",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107955",
+        "dday": "D-1",
+        "badge": "마감임박",
+        "organ": "(주) 유썸"
+      },
+      {
+        "ix": 107676,
+        "title": "[삭제] 1st Rising Star 뮤지컬·연기 모의 실기고사",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107676",
+        "dday": "D-1",
+        "badge": "마감임박",
+        "organ": "청강문화산업대학교"
+      },
+      {
+        "ix": 107417,
+        "title": "2026 예비청소년지도사 청소년기관 현장실습 참가대학생 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107417",
+        "dday": "D-1",
+        "badge": "마감임박",
+        "organ": "부천시청소년센터"
+      },
+      {
+        "ix": 107123,
+        "title": "[삭제] 2026 제2회 제천전국학생백일장",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107123",
+        "dday": "D-1",
+        "badge": "마감임박",
+        "organ": "한국문인협회 제천지부"
+      },
+      {
+        "ix": 107083,
+        "title": "[삭제] 2026 부여군 AI 영상 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=107083",
+        "dday": "D-1",
+        "badge": "마감임박",
+        "organ": "부여군청"
+      },
+      {
+        "ix": 106828,
+        "title": "[삭제] ​2026 제7회 전국 문해력 대상",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=106828",
+        "dday": "D-1",
+        "badge": "마감임박",
+        "organ": "(재)한국교육문화재단"
+      }
+    ],
+    "devpost": [
+      {
+        "id": 32407,
+        "title": "AI-Agentathon",
+        "url": "https://ai-agentathon-32407.devpost.com/",
+        "period": "Dec 16, 2026 - Jan 18, 2027",
+        "prize": "$<span data-currency-value>375</span>",
+        "org": "Artificial Intelligence Society",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}

@@ -125,19 +125,27 @@ async function sweep() {
   const statuses = {};
   const parsed = {};
 
-  // wevity gp 전수 — 빈 페이지까지(상한 90p). 매너: 페이지 사이 300ms.
+  // wevity gp 스윕 — 상한은 라이브 깊이 + 여유. 매너: 페이지 사이 300ms.
+  // 2026-12-17 실측: 리스트는 연내 누적 전체(300p·4,500 ix 넘음, 닫힌 항목 D+ 중앙값 143일)라
+  // '끝까지' 는 없다. 등록일순이라 신규는 앞쪽에 쌓이고, 오래 등록돼 아직 열린 항목은 깊이
+  // 섞인다(p60 은 전부 마감인데 p121 에 '접수중' 5건). 그래서 조기 종료는 못 쓰고, 상한을
+  // 라이브 깊이(살아 있는 항목의 가장 깊은 페이지, '[삭제]' 잔재 제외)가 넘지 않게 맞춘다.
+  // 11-29 사고(상한 90p 가 라이브 구간을 잘라 사각)와 12-17 발견(상한 120p 밖 p121 에
+  // 살아 있는 5건)의 재발 방지: 근접하면 상태 문자열에 경고를 남긴다.
+  const WEVITY_CAP = 160;
   try {
-    const items = []; let pages = 0;
-    for (let gp = 1; gp <= 120; gp++) {  // 2026-11-29 실측: 리스트 100p·1,500 ix 성장 — 90p 하드캡이 gp 101~ 관측 사각
+    const items = []; let pages = 0; let liveDepth = 0;
+    for (let gp = 1; gp <= WEVITY_CAP; gp++) {
       const html = await fetchText(`https://www.wevity.com/?c=find&s=1&gp=${gp}`);
       const r = parseWevityList(html);
+      if (!r.count) break;                              // 리스트 끝
       pages++;
-      if (!r.count) break;
       items.push(...r.items);
+      if (r.items.some((i) => i.badge && i.badge !== '마감' && !/^\[삭제\]/.test(String(i.title || '').trim()))) liveDepth = gp;
       await new Promise((ok) => setTimeout(ok, 300));
     }
     parsed.wevity = { items, pages };
-    statuses.wevity = `ok ${items.length} ix / ${pages}p`;
+    statuses.wevity = `ok ${items.length} ix / ${pages}p · live≤p${liveDepth}${liveDepth >= WEVITY_CAP - 20 ? ` ⚠live 깊이가 상한(${WEVITY_CAP}p)에 근접 — 상향 필요` : ''}`;
   } catch (e) { statuses.wevity = `fail: ${e.message}`; }
 
   // devpost open 전수 — 8페이지 스윕.
