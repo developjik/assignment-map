@@ -133,11 +133,16 @@ const maxOr = (values, fallback) => {
 // 오너 재표기를 되돌렸다). 대표행 종결 동기로 닫힌 행(note '종결 동기')은 대표행과 같은 운명이라 제외.
 const deadlineOfRow = (r) => r.deadline || r.submit_deadline || r.apply_deadline || '';
 const closedOn = (r) => (r.history || []).find((h) => h.event === 'status_changed' && (h.to === 'closed' || h.to === 'gone') && !/종결 동기/.test(h.note || ''))?.date || '';
+const platformOf = (id) => (String(id || '').match(PLATFORM_ID) || [null])[0]?.toLowerCase() || '';
 export const isStaleDup = (rep, dup) => {
   const a = deadlineOfRow(dup), b = deadlineOfRow(rep);
   if (a && b && a < b) return true;                            // ① 마감 연장 재등록
+  // ② 대표행 등장 전 종결 — 같은 플랫폼 안의 재등록(구 gno·ix)에만. 교차 소스 쌍(wanted↔jobkorea)
+  // 은 같은 공고의 이중 게재라, 한쪽 행이 대표행 등장 전에 닫혀 있었어도 살아 있는 채널일 수
+  // 있다(한프카 wd390319: 10-26 종결 뒤 12-12 재활성으로 대표행을 연 실측). 그 쪽은 기존대로 흐른다.
   const c = closedOn(dup);
-  return Boolean(c && rep.first_seen && c <= rep.first_seen);  // ② 대표행 등장 전 종결
+  const samePlatform = platformOf(rep.id) && platformOf(rep.id) === platformOf(dup.id);
+  return Boolean(samePlatform && c && rep.first_seen && c <= rep.first_seen);
 };
 
 // AI 정책 등급(F2): 결정적일수록 높다. banned·restricted 등 POLICY_RANK 밖 등급은
