@@ -141,7 +141,7 @@
     "positions_raw": "개발자 공채 / FE 여부 미상",
     "assignment_type": "unknown",
     "process_raw": "서류 통과자 코딩테스트에서 AI 허용",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "명시적 허용",
     "evidence": [
       {
@@ -155,7 +155,7 @@
     "status": "closed",
     "state_raw": "마감 (2025)",
     "first_seen": "2025",
-    "last_checked": "2026-10-11",
+    "last_checked": "2026-12-17",
     "check_cadence": "none",
     "review": "confirmed",
     "history": [
@@ -164,9 +164,17 @@
         "event": "created",
         "ai_policy": "allowed",
         "note": "2025 공채"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ],
-    "note": "설립 후 최초의 코딩테스트 AI 허용. 비개발 직군도 생성 AI 역량 평가 방침"
+    "note": "설립 후 최초의 코딩테스트 AI 허용. 비개발 직군도 생성 AI 역량 평가 방침",
+    "last_seen": "2026-12-17"
   },
   {
     "id": "seed-kr-05",
@@ -215,7 +223,7 @@
     "positions_raw": "프로덕트 디자이너 (FE 아님 — 참고)",
     "assignment_type": "unknown",
     "process_raw": "포트폴리오 없이 과제만으로 평가(챌린지 전형)",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "명시적 허용",
     "evidence": [
       {
@@ -229,7 +237,7 @@
     "status": "closed",
     "state_raw": "마감 (2026.6.26~7.12)",
     "first_seen": "2026-06",
-    "last_checked": "2026-10-11",
+    "last_checked": "2026-12-17",
     "check_cadence": "none",
     "review": "confirmed",
     "history": [
@@ -238,9 +246,17 @@
         "event": "created",
         "ai_policy": "allowed",
         "note": "2026.6"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ],
-    "note": "\"리서치·프로토타입·UI 디자인 등 모든 과정에서 AI 도구 사용 가능\" 명시 — 비개발 직군 선행 사례"
+    "note": "\"리서치·프로토타입·UI 디자인 등 모든 과정에서 AI 도구 사용 가능\" 명시 — 비개발 직군 선행 사례",
+    "last_seen": "2026-12-17"
   },
   {
     "id": "seed-kr-07",
@@ -726,7 +742,7 @@
     "note": "잡코리아 신규 상세 UI 본문 미렌더링으로 원문 확인 불가",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -980,7 +996,7 @@
     "note": "신입 공고(50232251) 형제 공고 — 동일 사전과제 전형. AI 정책 언급 없음",
     "first_seen": "2026-10-25",
     "last_seen": "2026-11-07",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -1230,7 +1246,7 @@
         "to": "closed"
       }
     ],
-    "merged_into": "jobkorea:50452134"
+    "merged_into": "jobkorea:50549747"
   },
   {
     "id": "jobkorea:50251589",
@@ -1504,7 +1520,7 @@
     ],
     "positions_raw": "영상 콘텐츠 편집(계약직 12개월)",
     "assignment_type": "pre_assignment",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "evidence": [
       {
         "quote": "잡코리아 GI_Read 브라우저 실측(2026-11-16): '마감되었습니다' 표시 — 프리컷(SOOP 자회사) 영상 콘텐츠 편집, 마감일 11-15 경과"
@@ -1516,8 +1532,8 @@
     "review": "confirmed",
     "note": "SOOP 생태계 자회사. 조건부 사전과제 + AI 툴 활용 우대(allowed 판정)",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-16",
-    "last_checked": "2026-11-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "none",
     "history": [
       {
@@ -1530,6 +1546,13 @@
         "event": "status_changed",
         "from": "open",
         "to": "closed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -1597,7 +1620,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시) — 동일 전형 보일러플레이트",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1631,7 +1654,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1711,7 +1734,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1745,7 +1768,7 @@
     "note": "넷마블 보안직군 5건 동시 채용(11/3 등록, 상시)",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -1783,7 +1806,7 @@
     "note": "잡코리아 '바이브코딩' 검색 히트 — 전형절차 자체 과제 단계는 없으나 AI 산출물 포트폴리오 제출이 지원 필수요건",
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -1864,7 +1887,7 @@
     "note": "잡코리아 '사전과제' 검색 히트 — 정규직 개발직군 기준 채택, NC 단기계약 아티스트군(11-08 노이즈 판정)과 구분",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -1884,7 +1907,7 @@
     ],
     "positions_raw": "FP&A Manager",
     "assignment_type": "pre_assignment",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "evidence": [
       {
         "quote": "m GI_Read(2026-11-26, 50062816): 넥스트증권 FP&A Manager '지원정보 마감되었습니다. 기간 2026.09.28~2026.11.27 채용시마감' — 조기마감 실측",
@@ -1897,8 +1920,8 @@
     "review": "confirmed",
     "note": "잡코리아 '사전과제' 검색 히트 — 재무직군이나 사전과제 명시 공고",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-26",
-    "last_checked": "2026-11-26",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "none",
     "history": [
       {
@@ -1911,6 +1934,13 @@
         "event": "status_changed",
         "from": "open",
         "to": "closed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -1965,7 +1995,7 @@
     ],
     "positions_raw": "B2B 신입 마케터 채용 (전환형 인턴)",
     "assignment_type": "pre_assignment",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "evidence": [
       {
         "quote": "m GI_Read(2026-11-26, 50035273): 클라우드네트웍스 B2B 신입 마케터(전환형 인턴) 상단 '마감' 표기",
@@ -1992,6 +2022,13 @@
         "event": "status_changed",
         "from": "open",
         "to": "closed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "note": "오너 결정 2026-12-16 표기 기준(과제 AI 규칙만 표기) — run 파일의 그림자행 갱신은 대표행으로 흘러 dedupe 정책 재승격(F2)을 유발하므로 병합 전 직접 정정(수동 패치)"
       }
     ],
     "merged_into": "jobkorea:50465374"
@@ -2274,7 +2311,7 @@
     "note": "상시 지원(우수 인재 확보 시 조기 마감). 국내 대기업 계열에서 AI Agent 활용이 전형의 핵심인 'AI Agent 전형' 공식 명명 첫 실측",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2310,7 +2347,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2350,7 +2387,7 @@
     "status": "open",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -2385,7 +2422,7 @@
     "note": "AI 언급 없음(unspecified). 비개발 직군이나 룩캐스트 패션디자인 선례에 따른 과제전형 수집",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2420,7 +2457,7 @@
     "note": "AI 언급 없음(unspecified)",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-21",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -2457,7 +2494,7 @@
     "note": "원티드 '사전과제' 검색 신규 발견(11-21 미노출). 디자인 과제 전형 — 스튜디오리코·아이아이컴바인드(11-21)와 동일 계열",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2493,7 +2530,7 @@
     "note": "50326430(11-22 마감 종결) 직후 11/23 재게시 — gno 재생성 케이스(노아에이티에스 이후 2건째), '재등록 = 지원 기회 갱신' 원칙으로 신규 채택. 원티드 게시분 wd390319은 비활성",
     "first_seen": "2026-11-24",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -2581,13 +2618,13 @@
       }
     ],
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50430527",
-    "deadline": "2026-12-01",
+    "deadline": "2026-12-25",
     "status": "closed",
     "review": "confirmed",
     "note": "m검색 '사전과제' 신규 — 디자인 과제 전형(큐피스트·스튜디오리코·러쉬 계열)",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-08",
-    "last_checked": "2026-12-08",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "none",
     "history": [
       {
@@ -2606,6 +2643,12 @@
         "event": "status_changed",
         "from": "open",
         "to": "closed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "deadline_changed",
+        "from": "2026-12-01",
+        "to": "2026-12-25"
       }
     ]
   },
@@ -2748,7 +2791,7 @@
     "positions_raw": "영상제작 및 편집(모션그래픽 과제)·해외기술지원(일본)·국내사업 기술지원·생산·영업지원 다부문",
     "assignment_type": "assignment",
     "process_raw": "지원서 내 과제 제출(주제 택1) — 서류 > 과제 > 면접",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "AI 도구 활용 경험 우대(전형 필수 아님)",
     "evidence": [
       {
@@ -2762,8 +2805,8 @@
     "review": "confirmed",
     "note": "m검색 '사전과제' 신규 — 영상보안 업체 다부문 수시채용, 과제+AI 도구 경험 우대 병존",
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-08",
-    "last_checked": "2026-12-08",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "none",
     "history": [
       {
@@ -2776,6 +2819,13 @@
         "event": "status_changed",
         "from": "open",
         "to": "closed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -2805,7 +2855,7 @@
     "note": "50251589(11-26 마감)의 재등록 — gno 교체로 마감 2개월 연장, 종결된 구 공고 대체",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2860,7 +2910,7 @@
     "note": "seed-kr-03 재방문 실측 — 크래프톤 AI Research Div. 과제 전형형 공고(커리어피크 2026-10-29 분석: WAM 2건·Specialized·Generalist가 과제 전형형). 현재 활성은 Specialized Model 인턴뿐(AI Agent Engineer·World Action Models 2건·Generalist Agent는 Greenhouse error=종료). 코테 없이 과제 전형으로 대체하는 국내 게임 대기업 AI 연구 조직 사례",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2896,7 +2946,7 @@
     "note": "m검색 '사전과제' 재노출(기판정 없음 확인) — 커머스 유니콘 에이블리, 영업직 사전과제 전형",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -2934,7 +2984,7 @@
     "note": "m검색 '바이브코딩' 11-27 등록 D-15 — 매경×고투엑스 경진대회 연계 채용. 기존 인턴빌더 공고 50399595(2027-01-18)와 별개 포지션·별개 마감(제목 토큰 포함관계 아님 — dedupe 비병합). 파이널 실무 전형 2027-03-12 매일경제 대강당(3시간 현장 앱 제작)",
     "first_seen": "2026-11-29",
     "last_seen": "2026-12-05",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -2981,7 +3031,7 @@
     "note": "m검색 '바이브코딩' 발굴 — AI 제약 포트폴리오 필수 제출(사전과제성). 같은 키워드의 이트라이브(AI 결과물 명시 '권유'·인적성 전형)·흰곰 FE/BE·티엔블루는 과제 전형 부재로 미채택",
     "first_seen": "2026-11-29",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3022,7 +3072,7 @@
     "note": "m검색 '사전과제' 10시간 전 등록(D-59). 코스닥 상장 의료기기·헬스케어(EMR) 기업 — 사전과제가 AI 활용 방식 자체를 평가하는 required급 정책, 'AI 과제' 채용 확산 패턴의 신규 사례",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3065,8 +3115,8 @@
     "note": "m검색 '사전과제' 8시간 전 등록(D-30). 경기 성남 분당·재택근무 가능. AI 직무+사전과제 → krafton:8836426002 판정 관례 적용",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-16",
-    "check_cadence": "weekly",
+    "last_checked": "2026-12-17",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-12-01",
@@ -3174,7 +3224,7 @@
     "positions_raw": "B2B 신입 마케터(전환형 인턴) — B2B 콘텐츠 제작·브랜드 콘텐츠, IT 기술 학습력 및 AI 툴 활용 역량 요구",
     "assignment_type": "assignment",
     "process_raw": "서류전형 > 사전과제 > 1차면접 > 인적성검사 > 2차면접 > 최종합격 — 사전 과제는 서류 전형 합격자에 한해 안내, 1차 면접에서 과제 내용 함께 논의",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "사전과제 전형 존재 + 지원자격에 'IT 기술 학습력 및 AI 툴 활용 역량' 명시 — AI 툴 활용 역량 요구(과제 AI 정책 문구는 아님)",
     "evidence": [
       {
@@ -3188,8 +3238,8 @@
     "review": "confirmed",
     "note": "m검색 '사전과제' 12시간 전 등록(상시채용, 50465380 경력 공고와 쌍둥이 신입 공고)",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-13",
-    "last_checked": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "none",
     "history": [
       {
@@ -3210,6 +3260,13 @@
         "event": "status_changed",
         "from": "open",
         "to": "closed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ],
     "duplicates": [
@@ -3250,8 +3307,8 @@
     "note": "m검색 '사전과제'+'바이브코딩' 교차 노출 18시간 전 등록(D-29). 구 gno 50359571(재공고, 마감일 11-30 마감 실측)의 재등록 — 별개 gno 신규 채택",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "last_checked": "2026-12-16",
-    "check_cadence": "weekly",
+    "last_checked": "2026-12-17",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-12-02",
@@ -3288,7 +3345,7 @@
     "status": "open",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -3323,7 +3380,7 @@
     "note": "m검색 '사전과제' 신규 gno(스냅 최대 50474508 초과) — SOOP 연속 채용 5건째(과거 4건 전원 종결), 넷마블 보안직군과 동일한 조건형 사전과제 문구",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -3397,7 +3454,7 @@
     "note": "구 gno 50317339(12-07 마감 종결분)의 재등록 — 매처 자동 그림화로 신규 gno 대표행 승격(문피아·노아 선례). 과제 문구는 구공고와 동일",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3482,7 +3539,7 @@
     "note": "구 gno 50317329(12-07 마감 종결분)의 재등록 — 매처 자동 그림화로 신규 gno 대표행 승격. 과장급은 SPOT 상품 제안으로 과제 내용 상이(팀장급과 물항 다름)",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3575,7 +3632,7 @@
     "note": "잡코리아 m검색 'AI Product Owner' 히트 — 포트폴리오·경력기술서 필수 제출(사전과제성). 경력 5년 해석(서비스 기획·PM)은 잉카인터넷 50441614와 같은 판단 이슈. 2026-12-08 Assignment Ops 후보 분류 스윕에서 채택",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3617,7 +3674,7 @@
     "note": "잡코리아 m검색 'AI Product Owner' 히트 — AI 에이전트 구축·출시 경험 필수 + 포트폴리오 제출(사전과제성). 2026-12-08 Assignment Ops 후보 분류 스윕에서 채택",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3668,9 +3725,7 @@
         "to": "closed"
       }
     ],
-    "duplicates": [
-      "jobkorea:50293498"
-    ]
+    "merged_into": "jobkorea:50549747"
   },
   {
     "id": "jobkorea:50504435",
@@ -3698,7 +3753,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냅최대(50499830) 신규 — 구 50425293([11-12월] 12-06 종결)의 월 표기 갱신 재등록, 매처 자동 그림화·신규 gno 승격 전제",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -3737,7 +3792,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대 신규(13시간 전 등록급). 컬리 그리팅 ATS 아닌 잡코리아 게시 — AI과제 단계 명시로 required 판정",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3773,7 +3828,7 @@
     "note": "m검색 p1-p4 확장 스윕 gno>스냬최대(50507615) 신규 2건 중 정규직 채택분 — 동시 발견 단기계약직 HR 50509309는 NC 아티스트 단기계약 조건부 미채택 선례 계열로 불채택",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3809,7 +3864,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대(50509500) 신규 4건 중 유일 채택 — 잡코리아 GI_Read_Comt_Ifrm이 Next.js 셸(본문 없음)이라 잡코리아 렌더 후 요약만 확인, 본문은 컬리 그리팅 ATS(213543) SSR fetch로 실측. 나머지 신규 3건(슈프리마 공시 50520507·아워홈 안전관리 50520537/50520569)은 사전과제 무관 노이즈",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3845,7 +3900,7 @@
     "note": "m검색 p1-p4 스윕 gno>스냬최대(50520569) 신규 4건 중 채택 1 — AION2 배경 컨셉 아티스트(정규직). 동일 신규 중 50523220 NC 단기계약직 Recruiting Coordinator는 단기계약직 미채택(NC 판정 규칙)",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3881,7 +3936,7 @@
     "note": "m검색 신규 SOOP 2건 연속 채용(기추적 50452134·50482093에 이어 5·6번째) — 같은 사전과제 보일러플레이트",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -3917,7 +3972,7 @@
     "note": "m검색 신규 SOOP — 보안 직군(침해예방 중심 정보보호 운영 체계 구축)",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -3953,7 +4008,7 @@
     "note": "kakao-careers T2 첫 채택 — 카카오 자체 ATS 지원프로세스에 사전과제 명시. seed-kr-13 no_hiring 표기 이후 첫 카카오 사전과제 공고 확인",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3989,7 +4044,7 @@
     "note": "P-14559 형제 공고 — 동일 사전과제 전형",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4025,7 +4080,7 @@
     "note": "P-14558·P-14559와 동일 전형의 LLM 계열 3종 — 나머지 테크 공고(Multimodal·Data Scientist·인턴 2·AI Research Search&Agent·Data Analytics)는 상세 미검증(다음 T2 여지)",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4061,7 +4116,7 @@
     "note": "12-12 런 다음 우선순위(카카오 테크 잔여 6공고 상세 전수 검증) 채택 1/3 — 멀티모달 Kanana 모델 연구개발 정규직",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4097,7 +4152,7 @@
     "note": "카카오 테크 잔여 6공고 상세 전수 검증 채택 2/3 — 제품분석엔지니어링팀 데이터 분석 엔지니어 정규직(독립 과제 전형 단계)",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4133,7 +4188,7 @@
     "note": "카카오 테크 잔여 6공고 상세 전수 검증 채택 3/3 — 멀티모달 LLM/VLM·RLCD 연구 인턴(필수 사전과제 명시). 잔여 3공고(P-14324 Data Scientist·P-14519 Search&Agent·P-14593 Foundation Model 인턴)는 과제 단계 없어 미채택",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4169,7 +4224,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4205,7 +4260,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4241,7 +4296,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4277,7 +4332,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4313,7 +4368,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4350,7 +4405,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4386,7 +4441,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4422,7 +4477,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4458,7 +4513,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4494,7 +4549,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4530,7 +4585,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4566,7 +4621,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4602,7 +4657,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4638,7 +4693,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4674,7 +4729,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4710,7 +4765,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4746,7 +4801,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4782,7 +4837,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4818,7 +4873,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4854,7 +4909,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4890,7 +4945,7 @@
     "note": "컬리 그리팅 ATS(kurly.career.greetinghr.com/ko) 70공고 전수 SSR 상세 실측 — 빌더·테크 직군 생성형 AI 활용 전형 채택",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4926,7 +4981,7 @@
     "note": "무신사 그리팅 ATS(107건 중 테크·프로덕트·디자인 56건 상세 실측) 명시적 과제 전형 채택 — AI 언급 없음",
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4962,7 +5017,7 @@
     "note": "m검색 '사전과제' 9시간 전 등록(D-59) — 12-14 마감 50172427(보안 네트워크 개발자)와 별개 직무(취약점 분석·계약직). 펜타시큐리티 사전과제 공고 3종째(50251589→50442219 웹보안 SW 선례)",
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-15",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -4998,7 +5053,7 @@
     "note": "m검색 '사전과제' 17시간 전 등록(D-12) — 12-13 마감 50459404 종결 다음날 재등록(문피아 웹툰 PD 4차 공고: 50193361→50328375→50459404→50531776). 비빌더 직군이나 재등록=신규 기회 원칙·선례 유지",
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-15",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "daily",
     "history": [
       {
@@ -5039,7 +5094,7 @@
     "note": "m검색 '사전과제' gno>스냅최대(50539110) 신규 11건 상세 스캔 채택 1 — 12-14 마감 50172427 재등록(신규 gno 대표행 승격). 펜타시큐리티 사전과제 공고 4종째(50251589→50442219→50172427→50545672)",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5079,7 +5134,7 @@
     "note": "신규 직무(시스템 소프트웨어·보안 어플라이언스) — 펜타시큐리티 사전과제 공고 5종째(50251589·50442219·50172427→50545672·50538740에 이어 신규 개설)",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5115,7 +5170,7 @@
     "note": "m검색 '사전과제' 신규 5건(정규직 1·단기계약직 3) 중 정규직 채택 1 — 동시 신규 NC 단기계약직 3건(50540609 리니지2 3D 배경모델러·50540655 리니지W 배경 에셋·50540618 리니지2M 3D 캐릭터 아티스트)은 NC 판정 규칙으로 미채택",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5136,7 +5191,7 @@
     "positions_raw": "AI Frontier Div. 테크 — AI 기반 제품 E2E 개발(프롬프트 설계·RAG·MCP·에이전트 오케스트레이션)·경력 10년 이상·포트폴리오 필수",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + AI를 '핵심 개발 파트너'로 활용하는 AI Native Engineer — Claude Code·OpenAI Codex·Cursor 등 코딩 에이전트 일상 활용·CLAUDE.md·AGENTS.md 컨텍스트 설계 경험 요건(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5150,14 +5205,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5172,7 +5234,7 @@
     "positions_raw": "AI Frontier Div. 테크 — AI 기반 제품 개발·배포·운영·모델 추론 파이프라인·경력 5년 이상·포트폴리오 필수",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + AI를 '핵심 개발 파트너'로 활용하는 AI Native Engineer — Claude Code·OpenAI Codex·Google Antigravity·Cursor 등 AI 코딩 도구 적극 활용 요건(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5186,14 +5248,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5208,7 +5277,7 @@
     "positions_raw": "AI Transformation Dept. 테크 — LLM Gateway·AI Platform 아키텍처 설계·개발·경력 7년 이상·2026-12-01 신규 게시",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 자격요건에 코딩 에이전트(Claude Code·Codex) 활용·개발 경험 명시 — AI Platform(LLM Gateway·Enterprise AI Connectivity) 구축 직무(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5222,14 +5291,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5244,7 +5320,7 @@
     "positions_raw": "PUBG STUDIOS 테크 — Kubernetes 기반 공통 플랫폼·클라우드 인프라 운영·IaC·GitOps·경력 5년 이상·2026-11-13 신규 게시",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 업무·자격요건에 'AI 도구를 코드·설정 검토·장애 분석·문서화·운영 자동화에 활용' 및 '생성된 결과의 정확성·안전성 검증' 명시(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5258,14 +5334,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5295,7 +5378,7 @@
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5316,7 +5399,7 @@
     "positions_raw": "Infra Div. IT 인프라(보안) — EDR·EPP·SIEM 운영·Threat Hunting·경력 5~8년·2026-11-08 신규 게시",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 자격요건에 '생성형 AI 또는 AI 코딩 도구를 활용해 실무 과제 해결·개선 경험'·'AI가 생성한 결과의 정확성 검증' 명시 — '보안 업무 전반에 AI를 적극 활용'(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5330,14 +5413,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5352,7 +5442,7 @@
     "positions_raw": "Infra Div. IT 인프라(보안) — 클라우드·네트워크 침해 대응·방화벽·IPS·WAF 운영·경력 5~8년·2026-11-08 신규 게시",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 자격요건에 '생성형 AI 또는 AI 코딩 도구를 활용해 실무 과제 해결·개선 경험' 명시 — '보안 업무 전반에 AI를 적극 활용'(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5366,14 +5456,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5388,7 +5485,7 @@
     "positions_raw": "Infra Div. IT 인프라(보안) — 웹·API 모의해킹·취약점 진단·경력 4~8년·2026-11-08 신규 게시",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 업무 'LLM·AI 에이전트를 활용한 진단 도구 개발'·자격요건 'LLM·AI 도구를 보안 진단에 활용한 경험…재현·검증' 명시(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5402,14 +5499,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5425,7 +5529,7 @@
     "positions_raw": "Infra Div. IT 인프라(보안) — DevSecOps·CI/CD 보안 통합·공급망 보안·SBOM·경력 5~8년·2026-11-08 신규 게시",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 업무 'LLM·AI 에이전트를 활용한 탐지 결과 분류·조치 가이드 생성'·자격요건 'LLM·AI 도구를 보안 업무에 활용한 경험…재현·검증' 명시(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5439,14 +5543,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5462,7 +5573,7 @@
     "positions_raw": "AI Research Div. 데이터/ML 인프라 — Kubernetes·GPU 인프라 운영·경력 5년 이하·updated 2026-11-26",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 업무에 'AI 도구(LLM, 코드 어시스턴트)를 활용한 반복 운영 업무의 자동화 및 문서화' 명시(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5476,14 +5587,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5499,7 +5617,7 @@
     "positions_raw": "AI Research Div. 데이터/ML 인프라 — 대규모 GPU 인프라·Kubernetes ML 플랫폼·경력 8년 이상",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 우대요건에 '생성형 AI, LLM 기반 도구, 코드 어시스턴트 등을 활용해 운영 효율과 자동화 생산성을 높여본 경험' 명시(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5513,14 +5631,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5550,7 +5675,7 @@
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5586,7 +5711,7 @@
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5607,7 +5732,7 @@
     "positions_raw": "AI Frontier Div. 개발 챕터 리드 — 제품 기술 의사결정·AI 기술 PoC·개발 환경·경력 10년 이상·2026-11-06 신규 게시",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 업무에 'AI 기반 개발 생산성: AI 코딩 도구가 …반복 작업을 맡을 수 있도록 개발 환경을 갖춥니다'·자격 '코딩 에이전트를 실제 개발에 활용' 명시(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5621,14 +5746,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5643,7 +5775,7 @@
     "positions_raw": "AI Frontier Div. UX/UI — AI 제품 UX 디자인 의사결정 리드·AI 프로토타이핑·경력 10년 이상·2026-12-01 신규 게시",
     "assignment_type": "assignment",
     "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > 과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
-    "ai_policy": "allowed",
+    "ai_policy": "unspecified",
     "policy_raw": "과제 전형 존재 + 업무에 'AI 프로토타이핑 및 가설 검증: AI 도구로 실제 동작하는 프로토타입을 빠르게 제작'·'반복 업무를 AI로 자동화' 명시(과제 자체의 AI 규칙 문구는 미명시)",
     "evidence": [
       {
@@ -5657,14 +5789,21 @@
     "review": "confirmed",
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
         "event": "created",
         "ai_policy": "allowed"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "policy_changed",
+        "from": "allowed",
+        "to": "unspecified",
+        "evidence": ""
       }
     ]
   },
@@ -5694,7 +5833,7 @@
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5730,11 +5869,593 @@
     "note": "seed-kr-03 재방문(overdue weekly) 전수 실측 — 크래프톤 Greenhouse 활성 67건 중 과제 전형 명시 42건, 테크·빌더 직군 17건 일괄 채택(컬리 12-14 테크·빌더 선례). 비빌더 24건(BD·PO·운영·법무·HR·재무·홍보·안전·마케팅·기획·IT 지원 등)은 보드 균형상 유보",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "check_cadence": "weekly",
     "history": [
       {
         "date": "2026-12-16",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "krafton:8908220002",
+    "source": "krafton-greenhouse",
+    "company": "크래프톤(KRAFTON)",
+    "title": "[AI Transformation Dept.] AX Product builder (PO Lead) (10년 이상)",
+    "positions": [
+      "pm",
+      "planning"
+    ],
+    "positions_raw": "AI Transformation Dept. — 전사 업무 중 AI·자동화로 대체 가능한 영역을 발굴·사내 서비스 포트폴리오와 로드맵 수립·AI Transformation 및 Agent 기반 도구 연계 설계·경력 10년 이상",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": "과제 전형 존재 + JD AI 문구(업무 자체를 AI로 다시 설계·Agent 기반 도구 연계)는 직무 요건 — 과제 자체의 AI 규칙 문구는 미명시",
+    "evidence": [
+      {
+        "quote": "KRAFTON Greenhouse JD 실측(2026-12-17, job 8908220002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다' · JD AI 문구 '크래프톤은 AI를 '더 많이 쓰는' 단계를 지나, 업무 자체를 AI로 다시 설계하는 단계에 들어섰습니다.' (직무 요건·우대) · 게시 2026-11-09·갱신 2026-11-11",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://job-boards.greenhouse.io/krafton/jobs/8908220002",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "크래프톤 비빌더 유보 24건을 오너 직군 기준(2026-12-16)으로 재분류해 채택 — 프로덕트(PO Lead) 빌더 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "krafton:8836432002",
+    "source": "krafton-greenhouse",
+    "company": "크래프톤(KRAFTON)",
+    "title": "[Palworld Mobile] System Designer (3년 이상)",
+    "positions": [
+      "planning"
+    ],
+    "positions_raw": "Palworld Mobile — 시스템 디자인(Game Design 부서)·경력 3년 이상",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": "과제 전형 존재, AI 언급 없음",
+    "evidence": [
+      {
+        "quote": "KRAFTON Greenhouse JD 실측(2026-12-17, job 8836432002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다' · 게시 2026-10-14·갱신 2026-10-30",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://job-boards.greenhouse.io/krafton/jobs/8836432002",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "크래프톤 비빌더 유보 24건을 오너 직군 기준(2026-12-16)으로 재분류해 채택 — 게임 기획(System Designer) 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "krafton:8958222002",
+    "source": "krafton-greenhouse",
+    "company": "크래프톤(KRAFTON)",
+    "title": "[Global Creative Div.] Senior Art Director (7년 이상 / 계약직)",
+    "positions": [
+      "design"
+    ],
+    "positions_raw": "Global Creative Div. — 아트 디렉션·경력 7년 이상·계약직",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": "과제 전형 존재 + 우대사항 'AI를 포함한 새로운 제작 도구와 파이프라인을 크리에이티브 제작에 적용한 경험'(직무 우대) — 과제 자체의 AI 규칙 문구는 미명시",
+    "evidence": [
+      {
+        "quote": "KRAFTON Greenhouse JD 실측(2026-12-17, job 8958222002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다' · JD AI 문구 'AI를 포함한 새로운 제작 도구와 파이프라인을 크리에이티브 제작에 적용한 경험' (직무 요건·우대) · 게시 2026-11-30·갱신 2026-11-30",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://job-boards.greenhouse.io/krafton/jobs/8958222002",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "크래프톤 비빌더 유보 24건을 오너 직군 기준(2026-12-16)으로 재분류해 채택 — 아트(Art Director) 직군 — 2026-11-30 신규 게시",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "krafton:8783587002",
+    "source": "krafton-greenhouse",
+    "company": "크래프톤(KRAFTON)",
+    "title": "[Global Publishing Div. 1] Franchise PM (5년 이상)",
+    "positions": [
+      "pm"
+    ],
+    "positions_raw": "Global Publishing Div. 1 — 프랜차이즈 PM·경력 5년 이상",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": "과제 전형 존재, AI 언급 없음",
+    "evidence": [
+      {
+        "quote": "KRAFTON Greenhouse JD 실측(2026-12-17, job 8783587002): 전형 과정 '서류 전형 > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다' · 게시 2026-09-07·갱신 2026-10-30",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://job-boards.greenhouse.io/krafton/jobs/8783587002",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "크래프톤 비빌더 유보 24건을 오너 직군 기준(2026-12-16)으로 재분류해 채택 — 프로덕트(PM) 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "krafton:8904989002",
+    "source": "krafton-greenhouse",
+    "company": "크래프톤(KRAFTON)",
+    "title": "[PUBG Franchise] 한국 배틀그라운드 모바일 마케팅 담당자 (1년 이상 / 계약직)",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "PUBG Franchise — 배틀그라운드 모바일 국내 마케팅·경력 1년 이상·계약직",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": "과제 전형 존재 + 우대사항 'AI 툴 활용한 콘텐츠 기획 및 제작 프로세스 효율화 경험'(직무 우대) — 과제 자체의 AI 규칙 문구는 미명시",
+    "evidence": [
+      {
+        "quote": "KRAFTON Greenhouse JD 실측(2026-12-17, job 8904989002): 전형 과정 '서류 전형 > 사전 인터뷰 (Phone Interview) > *과제 전형 > 인성검사 (Personality Assessment) > 직무면접 (Technical Fit Interview) > 종합면접 (2-3회) (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다' · JD AI 문구 'AI 툴 활용한 콘텐츠 기획 및 제작 프로세스 효율화 경험' (직무 요건·우대) · 게시 2026-10-26·갱신 2026-10-30",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://job-boards.greenhouse.io/krafton/jobs/8904989002",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "크래프톤 비빌더 유보 24건을 오너 직군 기준(2026-12-16)으로 재분류해 채택 — 마케팅 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "krafton:8698992002",
+    "source": "krafton-greenhouse",
+    "company": "크래프톤(KRAFTON)",
+    "title": "[PUBG Franchise] PUBG: BATTLEGROUNDS Global Marketer (1~3년 / 계약직)",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "PUBG Franchise — 배틀그라운즈 글로벌 마케팅·경력 1~3년·계약직",
+    "assignment_type": "assignment",
+    "process_raw": "서류 전형 > 전화 인터뷰 (Phone Interview) > *과제전형 > 직무면접 (Technical Fit Interview) > 종합면접 (Culture Fit Interview) > 합격 및 입사",
+    "ai_policy": "unspecified",
+    "policy_raw": "과제전형 존재, AI 언급 없음",
+    "evidence": [
+      {
+        "quote": "KRAFTON Greenhouse JD 실측(2026-12-17, job 8698992002): 전형 과정 '서류 전형 > 전화 인터뷰 (Phone Interview) > *과제전형 > 직무면접 (Technical Fit Interview) > 종합면접 (Culture Fit Interview) > 합격 및 입사' + 각주 '*해당 절차는 각 포지션 및 후보자에 따라 변동이 있을 수 있습니다' · 게시 2026-08-12·갱신 2026-10-30",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://job-boards.greenhouse.io/krafton/jobs/8698992002",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "크래프톤 비빌더 유보 24건을 오너 직군 기준(2026-12-16)으로 재분류해 채택 — 마케팅 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50549747",
+    "source": "jobkorea-mobile",
+    "company": "숲(SOOP CO., LTD.)",
+    "title": "[SOOP] AI 기반 개인화 추천 시스템 엔지니어",
+    "positions": [
+      "ai",
+      "data"
+    ],
+    "positions_raw": "Data Tech팀 Recommend Part — 개인화 추천 모델 개발·MLOps 파이프라인·경력 3~10년·정규직(수습 3개월)·경기 성남 분당",
+    "assignment_type": "pre_assignment",
+    "process_raw": "실무진 면접 전 사전 과제/테스트가 있을 수 있습니다 (조건부) — LIVE(비대면) 면접으로 진행될 수도 있습니다",
+    "ai_policy": "unspecified",
+    "policy_raw": "조건부 사전 과제/테스트 문구 — AI/ML·LangChain·LLM 접목은 직무 요건이며 과제 AI 규칙 언급 없음",
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문 실측(2026-12-17, gno 50549747): 채용절차 'LIVE(비대면) 면접으로 진행 될 수도 있습니다. 실무진 면접 전 사전 과제/테스트가 있을 수 있습니다.' + '근무 형태 : 정규직(수습(시용)기간 - 3개월)' + '접수기간 : 2027년 1월 3일 까지' — 조건부 사전과제 + 정규직 → 채택(NC 50540677 선례). m검색 '사전과제' D-17(15시간 전 등록)",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549747",
+    "deadline": "2027-01-03",
+    "status": "open",
+    "review": "confirmed",
+    "note": "m검색 '사전과제' gno>스냅최대(50547024) 신규 8건 상세 스캔 채택 1 — 조건부 사전 과제/테스트 + 정규직(NC 판정 규칙). SOOP 계열 4번째(50214047·50283588 needs_review와 같은 문구 패턴, 이번엔 JD 본문 실측)",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ],
+    "duplicates": [
+      "jobkorea:50293498",
+      "jobkorea:50452134"
+    ]
+  },
+  {
+    "id": "jobkorea:50553312",
+    "source": "jobkorea-mobile",
+    "company": "㈜맨파워코리아",
+    "title": "[사전과제/단기알바] LG생활건강 비욘드팀 콘텐츠 마케터 모집",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "콘텐츠 마케터 직무 (비욘드팀_아르바이트) — SNS 컨텐츠 소재 제작 및 관리(이미지, 영상)·상세페이지 가이드 기획 제작·LG생활건강 직접 계약 아르바이트(채용 후 ~4개월)·서울역",
+    "assignment_type": "pre_assignment",
+    "process_raw": "서류 접수(자사이력서+사전과제 필수, 포트폴리오 선택) → 전형절차 STEP 01~04 — '* 사전과제가 있습니다. 이력서와 함께 과제결과를 제출 부탁드립니다.'",
+    "ai_policy": "unspecified",
+    "policy_raw": "과제 AI 규칙 언급 없음 — 우대사항 'AX용 영상 제작 및 컷 제작 가능자', 'AI 활용 영상 제작 / 디지털 툴 활용 컷 제작 활용 가능자'는 직무 스킬 요건",
+    "evidence": [
+      {
+        "quote": "GI_Read_Comt_Ifrm 본문 실측(2026-12-17, gno 50553312): '* 사전과제가 있습니다. 이력서와 함께 과제결과를 제출 부탁드립니다.' + 접수서류 '( 자사이력서+사전과제 필수 / 포트폴리오 제출은 선택사항)' + '접수기간 ~12월 23일(수) 오전 8시 서류 접수' + 'LG생활건강 직접 계약 아르바이트 (채용 후 ~ 4개월)' — m검색 '사전과제' D-6(9시간 전 등록)",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50553312",
+    "deadline": "2026-12-23",
+    "status": "open",
+    "review": "needs_review",
+    "note": "m검색 '사전과제' 신규 — 사전과제 필수(과제 가이드는 구글 드라이브 링크) 콘텐츠 마케터 4개월 단기 알바(맨파워코리아 게시·LG생활건강 직접 계약). 직군은 마케팅/콘텐츠(빌더 범위)이나 단기 알바 형태라 needs_review — 오너 판단: 단기 알바 공고 채택 여부",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "daily",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "jobkorea:50552783",
+    "source": "jobkorea-mobile",
+    "company": "뷰스컴퍼니",
+    "title": "매거진 콘텐츠 기획자 (바이브코딩 기반)",
+    "positions": [
+      "planning"
+    ],
+    "positions_raw": "매거진 콘텐츠 기획자 (바이브코딩 기반) — 경력무관·정규직(수습 2개월)·서울 강남구 역삼동",
+    "assignment_type": "test",
+    "process_raw": "채용 단계: Step 01 지원서 검토 > Step 02 대면면접 > Step 03 실무테스트 > Step 04 최종합격",
+    "ai_policy": "unspecified",
+    "policy_raw": "실무테스트의 AI 규칙 언급 없음(제목의 '바이브코딩 기반'은 직무 방식)",
+    "evidence": [
+      {
+        "quote": "m GI_Read 실측(2026-12-17, gno 50552783): 채용 단계 'Step 01 지원서 검토 / Step 02 대면면접 / Step 03 실무테스트 / Step 04 최종합격' + 지원정보 '기간 2026.12.16(수) ~ 2027.02.13(토) · 채용 시 마감'·첨부파일 포트폴리오 — 제목 '(바이브코딩 기반)'. JD 본문(iframe)은 타이틀만 반환해 실무테스트 상세 미확인 — m검색 '바이브코딩' D-58",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50552783",
+    "deadline": "2027-02-13",
+    "status": "open",
+    "review": "needs_review",
+    "note": "m검색 '바이브코딩' 신규 — 채용 단계에 '실무테스트' 존재(과제 전형 해석, 상세 미기재)·콘텐츠 기획자. needs_review — 실무테스트가 제작 과제인지 오너 판단",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-189997",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "커머스 시니어 백엔드 개발자(홈/전시/광고)",
+    "positions": [
+      "backend"
+    ],
+    "positions_raw": "커머스 시니어 백엔드 개발자(홈/전시/광고)",
+    "assignment_type": "coding_test",
+    "process_raw": "지원서 제출 > 직무적합성 인터뷰(생성형 AI 코딩테스트 병행) > 종합 인터뷰(온라인 직무적합성 검사) > 처우 협의 > 최종 합격",
+    "ai_policy": "required",
+    "policy_raw": "직무적합성 인터뷰: 생성형 AI 코딩테스트가 함께 진행됩니다",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-17, /ko/o/189997): '직무적합성 인터뷰: 생성형 AI 코딩테스트가 함께 진행됩니다.' — 상시 채용",
+        "field": "policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/189997",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS 72공고 전수 SSR 실측(2026-12-17) — 테크 직군 생성형 AI 코딩테스트 전형. 12-14 테크 21건 스윕에서 누락되었던 공고를 오너 직군 기준(2026-12-16) 적용 때 채택",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-196953",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "CRM 마케팅 리드",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "CRM 마케팅 리드",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 > 직무적합성 인터뷰(생성형 AI를 활용하는 사전 과제 병행) > 종합 인터뷰(온라인 직무적합성 검사) > …",
+    "ai_policy": "required",
+    "policy_raw": "직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-17, /ko/o/196953): '*직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' — 상시 채용",
+        "field": "policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/196953",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 12-14 유보 18건(비빌더 AI 사전과제)을 오너 직군 기준으로 재분류해 채택 — 마케팅 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-123294",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "멤버십 시니어 그로스 마케터",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "멤버십 시니어 그로스 마케터",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 > 직무적합성 인터뷰(생성형 AI를 활용하는 사전 과제 병행) > 종합 인터뷰(온라인 직무적합성 검사) > …",
+    "ai_policy": "required",
+    "policy_raw": "직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-17, /ko/o/123294): '*직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' — 상시 채용",
+        "field": "policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/123294",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 12-14 유보 18건 재분류 채택 — 마케팅 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-248012",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "크리에이터 프로그램 매니저",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "크리에이터 프로그램 매니저",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 > 직무적합성 인터뷰(생성형 AI를 활용한 사전 과제 병행) > 종합 인터뷰(온라인 직무적합성 검사) > …",
+    "ai_policy": "required",
+    "policy_raw": "직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-17, /ko/o/248012): '*직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다.' — 상시 채용",
+        "field": "policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/248012",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 12-14 유보 18건 재분류 채택 — 마케팅/콘텐츠(크리에이터 프로그램) 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-248478",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "그로스 마케터 (루션)",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "그로스 마케터 (루션)",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 > 직무적합성 인터뷰(생성형 AI를 활용한 사전 과제 병행) > 종합 인터뷰(온라인 직무적합성 검사) > …",
+    "ai_policy": "required",
+    "policy_raw": "직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-17, /ko/o/248478): '*직무적합성 인터뷰: 생성형 AI를 활용한 사전 과제가 함께 진행됩니다.' — 상시 채용",
+        "field": "policy"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/248478",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 그리팅 ATS 신규 게시(openingId 248478) — 마케팅 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "required"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-246095",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "상세페이지 컨텐츠 디자이너",
+    "positions": [
+      "design"
+    ],
+    "positions_raw": "상세페이지 컨텐츠 디자이너",
+    "assignment_type": "pre_assignment",
+    "process_raw": "지원서 제출 > 직무적합성 인터뷰(사전과제 병행) > 종합 인터뷰(온라인 직무적합성 검사) > …",
+    "ai_policy": "unspecified",
+    "policy_raw": "직무적합성 인터뷰: 사전과제가 함께 진행됩니다 — 과제 AI 규칙 언급 없음",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-17, /ko/o/246095): '*직무적합성 인터뷰: 사전과제가 함께 진행됩니다.' — 상시 채용",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/246095",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 12-14 유보 18건(일반 과제전형) 재분류 채택 — 디자인 직군",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "event": "created",
+        "ai_policy": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "greeting:kurly-248015",
+    "source": "greeting-ats",
+    "company": "㈜컬리",
+    "title": "글로벌 뷰티PB 콘텐츠 마케터 (인턴)",
+    "positions": [
+      "marketing"
+    ],
+    "positions_raw": "글로벌 뷰티PB 콘텐츠 마케터 (인턴)",
+    "assignment_type": "pre_assignment",
+    "process_raw": "서류전형 → 과제전형 → 종합 인터뷰 → 최종 합격",
+    "ai_policy": "unspecified",
+    "policy_raw": "합류 여정에 과제전형 존재 — 과제 AI 규칙 언급 없음",
+    "evidence": [
+      {
+        "quote": "컬리 그리팅 ATS 상세 실측(2026-12-17, /ko/o/248015): '서류전형 → 과제전형 → 종합 인터뷰 → 최종 합격' — 상시 채용",
+        "field": "assignment"
+      }
+    ],
+    "url": "https://kurly.career.greetinghr.com/ko/o/248015",
+    "deadline": null,
+    "status": "open",
+    "review": "confirmed",
+    "note": "컬리 12-14 유보 18건(일반 과제전형) 재분류 채택 — 마케팅/콘텐츠 직군(인턴)",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "last_checked": "2026-12-17",
+    "check_cadence": "weekly",
+    "history": [
+      {
+        "date": "2026-12-17",
         "event": "created",
         "ai_policy": "unspecified"
       }
