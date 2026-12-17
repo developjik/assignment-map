@@ -4506,10 +4506,16 @@
   112929,
   112930,
   112932,
+  112933,
+  112934,
   112937,
   112944,
   112945,
-  112952
+  112952,
+  112961,
+  112963,
+  112972,
+  112974
  ],
  "devpostUrls": [
   "https://12-days-of-ai.devpost.com",
@@ -4715,6 +4721,7 @@
   "https://tum-xr-hackathon-2026.devpost.com",
   "https://twilio.devpost.com",
   "https://twitchcon-codex.devpost.com",
+  "https://u-tec-hackathon-gamma.devpost.com",
   "https://ucl-legal-tech-hackathon.devpost.com",
   "https://ugreenhackathon.devpost.com",
   "https://unihacks-youth.devpost.com",
@@ -4805,6 +4812,7 @@
   "https://www.kaggle.com/competitions/name-that-llm",
   "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
   "https://www.kaggle.com/competitions/nlp-getting-started",
+  "https://www.kaggle.com/competitions/novartis-breastcancer",
   "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
   "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
   "https://www.kaggle.com/competitions/playground-series-s6e11",
