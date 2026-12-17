@@ -1,12 +1,30 @@
 [
   {
-    "id": "news-feed-7036e6c0d7",
+    "id": "news-feed-0c57e3d6ce",
+    "topic": "AI 과제 전형",
+    "tag": "정책",
+    "content": "울산시, 2028년 국비 확보 위해 산업 AI 과제 발굴",
+    "date": "2026-12-17",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TMGlmNW9OU1FTR3hjLTNsSjZTdVlvX2l3Mkd0d1gwSjNZUU5IakxFZFloYnJidnZQQmhpYnlaWjdPYmZGTVFOUUNwYTZnaEFHZ2FnclJ6UFNGRWtXR1lHS21WVkFuQQ?oc=5"
+  },
+  {
+    "id": "news-feed-a62f36c1c0",
+    "topic": "AI 공모전",
+    "tag": "업계",
+    "content": "한양여대 인테리어디자인과, 국제인공지능학회(IAAI) AI 공모전 은상 1팀, 동상 3팀 수상",
+    "date": "2026-12-17",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YSk9zSURfLWViSnlhQmhIV1FaM3lPZlJlV3FLOEh2Y2FZUnRzUU5Xc3VMZHRzd1JMNlBiTDFHaVR4ZWQ3bTMtbXRLZUdmUQ?oc=5"
+  },
+  {
+    "id": "news-feed-3bf7f4bcff",
     "topic": "OpenAI",
     "tag": "업계",
-    "content": "AI swarms are here. What CIOs should know.",
-    "date": "2026-12-16",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4261457/ai-swarms-are-here-what-cios-should-know.html"
+    "content": "PerfectTed is making AI everyone’s advantage",
+    "date": "2026-12-17",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/perfectted"
   },
   {
     "id": "news-feed-55173f3f6f",
@@ -16,6 +34,15 @@
     "date": "2026-12-16",
     "source": "메디파나뉴스",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13RE80czFRMFpaRDJ5Rng5X3d3TlBBNmxzcEt1TzdDelhLRmpkZGRqQnJwci1DVlI1TV9xX3BUN0ZSTDJFQTBCQlluT2R3c3EybHJHUjZESTBDaENyR3BrdTd1d01FYmZPMkxN?oc=5"
+  },
+  {
+    "id": "news-feed-1446eb80ac",
+    "topic": "AI 코딩 도구",
+    "tag": "업계",
+    "content": "AI 코딩 에이전트가 악성코드 퍼뜨린다…신종 공급망 공격 등장",
+    "date": "2026-12-16",
+    "source": "디일렉",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QN0VVM0I0Rm9POE5PWWZ1WDJ6WTBraVFZYURzWXZteUFfYVk4TUtwYUJwTGlpRGpfSEVtREVEQUVodXliVjFCQ3Fwa2dkeWF2dTJuV0VrWnpvQkVjdGEwM0x3N2hmQQ?oc=5"
   },
   {
     "id": "news-feed-bfbe24167e",
@@ -34,15 +61,6 @@
     "date": "2026-12-16",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-  },
-  {
-    "id": "news-feed-b998739adf",
-    "topic": "SK",
-    "tag": "업계",
-    "content": "How Meesho lets AI clear low-risk pull requests",
-    "date": "2026-12-15",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
   },
   {
     "id": "news-feed-09a2a6ca99",
@@ -72,22 +90,22 @@
     "url": "https://openai.com/index/enterprise-ai-in-2027"
   },
   {
-    "id": "news-feed-84953aea62",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "캠퍼스스토리> 대학일자리플러스센터, 'AI 면접룸' 운영…에듀스·잡아바 연계 AI 모의면접 지원",
-    "date": "2026-12-15",
-    "source": "한국항공대학교",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02ZXB4a2d4UXhYMnhMZkJWXzRMenJpTFdlaTNISUlQVENSMWgwcWhpbFZLdTlnLUFZaHIzTXJsNUV0c0VQYkYycWZaSEF5Z2FMYWh1N0kzbktMQ0RNYlRYTTlfYlRNUkpIYzNoUA?oc=5"
+    "id": "news-feed-0f63150263",
+    "topic": "앤트로픽",
+    "tag": "업계",
+    "content": "앤트로픽 “사회과학 연구서 AI 코딩 에이전트 활용 2배 증가”",
+    "date": "2026-12-14",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Tb0JnWmQ3bEZKa0tyZVdmUkpxRUo2NUhiRE40NHQ0V1M1UThpRzNMZFRfSVNNa0c4NC1HcGVUU2JuQnJvNFNIaXFRZzFWQQ?oc=5"
   },
   {
-    "id": "news-feed-f1983d4468",
-    "topic": "AI 경진대회",
+    "id": "news-feed-576f8c5686",
+    "topic": "AI 코딩 도구",
     "tag": "업계",
-    "content": "500만 국민 참여한 전 국민 AI 경진대회…내년 AI 에이전트·피지컬 AI로 확대",
-    "date": "2026-12-11",
-    "source": "인공지능신문",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5bjJyUGJNQnhmc2dyelJxNm5jTV90dUxxcTlPR09wcy1zaEgySzk1Y3FIT2pQak10RUxHVkFORG52RXJITXZNWk9kYndwVzA3QVNxbDJsekhUczlFZVR3Y0h2MW5GejA?oc=5"
+    "content": "유라클, 업스테이지 '솔라 미니 4.5' 탑재 폐쇄망 AI 코딩 에이전트로 금융·공공 공략",
+    "date": "2026-12-14",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sQ3czWkE2WnBuMGMzc2Y1VmxxcTViU01SNnlsUzdVMHJza2lMNkxXUjczakkxOXNMQkxYWEJyc3pXNlFLdzdIcnlBWFp5dw?oc=5"
   },
   {
     "id": "news-feed-ede7fc8631",
@@ -106,15 +124,6 @@
     "date": "2026-12-09",
     "source": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50821360"
-  },
-  {
-    "id": "news-feed-bb2f933496",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "세종 청년 채용에 AI 면접 첫 활용…7개 기업 참여",
-    "date": "2026-11-26",
-    "source": "대전일보",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pMzZzWksteUdoLXFOMGhzeWd0R05wMlA2dUxsT2pidTVWOTdXV09nLWNoWkxvU2tqWXFESjh6eW1jZ0xWb2pSWFU3YlRFQ0ZlTndSUGhFSFlkSmZGSDlDQWRNUWRhRjZ2Z3Bpb1NETdIBc0FVX3lxTFBxYkRnZmVoVlRfOEFxSnlGcDdCWUNjRzhQLXIzOXNpT3RxVEZiUkE5Z216emRFZkdkTFJfZ0diWmFlcHk2ZG9MY0Ewc3BFeEFjNTMwVDFsLXk2VWlPNTNIaUw3WUp5TkZ2SUE5QXBiQTBLeEE?oc=5"
   },
   {
     "id": "news-lead-20261215-eastarjet-ai-assignment",
