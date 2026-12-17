@@ -1,5 +1,14 @@
 [
   {
+    "id": "news-feed-7036e6c0d7",
+    "topic": "OpenAI",
+    "tag": "업계",
+    "content": "AI swarms are here. What CIOs should know.",
+    "date": "2026-12-16",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4261457/ai-swarms-are-here-what-cios-should-know.html"
+  },
+  {
     "id": "news-feed-55173f3f6f",
     "topic": "AI 해커톤",
     "tag": "업계",
@@ -7,15 +16,6 @@
     "date": "2026-12-16",
     "source": "메디파나뉴스",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13RE80czFRMFpaRDJ5Rng5X3d3TlBBNmxzcEt1TzdDelhLRmpkZGRqQnJwci1DVlI1TV9xX3BUN0ZSTDJFQTBCQlluT2R3c3EybHJHUjZESTBDaENyR3BrdTd1d01FYmZPMkxN?oc=5"
-  },
-  {
-    "id": "news-feed-1446eb80ac",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "AI 코딩 에이전트가 악성코드 퍼뜨린다…신종 공급망 공격 등장",
-    "date": "2026-12-16",
-    "source": "디일렉",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QN0VVM0I0Rm9POE5PWWZ1WDJ6WTBraVFZYURzWXZteUFfYVk4TUtwYUJwTGlpRGpfSEVtREVEQUVodXliVjFCQ3Fwa2dkeWF2dTJuV0VrWnpvQkVjdGEwM0x3N2hmQQ?oc=5"
   },
   {
     "id": "news-feed-bfbe24167e",
@@ -72,40 +72,13 @@
     "url": "https://openai.com/index/enterprise-ai-in-2027"
   },
   {
-    "id": "news-feed-b453ddeabf",
-    "topic": "SK",
+    "id": "news-feed-84953aea62",
+    "topic": "AI 면접",
     "tag": "정책",
-    "content": "SK하이닉스, 협력사 인재 육성 지원…교육 무상화·AI 채용 플랫폼 도입",
+    "content": "캠퍼스스토리> 대학일자리플러스센터, 'AI 면접룸' 운영…에듀스·잡아바 연계 AI 모의면접 지원",
     "date": "2026-12-15",
-    "source": "글로벌이코노믹",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2owamZFYjRkeTNOMWsyMjdGLU9nTnFlcXJvZW1GYS1CQVFSSkhIQnI1TUJWcFI4amlmWGpEdjVmOV9GVkNiS2hhaHlwaEJQX1JpNTR0MG44N3ZVamNFUXNJV2EzV0gxY0VRMU1kRkpaTDhDNDZRYWx3b01oUHVLSkhjZWo?oc=5"
-  },
-  {
-    "id": "news-lead-20261215-eastarjet-ai-assignment",
-    "topic": "AI 채용",
-    "tag": "업계",
-    "content": "이스타항공, 임직원 채용에 'AI 과제 전형' 신설…AI 직원 2명→내년 50명 확대 (12-15 기자간담회)",
-    "date": "2026-12-15",
-    "source": "매일경제",
-    "url": "https://www.mk.co.kr/news/business/12234555"
-  },
-  {
-    "id": "news-feed-0f63150263",
-    "topic": "앤트로픽",
-    "tag": "업계",
-    "content": "앤트로픽 “사회과학 연구서 AI 코딩 에이전트 활용 2배 증가”",
-    "date": "2026-12-14",
-    "source": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Tb0JnWmQ3bEZKa0tyZVdmUkpxRUo2NUhiRE40NHQ0V1M1UThpRzNMZFRfSVNNa0c4NC1HcGVUU2JuQnJvNFNIaXFRZzFWQQ?oc=5"
-  },
-  {
-    "id": "news-feed-864cc6c2e2",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "유라클, ‘솔라 미니 4.5’ 탑재 AI 코딩 에이전트로 금융·공공 공략",
-    "date": "2026-12-14",
-    "source": "데이터넷",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSdlY5ZWhqQjhONldxOUdLazItSEZGendWT19iRFpfdUI5YXZyXzA5Q2hjclBCU24wVHhhZkRNYVF4QnN2UXBZSVBjcThCTFhuR0QtYURyUXoxcWVWY2IzSlR6T19tY0c3LVFkVg?oc=5"
+    "source": "한국항공대학교",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02ZXB4a2d4UXhYMnhMZkJWXzRMenJpTFdlaTNISUlQVENSMWgwcWhpbFZLdTlnLUFZaHIzTXJsNUV0c0VQYkYycWZaSEF5Z2FMYWh1N0kzbktMQ0RNYlRYTTlfYlRNUkpIYzNoUA?oc=5"
   },
   {
     "id": "news-feed-f1983d4468",
@@ -117,22 +90,40 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5bjJyUGJNQnhmc2dyelJxNm5jTV90dUxxcTlPR09wcy1zaEgySzk1Y3FIT2pQak10RUxHVkFORG52RXJITXZNWk9kYndwVzA3QVNxbDJsekhUczlFZVR3Y0h2MW5GejA?oc=5"
   },
   {
-    "id": "news-feed-9ac171d2fd",
-    "topic": "바이브코딩",
+    "id": "news-feed-ede7fc8631",
+    "topic": "Google",
     "tag": "업계",
-    "content": "세종사이버대 컴퓨터/AI공학과 '바이브코딩 활용 후기' 공모전 수상작 공개.. 'AI 활용부터 검증 역량까지'",
-    "date": "2026-12-11",
-    "source": "베리타스알파",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pV3dWN1AyUnJ6N3czaUcyLVM3RUtnZ3pCZUlLTDJLVkZqclljTVFTLUx4NXpYNGphYUZDcHJUbDBzSlk5U2gxNnRySXo4UU9JbHl0Sy1UOFJBempIM29TUU1ETl9QeUJ6a1FzSA?oc=5"
+    "content": "Try your Google AI Ultra plan in eligible coding agents",
+    "date": "2026-12-10",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
   },
   {
-    "id": "news-feed-674ce0202b",
-    "topic": "AI 업계 동향",
+    "id": "news-feed-b3049690a2",
+    "topic": "SK",
     "tag": "업계",
-    "content": "AI strategy: 3 steps to build proprietary intelligence rivals can’t rent",
-    "date": "2026-12-11",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4259355/ai-strategy-3-steps-to-build-proprietary-intelligence-rivals-cant-rent.html"
+    "content": "Ask HN: How would you verify a developer's skills in the age of AI?",
+    "date": "2026-12-09",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50821360"
+  },
+  {
+    "id": "news-feed-bb2f933496",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "세종 청년 채용에 AI 면접 첫 활용…7개 기업 참여",
+    "date": "2026-11-26",
+    "source": "대전일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pMzZzWksteUdoLXFOMGhzeWd0R05wMlA2dUxsT2pidTVWOTdXV09nLWNoWkxvU2tqWXFESjh6eW1jZ0xWb2pSWFU3YlRFQ0ZlTndSUGhFSFlkSmZGSDlDQWRNUWRhRjZ2Z3Bpb1NETdIBc0FVX3lxTFBxYkRnZmVoVlRfOEFxSnlGcDdCWUNjRzhQLXIzOXNpT3RxVEZiUkE5Z216emRFZkdkTFJfZ0diWmFlcHk2ZG9MY0Ewc3BFeEFjNTMwVDFsLXk2VWlPNTNIaUw3WUp5TkZ2SUE5QXBiQTBLeEE?oc=5"
+  },
+  {
+    "id": "news-lead-20261215-eastarjet-ai-assignment",
+    "topic": "AI 채용",
+    "tag": "업계",
+    "content": "이스타항공, 임직원 채용에 'AI 과제 전형' 신설…AI 직원 2명→내년 50명 확대 (12-15 기자간담회)",
+    "date": "2026-12-15",
+    "source": "매일경제",
+    "url": "https://www.mk.co.kr/news/business/12234555"
   },
   {
     "id": "news-policy-01",
