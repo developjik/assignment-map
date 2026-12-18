@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01-b",
-  "note": "fetch()는 브라우저 페이지 상한 미소모. 발견=fetch(0페이지), 상세=브라우저(80페이지 상한 내). 2026-12-01-b: gnews kr-2·kr-3·kr-4 퇴출(T3 실측 채택 0, 오너 결정) + merge.mjs 대표행 종결 전파(매경 뒤집힘 방지).",
+  "version": "2026-12-19-a",
+  "note": "fetch()는 브라우저 페이지 상한 미소모. 발견=fetch(0페이지), 상세=브라우저(80페이지 상한 내). 2026-12-01-b: gnews kr-2·kr-3·kr-4 퇴출(T3 실측 채택 0, 오너 결정) + merge.mjs 대표행 종결 전파(매경 뒤집힘 방지). 2026-12-19-a: greeting-ats 두들린 URL 정정(bare→www).",
   "tiers": {
     "T0_fetch_daily": [
       {
@@ -300,10 +300,10 @@
       {
         "id": "greeting-ats",
         "kind": "fetch-diff",
-        "url": "https://musinsa.career.greetinghr.com/ko,https://kurly.career.greetinghr.com/ko,https://oliveyoung.career.greetinghr.com/,https://doodlin.co.kr/ko/career",
+        "url": "https://musinsa.career.greetinghr.com/ko,https://kurly.career.greetinghr.com/ko,https://oliveyoung.career.greetinghr.com/,https://www.doodlin.co.kr/ko/career",
         "target": "postings",
         "cost": 0,
-        "note": "2026-11-21 확장+파서화: fetch 계층(매일 가능)은 무신사·컬리 — /ko 경로 필수(루트 307) + collector/parsers/greeting.mjs (openings JSON: openingId·title·dueDate·deadlineDDay). 실측 무신사 110·컬리 68건. 브라우저 감시(주간): 올리브영(taxonomy만 나옴·career.oliveyoung.com/ko/apply 리다이렉트 주의), 두들린(doodlin.co.kr), 야놀자·SSG(공고 목록 클라이언트 렌더 — fetch 불가). 그리팅 미사용 404 확인(2026-11-21): toss·daangn·ridi·snowcorp·nexon·socar·kakaoent·krafton·lineplus·netmarble·sm — 재탐색 불필요.",
+        "note": "2026-11-21 확장+파서화: fetch 계층(매일 가능)은 무신사·컬리 — /ko 경로 필수(루트 307) + collector/parsers/greeting.mjs (openings JSON: openingId·title·dueDate·deadlineDDay). 실측 무신사 110·컬리 68건. 브라우저 감시(주간): 올리브영(taxonomy만 나옴·career.oliveyoung.com/ko/apply 리다이렉트 주의), 두들린(doodlin.co.kr), 야놀자·SSG(공고 목록 클라이언트 렌더 — fetch 불가). 그리팅 미사용 404 확인(2026-11-21): toss·daangn·ridi·snowcorp·nexon·socar·kakaoent·krafton·lineplus·netmarble·sm — 재탐색 불필요. 2026-12-19: 두들린은 www 필수 — bare 도메인은 DNS 무응답(curl exit 6, http 000 3일째) / www.doodlin.co.kr/ko/career 200 실측.",
         "status": "active"
       },
       {
