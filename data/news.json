@@ -3,10 +3,19 @@
     "id": "news-feed-59e4054329",
     "topic": "AI 코딩 도구",
     "tag": "업계",
-    "content": "AI 코딩 에이전트, 모델 조합으로 비용과 에너지 소비 줄인다 - https://www.autoelectronics.co.kr/",
-    "date": "2026-12-19",
-    "source": "구글뉴스",
+    "content": "AI 코딩 에이전트, 모델 조합으로 비용과 에너지 소비 줄인다 | AI 코딩 에이전트, 모델 조합으로 비용과 에너지 소비 줄인다 autoelectronics.co.kr",
+    "date": "2026-12-20",
+    "source": "autoelectronics.co.kr",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jeGRwXzRLakEyLXFOWVZ1Ny1nX1lCdnYzRkJkUUhVSXB1ajlCSWFyTVdXSFhxMVFnd2padHBiLUJIMW5PT0JIalZYS1RpYzB6Uzc5ZWtBZV9pTzEtT0RPYXV5RmVfeVktN2xXMW5JNWhCTHpn?oc=5"
+  },
+  {
+    "id": "news-feed-cd1839d0a1",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "국립창원대 장한결 학생, 베트남 이어 인도 국제 AI 해커톤 수상",
+    "date": "2026-12-19",
+    "source": "더쎈뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50NnI0LUlmcTJZWjhjMWVlM2tiaXpRYmZBOTlXUFRLVDN0dUZyZUstNkpZM001YXdrX1B2TUsyTEdfVnhUQkZIeVZBeFFHNDdlaURXcmVyeHVWcldqTDI1eWhMVE9jWUta?oc=5"
   },
   {
     "id": "news-feed-7937d54a3b",
@@ -27,15 +36,6 @@
     "url": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html"
   },
   {
-    "id": "news-feed-3575b3557a",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "보건복지부, 2026 제1회 AI 해커톤 경진대회’ 개최!",
-    "date": "2026-12-18",
-    "source": "한국뉴스통신",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEcmZrYmFhUndyNlcxWFBoWlRXZW9GNEtjOFA1eG5Fa3FWcmo5LVlqUUdZMnBvVFNWY2c4VTZJeHFIdWJBeUItX0g1NjE3MjJYNlZ1ZmhkMUVmdlRFRWxYczc1TWVpcTA?oc=5"
-  },
-  {
     "id": "news-feed-13c848664f",
     "topic": "바이브코딩",
     "tag": "업계",
@@ -45,13 +45,13 @@
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XcUV1bWtQZ1VWalBSdVRVWDNiaDU3V1Nya2JPbnlZZ1BEdm14aVY3aFZXWGFjczViQVVpdUpwLWEwb3EwdS00dlE2My1xOXNyTHl4Qw?oc=5"
   },
   {
-    "id": "news-feed-8889bc4074",
-    "topic": "AI 과제 전형",
+    "id": "news-feed-5e63332603",
+    "topic": "AI 면접",
     "tag": "정책",
-    "content": "울산시, 2028년 국비 확보 위해 산업 AI 과제 발굴",
+    "content": "광주여대 항공서비스학과 AI 면접 특강 성료",
     "date": "2026-12-18",
-    "source": "KBS 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LZnlndWVtMGNkMzNjU1pPblphWmVYRmgtd0dPTjJZdDA1a0doZEtLRXY3Q1k1bEFBNlB0WmtCM2V4cEc3MGwwWFQ5X0hBMUoydGlhUk02cGd5QmM?oc=5"
+    "source": "전남일보|진일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XRlRLY2xyaFNIaW1mLVlYYzRWUVV6b2x3bW9pVFN6dWE4WDZvQXdtYlBXVDNFMEFkbVRaQXdDV0lHNXd6M1NSZ2M4ZEx1ZzlCLWVRYkYtbXBVZDE1eEUtbTFiRzdLeEx5WUY3VnhGcw?oc=5"
   },
   {
     "id": "news-feed-595ab8b932",
@@ -70,6 +70,15 @@
     "date": "2026-12-17",
     "source": "전자신문",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YSk9zSURfLWViSnlhQmhIV1FaM3lPZlJlV3FLOEh2Y2FZUnRzUU5Xc3VMZHRzd1JMNlBiTDFHaVR4ZWQ3bTMtbXRLZUdmUQ?oc=5"
+  },
+  {
+    "id": "news-feed-55173f3f6f",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "보건복지부, '2026 제1회 AI 해커톤 경진대회' 개최",
+    "date": "2026-12-16",
+    "source": "메디파나뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13RE80czFRMFpaRDJ5Rng5X3d3TlBBNmxzcEt1TzdDelhLRmpkZGRqQnJwci1DVlI1TV9xX3BUN0ZSTDJFQTBCQlluT2R3c3EybHJHUjZESTBDaENyR3BrdTd1d01FYmZPMkxN?oc=5"
   },
   {
     "id": "news-feed-1446eb80ac",
@@ -106,15 +115,6 @@
     "date": "2026-12-15",
     "source": "베타뉴스",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wSlQxZUhuQllsT09kenZjRFRQZGpnTHFhVGUtbXdhQXdaMVVvVk9wUFBtLXh3YkNSM2pMbWdVcWVQZWtyUll4RXhIaVkwdFJvdHA1MHg2T3NjUTZWcnFmYkoxelA?oc=5"
-  },
-  {
-    "id": "news-feed-9e05a7adc3",
-    "topic": "AI 경진대회",
-    "tag": "업계",
-    "content": "서울시립대, AI 에이전트로 '전국 AI 경진대회' 산업기술진흥원장상",
-    "date": "2026-12-15",
-    "source": "아시아경제",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CcnVZZ0hRMjNFeDFPLWkza2NKVF9fUVhsNThIWGV4S1JBMldacDVLOVpHVGw2eGVsSUlhTVQxVjEwN0xNWkthS3BJWG1yZmFUazN3eUJKaGNBNkNLdmtDdA?oc=5"
   },
   {
     "id": "news-feed-6276ecf027",
