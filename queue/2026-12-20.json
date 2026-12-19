@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-20",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 2400 ix / 160p · live≤p113",
+    "devpost": "ok 53 / 7p",
+    "daker": "ok 25",
+    "kaggle": "ok 23",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 5,
+    "devpost": 2,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 7,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 112966,
+        "title": "2027년 (재)혜안재단 제2기 미래장학생(Ⅱ)(대학생) 선발",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112966",
+        "dday": "D-32",
+        "badge": "접수중",
+        "organ": "(재)혜안재단"
+      },
+      {
+        "ix": 112965,
+        "title": "왕건카레 AI 숏폼 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112965",
+        "dday": "D-23",
+        "badge": "접수중",
+        "organ": "왕건카레"
+      },
+      {
+        "ix": 112964,
+        "title": "대한중환자의학회 2027 중환자실 사랑방 기고문 및 사진공모",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112964",
+        "dday": "D-43",
+        "badge": "접수중",
+        "organ": "대한중환자의학회"
+      },
+      {
+        "ix": 112960,
+        "title": "대한중환자의학회 제 10회 중환자실 수기공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112960",
+        "dday": "D-43",
+        "badge": "접수중",
+        "organ": "대한중환자의학회"
+      },
+      {
+        "ix": 112959,
+        "title": "제2회 화이트샌즈 우양산 패턴 디자인 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112959",
+        "dday": "D-12",
+        "badge": "접수중",
+        "organ": "화이트샌즈"
+      }
+    ],
+    "devpost": [
+      {
+        "id": 32392,
+        "title": "Roslyn Code Club",
+        "url": "https://roslyn-code-club.devpost.com/",
+        "period": "Dec 19, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "Roslyn Code Club",
+        "invite_only": false
+      },
+      {
+        "id": 32428,
+        "title": "Christmas Build Cafe – Kiro Build Challenge",
+        "url": "https://christmas-build-cafe-kiro.devpost.com/",
+        "period": "Dec 19 - 20, 2026",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "AWS Student Builder Group – Makerere",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
