@@ -1,21 +1,12 @@
 [
   {
-    "id": "news-feed-59e4054329",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "AI 코딩 에이전트, 모델 조합으로 비용과 에너지 소비 줄인다 | AI 코딩 에이전트, 모델 조합으로 비용과 에너지 소비 줄인다 autoelectronics.co.kr",
-    "date": "2026-12-20",
-    "source": "autoelectronics.co.kr",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jeGRwXzRLakEyLXFOWVZ1Ny1nX1lCdnYzRkJkUUhVSXB1ajlCSWFyTVdXSFhxMVFnd2padHBiLUJIMW5PT0JIalZYS1RpYzB6Uzc5ZWtBZV9pTzEtT0RPYXV5RmVfeVktN2xXMW5JNWhCTHpn?oc=5"
-  },
-  {
-    "id": "news-feed-cd1839d0a1",
+    "id": "news-feed-44cfd0b3b4",
     "topic": "AI 해커톤",
     "tag": "업계",
-    "content": "국립창원대 장한결 학생, 베트남 이어 인도 국제 AI 해커톤 수상",
-    "date": "2026-12-19",
-    "source": "더쎈뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50NnI0LUlmcTJZWjhjMWVlM2tiaXpRYmZBOTlXUFRLVDN0dUZyZUstNkpZM001YXdrX1B2TUsyTEdfVnhUQkZIeVZBeFFHNDdlaURXcmVyeHVWcldqTDI1eWhMVE9jWUta?oc=5"
+    "content": "국립창원대 장한결, 베트남 이어 인도서 AI 해커톤 수상",
+    "date": "2026-12-20",
+    "source": "경남일보",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TcmlPUDBkSE9uRG5IWTN5SE84Wmp0Y3dqUWxUVUpGVklZSVhIR3dhVXU2bkhDQkFDOTJ1R2F1bWQ0OGkyRnZBby1zRU95V2VmdktNbmwwclZyY0w3cGpuSnFxdmQ4Y1NKRmRr?oc=5"
   },
   {
     "id": "news-feed-7937d54a3b",
@@ -34,24 +25,6 @@
     "date": "2026-12-18",
     "source": "CIO",
     "url": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html"
-  },
-  {
-    "id": "news-feed-13c848664f",
-    "topic": "바이브코딩",
-    "tag": "업계",
-    "content": "포항TP, 생성형 AI 활용한 바이브코딩 경진대회 개최…1위는 '너나캣' 팀",
-    "date": "2026-12-18",
-    "source": "이투데이",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XcUV1bWtQZ1VWalBSdVRVWDNiaDU3V1Nya2JPbnlZZ1BEdm14aVY3aFZXWGFjczViQVVpdUpwLWEwb3EwdS00dlE2My1xOXNyTHl4Qw?oc=5"
-  },
-  {
-    "id": "news-feed-5e63332603",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "광주여대 항공서비스학과 AI 면접 특강 성료",
-    "date": "2026-12-18",
-    "source": "전남일보|진일보",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XRlRLY2xyaFNIaW1mLVlYYzRWUVV6b2x3bW9pVFN6dWE4WDZvQXdtYlBXVDNFMEFkbVRaQXdDV0lHNXd6M1NSZ2M4ZEx1ZzlCLWVRYkYtbXBVZDE1eEUtbTFiRzdLeEx5WUY3VnhGcw?oc=5"
   },
   {
     "id": "news-feed-595ab8b932",
@@ -81,24 +54,6 @@
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13RE80czFRMFpaRDJ5Rng5X3d3TlBBNmxzcEt1TzdDelhLRmpkZGRqQnJwci1DVlI1TV9xX3BUN0ZSTDJFQTBCQlluT2R3c3EybHJHUjZESTBDaENyR3BrdTd1d01FYmZPMkxN?oc=5"
   },
   {
-    "id": "news-feed-1446eb80ac",
-    "topic": "AI 코딩 도구",
-    "tag": "업계",
-    "content": "AI 코딩 에이전트가 악성코드 퍼뜨린다…신종 공급망 공격 등장",
-    "date": "2026-12-16",
-    "source": "디일렉",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QN0VVM0I0Rm9POE5PWWZ1WDJ6WTBraVFZYURzWXZteUFfYVk4TUtwYUJwTGlpRGpfSEVtREVEQUVodXliVjFCQ3Fwa2dkeWF2dTJuV0VrWnpvQkVjdGEwM0x3N2hmQQ?oc=5"
-  },
-  {
-    "id": "news-feed-bfbe24167e",
-    "topic": "AI 채용",
-    "tag": "정책",
-    "content": "사람인, '인재풀 에이전트' 선봬…AI 채용 전 과정 지원",
-    "date": "2026-12-16",
-    "source": "신아일보",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kbkhMM0FCMDE4aTVnM2RPVXhqUi1fTHhMb2llTmN2NjBvQnZoRkRhMHotQUtxQi1sVTdLZ3MwWm55em1BS3FGMXdwSnhjR3N1MHJqTXNJa2oxMndJMDUzZkRkajJyLVZmTklQRUZaQzI?oc=5"
-  },
-  {
     "id": "news-feed-a4534d5435",
     "topic": "Google",
     "tag": "업계",
@@ -108,15 +63,6 @@
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
   },
   {
-    "id": "news-feed-09a2a6ca99",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "자소서부터 AI 면접까지…한전KDN, 청년 취업 지원 프로그램 운영",
-    "date": "2026-12-15",
-    "source": "베타뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wSlQxZUhuQllsT09kenZjRFRQZGpnTHFhVGUtbXdhQXdaMVVvVk9wUFBtLXh3YkNSM2pMbWdVcWVQZWtyUll4RXhIaVkwdFJvdHA1MHg2T3NjUTZWcnFmYkoxelA?oc=5"
-  },
-  {
     "id": "news-feed-6276ecf027",
     "topic": "AI 업계 동향",
     "tag": "업계",
@@ -124,6 +70,24 @@
     "date": "2026-12-15",
     "source": "OpenAI",
     "url": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  {
+    "id": "news-feed-ede7fc8631",
+    "topic": "Google",
+    "tag": "업계",
+    "content": "Try your Google AI Ultra plan in eligible coding agents",
+    "date": "2026-12-10",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  {
+    "id": "news-feed-b3049690a2",
+    "topic": "SK",
+    "tag": "업계",
+    "content": "Ask HN: How would you verify a developer's skills in the age of AI?",
+    "date": "2026-12-09",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50821360"
   },
   {
     "id": "news-lead-20261215-eastarjet-ai-assignment",
