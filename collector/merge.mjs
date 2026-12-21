@@ -47,13 +47,16 @@ const eventFields = inc => ({
   ...(inc.tags !== undefined ? { tags: asStringArray(inc.tags) } : {}),
 });
 
+// cadence 는 '아직 지나지 않은 가장 가까운 마감' 기준이다. 가장 이른 마감을 보면 접수(apply) 마감만
+// 지나고 제출(submit) 마감이 남은 열린 이벤트가 archive_candidate 로 찍혀(2026-12-22 실측 9건,
+// 제출 마감 4~5일 전 포함) 제출 임박에도 주간 재방문으로 밀린다. 마감이 전부 지났을 때만 보관 후보.
 const cadence = (deadlines, today) => {
-  const ds = deadlines.filter(Boolean).sort()[0];
-  if (!ds) return 'weekly';
-  const d = dayDiff(today, ds);
-  if (d < 0) return 'archive_candidate';
-  if (d <= 14) return 'daily';
-  return 'weekly';
+  const ds = deadlines.filter(Boolean).sort();
+  if (!ds.length) return 'weekly';
+  const next = ds.find((x) => x >= today);
+  if (!next) return 'archive_candidate';
+  const d = dayDiff(today, next);
+  return d <= 14 ? 'daily' : 'weekly';
 };
 const S = { date, new_postings: [], policy_changed: [], deadline_changed: [], status_changed: [], new_events: [], event_status_changed: [], event_deadline_changed: [], updated_postings: 0, updated_events: 0, merged_postings: [], merged_events: [], checked: [], sources: run.sources || [], notes: run.notes || '' };
 
