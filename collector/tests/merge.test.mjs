@@ -750,3 +750,18 @@ test('merge: 교차 소스 이중 게재(wanted↔jobkorea) — 재개장이 대
   assert.match(node(dir, 'validate.mjs'), /VALIDATE OK/);
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test('cadence: 접수 마감은 지났지만 제출 마감이 남은 열린 이벤트는 archive_candidate 가 아니다 (2026-12-22 실측 9건)', () => {
+  const dir = sandbox();
+  fs.writeFileSync(path.join(dir, 'runs/cad.json'), JSON.stringify({ date: '2026-12-22', postings: [], events: [
+    { id: 'ev:soon', type: 'hackathon', title: '제출 임박 해커톤', host: '호스트', ai_usage: 'allowed', status: 'open', apply_deadline: '2026-12-19', submit_deadline: '2026-12-26', evidence: ['접수 마감·제출 가능'] },
+    { id: 'ev:far', type: 'contest', title: '제출 한참 남은 공모전', host: '호스트', ai_usage: 'allowed', status: 'open', apply_deadline: '2026-12-19', submit_deadline: '2027-01-30', evidence: ['접수 마감·제출 가능'] },
+    { id: 'ev:done', type: 'contest', title: '채점 중인 공모전', host: '호스트', ai_usage: 'allowed', status: 'judging', apply_deadline: '2026-11-30', submit_deadline: '2026-12-10', evidence: ['채점 중'] },
+  ] }));
+  node(dir, 'merge.mjs', 'runs/cad.json');
+  const byId = new Map(readJSON(dir, 'data/events.json').map((e) => [e.id, e]));
+  assert.equal(byId.get('ev:soon').check_cadence, 'daily', '제출 마감 4일 전 — 매일 확인');
+  assert.equal(byId.get('ev:far').check_cadence, 'weekly', '제출 마감이 멀면 주간');
+  assert.equal(byId.get('ev:done').check_cadence, 'archive_candidate', '마감이 전부 지났을 때만 보관 후보');
+  fs.rmSync(dir, { recursive: true, force: true });
+});
