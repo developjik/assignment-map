@@ -1,0 +1,1445 @@
+{
+ "date": "2026-12-22",
+ "postings": [
+  {
+   "id": "greeting:kurly-249129",
+   "source": "greeting-ats",
+   "company": "㈜컬리",
+   "title": "보안 위협 모니터링·대응 담당자",
+   "positions": [
+    "security"
+   ],
+   "positions_raw": "서버·단말 행위 분석·백신/EDR(EPP) 탐지·차단 정책·악성 행위 대응·Splunk 기반 전사 침해 위협 모니터링·대응 체계·n8n 탐지·대응 자동화 — #테크 #보안, 경력 7년 이상, 정규직(수습 3개월)",
+   "assignment_type": "pre_assignment",
+   "process_raw": "지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격 · 직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다",
+   "ai_policy": "required",
+   "policy_raw": "직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다",
+   "evidence": [
+    {
+     "quote": "컬리 그리팅 ATS 상세 실측(2026-12-22, kurly.career.greetinghr.com/ko/o/249129): '합류 여정 — 지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격' · '직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' · 부문 테크 · 직군 보안 · 경력 7년 이상 · 고용형태 정규직(수습 3개월) · 리스트 openDate 2026-12-21 신규",
+     "field": "assignment+policy"
+    }
+   ],
+   "url": "https://kurly.career.greetinghr.com/ko/o/249129",
+   "deadline": null,
+   "status": "open",
+   "review": "auto",
+   "note": "컬리 그리팅 ATS 전사적 생성형 AI 사전과제 전형(12-14 확립·오너 승인 패턴) — 테크/보안 직군(서버 백신·EPP/EDR 운영·Splunk 침해 위협 모니터링·대응), 경력 7년+·정규직. 12-21 openDate 신규 2건 중 1"
+  },
+  {
+   "id": "greeting:kurly-249131",
+   "source": "greeting-ats",
+   "company": "㈜컬리",
+   "title": "보안 컴플라이언스 모니터링 담당자",
+   "positions": [
+    "security"
+   ],
+   "positions_raw": "인프라(AWS)·서비스·시스템·업무 프로세스 전반의 보안 정책 적용 점검(기술적·관리적 보호조치)·임직원·외부자 업무 행위 모니터링(Splunk 탐지 시나리오)·정책 위반 처리 절차 운영·컴플라이언스 현황 리포팅 — #테크 #보안, 경력 7년 이상, 정규직(수습 3개월)",
+   "assignment_type": "pre_assignment",
+   "process_raw": "지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격 · 직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다",
+   "ai_policy": "required",
+   "policy_raw": "직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다",
+   "evidence": [
+    {
+     "quote": "컬리 그리팅 ATS 상세 실측(2026-12-22, kurly.career.greetinghr.com/ko/o/249131): '합류 여정 — 지원서 제출 → 과제전형 및 직무적합성 인터뷰 → 직무적합성검사 및 종합인터뷰 → 처우 협의 → 최종 합격' · '직무적합성 인터뷰: 생성형 AI를 활용하는 사전 과제가 함께 진행됩니다.' · 부문 테크 · 직군 보안 · 경력 7년 이상 · 고용형태 정규직(수습 3개월) · '보안 정책·관리체계(ISMS-P 등) 이행 점검 또는 내부 감사를 실무 담당자로 맡아본 경험' · 리스트 openDate 2026-12-21 신규",
+     "field": "assignment+policy"
+    }
+   ],
+   "url": "https://kurly.career.greetinghr.com/ko/o/249131",
+   "deadline": null,
+   "status": "open",
+   "review": "auto",
+   "note": "컬리 그리팅 ATS 전사적 생성형 AI 사전과제 전형 — 테크/보안 직군(ISMS-P 정책 점검·행위 모니터링·위반 처리 운영, 보안 트라이브 소속 — 법무·일반 감사 아님), 경력 7년+·정규직. 12-21 openDate 신규 2건 중 1"
+  },
+  {
+   "id": "jobkorea:50577544",
+   "source": "jobkorea-mobile",
+   "company": "엔씨소프트(NC)",
+   "title": "[NC][리니지W] 게임 서버 프로그래머 모집",
+   "positions": [
+    "backend"
+   ],
+   "positions_raw": "리니지W 글로벌 라이브 서비스·신규 콘텐츠 개발을 위한 게임 서버 설계·구현·유지보수(대규모 동시접속·멀티스레드·분산 처리)·AI 기반 개발 프로세스 개선 — #리니지W #Server_Programmer, 경력 3~15년, 정규직(수습 3개월)",
+   "assignment_type": "pre_assignment",
+   "process_raw": "전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다. (조건부) · 제출서류: 경력기술서(필수) · AI 활용 사례 기술서(필수)",
+   "ai_policy": "unspecified",
+   "policy_raw": "조건부 사전과제의 AI 규칙 언급 없음 — 'AI 활용 사례 기술서(필수)' 제출·'AI를 활용한 코드 분석, 설계 및 구현 능력'은 지원서류·직무 요건(ai_policy 미변경)",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read 50577544 실측(2026-12-22): '전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다.' · '제출서류 — 경력기술서(필수) / AI 활용 사례 기술서(필수)' · '접수기간 : 2026.12.21 ~ 2027.02.20' · m GI_Read 'D-58' '~2/18(목) 마감' · 고용형태 정규직 — m검색 '사전과제' p2 9시간 전 등록(gno>스냅최대 50567415)",
+     "field": "assignment"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50577544",
+   "deadline": "2027-02-20",
+   "status": "open",
+   "review": "auto",
+   "note": "NC 조건부 사전과제 문구 + 정규직 → NC 판정 규칙(정규직 채택, 던전 디자이너 50540677·빌드 PM 50567306 선례). 마감은 JD 접수기간(홈페이지 지원 ~02-20) 기준, 잡코리아 리스트 노출은 ~2/18"
+  },
+  {
+   "id": "jobkorea:50577404",
+   "source": "jobkorea-mobile",
+   "company": "엔씨소프트(NC)",
+   "title": "[NC][계약직][리니지 클래식] 마케팅 PM 모집",
+   "positions": [
+    "pm",
+    "marketing"
+   ],
+   "positions_raw": "리니지 클래식 마케팅 PM — PC/모바일 게임 마케팅 KPI 중심 기획·실행, AI 도구로 영상·이미지 직접 제작 경험, 마케팅 성과·예산 관리 — 경력 1년~, 계약직",
+   "assignment_type": "pre_assignment",
+   "process_raw": "전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다. (조건부) · 제출서류: 업무 포트폴리오(선택사항)",
+   "ai_policy": "unspecified",
+   "policy_raw": "조건부 사전과제의 AI 규칙 언급 없음 — '기획에 그치지 않고, AI 도구 등을 활용해 영상 콘텐츠ㆍ이미지를 직접 제작해 본 경험'·'AI를 활용한 영상 크리에이티브 기획ㆍ제작 사례(포트폴리오)'는 자격 요건",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read 50577404 실측(2026-12-22): '전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다.' · '접수기간 : 2026.12.21 ~ 2026.12.31' · m GI_Read 'D-9' '~12/31(목) 마감' · 고용형태 계약직(제목 [계약직] — NC 단기계약직 태그와 구분, 근무 기간 미표기) — m검색 '사전과제' p2 9시간 전 등록",
+     "field": "assignment"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50577404",
+   "deadline": "2026-12-31",
+   "status": "open",
+   "review": "auto",
+   "note": "NC 조건부 사전과제 문구 + [계약직](기간 미표기, [단기계약직] 아님) → ROUTINE_PROMPT v1.9 §7 ①(계약직 채택 — NC 빌드 관리 PM 계약직 50567384 오너 확정 선례). 마케팅 PM = 마케팅/프로덕트 빌더 직군"
+  },
+  {
+   "id": "jobkorea:50577488",
+   "source": "jobkorea-mobile",
+   "company": "엔씨소프트(NC)",
+   "title": "[NC][계약직] 퍼플 라운지 콘텐츠 및 해외서비스 담당자 모집",
+   "positions": [
+    "marketing"
+   ],
+   "positions_raw": "퍼플라운지 콘텐츠 작성·자체 개발 콘텐츠 기획/운영·게임 연계 이벤트 기획/운영 · 해외 권역 퍼플라운지 서비스 운영 관리·배포 — 경력 ~5년, 계약직(휴직자 휴직 일정에 따라 기간 상이)",
+   "assignment_type": "pre_assignment",
+   "process_raw": "전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다. (조건부) · 제출서류: 포트폴리오 또는 경력기술서(선택사항)",
+   "ai_policy": "unspecified",
+   "policy_raw": "조건부 사전과제의 AI 규칙 언급 없음",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read 50577488 실측(2026-12-22): '전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다.' · '접수기간 : 2026.12.21 ~ 2027.01.10' · '계약기간은 휴직자의 휴직 일정에 따라 상이할 수 있으며, 구체적인 기간은 채용 전형 과정에서 개별 안내드립니다.' · m GI_Read 'D-19' '~1/10(일) 마감' · 고용형태 계약직 — m검색 '사전과제' p2 9시간 전 등록",
+     "field": "assignment"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50577488",
+   "deadline": "2027-01-10",
+   "status": "open",
+   "review": "needs_review",
+   "note": "NC 조건부 사전과제 문구 + [계약직]이지만 '휴직자 휴직 일정에 따른 계약 기간(미표기)' = 단기 대체 계약 가능성(v1.9 ① 경계: 수개월이면 미채택) · 직무도 콘텐츠 기획/운영 + 해외 서비스 운영(빌더 '마케팅/콘텐츠' 경계) — 오너 판단 요청: 휴직자 대체 계약직 채택 여부"
+  },
+  {
+   "id": "jobkorea:50571474",
+   "source": "jobkorea-mobile",
+   "company": "스튜디오리코㈜",
+   "title": "[STUDIO LICO] 웹툰 장르별 전공정, 선화 작가 구인 (프리랜서)",
+   "positions": [
+    "design"
+   ],
+   "positions_raw": "웹툰 전공정(콘티 제외 선화·배경·채색·후보정) 선화 작가 — 주 1회 납품·원고 1회차 80컷 내외, 웹툰 제작 경력 최소 6개월, 계약기간 완결까지(최소 1년 이상), 프리랜서",
+   "assignment_type": "pre_assignment",
+   "process_raw": "서류전형 > 샘플 테스트(1차, 2차) > 최종 계약여부 논의 — 사전과제는 1차/2차로 구분되며, 이전 단계 합격자에 한하여 각 절차 진행(1차과제: 캐릭터디자인, 2차과제: 원고 테스트)",
+   "ai_policy": "unspecified",
+   "policy_raw": "과제 AI 규칙 언급 없음(본문 AI 언급 없음)",
+   "evidence": [
+    {
+     "quote": "잡코리아 GI_Read 50571474 실측(2026-12-22): '사전과제는 1차/2차로 구분되며, 이전 단계 합격자에 한하여 각 절차 진행됩니다. (1차과제: 캐릭터디자인, 2차과제: 원고 테스트)' · '전형절차: 서류전형 > 샘플 테스트(1차, 2차) > 최종 계약여부 논의' · '고용형태: 프리랜서 · 계약기간: 완결까지 (최소 1년 이상)' · m GI_Read 'D-30' '~1/21(목) 마감 (채용 시 마감)' — m검색 '사전과제' p1 17시간 전 등록(gno>스냅최대 50567415)",
+     "field": "assignment"
+    }
+   ],
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571474",
+   "deadline": "2027-01-21",
+   "status": "open",
+   "review": "auto",
+   "note": "사전과제 1차(캐릭터디자인)·2차(원고 테스트) 명시 — 웹툰 선화 작가(디자인/아트 빌더 직군), 프리랜서·최소 1년 계약(고용 형태는 제외 사유 아님: v1.7 ①). '적임자 계약 시 모집 조기 종료 가능' 조기 마감 주의. 동일 제목 구공고 50402639(12-20 마감·12-21 종결)의 재등록 — 신규 gno가 대표행, 구행은 그림자행(가드)"
+  },
+  {
+   "id": "krafton:8908462002",
+   "status": "closed",
+   "evidence": [
+    {
+     "quote": "KRAFTON boards-api 실측(2026-12-22): 활성 공고 60건(12-21 65건) 리스트 이탈 + 개별 조회 /jobs/8908462002 HTTP 404 '{\"status\":404,\"error\":\"Job not found\"}' — '[PUBG STUDIOS] DevOps Engineer - Mobile Server Unit (5년 이상)' 종결, 동일 직무 재게시(신규 id) 없음(최신 first_published 12-02 별도회계팀원 — 코퍼레이트)",
+     "field": "status"
+    }
+   ]
+  },
+  {
+   "id": "krafton:8754084002",
+   "status": "closed",
+   "evidence": [
+    {
+     "quote": "KRAFTON boards-api 실측(2026-12-22): 활성 공고 60건 리스트 이탈 + 개별 조회 /jobs/8754084002 HTTP 404 'Job not found' — '[Studio Support Div.] Sr. Client Engineer (7년 이상)' 종결, 재게시 없음",
+     "field": "status"
+    }
+   ]
+  },
+  {
+   "id": "krafton:8836432002",
+   "status": "closed",
+   "evidence": [
+    {
+     "quote": "KRAFTON boards-api 실측(2026-12-22): 활성 공고 60건 리스트 이탈 + 개별 조회 /jobs/8836432002 HTTP 404 'Job not found' — '[Palworld Mobile] System Designer (3년 이상)' 종결, 재게시 없음",
+     "field": "status"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "global-0030",
+   "status": "closed",
+   "evidence": [
+    "Devpost API 실측(2026-12-22 03:00 KST): status=ended 리스트 편입(open_state 'ended' · time_left_to_submission 'Ended' · submission_period_dates 'Oct 20 - Dec 21, 2026') + open 리스트(52건) 이탈 — 마감 2026-12-21 경과(D+1) 종결"
+   ]
+  },
+  {
+   "id": "global-0082",
+   "status": "closed",
+   "evidence": [
+    "Devpost 상세 브라우저 실측(2026-12-22, hackstead.devpost.com): 'This hackathon has ended' · 'Winners announced soon' · 'Who can participate — Ages 13 to 18 only · Students only · All countries/territories, excluding standard exceptions' · 'Online' + open(52)·upcoming(99)·ended p1-2(18) 리스트 전부 이탈(소규모) — 마감 2026-12-20 경과 종결. 채택 당시 기록된 'Ages 13 to 18 only'(고교 연령) 제한 유지"
+   ]
+  },
+  {
+   "id": "global-0101",
+   "status": "closed",
+   "evidence": [
+    "Devpost 상세 브라우저 실측(2026-12-22, accessed-hacks.devpost.com): 'This hackathon has ended' · 'Winners announced soon' · 'Students only' · 'All countries/territories, excluding standard exceptions' · 'Online' + open(52)·upcoming(99)·ended p1-2(18) 리스트 전부 이탈(소규모) — 마감 2026-12-20 경과 종결"
+   ]
+  },
+  {
+   "id": "ko-0014",
+   "status": "closed",
+   "evidence": [
+    "aichallenge4all API competition-schedule 실측(2026-12-22, 60건 전부 displayStatus '종료'): '대한민국 고등학생 AI·SW 공모전 (한국인공지능소프트웨어산업협회)' displayStatus '종료' · '신청기간 : 8월 18일(화) ~ 9월 27일(일) / 본선: 11월 24일(화)' — 본선·결과일 2026-11-24 경과, judging → closed(overdue archive_candidate 8일 해소)"
+   ]
+  },
+  {
+   "id": "ko-0054",
+   "status": "judging",
+   "evidence": [
+    "씽유 상세 브라우저 실측(2026-12-22, /contest/68464/): 헤더 배지 '마감' · 접수기간 '2026-12-01 ~ 2026-12-21' · 본문 일정 '12월 21일(월) 20:00: 제출 마감' · '12월 24일(목): 심사 결과 발표 (작품별 선정 이유 공개)' · '별도 본선 발표 없이 제출본 평가와 수상 후보 재현 검증으로 진행' — 제출 마감(D+1) → 심사 단계 judging 전환(result_date 2026-12-24, ko-0051 선례)"
+   ]
+  },
+  {
+   "id": "wevity:112993-vivid-replay-2-5-ai-video-contest",
+   "status": "open",
+   "evidence": [
+    "위비티 gp2 리스트 실측(2026-12-22): 배지 '접수중' D-21(마감 2027-01-11) — '12-21 14시 접수 개시' 확인 · 씽유 전체공모 리스트 68666 '비비드(VIVID) RE:PLAY 2.5 AI 영상 창작 공모전' '26-12-21 ~ 27-01-11 접수중 D-20'(new 뱃지, 68668 'VIVID RE:PLAY 2.5 | 드라마 속 한 장면을…' 동일 행사 중복 기재) — upcoming → open"
+   ]
+  },
+  {
+   "id": "wevity:112974-genrank-com-dev-video-contest-2027",
+   "status": "open",
+   "evidence": [
+    "위비티 gp3 리스트 실측(2026-12-22): 'GenRank.com 개발·영상 공모전 2027' 배지 '접수중' D-21(마감 2027-01-11) — '12-21 접수 개시' 예고대로 개시, upcoming → open"
+   ]
+  },
+  {
+   "id": "global-0067",
+   "submit_deadline": "2026-12-22",
+   "evidence": [
+    "Devpost API 실측(2026-12-22 03:00 KST): open 리스트(52건) 잔존 'Dev Winter of Creativity'(devwoc.devpost.com) submission_period_dates 'Dec 02 - 22, 2026' · time_left_to_submission '1 day left' · open_state open — 마감 12-21 → 12-22 8차 연장(12-21 런 7차 연장분 재갱신). 종결은 open 리스트 이탈 실측 후"
+   ]
+  },
+  {
+   "id": "global-0029",
+   "url": "https://learn-specs-10-26.devpost.com/",
+   "evidence": [
+    "Devpost 상세 브라우저 실측(2026-12-22, learn-specs.devpost.com): 'This is Round 3 of Learn AR with SPECS. Looking for previous rounds (October and November)? They've moved to learn-specs-10-26.devpost.com and learn-specs-11-26.devpost.com.' — 본 행(first_seen 2026-10-26 = 10월 라운드, 11-12 마감 연장 12-07 · 12-09 종결)의 원문은 learn-specs-10-26.devpost.com으로 이동, 기존 URL은 Round 3(global-0133)이 사용 → url 정정(closed 유지)"
+   ]
+  },
+  {
+   "id": "wevity:113011-daesung-ai-video-ad-contest",
+   "type": "contest",
+   "title": "대성 AI영상광고 공모전",
+   "host": "대성쎌틱에너시스 × 대성히트에너지 (주관 매경미디어·브릿지3)",
+   "ai_usage": "required",
+   "format": "online",
+   "team": "참가 자격 제한 없음(팀 참가 시 인원 제한 없음) · AI 영상광고(30초 이상) 또는 AI 숏폼영상(10초~1분) 중 선택, 두 형식 모두 출품 가능 · 출품 수 제한 없음",
+   "prize": "총 2,000만 원(종합대상 1편 1,000만 원 · 총 9편 시상)",
+   "hiring_link": false,
+   "apply_deadline": "2026-12-21",
+   "submit_deadline": "2027-01-17",
+   "result_date": "2027-02-05",
+   "status": "open",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113011",
+   "source": "wevity",
+   "review": "auto",
+   "evidence": [
+    "위비티 상세 실측(2026-12-22, ix 113011): 접수기간 '2026-12-21 ~ 2027-01-17 D-27' · '대성쎌틱에너시스와 대성히트에너시스의 기술과 가치를 나만의 시선으로 표현하는 AI 크리에이티브 챌린지입니다.' · '■ 참가 자격 - 팀 참가 시 인원 제한 없음' · '작품 접수: 2026.12.21(월) ~ 2027.01.17(일) 23:59까지' · '수상작 발표: 2027.02.05(금)' · '시상 내역 : 총 상금 2,000만원 / 총 9편 시상 - 종합대상(1편): 1,000만원' · '생성형 AI 기반 영상 또는 이미지 생성 과정 필수' · '생성형 AI를 활용한 제작 비율이 80% 이상이어야 함' · 'AI 도구의 워터마크 삭제 필수' · 접수 = SNS 전체공개 영상 URL을 Google Form 제출 · 리스트 배지 '접수중' D-27(special)"
+   ],
+   "note": "coldscan 큐 신규(ix 113011, 12-21 게시) — 대성쎌틱/히트에너지 2개 브랜드 과제(AI 영상광고·AI 숏폼)로 생성형 AI 제작 80% 이상 필수 → required. 1차 심사 2027-01-18~24 · 대중 평가 01-25~02-01(유튜브 공개 평가 반영) · 발표 02-05"
+  },
+  {
+   "id": "global-0133",
+   "type": "hackathon",
+   "title": "Learn AR with SPECS: Round 3 (Dec 2026)",
+   "host": "Devpost",
+   "ai_usage": "required",
+   "format": "online",
+   "team": "Above legal age of majority in country of residence · All countries/territories, excluding standard exceptions",
+   "prize": "2,500달러 (1위 1,250달러)",
+   "hiring_link": false,
+   "apply_deadline": "2026-12-22",
+   "submit_deadline": "2027-01-25",
+   "result_date": null,
+   "status": "upcoming",
+   "url": "https://learn-specs.devpost.com/",
+   "source": "devpost",
+   "review": "auto",
+   "evidence": [
+    "Devpost 상세 브라우저 실측(2026-12-22, learn-specs.devpost.com): 'This is Round 3 of Learn AR with SPECS' · 'Who can participate — Above legal age of majority in country of residence · All countries/territories, excluding standard exceptions' · 'Submissions open soon' · 'Dec 22, 2026 – Jan 25, 2027' · 'Online' · 'Public' · '$2,500 in cash 1 participant · Devpost · Managed by Devpost' · 'Coding agents can now build a working Lens from a good description.' · 'Design an augmented reality app for glasses' · 'Compete to win a share of $2,500. First place takes $1,250, and every winner gets a feature in the Devpost newsletter' · 'WHAT TO SUBMIT — A repo on GitHub, GitLab, or Bitbucket … It should include your Lens Studio project files and the devpost/ folder in the repo's root with your planning document.' · API upcoming submission_period_dates 'Dec 22, 2026 - Jan 25, 2027' · displayed_location 'Online' · invite_only false"
+   ],
+   "note": "Devpost Learn 시리즈 Round 3 — 종결 행 global-0029(10월 라운드)가 쓰던 URL이 Round 3으로 교체됨(이전 라운드는 -10-26/-11-26 서브도메인으로 이동, 0029 url 정정). AR 앱을 AI 코딩 에이전트로 빌드(Lens Studio) → required. 12-22(현지) 제출 개시 예정 — 다음 런 open 전환 확인"
+  }
+ ],
+ "checked": [
+  {
+   "id": "wevity:112682-kvic-startup-wings-ai-video",
+   "via": "list-sweep",
+   "note": "위비티 p1 스윕 배지 '마감임박' D-8 생존"
+  },
+  {
+   "id": "wevity:112589-newtake-ai-video",
+   "via": "list-sweep",
+   "note": "위비티 p1 스윕 배지 '접수중' D-15 생존"
+  },
+  {
+   "id": "wevity:112993-vivid-replay-2-5-ai-video-contest",
+   "via": "list-sweep",
+   "note": "위비티 p2 스윕 배지 '접수중' D-21 생존"
+  },
+  {
+   "id": "wevity:112978-namisum-ai-video-ad-shortform-winter",
+   "via": "list-sweep",
+   "note": "위비티 p3 스윕 배지 '접수중' D-41 생존"
+  },
+  {
+   "id": "wevity:112974-genrank-com-dev-video-contest-2027",
+   "via": "list-sweep",
+   "note": "위비티 p3 스윕 배지 '접수중' D-21 생존"
+  },
+  {
+   "id": "wevity:112961-deepx-npu-physical-ai-challenge-2027",
+   "via": "list-sweep",
+   "note": "위비티 p4 스윕 배지 '접수예정' D-18 생존"
+  },
+  {
+   "id": "wevity:112947-com2us-global-game-dev-contest-3rd",
+   "via": "list-sweep",
+   "note": "위비티 p4 스윕 배지 '접수예정' D-66 생존"
+  },
+  {
+   "id": "wevity:112945-dobogo-ai-series-awards-2027",
+   "via": "list-sweep",
+   "note": "위비티 p4 스윕 배지 '접수중' D-9 생존"
+  },
+  {
+   "id": "wevity:112907-ycu-shortform-contest",
+   "via": "list-sweep",
+   "note": "위비티 p5 스윕 배지 '마감임박' D-4 생존"
+  },
+  {
+   "id": "wevity:112881-aimmovie-ai-film-2026",
+   "via": "list-sweep",
+   "note": "위비티 p5 스윕 배지 '접수중' D-20 생존"
+  },
+  {
+   "id": "wevity:112867-woholmate-promo-video",
+   "via": "list-sweep",
+   "note": "위비티 p6 스윕 배지 '접수중' D-10 생존"
+  },
+  {
+   "id": "wevity:112853-musinsa-studio-ai-film",
+   "via": "list-sweep",
+   "note": "위비티 p6 스윕 배지 '접수중' D-25 생존"
+  },
+  {
+   "id": "wevity:112817-aidea-awards",
+   "via": "list-sweep",
+   "note": "위비티 p7 스윕 배지 '접수중' D-10 생존"
+  },
+  {
+   "id": "wevity:112816-jindo-miracle-sea-road-ai-song-video",
+   "via": "list-sweep",
+   "note": "위비티 p7 스윕 배지 '접수중' D-69 생존"
+  },
+  {
+   "id": "wevity:112805-cheonan-ai-basic-society-idea",
+   "via": "list-sweep",
+   "note": "위비티 p7 스윕 배지 '접수중' D-12 생존"
+  },
+  {
+   "id": "wevity:112785-bomnalen-ai-taste-contest",
+   "via": "list-sweep",
+   "note": "위비티 p7 스윕 배지 '접수중' D-10 생존"
+  },
+  {
+   "id": "wevity:112771-jardin-matcha-shortform-contest",
+   "via": "list-sweep",
+   "note": "위비티 p8 스윕 배지 '마감임박' D-6 생존"
+  },
+  {
+   "id": "wevity:112766-communityversity-ai-contest",
+   "via": "list-sweep",
+   "note": "위비티 p8 스윕 배지 '마감임박' D-1 생존"
+  },
+  {
+   "id": "wevity:112755-flower-delivery-ai-cm-contest",
+   "via": "list-sweep",
+   "note": "위비티 p8 스윕 배지 '접수중' D-20 생존"
+  },
+  {
+   "id": "wevity:112742-sme-shortform-video",
+   "via": "list-sweep",
+   "note": "위비티 p8 스윕 배지 '마감임박' D-3 생존"
+  },
+  {
+   "id": "wevity:112736-zenprep-ai-marketing",
+   "via": "list-sweep",
+   "note": "위비티 p8 스윕 배지 '접수중' D-12 생존"
+  },
+  {
+   "id": "wevity:112723-adobaro-ai-shortform-contest",
+   "via": "list-sweep",
+   "note": "위비티 p8 스윕 배지 '접수중' D-20 생존"
+  },
+  {
+   "id": "wevity:112698-gling-xmas-scenario",
+   "via": "list-sweep",
+   "note": "위비티 p9 스윕 배지 '마감임박' D-2 생존"
+  },
+  {
+   "id": "wevity:112696-cube-ai-drug-design",
+   "via": "list-sweep",
+   "note": "위비티 p9 스윕 배지 '접수중' D-10 생존"
+  },
+  {
+   "id": "wevity:112508-siadaff-ai-ad-film",
+   "via": "list-sweep",
+   "note": "위비티 p12 스윕 배지 '접수중' D-17 생존"
+  },
+  {
+   "id": "wevity:112319-scene-ai-shortdrama",
+   "via": "list-sweep",
+   "note": "위비티 p13 스윕 배지 '접수중' D-10 생존"
+  },
+  {
+   "id": "wevity:112295-busan-future-job-ai-video",
+   "via": "list-sweep",
+   "note": "위비티 p13 스윕 배지 '마감임박' D-2 생존"
+  },
+  {
+   "id": "wevity:112066-storyleague-ai-trailer",
+   "via": "list-sweep",
+   "note": "위비티 p13 스윕 배지 '접수중' D-40 생존"
+  },
+  {
+   "id": "wevity:111800-ai-play-content",
+   "via": "list-sweep",
+   "note": "위비티 p13 스윕 배지 '접수중' D-10 생존"
+  },
+  {
+   "id": "wevity:111713-korea-culture-ai-video-12th",
+   "via": "list-sweep",
+   "note": "위비티 p13 스윕 배지 '접수중' D-16 생존"
+  },
+  {
+   "id": "wevity:111222-nexmuse-ai-mv-2027",
+   "via": "list-sweep",
+   "note": "위비티 p14 스윕 배지 '마감임박' D-7 생존"
+  },
+  {
+   "id": "jobkorea:50553312",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-1 생존"
+  },
+  {
+   "id": "jobkorea:50540677",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-38 생존"
+  },
+  {
+   "id": "jobkorea:50531776",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-5 생존"
+  },
+  {
+   "id": "jobkorea:50558621",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-7 생존"
+  },
+  {
+   "id": "jobkorea:50232251",
+   "via": "search-exposure",
+   "note": "m검색 '오늘마감' 표기 — 마감 당일 생존"
+  },
+  {
+   "id": "jobkorea:50232412",
+   "via": "search-exposure",
+   "note": "m검색 '오늘마감' 표기 — 마감 당일 생존"
+  },
+  {
+   "id": "jobkorea:50292966",
+   "via": "search-exposure",
+   "note": "m검색 노출 상시채용 생존"
+  },
+  {
+   "id": "jobkorea:50292919",
+   "via": "search-exposure",
+   "note": "m검색 노출 상시채용 생존"
+  },
+  {
+   "id": "jobkorea:50457086",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-38 생존"
+  },
+  {
+   "id": "jobkorea:50292866",
+   "via": "search-exposure",
+   "note": "m검색 노출 상시채용 생존"
+  },
+  {
+   "id": "jobkorea:50474508",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-11 생존"
+  },
+  {
+   "id": "jobkorea:50545672",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-53 생존"
+  },
+  {
+   "id": "jobkorea:50293072",
+   "via": "search-exposure",
+   "note": "m검색 노출 상시채용 생존"
+  },
+  {
+   "id": "jobkorea:50538740",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-52 생존"
+  },
+  {
+   "id": "jobkorea:50442219",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-35 생존"
+  },
+  {
+   "id": "jobkorea:50394136",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-27 생존"
+  },
+  {
+   "id": "jobkorea:50459972",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-9 생존"
+  },
+  {
+   "id": "jobkorea:50456658",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-16 생존"
+  },
+  {
+   "id": "jobkorea:50456644",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-16 생존"
+  },
+  {
+   "id": "jobkorea:50545994",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-53 생존"
+  },
+  {
+   "id": "jobkorea:50523082",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-40 생존"
+  },
+  {
+   "id": "jobkorea:50527716",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-5 생존"
+  },
+  {
+   "id": "jobkorea:50567384",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-26 생존"
+  },
+  {
+   "id": "jobkorea:50262160",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-4 생존"
+  },
+  {
+   "id": "jobkorea:50567306",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-26 생존"
+  },
+  {
+   "id": "jobkorea:50549747",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-12 생존"
+  },
+  {
+   "id": "jobkorea:50509500",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-46 생존"
+  },
+  {
+   "id": "jobkorea:50527885",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-5 생존"
+  },
+  {
+   "id": "jobkorea:50566887",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-55 생존"
+  },
+  {
+   "id": "jobkorea:50561895",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-55 생존"
+  },
+  {
+   "id": "jobkorea:50565494",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-55 생존"
+  },
+  {
+   "id": "jobkorea:50507615",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-46 생존"
+  },
+  {
+   "id": "jobkorea:50520220",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-48 생존"
+  },
+  {
+   "id": "jobkorea:50552783",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-53 생존"
+  },
+  {
+   "id": "jobkorea:50275870",
+   "via": "search-exposure",
+   "note": "m검색 노출 상시채용 생존"
+  },
+  {
+   "id": "jobkorea:50441614",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-35 생존"
+  },
+  {
+   "id": "jobkorea:50399595",
+   "via": "search-exposure",
+   "note": "m검색 노출 D-27 생존"
+  },
+  {
+   "id": "linkareer:367876",
+   "via": "detail",
+   "note": "링커리어 상세 SSR 실측(2026-12-22): 접수기간 2026.12.14 ~ 2026.12.31 · D-9 생존"
+  },
+  {
+   "id": "linkareer:370340",
+   "via": "detail",
+   "note": "링커리어 상세 SSR 실측(2026-12-22): 접수기간 2026.12.09 ~ 2026.12.22 — 마감 당일 생존(12-23 종결 대상)"
+  },
+  {
+   "id": "linkareer:370725",
+   "via": "detail",
+   "note": "링커리어 상세 SSR 실측(2026-12-22): 접수기간 2026.12.18 ~ 2026.12.24 생존"
+  },
+  {
+   "id": "jobkorea:50411795",
+   "via": "detail",
+   "note": "m GI_Read 실측(2026-12-22): '마감' · '접수가 마감되었습니다.'(잡코리아 12-06 마감) — 원티드 wd390319 job.status active로 대표행 open 유지"
+  },
+  {
+   "id": "jobkorea:50458008",
+   "via": "detail",
+   "note": "m GI_Read 실측(2026-12-22): D-9 생존(~12/31 마감)"
+  },
+  {
+   "id": "jobkorea:50460429",
+   "via": "detail",
+   "note": "m GI_Read 실측(2026-12-22): D-12 생존(~2027-01-03 마감)"
+  },
+  {
+   "id": "jobkorea:50484545",
+   "via": "detail",
+   "note": "m GI_Read 실측(2026-12-22): D-13 생존(~2027-01-04 마감)"
+  },
+  {
+   "id": "greeting:musinsa-245220",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:musinsa-245715",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-243220",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-170984",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-198009",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-248029",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-245870",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-241537",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-233233",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-245372",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-233276",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-242155",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-242524",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-232314",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-248052",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-230127",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-229393",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-216524",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-216526",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-168026",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-215236",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-215234",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:musinsa-246067",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-189997",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-196953",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-123294",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-248012",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-248478",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-246095",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-248015",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-247423",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-203084",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-244663",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-248766",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:kurly-203608",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:oliveyoung-245027",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:oliveyoung-245990",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:oliveyoung-245993",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "greeting:oliveyoung-245996",
+   "via": "list-sweep",
+   "note": "그리팅 ATS 리스트 실측(2026-12-22) 생존"
+  },
+  {
+   "id": "krafton:8524447002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8815857002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8862959002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8908462002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8754084002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8931495002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8931497002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8931501002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8931503002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8682261002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8883198002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8503653002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8819357002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8931514002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8931512002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8503503002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8783635002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8908220002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8836432002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8958222002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8783587002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8904989002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "krafton:8698992002",
+   "via": "api",
+   "note": "boards-api 60건 재조회 생존(2026-12-22)"
+  },
+  {
+   "id": "global-0013",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Jan 25 - Feb 11, 2027')"
+  },
+  {
+   "id": "global-0030",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Ended' · 'Oct 20 - Dec 21, 2026')"
+  },
+  {
+   "id": "global-0039",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('1 day left' · 'Oct 27 - Dec 22, 2026')"
+  },
+  {
+   "id": "global-0038",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('5 days left' · 'Nov 01 - Dec 26, 2026')"
+  },
+  {
+   "id": "global-0046",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('21 days left' · 'Nov 11, 2026 - Jan 11, 2027')"
+  },
+  {
+   "id": "global-0047",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('4 days left' · 'Nov 07 - Dec 25, 2026')"
+  },
+  {
+   "id": "global-0052",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('22 days left' · 'Nov 17, 2026 - Jan 12, 2027')"
+  },
+  {
+   "id": "global-0053",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('12 days left' · 'Aug 23, 2026 - Jan 02, 2027')"
+  },
+  {
+   "id": "global-0054",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('6 months left' · 'Nov 04, 2026 - Jun 26, 2027')"
+  },
+  {
+   "id": "global-0065",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('10 days left' · 'Dec 01 - 31, 2026')"
+  },
+  {
+   "id": "global-0066",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('about 1 month left' · 'Dec 01, 2026 - Jan 25, 2027')"
+  },
+  {
+   "id": "global-0067",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('1 day left' · 'Dec 02 - 22, 2026')"
+  },
+  {
+   "id": "global-0068",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('about 2 months left' · 'Dec 04, 2026 - Feb 12, 2027')"
+  },
+  {
+   "id": "global-0069",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('3 days left' · 'Dec 04 - 24, 2026')"
+  },
+  {
+   "id": "global-0077",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('6 days left' · 'Dec 05 - 27, 2026')"
+  },
+  {
+   "id": "global-0078",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('5 days left' · 'Dec 05 - 26, 2026')"
+  },
+  {
+   "id": "global-0079",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('5 days left' · 'Dec 05 - 26, 2026')"
+  },
+  {
+   "id": "global-0080",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('5 days left' · 'Dec 05 - 26, 2026')"
+  },
+  {
+   "id": "global-0083",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('about 1 month left' · 'Nov 18, 2026 - Feb 01, 2027')"
+  },
+  {
+   "id": "global-0084",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('10 days left' · 'Dec 08 - 31, 2026')"
+  },
+  {
+   "id": "global-0085",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('8 days left' · 'Dec 08 - 29, 2026')"
+  },
+  {
+   "id": "global-0086",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('5 days left' · 'Dec 10 - 26, 2026')"
+  },
+  {
+   "id": "global-0087",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('5 days left' · 'Dec 10 - 26, 2026')"
+  },
+  {
+   "id": "global-0088",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('5 days left' · 'Dec 10 - 26, 2026')"
+  },
+  {
+   "id": "global-0091",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('21 days left' · 'Dec 10, 2026 - Jan 10, 2027')"
+  },
+  {
+   "id": "global-0097",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('7 days left' · 'Dec 01 - 28, 2026')"
+  },
+  {
+   "id": "global-0100",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('11 days left' · 'Dec 01 - 31, 2026')"
+  },
+  {
+   "id": "global-0103",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('6 days left' · 'Dec 20 - 27, 2026')"
+  },
+  {
+   "id": "global-0105",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('27 days left' · 'Dec 14, 2026 - Jan 17, 2027')"
+  },
+  {
+   "id": "global-0106",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('28 days left' · 'Dec 19, 2026 - Jan 18, 2027')"
+  },
+  {
+   "id": "global-0107",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('16 days left' · 'Dec 19, 2026 - Jan 06, 2027')"
+  },
+  {
+   "id": "global-0108",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('6 days left' · 'Dec 20 - 27, 2026')"
+  },
+  {
+   "id": "global-0109",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Jan 01 - Mar 31, 2027')"
+  },
+  {
+   "id": "global-0110",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Jan 20 - 23, 2027')"
+  },
+  {
+   "id": "global-0111",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Feb 02 - 04, 2027')"
+  },
+  {
+   "id": "global-0112",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Feb 05 - 12, 2027')"
+  },
+  {
+   "id": "global-0113",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Jan 25 - Feb 01, 2027')"
+  },
+  {
+   "id": "global-0114",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Jan 27 - Feb 24, 2027')"
+  },
+  {
+   "id": "global-0115",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Jan 26 - Mar 26, 2027')"
+  },
+  {
+   "id": "global-0116",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Feb 14 - 21, 2027')"
+  },
+  {
+   "id": "global-0117",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Mar 01 - 15, 2027')"
+  },
+  {
+   "id": "global-0118",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'May 31 - Jun 17, 2027')"
+  },
+  {
+   "id": "global-0119",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Jan 15 - 22, 2027')"
+  },
+  {
+   "id": "global-0120",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Dec 22, 2026')"
+  },
+  {
+   "id": "global-0121",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Dec 25, 2026 - Jan 14, 2027')"
+  },
+  {
+   "id": "global-0122",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Apr 24 - 30, 2027')"
+  },
+  {
+   "id": "global-0123",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Apr 09 - 11, 2027')"
+  },
+  {
+   "id": "global-0124",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Feb 28 - Mar 02, 2027')"
+  },
+  {
+   "id": "global-0126",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('10 days left' · 'Nov 29 - Dec 31, 2026')"
+  },
+  {
+   "id": "global-0128",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('3 months left' · 'Dec 18, 2026 - Mar 11, 2027')"
+  },
+  {
+   "id": "global-0129",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('6 days left' · 'Dec 20 - 27, 2026')"
+  },
+  {
+   "id": "global-0130",
+   "via": "api",
+   "note": "Devpost open 리스트 잔존('15 days left' · 'Dec 20, 2026 - Jan 05, 2027')"
+  },
+  {
+   "id": "global-0131",
+   "via": "api",
+   "note": "Devpost upcoming 리스트 잔존('Upcoming' · 'Jan 08 - 12, 2027')"
+  },
+  {
+   "id": "ko-0001",
+   "via": "api",
+   "note": "daker public-list 25건 잔존"
+  },
+  {
+   "id": "ko-0049",
+   "via": "api",
+   "note": "daker public-list 25건 잔존"
+  },
+  {
+   "id": "kaggle:5-day-ai-evaluation-intensive-course-with-google",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-01-29)"
+  },
+  {
+   "id": "kaggle:novartis-breastcancer",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-03-18)"
+  },
+  {
+   "id": "kaggle:squares-in-squares",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-07-19)"
+  },
+  {
+   "id": "kaggle:generalist-gaming-agent",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-03-02)"
+  },
+  {
+   "id": "kaggle:petfinder-ai-fur-good",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-02-28)"
+  },
+  {
+   "id": "kaggle:santa-2026",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-01-29)"
+  },
+  {
+   "id": "kaggle:google-verifiable-quantum-circuit-compilation",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-01-21)"
+  },
+  {
+   "id": "kaggle:name-that-llm",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-01-15)"
+  },
+  {
+   "id": "kaggle:the-pokemon-company-ptcg-ai-battle-challenge-playground",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-01-09)"
+  },
+  {
+   "id": "kaggle:nfl-big-data-bowl-2027",
+   "via": "api",
+   "note": "Kaggle competitions/list 잔존(deadline 2027-01-07)"
+  },
+  {
+   "id": "wanted:wd381276",
+   "via": "api",
+   "note": "원티드 /api/v4/jobs job.status 'active'(2026-12-22) — 검색 '사전과제' 노출"
+  },
+  {
+   "id": "wanted:wd390319",
+   "via": "api",
+   "note": "원티드 /api/v4/jobs job.status 'active'(2026-12-22) — 검색 '사전과제' 노출"
+  },
+  {
+   "id": "ko-0059",
+   "via": "list-sweep",
+   "note": "씽유 전체공모 리스트 68590 행 노출(2026-12-22)"
+  },
+  {
+   "id": "global-0076",
+   "via": "detail",
+   "note": "DoraHacks 상세 실측(2026-12-22): '2 days left for submission' · Deadline 2026/12/25 00:59 (UTC+9) · Virtual · 1,800 USD — 생존"
+  }
+ ],
+ "sources": [
+  {
+   "id": "queue-coldscan",
+   "method": "fetch",
+   "pages": 0,
+   "result": "queue/2026-12-22.json(로컬 coldscan 03:05 생성 18후보: wevity 16·devpost 2 — Actions 봇 날짜 파일 없음) 소비·삭제. _ledger 갱신 유지: wevity 2,400ix/160p·live≤p115, devpost 52/7p, daker 25, kaggle skip(인증 없음→kaggle_fetch 별도 실행), HN thread 50716606. 판정 — 채택 1: wevity 113011 대성 AI영상광고 공모전(D-27·생성형 AI 제작 80% 이상 필수·총상금 2,000만 원) / 미채택 17: wevity 15(서포터즈·앰버서더·기자단·편집위원·밴드 멤버 9 [113029 더말로지카·113026 청소년기획단·113022 대전 개발위·113020 미온수·113018 CM병원·113015 키움증권·113013 뉴니콘스·112980 화성 에코·112977 의학교육논단] + 비AI 공모·경연 6 [113028 곶감 다식 경연·112990 도서관 명칭·112988 한전KPS 윤리·인권 아이디어·112985 현대키즈모터쇼·112984 쓰담글판 문안·112981 모나리자 패키지 디자인]) · devpost 2(32395 checkpoint x lineage 청소년 한정 기판정 재노출 · 32435 CiV Advent Mini-CTF Week 신규 미채택 — 'Ages 13 to 19 only·Students only' 플래그 제출형 CTF, 빌드 과제 아님)"
+  },
+  {
+   "id": "wevity-fetch",
+   "method": "fetch",
+   "pages": 0,
+   "result": "coldscan gp1-160 2,400ix + gp1-125 스윕 유니크 1,875ix(15/p×125p, 최신 ix 113029) + gp1-15 배지 스냅 225ix. 추적 31건 전원 생존(마감임박: 112766 커뮤니버시티 D-1(12-22) · 112698 글링 Xmas D-2·112295 부산 미래직업 D-2(12-23) · 112742 SME 숏폼 D-3(12-24) · 112907 YCU D-4(12-25) · 112771 자뎅 D-6(12-27) · 111222 NEXMUSE AI MV D-7(12-28) · 112682 KVIC 스타트업 AI영상 D-8). 접수 개시 전환 2 — 112993 VIVID RE:PLAY 2.5·112974 GenRank.com '접수중' D-21(upcoming→open). 접수예정 유지 2 — 112961 DEEPX D-18(12-28 개시)·112947 컴투스 D-66(02-25). judging 3건(111912·112065·111087) 리스트 이탈·상태 유지. 신규 채택 1 — 113011 대성 AI영상광고 공모전"
+  },
+  {
+   "id": "devpost-api",
+   "method": "fetch+browser",
+   "pages": 5,
+   "result": "open 52건(7p, -2: Hackstead·AccessED 이탈)·upcoming 99건(12p, +4: 32425 Health Hacks·32438 United Hacks V10(2028-01) 등)·ended p1-2 18건(Arbiter 0030 편입). 종결 3 — 0030 Arbiter(ended 리스트)·0082 Hackstead·0101 AccessED(상세 'This hackathon has ended'). 갱신 1 — 0067 Dev Winter 마감 12-21→12-22(8차 연장). URL 정정 1 — 0029 Learn AR(10월 라운드) → learn-specs-10-26.devpost.com(동일 URL이 Round 3로 교체). 신규 채택 1 — 0133 Learn AR with SPECS: Round 3(upcoming 12-22~01-25·$2,500·AI 코딩 에이전트로 Lens 빌드 → required). 미채택 2 — 32435 CiV Advent Mini-CTF Week('Ages 13 to 19 only'·플래그 제출형) · 32425 Health Hacks(upcoming 'Ages 14 to 18 only'·'High school students only' 고교 한정). 12-22 마감 당일 생존 — 0039 Atlassian Codegeist '1 day left'(12-23 종결 대상) · 0120 Larpathon 'Upcoming'(단일일 IST 12:00~18:00 = KST 15:30~21:30, 12-23 종결 대상). 미추적 98(open 18·upcoming 80) = 기판정 재노출(Perceive 비AI·JanHacks 13-18·Haxiom·CrackleHacks 고교·Teens in AI 18세 미만·CSAI US only·checkpoint 시리즈·Students in AI·Steel City·HackOut 13-18·NeuroAI 13-18·Inceptrix 대학생+오프라인 본선·LyfeHacks 싱가포르 재학생·KeanU US only·MOROCCO 지역 제한·evensonarisnord 저품질·Code for Humanity·Syntax Summit·unihacks·Creators AI·HACKRISE 12-15 기판정) + 신규 3(32435 CiV CTF 미채택 · 32425 Health Hacks 미채택 — 상세 'Ages 14 to 18 only · High school students only' · 32438 United Hacks V10 2028-01 원거리 보류 — 9개월+ 규칙)"
+  },
+  {
+   "id": "daker-api",
+   "method": "fetch",
+   "pages": 0,
+   "result": "25건 변동 없음 — 신규 slug 없음"
+  },
+  {
+   "id": "kaggle-api",
+   "method": "auth-fetch",
+   "pages": 0,
+   "result": "23건(Getting Started 11 제외 12: Featured 7·Playground 3·Research 2)·기추적 live 12건 전부 등재 — 신규 없음"
+  },
+  {
+   "id": "hn-algolia-hiring",
+   "method": "fetch",
+   "pages": 0,
+   "result": "12월 스레드 50716606 · nbHits 516(전일 동일) — 변동 없음"
+  },
+  {
+   "id": "gnews",
+   "method": "fetch",
+   "pages": 0,
+   "result": "kr-1 'AI 과제 전형' 최근 3일(12-19~) 0건(피드 최신 항목 전부 8-27 이전) · kr-5 AI 세미나/컨퍼런스 최근 3일 0건(최신 12-17) · en AI meetup 1건 — 12-21 'Build the Frontier: a hands-on AI workshop for tomorrow's owners and builders'(Superpower Daily 블로그 홍보 기사, 일정·장소·참가 방법 없음 → 미채택). news.json 단서 교차: 추적 기업 정책 뉴스 없음"
+  },
+  {
+   "id": "rss-feeds",
+   "method": "fetch",
+   "pages": 0,
+   "result": "devto 'Hackathon Camp' 페이지 타이틀만 · vercel atom 100 항목 중 해커톤/경진 타이틀 0 · supabase 460 항목 중 해커톤 타이틀 전부 2025년 이전 · cloudflare 20 항목 0 — 신규 없음"
+  },
+  {
+   "id": "jobkorea-mobile",
+   "method": "fetch+detail",
+   "pages": 0,
+   "result": "'사전과제' 694건(-5)·'바이브코딩' 163건(+6)·'이스타항공' 5건(협력사만) p1-4/2/1 스윕. 스냅최대 갱신 50567415 → 50577568(신규 gno 8: NC 5·스튜디오리코·넥스트레이어·에이아이월드). 채택 3 — NC 리니지W 게임 서버 프로그래머 50577544(정규직·조건부)·NC 리니지 클래식 마케팅 PM 50577404(계약직·조건부)·스튜디오리코 웹툰 선화 작가 50571474(사전과제 1·2차 명시). needs_review 1 — NC 퍼플 라운지 콘텐츠·해외서비스 담당자 50577488(휴직자 대체 계약). 미채택 4 — NC 단기계약직 피부관리사 50577568(비빌더·단기)·넥스트레이어 클라우드 보안 50569107·에이아이월드 50571051·휴먼인포텍 50570823(1차 면접만 — AI·바이브코딩은 직무 요건). 추적 open 41건 중 37건 노출 전원 D-N 생존(오픈서베이 50232251·50232412 '오늘마감' 당일 생존 · 맨파워코리아 50553312 D-1 · NC 리니지 클래식 서버 50262160 D-4 · 문피아 웹툰 PD 50531776·SOOP 50527716·50527885 D-5 · 파괴연구소 50558621 D-7 · NHN 50566887·컴투스 2건 D-55). 미노출 4 재방문(fetch) — 한프카 50411795 m '마감'(원티드행 active로 유지)·S2W 50458008 D-9·매드업 50460429 D-12·젝토 50484545 D-13 생존"
+  },
+  {
+   "id": "linkareer",
+   "method": "fetch",
+   "pages": 0,
+   "result": "overdue 상세 SSR 3건 — zeta 367876 접수기간 ~12.31 D-9 · 네이버웹툰 Cuts 370340 ~12.22(마감 당일 생존, 12-23 종결 대상) · 뉴로클 370725 ~12.24 생존(전형: 서류→1차→2차 면접, 포트폴리오 제출). 주간 T2 전수 스윕은 12-26"
+  },
+  {
+   "id": "greeting-ats",
+   "method": "fetch+detail",
+   "pages": 0,
+   "result": "컬리 73(+1)·무신사 103·올리브영 181(-2)·두들린 4. openDate 12-21 신규 3 → 채택 2 — 컬리 249129 보안 위협 모니터링·대응 담당자 · 249131 보안 컴플라이언스 모니터링 담당자(테크/보안·경력 7년+·정규직, '생성형 AI를 활용하는 사전 과제' → required) · 미채택 1 — 올리브영 249172 글로벌 컨텐츠 디자인 Assistant(계약직): '서류전형 - CFT(CJ 온라인 인성검사) - 1차 면접 - 채용검진'(과제 전형 없음; 'AI, PSD, PP, AE'는 Adobe Illustrator). 기추적 40건 중 39건 리스트 생존(컬리 230124 미재수록 — 상시 감시 유지)"
+  },
+  {
+   "id": "krafton-greenhouse",
+   "method": "fetch",
+   "pages": 0,
+   "result": "boards-api 60건(-5) — 기추적 open 26건 중 23건 생존, 3건 리스트 이탈 + 개별 조회 404 'Job not found' → 종결: 8908462002 DevOps Engineer(PUBG STUDIOS)·8754084002 Sr. Client Engineer(Studio Support)·8836432002 System Designer(Palworld Mobile). first_published 최신 12-02(별도회계팀원 — 코퍼레이트 미수집) 신규 없음"
+  },
+  {
+   "id": "thinkyou",
+   "method": "fetch+browser",
+   "pages": 1,
+   "result": "전체공모 리스트 curl 79KB 45행 — 'new' 뱃지 4: 68668·68666 VIVID RE:PLAY 2.5 AI 영상 창작 공모전(= wevity:112993 추적, '26-12-21 ~ 27-01-11 접수중 D-20' → 위비티행 open 전환 근거로 사용, 중복 등재 안 함) · 68665 영월문화관광재단 CI 로고 디자인 공모전 · 68664 제주들불축제 전국 아이디어 공모(비AI 미채택). 최신 id 68668. 종결·전환 1 — ko-0054 LangChain Personal Agent Hackathon 상세 헤더 '마감' + 본문 '12월 21일 20:00 제출 마감'·'12월 24일 심사 결과 발표' → judging. DEEPX 68632 '26-12-28 ~ 27-01-08 접수예정 D-6'(위비티 112961 upcoming 유지 일치)"
+  },
+  {
+   "id": "wanted",
+   "method": "browser",
+   "pages": 1,
+   "result": "'사전과제' 검색 고정 패턴 10 — 큐피스트 wd381276·한프카 wd390319 API job.status 'active' + 국책과제 노이즈 8(삼환티에프·마인드브이알·인터엑스·프로젝트이안·언어발전소·엑소시스템즈·아키스케치·윌로그). 신규 없음"
+  },
+  {
+   "id": "jumpit",
+   "method": "browser",
+   "pages": 1,
+   "result": "'사전과제' 포지션(79) 첫 화면 전부 관련 결과 노이즈(프로토타이·페이타랩 QA·이지케어텍·피아스페이스·아론티어·세이지·비솔·핀다·아이디어2마켓·피피아이파이프·시선에이아이…) — 신규 없음"
+  },
+  {
+   "id": "dorahacks",
+   "method": "browser",
+   "pages": 1,
+   "result": "overdue 재방문 — global-0076 Terminal 3 Build+Scale Agent Micro Grant: '2 days left for submission' · Deadline 2026/12/25 00:59 (UTC+9) · Virtual · 1,800 USD · 'Can I build it with AI? Yes. But please refrain from simply submitting AI generated code' — 생존(12-26 종결 대상). T2 전수 스윕은 12-26"
+  },
+  {
+   "id": "aichallenge4all",
+   "method": "fetch",
+   "pages": 0,
+   "result": "API competition-schedule 60건 전부 displayStatus '종료' — ko-0014 대한민국 고등학생 AI·SW 공모전 '본선: 11월 24일' 종료 확인 → judging→closed(overdue archive_candidate 해소). 진행중·접수중 0건"
+  }
+ ],
+ "notes": [
+  "12-22(화) 정상 런(03:00 KST 1차 트리거 성공 · 일상 T0+T1, T2 없음 — 직전 T2 12-19, 다음 12-26 토).",
+  "신규 공고 6(채택 5·needs_review 1) — 컬리 2: 보안 위협 모니터링·대응 담당자 249129 · 보안 컴플라이언스 모니터링 담당자 249131(테크/보안·경력 7년+·정규직, '생성형 AI를 활용하는 사전 과제' → required, openDate 12-21) · NC 3: [리니지W] 게임 서버 프로그래머 50577544(정규직·조건부 → 채택) · [계약직][리니지 클래식] 마케팅 PM 50577404(계약직·조건부 → v1.9 ① 채택) · [계약직] 퍼플 라운지 콘텐츠·해외서비스 담당자 50577488(needs_review — 휴직자 휴직 일정 따르는 계약 기간 미표기·직무 콘텐츠 운영 경계) · 스튜디오리코 1: 웹툰 장르별 전공정 선화 작가 50571474(사전과제 1차 캐릭터디자인·2차 원고 테스트 명시, 프리랜서 최소 1년 → v1.7 ① 채택).",
+  "미채택 — 올리브영 249172 글로벌 컨텐츠 디자인 Assistant(과제 전형 없음) · NC 단기계약직 피부관리사 50577568 · 넥스트레이어 클라우드 보안 50569107 · 에이아이월드 50571051·휴먼인포텍 50570823(1차 면접만, AI·바이브코딩은 직무 요건) · devpost 32435 CiV Advent Mini-CTF(Ages 13~19·플래그 제출형) · Health Hacks(고교 한정) · 씽유 68665 영월 CI 로고·68664 제주들불 아이디어 · 위비티 신규 15(서포터즈·모집 9 + 비AI 공모·경연 6).",
+  "신규 이벤트 2 — wevity 113011 대성 AI영상광고 공모전(12-21~2027-01-17·생성형 AI 제작 비율 80% 이상 필수·총상금 2,000만 원·발표 2027-02-05 → required) · global-0133 Learn AR with SPECS: Round 3(upcoming 2026-12-22~2027-01-25·$2,500·AI 코딩 에이전트로 AR Lens 빌드 → required — 종결 행 0029(10월 라운드)의 URL을 Round 3가 교체, 0029 url을 learn-specs-10-26.devpost.com으로 정정).",
+  "종결 7(공고 3·이벤트 4) — 크래프톤 boards-api 60건(-5)에서 이탈 + 개별 404: 8908462002 DevOps Engineer · 8754084002 Sr. Client Engineer · 8836432002 System Designer · 이벤트: global-0030 Arbiter Hacks V1(ended 리스트 편입 'Ended') · global-0082 Hackstead·global-0101 AccessED(상세 'This hackathon has ended') · ko-0014 대한민국 고등학생 AI·SW 공모전(aichallenge4all API '종료' — judging→closed).",
+  "상태 전환 3 — ko-0054 LangChain Personal Agent Hackathon open→judging(씽유 '마감' 배지·12-21 20:00 제출 마감, 발표 12-24) · wevity 112993 VIVID RE:PLAY 2.5·112974 GenRank.com 개발·영상 공모전 upcoming→open('접수중' D-21, 12-21 접수 개시). 마감 갱신 1 — global-0067 Dev Winter 12-21→12-22(8차 연장). URL 정정 1 — global-0029. 정책 변경 0.",
+  "12-22 마감 당일 생존(12-23 종결 대상) — 공고 3: 오픈서베이 50232251·50232412('오늘마감') · 네이버웹툰 linkareer:370340(~12.22) · 이벤트 2: global-0039 Atlassian Codegeist('1 day left') · global-0120 Larpathon(단일일 KST 15:30~21:30, 결과 없음 → closed) · 0067 Dev Winter(또 연장 시 재갱신). 12-23 마감 → 12-24 종결 대상 — 위비티 112295 부산 미래직업·112698 글링 Xmas(D-2) · 맨파워코리아 50553312(D-1). 12-24 마감 → 12-25 종결 — 위비티 112742 SME 숏폼(D-3) · global-0069 FRONTIER//26('3 days left') · 뉴로클 370725(D-2). 12-25 마감 → 12-26 종결 — global-0047('4 days left') · global-0076 T3 그랜트(Deadline 12/25 00:59 KST). 12-27 마감 → 12-28 종결 — devpost 0103 ForgeHacks·0108 GIL FinTech·0129 GIL Math Modeling('6 days left') · 위비티 112771 자뎅(D-6).",
+  "D-3 마감 임박(12-22~12-25) — 공고 5: 오픈서베이 50232251(12-22) · 오픈서베이 50232412(12-22) · 맨파워코리아 50553312(12-23) · 네이버웹툰 370340(12-22) · 뉴로클 370725(12-24) · 이벤트 10: global-0039(12-22) · wevity 112295(12-23) · global-0047(12-25) · global-0069(12-24) · global-0076(12-25) · wevity 112698(12-23) · wevity 112742(12-24) · wevity 112766(12-22) · global-0120(12-22) · wevity 112907(12-25).",
+  "needs_review 1 — NC 50577488 퍼플 라운지 콘텐츠·해외서비스 담당자(계약직·조건부 사전과제, 계약기간 '휴직자 휴직 일정에 따라 상이' 미표기): v1.9 ① 경계(단기 대체 계약이면 미채택) + 직무가 콘텐츠 기획/운영·해외 서비스 운영(마케팅/콘텐츠 빌더 경계) — 오너 판단 요청. R2 후보(기록만): 직무 AI 도구 요구를 담는 별도 필드(예 ai_tool_skill).",
+  "오너 판단 보류 0(12-19·20 결정 전량 반영 유지). 교훈 — Devpost Learn 시리즈는 같은 URL로 라운드를 교체한다(종결 행의 URL이 신규 라운드가 됨): 종결 행 URL을 라운드 서브도메인(-MM-YY)으로 정정하고 신규 라운드를 별도 id로 추가한다. 소규모 대회 종결은 ended p1-2에 없다 → 상세 'This hackathon has ended'로.",
+  "방문 9/80(devpost 상세 5[종결 2·신규 판정 2·Round 3 확인 1] · 씽유 1 · 원티드 1 · 점핏 1 · DoraHacks 1) · checked 206 · CANARY: 위비티 15/p·1,875ix@125p(전수 2,400@160p)·devpost open 52·daker 25·잡코리아 '사전과제' 694·30/p·HN 516 — 밴드 내 · 실패 소스 없음. kaggle_fetch는 인증 경로(~/.kaggle/kaggle.json)로 정상 23건. ko-0002(서울AI디지털배움터 청년 AI 해커톤, judging·result 11-21)는 원문이 Google Form이라 종결 신호 없음 — 상태 유지(archive_candidate 계속 표시).",
+  "다음 런(12-23 수) 우선순위: ①12-22 마감 → 종결 실측 batch: global-0039 Atlassian Codegeist(open 리스트 이탈) · global-0120 Larpathon(upcoming 이탈 + 'ended', 결과일 없음 → closed) · wevity 112766 커뮤니버시티(상세 D+0 + gp1-15 이탈) · 오픈서베이 50232251·50232412(m GI_Read '마감'·www '마감되었습니다') · 네이버웹툰 linkareer:370340('D+1' 배지) · 0067 Dev Winter(또 연장 시 마감일 재갱신) · 0133 Learn AR Round 3 open 전환 확인 ②12-23 마감 당일 생존 → 12-24 종결: 위비티 112295·112698 · 맨파워코리아 50553312 · global-0129 GIL Math Modeling(12-27) ③상시 감시: 잡코리아 스냅최대 50577568 · NC 단기계약직·계약직 신규(9시간 전 등록 5건 — 퍼플 라운지 needs_review 오너 결정 대기) · NHN 50566887(02-15) · 파괴연구소 50558621(12-29) · 컬리 230124 리스트 재수록 · 씽유 'new' · DEEPX 112961·68632 12-28 개시(upcoming→open) · devpost 0103·0108·0097 12-27 마감 · global-0071 Green Rising 개시(약 01-16) · 이스타항공 직접 공고 · VisionPsy 0127 01-11 제출 개시 · NUS FinTech 0131 01-08 개시 · MLH 2027 시즌 URL 갱신 후보(12-26 T2) · 링커리어 주간 전수 스윕(12-26)."
+ ]
+}

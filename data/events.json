@@ -19,7 +19,7 @@
     ],
     "source": "thinkyou",
     "first_seen": "2026-10-24",
-    "last_checked": "2026-12-20",
+    "last_checked": "2026-12-22",
     "check_cadence": "archive_candidate",
     "review": "confirmed",
     "history": [
@@ -509,21 +509,27 @@
     "apply_deadline": "2026-09-27",
     "submit_deadline": null,
     "result_date": "2026-11-24",
-    "status": "judging",
+    "status": "closed",
     "url": "https://aichallenge4all.or.kr/competitions",
     "evidence": [
-      "AI·SW 작품 공모전, 신청 마감 후 11/24 본선 진행 단계"
+      "aichallenge4all API competition-schedule 실측(2026-12-22, 60건 전부 displayStatus '종료'): '대한민국 고등학생 AI·SW 공모전 (한국인공지능소프트웨어산업협회)' displayStatus '종료' · '신청기간 : 8월 18일(화) ~ 9월 27일(일) / 본선: 11월 24일(화)' — 본선·결과일 2026-11-24 경과, judging → closed(overdue archive_candidate 8일 해소)"
     ],
     "source": "aichallenge4all",
     "first_seen": "2026-10-24",
-    "last_checked": "2026-12-13",
-    "check_cadence": "archive_candidate",
+    "last_checked": "2026-12-22",
+    "check_cadence": "none",
     "review": "confirmed",
     "history": [
       {
         "date": "2026-10-24",
         "event": "created",
         "status": "judging"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "status_changed",
+        "from": "judging",
+        "to": "closed"
       }
     ]
   },
@@ -1394,7 +1400,7 @@
     ],
     "source": "devpost",
     "first_seen": "2026-10-24",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "confirmed",
     "history": [
@@ -2503,14 +2509,14 @@
     "submit_deadline": "2026-12-07",
     "result_date": null,
     "status": "closed",
-    "url": "https://learn-specs.devpost.com/",
+    "url": "https://learn-specs-10-26.devpost.com/",
     "evidence": [
-      "devpost API open 리스트 전수 스윕(2026-12-09, status=open 62건): Learn AR with SPECS 부재 — 리스트 이탈 실측(기존 deadline Dec 7, 2026 경과 · 12-08 잔존 확인분의 이탈)"
+      "Devpost 상세 브라우저 실측(2026-12-22, learn-specs.devpost.com): 'This is Round 3 of Learn AR with SPECS. Looking for previous rounds (October and November)? They've moved to learn-specs-10-26.devpost.com and learn-specs-11-26.devpost.com.' — 본 행(first_seen 2026-10-26 = 10월 라운드, 11-12 마감 연장 12-07 · 12-09 종결)의 원문은 learn-specs-10-26.devpost.com으로 이동, 기존 URL은 Round 3(global-0133)이 사용 → url 정정(closed 유지)"
     ],
     "source": "devpost",
     "review": "auto",
     "first_seen": "2026-10-26",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-22",
     "check_cadence": "none",
     "history": [
       {
@@ -2553,21 +2559,27 @@
     "apply_deadline": "2026-12-21",
     "submit_deadline": "2026-12-21",
     "result_date": null,
-    "status": "open",
+    "status": "closed",
     "url": "https://arbiter-hacks-v1.devpost.com/",
     "evidence": [
-      "Devpost themes: Beginner Friendly, Machine Learning/AI, Open Ended — AI가 테마 중 하나(오픈엔디드, allowed)"
+      "Devpost API 실측(2026-12-22 03:00 KST): status=ended 리스트 편입(open_state 'ended' · time_left_to_submission 'Ended' · submission_period_dates 'Oct 20 - Dec 21, 2026') + open 리스트(52건) 이탈 — 마감 2026-12-21 경과(D+1) 종결"
     ],
     "source": "devpost",
     "review": "auto",
     "first_seen": "2026-10-26",
-    "last_checked": "2026-12-21",
-    "check_cadence": "daily",
+    "last_checked": "2026-12-22",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-10-26",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -2814,7 +2826,7 @@
     "source": "wevity",
     "review": "auto",
     "first_seen": "2026-10-27",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -2956,7 +2968,7 @@
     "source": "wevity",
     "review": "auto",
     "first_seen": "2026-10-27",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -3024,7 +3036,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -3129,7 +3141,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -3754,7 +3766,7 @@
     "source": "wevity",
     "note": "채택 사유: AI 생성 영상이 출품 조건인 콘텐츠 공모전(KICET·나뮥스·AI-Kive 계열). 카드 D-89(마감 2027-01-30 정합)",
     "first_seen": "2026-11-03",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -4279,7 +4291,7 @@
     ],
     "source": "wevity",
     "first_seen": "2026-11-05",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -4956,7 +4968,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -5223,7 +5235,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -5254,7 +5266,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -5409,7 +5421,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -5818,7 +5830,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-19",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6004,7 +6016,7 @@
     "review": "confirmed",
     "note": "상금 없음, 참여형. 저우선순위",
     "first_seen": "2026-11-21",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -6035,7 +6047,7 @@
     "review": "confirmed",
     "note": "상금 없음, 참여형. 저우선순위",
     "first_seen": "2026-11-21",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6253,7 +6265,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan 후보 채택",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6545,7 +6557,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan kaggle 신규 후보 → 첫 kaggle 채택. kaggle 원장 기준선(11-22 흡수분)은 미판정 흡수 — Gemma 4 Developer Agent($75K·12-03) 등 기존 대회 큐 미노출, 채택 정책 오너 검토 과제",
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6718,7 +6730,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 데이터 분석 대회(빌드형·전지구)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6749,7 +6761,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — AI 게임 대결 주제",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6780,7 +6792,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — LLM 주제",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6811,7 +6823,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 최적화 대회(AI 테마 아님·전지구 판단 채택)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6842,7 +6854,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 연례 산타 시리즈",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6873,7 +6885,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 장기 마감 Playground",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -7497,8 +7509,8 @@
     "review": "confirmed",
     "note": "queue/2026-11-27 콜드스탠바이 후보 채택 — 접수 12-07 개시(현재 접수예정 D-39)",
     "first_seen": "2026-11-28",
-    "last_checked": "2026-12-21",
-    "check_cadence": "weekly",
+    "last_checked": "2026-12-22",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-11-28",
@@ -7772,7 +7784,7 @@
     "review": "confirmed",
     "note": "queue coldscan 12-01 후보 채택 — /rules 자격 제한 문구 미발견(전 지구 대상), AI 에이전트 해커톤",
     "first_seen": "2026-12-02",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -7812,7 +7824,7 @@
     "review": "confirmed",
     "note": "T0 devpost open 리스트 원장 미관측 신규(12-01 coldscan 이후 진입) — Twilio 공식 Voice AI 해커톤",
     "first_seen": "2026-12-02",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -7948,7 +7960,7 @@
       "위비티 상세(2026-12-03, ix 112682): '\"생성형 AI로 만든 1분 세로 영상으로 모태펀드와 벤처투자를 국민의 눈높이에서 전해주세요!\"' + '필수사항: AI 활용 문구 3초 이상 삽입, 한국벤처투자 CI 삽입' — 생성형 AI 제작 필수 · 접수기간 2026-12-02~12-29 D-27 · 총 상금 500만원(2개 부문) · 작품규격 1분 내외 세로형(9:16)"
     ],
     "first_seen": "2026-12-03",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -8045,15 +8057,15 @@
     "prize": "7 non-cash prizes",
     "hiring_link": false,
     "apply_deadline": null,
-    "submit_deadline": "2026-12-21",
+    "submit_deadline": "2026-12-22",
     "result_date": null,
     "status": "open",
     "url": "https://devwoc.devpost.com/",
     "evidence": [
-      "Devpost API 실측(2026-12-21 03:00 KST): open 리스트(54건) 잔존 submission_period_dates 'Dec 02 - 21, 2026' · time_left_to_submission '1 day left' — 12-20 마감에서 12-21로 7차 연장(12-15·16·17·18·19·20→21), 종결은 open 리스트 이탈 + 상세 'ended' 실측 후"
+      "Devpost API 실측(2026-12-22 03:00 KST): open 리스트(52건) 잔존 'Dev Winter of Creativity'(devwoc.devpost.com) submission_period_dates 'Dec 02 - 22, 2026' · time_left_to_submission '1 day left' · open_state open — 마감 12-21 → 12-22 8차 연장(12-21 런 7차 연장분 재갱신). 종결은 open 리스트 이탈 실측 후"
     ],
     "first_seen": "2026-12-03",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -8117,6 +8129,13 @@
         "field": "submit_deadline",
         "from": "2026-12-20",
         "to": "2026-12-21"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "deadline_changed",
+        "field": "submit_deadline",
+        "from": "2026-12-21",
+        "to": "2026-12-22"
       }
     ],
     "source": ""
@@ -8140,7 +8159,7 @@
       "daker API 상세(2026-12-03, dacon-human-in-the-loop-2026): '[주제] AI를 활용한 대회 서비스 및 대회 운영 개선' · 'AI와 바이브코딩을 활용해 기획을 실제 결과물로 구현할 수 있는 인재를 찾기 위해 이번 해커톤을 개최합니다' · 1차 평가 'LLM AI 50% + 심사위원 50%' — AI 주제·AI 심사 · '기획·UX/UI·프로토타입 제작 역량을 바탕으로 데이콘 채용에 도전하고 싶은 분' — 채용 연계 · 접수마감 2027-01-04 · 최종 2027-01-29 · 총 상금 100만원 · 1인 팀만 참가 · eligibility anyone"
     ],
     "first_seen": "2026-12-03",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -8335,7 +8354,7 @@
     "review": "confirmed",
     "note": "12-05 devpost open 리스트 신규(60건 중) — 온라인 AI 에이전트 해커톤",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -8367,7 +8386,7 @@
     "review": "confirmed",
     "note": "12-05 devpost open 리스트 신규 — ML/AI 테마 온라인 해커톤",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -8635,7 +8654,7 @@
     "review": "confirmed",
     "note": "T2 dorahacks 스윕 — AI 에이전트 그랜트 해커톤(제출: GitHub+데모영상), 11-28 웹3 노이즈 판정 대상 외 신규",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -8696,22 +8715,28 @@
     "apply_deadline": "2026-12-21",
     "submit_deadline": "2026-12-21",
     "result_date": "2026-12-24",
-    "status": "open",
+    "status": "judging",
     "url": "https://www.thinkyou.co.kr/contest/68464/",
     "evidence": [
-      "씽유 상세 실측(2026-12-05): '랭체인 Deep Agents로 한 사람의 업무·학습·생활을 돕는 AI 에이전트 개발' — 참가접수 12/21 20:00까지, 개회·사전설명회 12-07 20:00, '12월 21일(월) 20:00: 제출 마감', '12월 24일(목): 심사 결과 발표', 온라인(한국 시간 기준), 공식 aifactory.space/ko/competitions/9326 + Luma 등록 병행"
+      "씽유 상세 브라우저 실측(2026-12-22, /contest/68464/): 헤더 배지 '마감' · 접수기간 '2026-12-01 ~ 2026-12-21' · 본문 일정 '12월 21일(월) 20:00: 제출 마감' · '12월 24일(목): 심사 결과 발표 (작품별 선정 이유 공개)' · '별도 본선 발표 없이 제출본 평가와 수상 후보 재현 검증으로 진행' — 제출 마감(D+1) → 심사 단계 judging 전환(result_date 2026-12-24, ko-0051 선례)"
     ],
     "source": "thinkyou",
     "review": "confirmed",
     "note": "T2 씽유 IT/SW 리스트 신규 발견 — Deep Agents 기반 개인 에이전트 해커톤, 후원 한빛앤·Braincrew",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-21",
-    "check_cadence": "daily",
+    "last_checked": "2026-12-22",
+    "check_cadence": "archive_candidate",
     "history": [
       {
         "date": "2026-12-05",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "status_changed",
+        "from": "open",
+        "to": "judging"
       }
     ]
   },
@@ -8858,7 +8883,7 @@
     "review": "confirmed",
     "note": "coldscan 위비티 gp 스윕 신규(ix 112736) — AI 영상 툴 활용 필수 글로벌 마케팅 챌린지",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -8890,7 +8915,7 @@
     "review": "confirmed",
     "note": "coldscan 위비티 gp 스윕 신규(ix 112696) — AI 신약·단백질 설계 공모전",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -8960,7 +8985,7 @@
     "review": "confirmed",
     "note": "coldscan 위비티 gp 스윕 신규(ix 112698) — AI 스토리텔링 플랫폼 개최 시나리오 공모전(AI 사용 명시 없음→allowed)",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -8991,7 +9016,7 @@
     "source": "wevity",
     "note": "coldscan 후보 채택 — AI 영상 부문 존재, 소재 기업 섭외 동의서 필요",
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9099,7 +9124,7 @@
     "source": "devpost",
     "note": "GIL 시리즈 신규 — AI 필수 주제, $0(non-cash·참가 10명대 초기)",
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9131,7 +9156,7 @@
     "source": "devpost",
     "note": "GIL 시리즈 신규 — 신경과학 주제에 AI 트랙 포함(allowed)",
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9163,7 +9188,7 @@
     "source": "devpost",
     "note": "GIL 시리즈 신규 — 유전학 주제, AI 미언급(unknown)",
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9195,7 +9220,7 @@
     "source": "devpost",
     "note": "GIL 시리즈 신규 — 생명과학 주제, AI 미언급(unknown)",
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9257,22 +9282,28 @@
     "apply_deadline": "2026-12-20",
     "submit_deadline": "2026-12-20",
     "result_date": null,
-    "status": "open",
+    "status": "closed",
     "url": "https://hackstead.devpost.com/",
     "evidence": [
-      "Devpost API 실측(2026-12-21 03:00 KST): open 리스트 잔존 submission_period_dates 'Dec 06 - 20, 2026' · time_left_to_submission 'about 4 hours left' — 마감 당일(미국 시간) 생존, 12-22 D+ 실측에서 종결 판정"
+      "Devpost 상세 브라우저 실측(2026-12-22, hackstead.devpost.com): 'This hackathon has ended' · 'Winners announced soon' · 'Who can participate — Ages 13 to 18 only · Students only · All countries/territories, excluding standard exceptions' · 'Online' + open(52)·upcoming(99)·ended p1-2(18) 리스트 전부 이탈(소규모) — 마감 2026-12-20 경과 종결. 채택 당시 기록된 'Ages 13 to 18 only'(고교 연령) 제한 유지"
     ],
     "source": "devpost",
     "review": "confirmed",
     "note": "devpost open 스윕 신규(API id 32161) — 청소년(13-18세 학생) 겨울 비상서비스 테마 해커톤, ZENprep(만 14~26세) 선례 계열로 채택(연령·학생 제한은 기록)",
     "first_seen": "2026-12-07",
-    "last_checked": "2026-12-21",
-    "check_cadence": "archive_candidate",
+    "last_checked": "2026-12-22",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-12-07",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -9299,7 +9330,7 @@
     "first_seen": "2026-12-08",
     "check_cadence": "weekly",
     "review": "auto",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-08",
@@ -9330,7 +9361,7 @@
     "first_seen": "2026-12-08",
     "check_cadence": "daily",
     "review": "auto",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-08",
@@ -9361,7 +9392,7 @@
     "first_seen": "2026-12-08",
     "check_cadence": "weekly",
     "review": "auto",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-08",
@@ -9443,7 +9474,7 @@
     "check_cadence": "daily",
     "review": "auto",
     "note": "coldscan 신규 후보(12-09) — AI 생성 이미지 활용 공모전(디저트 카페 브랜드)",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-09",
@@ -9475,7 +9506,7 @@
     "check_cadence": "weekly",
     "review": "auto",
     "note": "coldscan 신규 후보(12-09) — 주최 AIGC 플랫폼(adobaro)가 자사 AI 생성 툴 제작 영상을 필수 조건으로 명시",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-09",
@@ -9507,7 +9538,7 @@
     "check_cadence": "daily",
     "review": "auto",
     "note": "coldscan 재생성 queue(12-08 잔여) — AI 캐릭터 활용이 선택 허용(ai_usage allowed)",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-09",
@@ -9539,7 +9570,7 @@
     "check_cadence": "daily",
     "review": "auto",
     "note": "queue 재생성분(12-08) — Students only + All countries/territories = GIL 계열 채택 판정(캠퍼스/지역 제한 아님 — ZENprep·Hackstead 선례). AI try-on API 통합이 빌드 조건",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-09",
@@ -9571,7 +9602,7 @@
     "check_cadence": "weekly",
     "review": "auto",
     "note": "queue 잔여(12-08 재생성) kaggle 후보 + news.json 12-08 단서 일치 — Kaggle 자체 분류 Featured Hackathon, 5일 집중 과정형(free·certificate), 12-29 기준 2개월 여유",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-09",
@@ -9599,7 +9630,7 @@
       "위비티 상세 실측(2026-12-10): 공모 주제 '천안시 AI 기본사회 실현을 위한 AI 활용 아이디어' · 심사준거 'AI가 문제해결 과정에서 실질적인 역할을 하는가?' · 접수 2026-12-08 ~ 2027-01-02 23:59(walla.my 접수) · 총 상금 1천만원 이하(1등 150만원) · 참가자격 전국 대학(원)생 · 공모 분야 AI복지·AI교육·AI안전/환경·AI생활/행정·AI건강/돌봄·기타(택 1)"
     ],
     "first_seen": "2026-12-10",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9630,7 +9661,7 @@
       "devpost 메인 실측(2026-12-10): Who can participate — Ages 13+ only, Students only, Companies/professional organizations excluded, All countries/territories excluding standard exceptions · Submission Dec 08 - 29, 2026(Deadline Dec 28 11:45pm CST = KST 12-29) · 총 상금 500달러 · themes Education·Machine Learning/AI·Open Ended · 50 registered · What to Build — Build beyond the right answer to construct a new educational future(AI는 테마·트랙, 빌드 조건으로 강제 아님 — BUILD 4 ALL allowed 선례)"
     ],
     "first_seen": "2026-12-10",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9661,7 +9692,7 @@
       "위비티 상세 실측(2026-12-11): 공모 주제 제우스: 오만의 신 AI 모드의 매력을 AI로 자유롭게 표현 · STEP 2 작품 생성: AI로 이미지·4컷 만화·짧은 영상 등 원하는 형식의 작품 제작 · 시상내역 AI 선정 수상작 · 접수 2026. 12. 10. ~ 12. 31. 23:59 · 수상자 발표 2027. 1. 7. · 홈페이지 zeus.com2us.com/events/aidea-awards — AI 제작 작품이 응모 조건(ai_usage required)"
     ],
     "first_seen": "2026-12-11",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9729,7 +9760,7 @@
       "devpost 메인 실측(2026-12-11): Who can participate — Above legal age of majority, Students only, All countries/territories excluding standard exceptions · Submission Dec 10 - 26, 2026(Deadline Dec 26 3:00am EST = KST 12-26) · About the Future Materials Innovation Challenge 2026, hosted by Global Innovation League · 트랙 Computational Materials Science: Apply programming, AI, and simulations to materials discovery(AI 언급 — allowed) · themes Beginner Friendly·Design·DevOps — GIL 계열(ConstructEd 0085 선례)"
     ],
     "first_seen": "2026-12-11",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9760,7 +9791,7 @@
       "devpost 메인 실측(2026-12-11): Who can participate — Above legal age of majority, Students only, All countries/territories · Deadline Dec 26 3:00am EST = KST 12-26 · About the Smart Infrastructure & Urban Innovation Challenge 2027, hosted by Global Innovation League · 트랙 Infrastructure Monitoring & AI: Apply artificial intelligence and data analytics(AI 언급 — allowed) · themes Beginner Friendly·Education·Low/No Code — GIL 계열"
     ],
     "first_seen": "2026-12-11",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9791,7 +9822,7 @@
       "devpost 메인 실측(2026-12-11): Who can participate — Above legal age of majority, Students only, All countries/territories · Deadline Dec 26 3:00am EST = KST 12-26 · About the Computational Science Challenge 2026, hosted by Global Innovation League · 트랙 Scientific AI: Apply artificial intelligence to scientific research(AI 언급 — allowed) · themes Beginner Friendly·Education·Low/No Code — GIL 계열"
     ],
     "first_seen": "2026-12-11",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -9910,7 +9941,7 @@
       "devpost 메인 실측(2026-12-11): Who can participate — Ages 14+ only, Students only, All countries/territories · Submission Dec 10, 2026 - Jan 10, 2027(Deadline Jan 10 11:45pm EST = KST 2027-01-11) · 소개 Build AI for investing and smarter financial decisions. Test ideas(AI가 빌드 대상 — required) · themes Beginner Friendly·Fintech·Machine Learning/AI"
     ],
     "first_seen": "2026-12-11",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -10142,7 +10173,7 @@
     "check_cadence": "daily",
     "review": "auto",
     "note": "KST 마감일 12-29(PST 12-28 정오 = KST 12-29 05:00)",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-12",
@@ -10245,7 +10276,7 @@
     "check_cadence": "weekly",
     "review": "auto",
     "note": "queue 2026-12-12 후보 채택 1 — 접수 개시 12-14(upcoming)",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-12",
@@ -10290,7 +10321,7 @@
     "check_cadence": "weekly",
     "review": "auto",
     "note": "queue 2026-12-12(봇 재생성) 위비티 후보 1건 소비 채택",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-13",
@@ -10360,7 +10391,7 @@
     "check_cadence": "daily",
     "review": "auto",
     "note": "devpost open 미추적 전수 감사 채택 — Session B 가상 비동기 트랙 12월 말까지 전 세계 학생 참여 가능 + AI 도구 허용 명시",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-13",
@@ -10382,22 +10413,28 @@
     "apply_deadline": "2026-12-20",
     "submit_deadline": "2026-12-20",
     "result_date": null,
-    "status": "open",
+    "status": "closed",
     "url": "https://accessed-hacks.devpost.com/",
     "evidence": [
-      "Devpost API 실측(2026-12-21 03:00 KST): open 리스트 잔존 submission_period_dates 'Oct 17 - Dec 20, 2026' · time_left_to_submission 'about 4 hours left' — 마감 당일(미국 시간) 생존, 12-22 D+ 실측에서 종결 판정"
+      "Devpost 상세 브라우저 실측(2026-12-22, accessed-hacks.devpost.com): 'This hackathon has ended' · 'Winners announced soon' · 'Students only' · 'All countries/territories, excluding standard exceptions' · 'Online' + open(52)·upcoming(99)·ended p1-2(18) 리스트 전부 이탈(소규모) — 마감 2026-12-20 경과 종결"
     ],
     "source": "devpost",
     "first_seen": "2026-12-13",
-    "check_cadence": "archive_candidate",
+    "check_cadence": "none",
     "review": "auto",
     "note": "devpost open 미추적 전수 감사 채택 — 교육 접근성 도구 빌드 온라인 해커톤(상금 225달러)",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "history": [
       {
         "date": "2026-12-13",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -10461,7 +10498,7 @@
     ],
     "note": "devpost upcoming 미판정분 감사 채택 — 10월 1회차(3,322명 등록)에 이은 2회차, 개시 12-20",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -10557,7 +10594,7 @@
     ],
     "note": "queue/2026-12-14.json devpost 후보 채택 — 12-14 개시·1개월 진행",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10589,7 +10626,7 @@
     ],
     "note": "개시 12-19 — 등록자 2,930명 대규모 학생 해커톤",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -10634,7 +10671,7 @@
     ],
     "note": "동일 주최 신규 에디션(종결 global-0024 대체 아님) — 개시 12-19",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -10679,7 +10716,7 @@
     ],
     "note": "GIL 시리즈 12번째 채택(0077~0080·0084·0086~0088·0095~0097 이어) — 개시 12-20",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -10724,7 +10761,7 @@
     ],
     "note": "개시 2027-01-01·90일 장기 대회",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10756,7 +10793,7 @@
     ],
     "note": "대학(원)생 한정·전 세계 온라인 — 개시 2027-01-20",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10788,7 +10825,7 @@
     ],
     "note": "인디애나 웨슬리언 대학 주최 전 세계 학생 온라인 해커톤 — 페이지 서술 품질 낮음(judging 기재 미완)",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10820,7 +10857,7 @@
     ],
     "note": "AI 트랙 3종 부문상 — 개시 2027-02-05",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10852,7 +10889,7 @@
     ],
     "note": "개시 2027-01-25",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10884,7 +10921,7 @@
     ],
     "note": "10대 학생 자원봉사 플랫폼 주최 — 개시 2027-01-27",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10916,7 +10953,7 @@
     ],
     "note": "UN 비영리 단체 인턴십 연계(hiring_link) — 개시 2027-01-26",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10948,7 +10985,7 @@
     ],
     "note": "참가 30명·비현금 소규모 — 개시 2027-02-14",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10980,7 +11017,7 @@
     ],
     "note": "개시 2027-03-01",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11012,7 +11049,7 @@
     ],
     "note": "DevNetwork 시리즈 — 2027-05-31 개시(5개월+ 원거리 upcoming). 동일 주최 DevNetwork [API+Cloud+AI] Hackathon 2027(2027-09)는 개시 9개월 전이라 추적 보류",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11044,7 +11081,7 @@
     ],
     "note": "AI 생성 영상 명시 허용 홍보영상 공모(1인 1편·인스타 릴스) — 12-31 마감",
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -11076,7 +11113,7 @@
     ],
     "note": "devpost upcoming 미판정분 전수 상세 실측(12-16 — 페이지 상한 너머 96건 전수) 채택 — 1주일 온라인 AI 제품 빌드, 개시 1-15",
     "first_seen": "2026-12-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11108,7 +11145,7 @@
     ],
     "note": "단일일 6시간 온라인 AI 빌드 스프린트(IST 12:00~18:00 = KST 15:30~21:30) — 16~22세 학생 대상(청소년 한정 미채택 기준과 구분: 고교생만은 아님)",
     "first_seen": "2026-12-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "history": [
       {
@@ -11140,7 +11177,7 @@
     ],
     "note": "고교 AI 동아리 주최이나 자격은 Ages 13+·Students only·전 국가(고교생 한정 아님) — 청소년 한정 미채택 5종과 구분해 채택",
     "first_seen": "2026-12-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11172,7 +11209,7 @@
     ],
     "note": "1.0 에디션 미추적 — 2.0 신규 채택(인도 MSME 등록 주최·GeeksforGeeks 등 9 파트너). 등록자 1명·개시 4개월여 전이라 신뢰도 낮음 — 개시 전 재실측 대상",
     "first_seen": "2026-12-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11204,7 +11241,7 @@
     ],
     "note": "UCF 주최 온라인 데이터톤 — 본문·상금 구성 미기재(ai_usage unknown) → 개요 보강 시 재판정",
     "first_seen": "2026-12-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11236,7 +11273,7 @@
     ],
     "note": "MLH 주최 온라인 학생 해커톤 — 제목·한 줄 개요만 공개(ai_usage unknown) → 개요 보강 시 재판정",
     "first_seen": "2026-12-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11268,7 +11305,7 @@
     ],
     "note": "씽유 IT/SW 리스트 신규 발견(new) — AI 팩토리 접수·온라인 본선(시상식 4-9 KINTEX). 이공계 학·석·박사 이상 대상이라 청소년 한정 미채택과 구분",
     "first_seen": "2026-12-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11299,7 +11336,7 @@
     "review": "confirmed",
     "note": "queue/2026-12-15 coldscan kaggle 신규 후보 → 채택. PetFinder.my 동물보호 후원 디지털 펀드레이징 시스템 구축(웹·앱·플러그인) — Writeup+공개 노트북+라이브 데모 링크 제출, 상금 5만달러",
     "first_seen": "2026-12-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11368,7 +11405,7 @@
     ],
     "note": "devpost open 미추적 신규(id 32267) — 오픈소스 기여 프로그램(11-29 개시), AI 테마 미언급(unknown)",
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -11400,7 +11437,7 @@
     ],
     "note": "위비티 리스트 신규(ix 112945)·큐 콜드스캔 후보 채택 — AI 웹드라마 플랫폼 Dobogo 어워즈. 12-16 런 시점 미판정분",
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -11432,7 +11469,7 @@
     ],
     "note": "위비티 리스트 '접수예정'(ix 112881)·큐 콜드스캔 후보 채택 — 12-18 09:00 접수 개시(upcoming)",
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -11462,15 +11499,15 @@
     "apply_deadline": "2027-01-11",
     "submit_deadline": "2027-01-11",
     "result_date": "2027-01-19",
-    "status": "upcoming",
+    "status": "open",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112974",
     "source": "wevity",
     "evidence": [
-      "위비티 상세 실측(2026-12-18, ix 112974): 'AI 추천 지수 서비스 GenRank.com의 공모전입니다. AI 도구를 자유롭게 활용할 수 있어 전공과 관계없이 누구나 참여할 수 있습니다.' · '공모부문 : 두 트랙 동시 참가 가능 — 개발 트랙: GenRank.com API를 활용한 앱, 서비스, 게임, 봇 / 영상 트랙: GenRank.com이 나오는 영상 1편' · '접수기간: 2026년 12월 21일(월) ~ 2027년 1월 11일(월) 23시 59분 / 결과발표: 2027년 1월 19일(화)' · '참가자격 — 만 14세 이상 국내 거주자 (국적 무관), 개인 또는 2~4인 팀' · '트랙별 동일, 총상금 1,000만 원' — 리스트 접수예정 D-25"
+      "위비티 gp3 리스트 실측(2026-12-22): 'GenRank.com 개발·영상 공모전 2027' 배지 '접수중' D-21(마감 2027-01-11) — '12-21 접수 개시' 예고대로 개시, upcoming → open"
     ],
     "note": "위비티 신규 ix(원장 미등록) — 개발 트랙 빌드 공모(AI 도구 자유 활용)로 채택, 12-21 접수 개시(upcoming)",
     "first_seen": "2026-12-18",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -11478,6 +11515,12 @@
         "date": "2026-12-18",
         "event": "created",
         "status": "upcoming"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "status_changed",
+        "from": "upcoming",
+        "to": "open"
       }
     ]
   },
@@ -11502,7 +11545,7 @@
     ],
     "note": "위비티 신규 ix(원장 미등록) — 대학(원)생 한정 경진대회(특정 대학 한정 아님)로 채택. 설명회 온·오프라인 병행·현장 심사로 offline 기재, 접수 12-28 개시(upcoming)",
     "first_seen": "2026-12-18",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -11534,7 +11577,7 @@
     ],
     "note": "12-17 부모 세션 coldscan 큐(원장 등록·미소비분) 판정 — 숏폼 영상 공모전, AI 사용 허용(표기 의무)으로 채택",
     "first_seen": "2026-12-18",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -11590,15 +11633,15 @@
     "apply_deadline": "2027-01-11",
     "submit_deadline": "2027-01-11",
     "result_date": "2027-01-21",
-    "status": "upcoming",
+    "status": "open",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112993",
     "source": "wevity",
     "evidence": [
-      "위비티 상세 실측(2026-12-19, ix 112993): 'VIVID 숏폼 드라마 IP를 활용해, 미션에 맞는 AI 영상 제작' · '■ 참가 대상 - AI에 관심 있는 누구나! (만 15세 이상, 개인 또는 팀)' · '■ 접수 기간 - 2026년 12월 21일(월) 오후 2시 ~ 2027년 1월 11일(월) 오전 11시' · '3. VIVID 생성 툴로 영상 제작 (외부 AI 툴은 보조로 사용 가능)' · '■ 공모전 시상내역 : 총상금 8,000,000원' '■ 결과 발표 - 2027년 1월 21일(목)' · '*원작 배우의 얼굴과 목소리는 사용할 수 없습니다.' — 리스트 접수예정 D-24"
+      "위비티 gp2 리스트 실측(2026-12-22): 배지 '접수중' D-21(마감 2027-01-11) — '12-21 14시 접수 개시' 확인 · 씽유 전체공모 리스트 68666 '비비드(VIVID) RE:PLAY 2.5 AI 영상 창작 공모전' '26-12-21 ~ 27-01-11 접수중 D-20'(new 뱃지, 68668 'VIVID RE:PLAY 2.5 | 드라마 속 한 장면을…' 동일 행사 중복 기재) — upcoming → open"
     ],
     "note": "위비티 신규 ix(원장 미등록) — VIVID 플랫폼 생성 툴로 AI 영상 제작(외부 AI 툴은 보조) required, 12-21 14시 접수 개시(upcoming)",
     "first_seen": "2026-12-19",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -11606,6 +11649,12 @@
         "date": "2026-12-19",
         "event": "created",
         "status": "upcoming"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "status_changed",
+        "from": "upcoming",
+        "to": "open"
       }
     ]
   },
@@ -11630,7 +11679,7 @@
     ],
     "note": "위비티 신규 ix — 생성형 AI 영상 required(SNS 업로드형), 상금은 비금전 혜택. 씽유 전체공모 'new' 뱃지(68648)로도 발견",
     "first_seen": "2026-12-19",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "archive_candidate",
     "review": "auto",
     "history": [
@@ -11662,7 +11711,7 @@
     ],
     "note": "위비티 신규 ix — AI 게임 부문(AI 상호작용 핵심 플레이)과 일반 게임 부문 병설. ai_usage required는 AI 게임 부문 기준(일반 부문은 AI 요건 없음). 컴투스 입사 가산점으로 hiring_link",
     "first_seen": "2026-12-19",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -11694,7 +11743,7 @@
     ],
     "note": "Kaggle 신규 Featured(12-17 시작) — 유방암 진행 예측(PFS) ML 대회, Notebook 제출·인터넷 차단. API deadline 03-19보다 개요 Timeline Final Submission Deadline 03-18을 submit_deadline으로",
     "first_seen": "2026-12-19",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -11791,7 +11840,7 @@
     "note": "devpost open 미추적 신규(id 32197, 12-18 개시·coldscan 큐 후보). 'Only specific countries/territories' 라벨이지만 공식 규칙 Eligible Countries(약 60개국)에 South Korea 명시 → 한국 빌더 참여 가능해 채택(특정국가 라벨 + 한국 포함 채택의 첫 사례 — 오너 확인 요청). Nebius AI Cloud/Token Factory로 돌아가는 AI 앱·에이전트 빌드 과제 required",
     "review": "auto",
     "first_seen": "2026-12-20",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11823,7 +11872,7 @@
     "note": "GIL 시리즈 신규(Devpost open 미추적 id 32355 · coldscan 큐 후보) — 수학 모델링 3트랙, AI 보조 사용 허용(도구·기여·검증 과정 공시 필수) → allowed. GIL 채택 관례(Students only·All countries·Online)",
     "review": "auto",
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -11855,7 +11904,7 @@
     "note": "Devpost open 미추적 신규(id 32430 · coldscan 큐 후보) — 스포츠 애널리틱스 오픈소스 데이터볼 5회, 학생 대상 무료, AI 규칙 미언급 → unknown",
     "review": "auto",
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -11887,7 +11936,7 @@
     "note": "Devpost upcoming 미추적 신규(id 32340) — 핀테크 해커톤(Ripple 블록체인·TigerAI 등 스폰서 트랙), AI 트랙 포함 → allowed. 3주 내 개시",
     "review": "auto",
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11926,6 +11975,70 @@
         "date": "2026-12-21",
         "event": "created",
         "status": "open"
+      }
+    ]
+  },
+  {
+    "id": "wevity:113011-daesung-ai-video-ad-contest",
+    "type": "contest",
+    "title": "대성 AI영상광고 공모전",
+    "host": "대성쎌틱에너시스 × 대성히트에너지 (주관 매경미디어·브릿지3)",
+    "ai_usage": "required",
+    "format": "online",
+    "team": "참가 자격 제한 없음(팀 참가 시 인원 제한 없음) · AI 영상광고(30초 이상) 또는 AI 숏폼영상(10초~1분) 중 선택, 두 형식 모두 출품 가능 · 출품 수 제한 없음",
+    "prize": "총 2,000만 원(종합대상 1편 1,000만 원 · 총 9편 시상)",
+    "hiring_link": false,
+    "apply_deadline": "2026-12-21",
+    "submit_deadline": "2027-01-17",
+    "result_date": "2027-02-05",
+    "status": "open",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113011",
+    "source": "wevity",
+    "review": "auto",
+    "evidence": [
+      "위비티 상세 실측(2026-12-22, ix 113011): 접수기간 '2026-12-21 ~ 2027-01-17 D-27' · '대성쎌틱에너시스와 대성히트에너시스의 기술과 가치를 나만의 시선으로 표현하는 AI 크리에이티브 챌린지입니다.' · '■ 참가 자격 - 팀 참가 시 인원 제한 없음' · '작품 접수: 2026.12.21(월) ~ 2027.01.17(일) 23:59까지' · '수상작 발표: 2027.02.05(금)' · '시상 내역 : 총 상금 2,000만원 / 총 9편 시상 - 종합대상(1편): 1,000만원' · '생성형 AI 기반 영상 또는 이미지 생성 과정 필수' · '생성형 AI를 활용한 제작 비율이 80% 이상이어야 함' · 'AI 도구의 워터마크 삭제 필수' · 접수 = SNS 전체공개 영상 URL을 Google Form 제출 · 리스트 배지 '접수중' D-27(special)"
+    ],
+    "note": "coldscan 큐 신규(ix 113011, 12-21 게시) — 대성쎌틱/히트에너지 2개 브랜드 과제(AI 영상광고·AI 숏폼)로 생성형 AI 제작 80% 이상 필수 → required. 1차 심사 2027-01-18~24 · 대중 평가 01-25~02-01(유튜브 공개 평가 반영) · 발표 02-05",
+    "first_seen": "2026-12-22",
+    "last_checked": "2026-12-22",
+    "check_cadence": "archive_candidate",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "event": "created",
+        "status": "open"
+      }
+    ]
+  },
+  {
+    "id": "global-0133",
+    "type": "hackathon",
+    "title": "Learn AR with SPECS: Round 3 (Dec 2026)",
+    "host": "Devpost",
+    "ai_usage": "required",
+    "format": "online",
+    "team": "Above legal age of majority in country of residence · All countries/territories, excluding standard exceptions",
+    "prize": "2,500달러 (1위 1,250달러)",
+    "hiring_link": false,
+    "apply_deadline": "2026-12-22",
+    "submit_deadline": "2027-01-25",
+    "result_date": null,
+    "status": "upcoming",
+    "url": "https://learn-specs.devpost.com/",
+    "source": "devpost",
+    "review": "auto",
+    "evidence": [
+      "Devpost 상세 브라우저 실측(2026-12-22, learn-specs.devpost.com): 'This is Round 3 of Learn AR with SPECS' · 'Who can participate — Above legal age of majority in country of residence · All countries/territories, excluding standard exceptions' · 'Submissions open soon' · 'Dec 22, 2026 – Jan 25, 2027' · 'Online' · 'Public' · '$2,500 in cash 1 participant · Devpost · Managed by Devpost' · 'Coding agents can now build a working Lens from a good description.' · 'Design an augmented reality app for glasses' · 'Compete to win a share of $2,500. First place takes $1,250, and every winner gets a feature in the Devpost newsletter' · 'WHAT TO SUBMIT — A repo on GitHub, GitLab, or Bitbucket … It should include your Lens Studio project files and the devpost/ folder in the repo's root with your planning document.' · API upcoming submission_period_dates 'Dec 22, 2026 - Jan 25, 2027' · displayed_location 'Online' · invite_only false"
+    ],
+    "note": "Devpost Learn 시리즈 Round 3 — 종결 행 global-0029(10월 라운드)가 쓰던 URL이 Round 3으로 교체됨(이전 라운드는 -10-26/-11-26 서브도메인으로 이동, 0029 url 정정). AR 앱을 AI 코딩 에이전트로 빌드(Lens Studio) → required. 12-22(현지) 제출 개시 예정 — 다음 런 open 전환 확인",
+    "first_seen": "2026-12-22",
+    "last_checked": "2026-12-22",
+    "check_cadence": "daily",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "event": "created",
+        "status": "upcoming"
       }
     ]
   }
