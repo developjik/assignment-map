@@ -1,57 +1,84 @@
 [
   {
-    "id": "news-feed-41319dd586",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "슈퍼코더, 네오플 채용연계형 인턴십 '네오플레이어 2027'에 AI 면접 솔루션 공급",
-    "date": "2026-12-22",
-    "source": "게임포커스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qVDhENUhMc19IZGJKZEc2ZzVNcG9rQ2ppSG9YcHFMY2x6RXZ5eUZwVlFicFp1MDdIMVROYzFCVWw2NmRCeFRzaHRYY0l1UXFncmZLN0xLR0tzVFJtalhBQw?oc=5"
-  },
-  {
-    "id": "news-feed-7bfe7460c0",
-    "topic": "AI 코딩 도구",
-    "tag": "통계",
-    "content": "AI 코딩 도구 확산에 초급 개발자 채용 40% 줄었다",
-    "date": "2026-12-22",
-    "source": "재경일보",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jS2p3dHdsUF81UXVYY21ObkxFYkh6NGtqNUNwWXEyLWhfMU1nMzVnbUhXZFk5QnpWcDFGdGpZbmpQWkhLbzRnYk14bw?oc=5"
-  },
-  {
-    "id": "news-feed-6c6bf9729b",
-    "topic": "OpenAI",
-    "tag": "업계",
-    "content": "Introducing OpenAI Voyager",
-    "date": "2026-12-21",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/voyager"
-  },
-  {
-    "id": "news-feed-030f869cf6",
+    "id": "news-feed-cd9e52ec3f",
     "topic": "AI 채용",
     "tag": "정책",
-    "content": "[과학1열] AI 채용 심사 당사자에게 고지…AI 기본법 손질",
-    "date": "2026-12-21",
-    "source": "YTN 사이언스",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3UySjlSTl9acE8xS29FVkNnNHhlNlY3VzhQMExNMUtzRVhTZlZITXUyT29wbkFCTVo2TkRMTHVVb000V1lYczdpTF9rbVZuZEdaZ3F6S0ItWllMNnlNZGZYNjZBMnZ1amdpRmsxWDRvRU01MEJvTnh0V2tlaUE4VUtWeDJNTzYxUGpNaVRPSDc4Q05ZdzVnSzRVRQ?oc=5"
+    "content": "HRCap, '들쭉날쭉 없는' AI 채용 평가 美 특허",
+    "date": "2026-12-23",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnFIdnVVVTIxT0RDRXQ3V3JVYTBxVDg2czNDVU1IWURVVy10b3VkYjhJNHU3QWpIVElMUHR1eVZSQTRUSF9vXzFTNjJ5ZHhIa04wMkhVM1NkZGdKaWRrQVhVV21Uckk1VnQzbk81WGlySTA2Nl9VbllFZjVxQUY1dQ?oc=5"
   },
   {
-    "id": "news-feed-31cbb20190",
-    "topic": "구글",
-    "tag": "통계",
-    "content": "구글 '스패너CG' 공개…AI 코딩 에이전트 토큰 최대 50% 줄였다",
-    "date": "2026-12-21",
-    "source": "디지털투데이",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xQnRldVR3T3Q3MG9vZGpUcXRuaEtmcnFrVmVPYl9zbzN4YUlOWDdSbGRhd01hbXJBQURKY3FZQ3JSZlV5NzFGaW9xS2hOUEY0VnVKTWwtUm52V0tHSU1XN0dlSVhxVWJsSDIwWm9zQmk4Zzg?oc=5"
-  },
-  {
-    "id": "news-feed-8c937f2df7",
-    "topic": "AI 공모전",
+    "id": "news-feed-4f5e1d8720",
+    "topic": "AI 해커톤",
     "tag": "업계",
-    "content": "부산시 AI 공모전, 실무형 혁신 빛났다 - https://www.bplusnews.com/",
-    "date": "2026-12-21",
-    "source": "구글뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EQWpEQUZwZFkwUjJld3lSa1ZWT3d1eTZHSzExall4NVBWSWRRWjJPNFNWSG5TOUp1azhkVTFjVG1JUU9OZmNVRFA5LVF1VVNGYlhiZVNwTXVfeEEtWllwcFhiZTkzblhFQnVn?oc=5"
+    "content": "국립한밭대, 유엔 산하 국제 AI 해커톤 우수상·혁신상",
+    "date": "2026-12-22",
+    "source": "타임뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GdmVkUHYycXhlNjdYSnJ4OEtJSDlxNmFGbENkWGJJM3Q2QnhUZU9HYjl1N01tOS01bEE5QXlTUHgtWmFJUlAyVlF2Q2xoVWRvdkFfTQ?oc=5"
+  },
+  {
+    "id": "news-feed-45ec18800f",
+    "topic": "OpenAI",
+    "tag": "업계",
+    "content": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
+    "date": "2026-12-22",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html"
+  },
+  {
+    "id": "news-feed-366266d33b",
+    "topic": "바이브코딩",
+    "tag": "업계",
+    "content": "“코딩 몰라도 AI로 앱 뚝딱”…건양대, 대전 고교생 바이브코딩 해커톤 성료",
+    "date": "2026-12-22",
+    "source": "충청투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1aEhfbng3YVhOZTN5Q2QtdDlreEx0YTVZMmlvMUJxTVJRUmgyN2U5VnVWcnRvWWtySFY5SElwVk0zVFQyU2V2Mm5oZEo5d3R4WW5uNkxvMUlkbmpWTVFLZmpkMXZadUFGalpyQ09n?oc=5"
+  },
+  {
+    "id": "news-feed-ced52d5d8d",
+    "topic": "구글",
+    "tag": "업계",
+    "content": "구글 안티그래비티 모바일 앱 출시…폰으로 AI 코딩 에이전트 관리",
+    "date": "2026-12-22",
+    "source": "AI 매터스",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrdVJvNnZweUgyX2JXZHVMa1FJMThLd0drWG9EQS1NQ3VBVEdKbGpUenpjMi0tVWhmSERVOWdtUWtDRjhGVVZHdXVvbjFtMXVyZXA3RQ?oc=5"
+  },
+  {
+    "id": "news-feed-27f032e385",
+    "topic": "AI 코딩 도구",
+    "tag": "통계",
+    "content": "AI 코딩 도입에 좁아진 ‘첫 취업’ 문… 기술직 채용 29% 줄고 초급 개발자는 40% 감소",
+    "date": "2026-12-22",
+    "source": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYV9fSzZMODNKeGRaS19TRUJ0RjEzM1RuYTFKN3FPTGRvV3JLNnhQMHhMeWFPbTUxbURPTGhadFBjMEd1Yko4dVVjbTBuTmliSm9PMmlHUlVTMERIVXE3NmQ5eEduNkxrYU5SeGlnQUFXQWRQOWh3cEZBUW4wR2ZGTWg0TQ?oc=5"
+  },
+  {
+    "id": "news-feed-d3565f999f",
+    "topic": "AI 경진대회",
+    "tag": "정책",
+    "content": "산업은행, 임직원 AI 경진대회 열어…우수과제 실제 업무에 적용",
+    "date": "2026-12-22",
+    "source": "비즈월드",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xSURPSlVMeC1Qd3kwb0ZvUzVBNVRZdkNlcmlMZDRJMmdaNk5EUGFOTC11b2hnU0hLNUpxVFprX2lyQU1sbmZrUTJSbk53c2RFU3BzZjZOUm42NHJxY3VmdWlBTlE5SnhkNks4?oc=5"
+  },
+  {
+    "id": "news-feed-481d1a987e",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "게임 기획 인턴 채용도 AI 면접으로… 슈퍼코더, 네오플 '네오플레이어 2027'에 'AI 면접 솔루션' 공급",
+    "date": "2026-12-22",
+    "source": "에이빙",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QT0VUQlU3Z2U2QXRVWGpQR1hkd1dwZmxrOGdNZVpNenhETnNmOERjc3JKQUo2SlV6Y2ltQzZ0dHVwV2xLODdjYjU1R2ZGdU9YZjR5UUlYWEI1ODQyOEo2YjJXeTZhd1HSAWtBVV95cUxPUjlkWjJ4R2N2MnZyUGRfNENHbmdYV0FMNW94eFBqMGt6VVdEdTRMZWwwTkFjSTJDNmhuWjVZUUNKM0RoSmtUUTJ1UU5tNThENzZsUUFOSmJhX1llekZMOEE1QkhhOUNGT2dmWQ?oc=5"
+  },
+  {
+    "id": "news-feed-28d968d7b7",
+    "topic": "OpenAI",
+    "tag": "업계",
+    "content": "Opening an OpenAI Office in Canada",
+    "date": "2026-12-22",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada"
   },
   {
     "id": "news-feed-f1914b500e",
@@ -61,24 +88,6 @@
     "date": "2026-12-21",
     "source": "CIO",
     "url": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html"
-  },
-  {
-    "id": "news-feed-5827ad61ad",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "중부대학교 앵커사업단(충청), 스마트팜 AI 해커톤 경진대회 개최",
-    "date": "2026-12-21",
-    "source": "뉴스미터",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iMnU5RnV3VHBPdEZOT1hCVE5TMTFPMVV3NUJ2SC1lN1FlMkpFNGlUQXZuQU9Za3FyTVBFTnhBbVQwdzJLZkVRaHNFMEplOUIx?oc=5"
-  },
-  {
-    "id": "news-feed-3470dda153",
-    "topic": "바이브코딩",
-    "tag": "업계",
-    "content": "\"코딩 몰라도 AI로 서비스 만든다\"…한국외대, 바이브코딩 경진대회 성료",
-    "date": "2026-12-21",
-    "source": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjNmwzbTNPUHpJN0lpZU84WW8zcXpWZ3hGRi10VGxTcWxDbS12bElYVHhJakFETzhyNnBNUk5TSWRCRXRSZkhxUFlybk1WM0lvQjNBem56eFpBbWtDOHFFS9IBeEFVX3lxTE5WQVBsUGZLZWtXMF9ieXlvVng3YTZWSTR5QURJWGtvZ0UtY1U5aWxNZVV0N2tSc3gtaGdPZk1ZS0Uxb0pPNVRZY2pyMEE1bU1TNi0ycWNmakctNVQ3dUxDZEgxLXVPdVNsYkNqNld6TlUtMlJPM1dxcA?oc=5"
   },
   {
     "id": "news-feed-47c59ec7d0",
@@ -97,15 +106,6 @@
     "date": "2026-12-18",
     "source": "OpenAI",
     "url": "https://openai.com/index/human-oversight-of-ai-research"
-  },
-  {
-    "id": "news-feed-85ecba70ff",
-    "topic": "AI 업계 동향",
-    "tag": "업계",
-    "content": "Rent the AI. Own the Decisions",
-    "date": "2026-12-18",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html"
   },
   {
     "id": "news-feed-13c848664f",
