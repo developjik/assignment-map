@@ -1,12 +1,93 @@
 [
   {
-    "id": "news-feed-44cfd0b3b4",
+    "id": "news-feed-41319dd586",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "슈퍼코더, 네오플 채용연계형 인턴십 '네오플레이어 2027'에 AI 면접 솔루션 공급",
+    "date": "2026-12-22",
+    "source": "게임포커스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qVDhENUhMc19IZGJKZEc2ZzVNcG9rQ2ppSG9YcHFMY2x6RXZ5eUZwVlFicFp1MDdIMVROYzFCVWw2NmRCeFRzaHRYY0l1UXFncmZLN0xLR0tzVFJtalhBQw?oc=5"
+  },
+  {
+    "id": "news-feed-7bfe7460c0",
+    "topic": "AI 코딩 도구",
+    "tag": "통계",
+    "content": "AI 코딩 도구 확산에 초급 개발자 채용 40% 줄었다",
+    "date": "2026-12-22",
+    "source": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jS2p3dHdsUF81UXVYY21ObkxFYkh6NGtqNUNwWXEyLWhfMU1nMzVnbUhXZFk5QnpWcDFGdGpZbmpQWkhLbzRnYk14bw?oc=5"
+  },
+  {
+    "id": "news-feed-6c6bf9729b",
+    "topic": "OpenAI",
+    "tag": "업계",
+    "content": "Introducing OpenAI Voyager",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/voyager"
+  },
+  {
+    "id": "news-feed-030f869cf6",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "[과학1열] AI 채용 심사 당사자에게 고지…AI 기본법 손질",
+    "date": "2026-12-21",
+    "source": "YTN 사이언스",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3UySjlSTl9acE8xS29FVkNnNHhlNlY3VzhQMExNMUtzRVhTZlZITXUyT29wbkFCTVo2TkRMTHVVb000V1lYczdpTF9rbVZuZEdaZ3F6S0ItWllMNnlNZGZYNjZBMnZ1amdpRmsxWDRvRU01MEJvTnh0V2tlaUE4VUtWeDJNTzYxUGpNaVRPSDc4Q05ZdzVnSzRVRQ?oc=5"
+  },
+  {
+    "id": "news-feed-31cbb20190",
+    "topic": "구글",
+    "tag": "통계",
+    "content": "구글 '스패너CG' 공개…AI 코딩 에이전트 토큰 최대 50% 줄였다",
+    "date": "2026-12-21",
+    "source": "디지털투데이",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xQnRldVR3T3Q3MG9vZGpUcXRuaEtmcnFrVmVPYl9zbzN4YUlOWDdSbGRhd01hbXJBQURKY3FZQ3JSZlV5NzFGaW9xS2hOUEY0VnVKTWwtUm52V0tHSU1XN0dlSVhxVWJsSDIwWm9zQmk4Zzg?oc=5"
+  },
+  {
+    "id": "news-feed-8c937f2df7",
+    "topic": "AI 공모전",
+    "tag": "업계",
+    "content": "부산시 AI 공모전, 실무형 혁신 빛났다 - https://www.bplusnews.com/",
+    "date": "2026-12-21",
+    "source": "구글뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EQWpEQUZwZFkwUjJld3lSa1ZWT3d1eTZHSzExall4NVBWSWRRWjJPNFNWSG5TOUp1azhkVTFjVG1JUU9OZmNVRFA5LVF1VVNGYlhiZVNwTXVfeEEtWllwcFhiZTkzblhFQnVn?oc=5"
+  },
+  {
+    "id": "news-feed-f1914b500e",
+    "topic": "AI 업계 동향",
+    "tag": "업계",
+    "content": "Why enterprise AI can’t scale without connecting the front and back office",
+    "date": "2026-12-21",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html"
+  },
+  {
+    "id": "news-feed-5827ad61ad",
     "topic": "AI 해커톤",
     "tag": "업계",
-    "content": "국립창원대 장한결, 베트남 이어 인도서 AI 해커톤 수상",
+    "content": "중부대학교 앵커사업단(충청), 스마트팜 AI 해커톤 경진대회 개최",
+    "date": "2026-12-21",
+    "source": "뉴스미터",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iMnU5RnV3VHBPdEZOT1hCVE5TMTFPMVV3NUJ2SC1lN1FlMkpFNGlUQXZuQU9Za3FyTVBFTnhBbVQwdzJLZkVRaHNFMEplOUIx?oc=5"
+  },
+  {
+    "id": "news-feed-3470dda153",
+    "topic": "바이브코딩",
+    "tag": "업계",
+    "content": "\"코딩 몰라도 AI로 서비스 만든다\"…한국외대, 바이브코딩 경진대회 성료",
+    "date": "2026-12-21",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjNmwzbTNPUHpJN0lpZU84WW8zcXpWZ3hGRi10VGxTcWxDbS12bElYVHhJakFETzhyNnBNUk5TSWRCRXRSZkhxUFlybk1WM0lvQjNBem56eFpBbWtDOHFFS9IBeEFVX3lxTE5WQVBsUGZLZWtXMF9ieXlvVng3YTZWSTR5QURJWGtvZ0UtY1U5aWxNZVV0N2tSc3gtaGdPZk1ZS0Uxb0pPNVRZY2pyMEE1bU1TNi0ycWNmakctNVQ3dUxDZEgxLXVPdVNsYkNqNld6TlUtMlJPM1dxcA?oc=5"
+  },
+  {
+    "id": "news-feed-47c59ec7d0",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "2027 AI 채용, 면접 0건이 50건 되기까지",
     "date": "2026-12-20",
-    "source": "경남일보",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TcmlPUDBkSE9uRG5IWTN5SE84Wmp0Y3dqUWxUVUpGVklZSVhIR3dhVXU2bkhDQkFDOTJ1R2F1bWQ0OGkyRnZBby1zRU95V2VmdktNbmwwclZyY0w3cGpuSnFxdmQ4Y1NKRmRr?oc=5"
+    "source": "브런치",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4dTRRQ0hVVFd5RDBRUzRjVWRxYzM3U0tPekNOaXNheklHUWxCZXN4am11Ylc4V1FXMWpiVjJBVDloX3VqZkF5aGRn?oc=5"
   },
   {
     "id": "news-feed-7937d54a3b",
@@ -27,31 +108,13 @@
     "url": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html"
   },
   {
-    "id": "news-feed-595ab8b932",
-    "topic": "SK",
+    "id": "news-feed-13c848664f",
+    "topic": "바이브코딩",
     "tag": "업계",
-    "content": "Scaling AI agents for the enterprise",
+    "content": "포항TP, 생성형 AI 활용한 바이브코딩 경진대회 개최…1위는 '너나캣' 팀",
     "date": "2026-12-18",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html"
-  },
-  {
-    "id": "news-feed-a62f36c1c0",
-    "topic": "AI 공모전",
-    "tag": "업계",
-    "content": "한양여대 인테리어디자인과, 국제인공지능학회(IAAI) AI 공모전 은상 1팀, 동상 3팀 수상",
-    "date": "2026-12-17",
-    "source": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YSk9zSURfLWViSnlhQmhIV1FaM3lPZlJlV3FLOEh2Y2FZUnRzUU5Xc3VMZHRzd1JMNlBiTDFHaVR4ZWQ3bTMtbXRLZUdmUQ?oc=5"
-  },
-  {
-    "id": "news-feed-55173f3f6f",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "보건복지부, '2026 제1회 AI 해커톤 경진대회' 개최",
-    "date": "2026-12-16",
-    "source": "메디파나뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13RE80czFRMFpaRDJ5Rng5X3d3TlBBNmxzcEt1TzdDelhLRmpkZGRqQnJwci1DVlI1TV9xX3BUN0ZSTDJFQTBCQlluT2R3c3EybHJHUjZESTBDaENyR3BrdTd1d01FYmZPMkxN?oc=5"
+    "source": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XcUV1bWtQZ1VWalBSdVRVWDNiaDU3V1Nya2JPbnlZZ1BEdm14aVY3aFZXWGFjczViQVVpdUpwLWEwb3EwdS00dlE2My1xOXNyTHl4Qw?oc=5"
   },
   {
     "id": "news-feed-a4534d5435",
@@ -61,33 +124,6 @@
     "date": "2026-12-16",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-  },
-  {
-    "id": "news-feed-6276ecf027",
-    "topic": "AI 업계 동향",
-    "tag": "업계",
-    "content": "AI use is accelerating. So is the gap between companies.",
-    "date": "2026-12-15",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/enterprise-ai-in-2027"
-  },
-  {
-    "id": "news-feed-ede7fc8631",
-    "topic": "Google",
-    "tag": "업계",
-    "content": "Try your Google AI Ultra plan in eligible coding agents",
-    "date": "2026-12-10",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-  },
-  {
-    "id": "news-feed-b3049690a2",
-    "topic": "SK",
-    "tag": "업계",
-    "content": "Ask HN: How would you verify a developer's skills in the age of AI?",
-    "date": "2026-12-09",
-    "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=50821360"
   },
   {
     "id": "news-lead-20261215-eastarjet-ai-assignment",
