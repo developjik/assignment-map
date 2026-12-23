@@ -1,21 +1,39 @@
 [
   {
-    "id": "news-feed-cd9e52ec3f",
-    "topic": "AI 채용",
+    "id": "news-feed-b0805ea889",
+    "topic": "AI 해커톤",
     "tag": "정책",
-    "content": "HRCap, '들쭉날쭉 없는' AI 채용 평가 美 특허",
+    "content": "한진, 사내 AI 해커톤 ‘커넥톤’ 성료…우수 과제 현업 투입",
     "date": "2026-12-23",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnFIdnVVVTIxT0RDRXQ3V3JVYTBxVDg2czNDVU1IWURVVy10b3VkYjhJNHU3QWpIVElMUHR1eVZSQTRUSF9vXzFTNjJ5ZHhIa04wMkhVM1NkZGdKaWRrQVhVV21Uckk1VnQzbk81WGlySTA2Nl9VbllFZjVxQUY1dQ?oc=5"
+    "source": "매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Q3RucVM1djFld2k5Z2dITm0zV0NMR1F1cUh3cWd1N1VqSHk4RUszdWE2WWxkRkZsU2l4eU1GQ2xWY3d0OTNxX04xZWFsWjVrdTQ3ekp1V3FVVVJ5VEpxa1pmVFU?oc=5"
   },
   {
-    "id": "news-feed-4f5e1d8720",
-    "topic": "AI 해커톤",
+    "id": "news-feed-e99e1197c2",
+    "topic": "AI 공모전",
     "tag": "업계",
-    "content": "국립한밭대, 유엔 산하 국제 AI 해커톤 우수상·혁신상",
-    "date": "2026-12-22",
-    "source": "타임뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GdmVkUHYycXhlNjdYSnJ4OEtJSDlxNmFGbENkWGJJM3Q2QnhUZU9HYjl1N01tOS01bEE5QXlTUHgtWmFJUlAyVlF2Q2xoVWRvdkFfTQ?oc=5"
+    "content": "호반문화재단 AI 공모전, 85개국서 1378건 출품 - https://www.newsphere.kr/",
+    "date": "2026-12-23",
+    "source": "구글뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3QnNFV1NPWlhYSmFiLVVBMW9wbmFJRGFiVGxVRkZyLV9vMnBjaGtpcnRrS2diSm1lTDJRc1ZnR0VmdzBWeHhSOWFYR1g1MHh6RVpoTXNsT3ZiOXl2a3lDR2lpQWdjQTRx?oc=5"
+  },
+  {
+    "id": "news-feed-8dc118b1bc",
+    "topic": "AI 과제 전형",
+    "tag": "정책",
+    "content": "한국남동발전, 발전소 점검에 로봇 활용 검토···2027년 AI 과제 공개",
+    "date": "2026-12-23",
+    "source": "경남탑뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10cEpOeDlBVzJUSFBRZUwyV0NUWkRKZFF4eWNHUmZBRXVmOW1KeldKWk9ERFdSUmFtZVduTmFocG11REFHWjI5cVFHbVF1eFZZcllDZmxCNHg0eHJLTElSakFtblF3UVMySXfSAW5BVV95cUxPZWVheVBERURfS1BNU1BVVFFvOHNZUTVQSENFdUtIWWdsLUNESHg2Q1hsXy1FckgyZDlxY3hmNFdJUXdOSHdXMDlHWmk5R2ZBRFoyekFMU0g0a09XODRmdlRSNm9McXlLbWlJelQwUQ?oc=5"
+  },
+  {
+    "id": "news-feed-a3b6de7009",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "서울 야간경제 활성화·AI채용 공정성확보 조례 등 시의회 통과",
+    "date": "2026-12-23",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGRUhwdXMzQ3hlNXJhbTNTTGphSUxJNmN2dXN5UHUyMjBleEhYWDVjUjJwbFE5bVhBRldCbFFVTlRZX0Z2QWtzRWtKaVBxaWV0b05ZNnZBUEplT2_SAWBBVV95cUxPTHN1c3RqRE1CSXkxTGx6Q19ZLVRMVjZsOGo0MWM3TWd3elgtODNMLVZ2anpqeGhMV3FWQnNmMVdyREdFcUN3Q0tGWThLSV9lbm5SUFNGQTBhaVk1Tm5GT0g?oc=5"
   },
   {
     "id": "news-feed-45ec18800f",
@@ -106,24 +124,6 @@
     "date": "2026-12-18",
     "source": "OpenAI",
     "url": "https://openai.com/index/human-oversight-of-ai-research"
-  },
-  {
-    "id": "news-feed-13c848664f",
-    "topic": "바이브코딩",
-    "tag": "업계",
-    "content": "포항TP, 생성형 AI 활용한 바이브코딩 경진대회 개최…1위는 '너나캣' 팀",
-    "date": "2026-12-18",
-    "source": "이투데이",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XcUV1bWtQZ1VWalBSdVRVWDNiaDU3V1Nya2JPbnlZZ1BEdm14aVY3aFZXWGFjczViQVVpdUpwLWEwb3EwdS00dlE2My1xOXNyTHl4Qw?oc=5"
-  },
-  {
-    "id": "news-feed-a4534d5435",
-    "topic": "Google",
-    "tag": "업계",
-    "content": "How scientists really use AI, according to new data",
-    "date": "2026-12-16",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
   },
   {
     "id": "news-lead-20261215-eastarjet-ai-assignment",
