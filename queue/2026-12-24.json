@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-24",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 2400 ix / 160p · live≤p117",
+    "devpost": "ok 55 / 8p",
+    "daker": "ok 25",
+    "kaggle": "ok 23",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 1,
+    "devpost": 0,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 1,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 113039,
+        "title": "경기도의회와 나 도민 수기 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113039",
+        "dday": "D-28",
+        "badge": "접수중",
+        "organ": "경기도의회"
+      }
+    ],
+    "devpost": [],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
