@@ -2,19 +2,19 @@
   "schema_version": "0.1",
   "seed_date": "2026-10-24",
   "research_date": "2026-10-11",
-  "last_run": "2026-12-24",
+  "last_run": "2026-12-25",
   "counts": {
     "platforms": 29,
     "postings": 193,
     "news": 31,
-    "events": 334
+    "events": 337
   },
-  "note": "daily routine active (P3) — last run 2026-12-24.",
+  "note": "daily routine active (P3) — last run 2026-12-25.",
   "events_breakdown": {
     "status": {
       "judging": 10,
-      "closed": 211,
-      "open": 89,
+      "closed": 213,
+      "open": 90,
       "upcoming": 23,
       "gone": 1
     },
