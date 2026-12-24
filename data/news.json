@@ -1,5 +1,32 @@
 [
   {
+    "id": "news-feed-e069850960",
+    "topic": "AI 업계 동향",
+    "tag": "업계",
+    "content": "What IT leaders should know about open-weight AI models",
+    "date": "2026-12-24",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4263241/what-it-leaders-should-know-about-open-weight-ai-models.html"
+  },
+  {
+    "id": "news-feed-e92bf332dd",
+    "topic": "AI 채용",
+    "tag": "정책",
+    "content": "공공기관 AI 채용 확산…알고리즘 편향 방지 과제",
+    "date": "2026-12-24",
+    "source": "포쓰저널",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTeGFyLUxLN2V5MzNHdVhaLWFsR1paa0lnQktmNUJxSlRDaU82UGxDbWYxbkpWQWpHd3lLUG9ZdXNWMEVDZ05QUFJ0WGlpbHVGLVNkaTM5bGdaRTVUbmZSUmRlNFQ?oc=5"
+  },
+  {
+    "id": "news-feed-fda15fc2c8",
+    "topic": "바이브코딩",
+    "tag": "업계",
+    "content": "세종사이버대 컴퓨터/AI공학과 '2026 바이브코딩 실습 특강' 개최.. 'AI 에이전트로 나만의 업무 시스템 구축'",
+    "date": "2026-12-24",
+    "source": "베리타스알파",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SWVhrX1VWZDBnOHp2Q3laak1Eajk2b0dCRmJ0STYtVE1HWWNTMVFyU214S2ZpY0ZIUTgzeXFJQWo5SC1qeXZjdFVIZHNtYTcyWHRFNHl5YWhBNW5zbm9EOTMzYkpybkZucmFPUA?oc=5"
+  },
+  {
     "id": "news-feed-b0805ea889",
     "topic": "AI 해커톤",
     "tag": "정책",
@@ -9,15 +36,6 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Q3RucVM1djFld2k5Z2dITm0zV0NMR1F1cUh3cWd1N1VqSHk4RUszdWE2WWxkRkZsU2l4eU1GQ2xWY3d0OTNxX04xZWFsWjVrdTQ3ekp1V3FVVVJ5VEpxa1pmVFU?oc=5"
   },
   {
-    "id": "news-feed-e99e1197c2",
-    "topic": "AI 공모전",
-    "tag": "업계",
-    "content": "호반문화재단 AI 공모전, 85개국서 1378건 출품 - https://www.newsphere.kr/",
-    "date": "2026-12-23",
-    "source": "구글뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3QnNFV1NPWlhYSmFiLVVBMW9wbmFJRGFiVGxVRkZyLV9vMnBjaGtpcnRrS2diSm1lTDJRc1ZnR0VmdzBWeHhSOWFYR1g1MHh6RVpoTXNsT3ZiOXl2a3lDR2lpQWdjQTRx?oc=5"
-  },
-  {
     "id": "news-feed-8dc118b1bc",
     "topic": "AI 과제 전형",
     "tag": "정책",
@@ -25,24 +43,6 @@
     "date": "2026-12-23",
     "source": "경남탑뉴스",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10cEpOeDlBVzJUSFBRZUwyV0NUWkRKZFF4eWNHUmZBRXVmOW1KeldKWk9ERFdSUmFtZVduTmFocG11REFHWjI5cVFHbVF1eFZZcllDZmxCNHg0eHJLTElSakFtblF3UVMySXfSAW5BVV95cUxPZWVheVBERURfS1BNU1BVVFFvOHNZUTVQSENFdUtIWWdsLUNESHg2Q1hsXy1FckgyZDlxY3hmNFdJUXdOSHdXMDlHWmk5R2ZBRFoyekFMU0g0a09XODRmdlRSNm9McXlLbWlJelQwUQ?oc=5"
-  },
-  {
-    "id": "news-feed-a3b6de7009",
-    "topic": "AI 채용",
-    "tag": "정책",
-    "content": "서울 야간경제 활성화·AI채용 공정성확보 조례 등 시의회 통과",
-    "date": "2026-12-23",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGRUhwdXMzQ3hlNXJhbTNTTGphSUxJNmN2dXN5UHUyMjBleEhYWDVjUjJwbFE5bVhBRldCbFFVTlRZX0Z2QWtzRWtKaVBxaWV0b05ZNnZBUEplT2_SAWBBVV95cUxPTHN1c3RqRE1CSXkxTGx6Q19ZLVRMVjZsOGo0MWM3TWd3elgtODNMLVZ2anpqeGhMV3FWQnNmMVdyREdFcUN3Q0tGWThLSV9lbm5SUFNGQTBhaVk1Tm5GT0g?oc=5"
-  },
-  {
-    "id": "news-feed-45ec18800f",
-    "topic": "OpenAI",
-    "tag": "업계",
-    "content": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
-    "date": "2026-12-22",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html"
   },
   {
     "id": "news-feed-366266d33b",
