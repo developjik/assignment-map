@@ -4579,6 +4579,7 @@
   113047,
   113048,
   113050,
+  113051,
   113053,
   113054,
   113055,
@@ -4601,7 +4602,11 @@
   113088,
   113089,
   113090,
-  113091
+  113091,
+  113095,
+  113096,
+  113099,
+  113100
  ],
  "devpostUrls": [
   "https://12-days-of-ai.devpost.com",
@@ -4726,6 +4731,7 @@
   "https://hacksheffield11.devpost.com",
   "https://hackstead.devpost.com",
   "https://hacksussex-gamejam-2026.devpost.com",
+  "https://hackthecure.devpost.com",
   "https://hackthefashion-global-26.devpost.com",
   "https://hackthewaveform.devpost.com",
   "https://hacktitan.devpost.com",
@@ -4826,6 +4832,7 @@
   "https://twitchcon-codex.devpost.com",
   "https://u-tec-hackathon-gamma.devpost.com",
   "https://ucl-legal-tech-hackathon.devpost.com",
+  "https://uec-buildfest.devpost.com",
   "https://uf-in-brazil-ai-hackathon.devpost.com",
   "https://ugreenhackathon.devpost.com",
   "https://unihacks-youth.devpost.com",
