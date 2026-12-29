@@ -1,12 +1,57 @@
 [
   {
-    "id": "news-feed-bfec3838e7",
+    "id": "news-feed-49e6006907",
+    "topic": "AI 코딩 도구",
+    "tag": "업계",
+    "content": "코드 작성 넘어 소프트웨어 구조까지 재설계…알리바바, AI 코딩 에이전트 고도화",
+    "date": "2026-12-29",
+    "source": "인공지능신문",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BZjBpUW50RlFlTVlZYjJxLWxoeGdrRnBfaE52dDFpQ3Jqa1lNOFdhdkJSU0RjNmpNdlp4MmtXajRLUTM0eURtZlVvSk5TZnd3d3BpVEthbFVVc2ljcGJpay1fN29Pczg?oc=5"
+  },
+  {
+    "id": "news-feed-89b6545e20",
+    "topic": "AI 과제 전형",
+    "tag": "정책",
+    "content": "가덕도신공항 AI 과제 24개 확정…20개는 2035년 개항 때 도입",
+    "date": "2026-12-29",
+    "source": "마켓잉크",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MaS1RTlhfYXZBaHlVSjZmaWJMTV9udm5XbVh0eUpIRlh6aUQtZjl4UWxGamd0THN0TEdjUDlpMDdZY192TTdPUHd1a3NRME5BMEVnMU1KWlA0SlNDaDd6YXV4SXVLRW9hVFcyUzJRaw?oc=5"
+  },
+  {
+    "id": "news-feed-5ab44b7006",
     "topic": "AI 채용",
-    "tag": "통계",
-    "content": "HRCap, AI 채용 美 특허 획득…\"서류 검토 97.5% 단축\"",
-    "date": "2026-12-27",
-    "source": "머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GRHBDc2thTnVkTk1yMXZYQ3Frc2RkUFJoeWVrR0NiQ0p0dEQtb2xMU0JnRXI3eW1KbnViLUVTX3FYTEttTHRYY2lFSE9LbU5iVEppZVUyOHNZMTd0bnFDMWwwTzc0YkNB0gFuQVVfeXFMUHdvOTF0V0k1UFFCdzlLZFN5THNHRzkwTXBKSnBSUGNHemY5X2pUTjZsVGlGTC1SeDlXcDlBQ2FRb2xjMERGY1g2S3lpR1ZoNWlCTjd2OTR3cFg5N0JWcmw3Y2FZZGQwYU02TWtsMFE?oc=5"
+    "tag": "정책",
+    "content": "사람 없는 AI 채용 탈락 대출 거절, 거부권 쓰면 30일 내 재검토",
+    "date": "2026-12-28",
+    "source": "센머니",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1ZVBTWjhKbkJ0OUJZYmV0dWt1UmZkOVk2SjRleW4zcFRuMWdOckViakpEVVBCNktJcWt3N1kwVzR5dUlHZTFPOGx2bzNZZDg?oc=5"
+  },
+  {
+    "id": "news-feed-a1f2854212",
+    "topic": "AI 업계 동향",
+    "tag": "업계",
+    "content": "If AI speeds up coding, why don’t companies see real benefits?",
+    "date": "2026-12-28",
+    "source": "CIO",
+    "url": "https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html"
+  },
+  {
+    "id": "news-feed-ef3d61971e",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "울산대·인천대 앵커사업단, ‘초광역 피지컬 AI 해커톤’ 성료",
+    "date": "2026-12-28",
+    "source": "로봇신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42RzdCVF85VW8zZ3JaSWx2dVlRUk5yUDNLSUkyb0FDNDZHUjdLSVpRcUFxN3VLYUM0NWhvRXYzNlQ1S3V4UGVkWmdqTzVhUllBcmc4SUdrMTRMd0s1WWhaS0xvRTFDS3RMTThqZg?oc=5"
+  },
+  {
+    "id": "news-feed-a9bd012f38",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "식당 폐업으로 실직한 60대…AI 면접 지원받아 공공기관 정규직 취업",
+    "date": "2026-12-28",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44ZkoxNzA5c09wMnZqcXFuX2FIc1BIWXBrajhiS0hmZ3VJc09IZ3J4Ui1BTFNTa0g1QzJZcHhMRWhOVnA0eTc1cTVtRl9YNlBhckNwR0NHbGU4d01CQUZoetIBeEFVX3lxTE5nc1FMOE1CNlFWbVNQTFE1SWtHYkxBRmYxTVpOWWcwSmVzWTN2dnlKemtYYkR3V1NBT2J0S3pCR3ZIVUVKQnJHUlBZckg3amlfaEQzNW9KLV9aSVUxYlEyNUIzNTBMQW56OXBYcnVQUC05blpJWDM0UA?oc=5"
   },
   {
     "id": "news-feed-9aa0819999",
@@ -36,13 +81,13 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTeGFyLUxLN2V5MzNHdVhaLWFsR1paa0lnQktmNUJxSlRDaU82UGxDbWYxbkpWQWpHd3lLUG9ZdXNWMEVDZ05QUFJ0WGlpbHVGLVNkaTM5bGdaRTVUbmZSUmRlNFQ?oc=5"
   },
   {
-    "id": "news-feed-fda15fc2c8",
+    "id": "news-feed-10b0acc79c",
     "topic": "바이브코딩",
     "tag": "업계",
-    "content": "세종사이버대 컴퓨터/AI공학과 '2026 바이브코딩 실습 특강' 개최.. 'AI 에이전트로 나만의 업무 시스템 구축'",
+    "content": "대구 수성구, 공무원 AI 경진대회 개최…바이브코딩으로 행정혁신 추진",
     "date": "2026-12-24",
-    "source": "베리타스알파",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SWVhrX1VWZDBnOHp2Q3laak1Eajk2b0dCRmJ0STYtVE1HWWNTMVFyU214S2ZpY0ZIUTgzeXFJQWo5SC1qeXZjdFVIZHNtYTcyWHRFNHl5YWhBNW5zbm9EOTMzYkpybkZucmFPUA?oc=5"
+    "source": "여성종합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ieDB2VG9vd21RTnlBeUhxTEM0RzBPbG9NeE4wWlE2Z1FISzJkd3pldURHTVAyMjdDT2dOdE5US3JEZC1lOWZkLW9TY242emlqUHc4WUNSU0MzSlVSZXBldWZQOVJ1ZUxkQi1qdnI5SQ?oc=5"
   },
   {
     "id": "news-feed-b0805ea889",
@@ -72,24 +117,6 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYV9fSzZMODNKeGRaS19TRUJ0RjEzM1RuYTFKN3FPTGRvV3JLNnhQMHhMeWFPbTUxbURPTGhadFBjMEd1Yko4dVVjbTBuTmliSm9PMmlHUlVTMERIVXE3NmQ5eEduNkxrYU5SeGlnQUFXQWRQOWh3cEZBUW4wR2ZGTWg0TQ?oc=5"
   },
   {
-    "id": "news-feed-d3565f999f",
-    "topic": "AI 경진대회",
-    "tag": "정책",
-    "content": "산업은행, 임직원 AI 경진대회 열어…우수과제 실제 업무에 적용",
-    "date": "2026-12-22",
-    "source": "비즈월드",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xSURPSlVMeC1Qd3kwb0ZvUzVBNVRZdkNlcmlMZDRJMmdaNk5EUGFOTC11b2hnU0hLNUpxVFprX2lyQU1sbmZrUTJSbk53c2RFU3BzZjZOUm42NHJxY3VmdWlBTlE5SnhkNks4?oc=5"
-  },
-  {
-    "id": "news-feed-e4db765327",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "슈퍼코더, 네오플 채용연계형 인턴십에 AI 면접 솔루션 공급",
-    "date": "2026-12-22",
-    "source": "한스경제",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qNzlncUlRQUpIcXdCdUE0VVVDQzhxT0ZxWllOazRwN1dFM2ZTb2xrTlBhenBzTEpRZFc3bHdnelB2R2tIc0czWlVsQ2MtWWNHdVhzTjVWRG9ZOURycXpXNkVVMXFocDhYR2Nz0gFvQVVfeXFMTTlnb2k0ZmYyZWZQaG1tMHBFb0p2b2RvSnN6VnVxTU5vNVExNjhDU1k2N0ZlVGtxX1JCYzV4TWViZDdZdWFzVkRac0E4MEdTNHJnZnZGbldHeTEteHdrMV9hOE9JckZmTFBPdHRDZGhJ?oc=5"
-  },
-  {
     "id": "news-feed-28d968d7b7",
     "topic": "OpenAI",
     "tag": "업계",
@@ -97,33 +124,6 @@
     "date": "2026-12-22",
     "source": "OpenAI",
     "url": "https://openai.com/index/opening-an-openai-office-in-canada"
-  },
-  {
-    "id": "news-feed-f1914b500e",
-    "topic": "AI 업계 동향",
-    "tag": "업계",
-    "content": "Why enterprise AI can’t scale without connecting the front and back office",
-    "date": "2026-12-21",
-    "source": "CIO",
-    "url": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html"
-  },
-  {
-    "id": "news-feed-47c59ec7d0",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "2027 AI 채용, 면접 0건이 50건 되기까지",
-    "date": "2026-12-20",
-    "source": "브런치",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4dTRRQ0hVVFd5RDBRUzRjVWRxYzM3U0tPekNOaXNheklHUWxCZXN4am11Ylc4V1FXMWpiVjJBVDloX3VqZkF5aGRn?oc=5"
-  },
-  {
-    "id": "news-feed-7937d54a3b",
-    "topic": "OpenAI",
-    "tag": "업계",
-    "content": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "date": "2026-12-18",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/human-oversight-of-ai-research"
   },
   {
     "id": "news-lead-20261215-eastarjet-ai-assignment",
