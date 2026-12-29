@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-30",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 2400 ix / 160p · live≤p121",
+    "devpost": "ok 34 / 5p",
+    "daker": "ok 25",
+    "kaggle": "ok 23",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 19,
+    "devpost": 1,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 20,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 113146,
+        "title": "누수몬스터 누수 이야기 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113146",
+        "dday": "D-14",
+        "badge": "접수중",
+        "organ": "누수몬스터"
+      },
+      {
+        "ix": 113145,
+        "title": "키위웹툰 오픈 기념 웹툰 연재 공모전 - 누구나 작가가 될 수 있다 (2월 1일 마감)",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113145",
+        "dday": "D-34",
+        "badge": "접수중",
+        "organ": "키위웹툰 (키위툴즈)"
+      },
+      {
+        "ix": 113144,
+        "title": "[누코드] 제품 마케팅부터 행사 운영까지, 누코더스 3기 앰버서더 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113144",
+        "dday": "D-5",
+        "badge": "마감임박",
+        "organ": "누코드(Nucode)"
+      },
+      {
+        "ix": 113143,
+        "title": "2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027)",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113143",
+        "dday": "D-30",
+        "badge": "접수중",
+        "organ": "아이테르 (AITHER)"
+      },
+      {
+        "ix": 113138,
+        "title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113138",
+        "dday": "D-61",
+        "badge": "접수중",
+        "organ": "주식회사 맛쎈푸드"
+      },
+      {
+        "ix": 113134,
+        "title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113134",
+        "dday": "D-45",
+        "badge": "접수예정",
+        "organ": "세계책나라축제위원회(남이섬)"
+      },
+      {
+        "ix": 113131,
+        "title": "대전청소년수련마을 청소년운영위원회 19기 신규 위원 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113131",
+        "dday": "D-19",
+        "badge": "접수중",
+        "organ": "대전청소년수련마을"
+      },
+      {
+        "ix": 113130,
+        "title": "대전 청년 IxR LAB 참가팀 모집 (팀 활동비 60만 원)",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113130",
+        "dday": "D-9",
+        "badge": "접수중",
+        "organ": "대전과학산업진흥원, 대전청년내일재단, 한남대학교 캠퍼스혁신파크사업단"
+      },
+      {
+        "ix": 113128,
+        "title": "크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113128",
+        "dday": "D-47",
+        "badge": "접수중",
+        "organ": "(주)SBS A&T TEAM SeeU"
+      },
+      {
+        "ix": 113126,
+        "title": "제29회 국제앰네스티 언론상 공모",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113126",
+        "dday": "D-37",
+        "badge": "접수예정",
+        "organ": "국제앰네스티 한국지부"
+      },
+      {
+        "ix": 113125,
+        "title": "[국립경국대학교 글로컬대학추진단] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113125",
+        "dday": "D-2",
+        "badge": "마감임박",
+        "organ": "국립경국대학교"
+      },
+      {
+        "ix": 113109,
+        "title": "2027 코스노리 AI 영상 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113109",
+        "dday": "D-31",
+        "badge": "접수예정",
+        "organ": "㈜코스노리"
+      },
+      {
+        "ix": 113104,
+        "title": "제 7회 한국수어의 날 디자인 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113104",
+        "dday": "D-12",
+        "badge": "접수중",
+        "organ": "한국농아인협회"
+      },
+      {
+        "ix": 113103,
+        "title": "2026 AI X Solution 로컬창업 IR경진대회",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113103",
+        "dday": "D-6",
+        "badge": "마감임박",
+        "organ": "국립공주대학교 앵커사업단"
+      },
+      {
+        "ix": 113102,
+        "title": "대구국제개발협력센터 2026 개발협력 공모전 (대구에서 만나는 세계: 일상 속 SDGs 챌린지)",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113102",
+        "dday": "D-19",
+        "badge": "접수중",
+        "organ": "대구국제개발협력센터"
+      },
+      {
+        "ix": 113098,
+        "title": "주한이스라엘대사관 마스코트 캐릭터 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113098",
+        "dday": "D-17",
+        "badge": "접수중",
+        "organ": "주한이스라엘대사관"
+      },
+      {
+        "ix": 113097,
+        "title": "2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 작가 공모",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113097",
+        "dday": "D-10",
+        "badge": "접수중",
+        "organ": "한국화랑협회"
+      },
+      {
+        "ix": 113094,
+        "title": "제5회 나를 닮은 책 속의 얼굴 그림 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113094",
+        "dday": "D-80",
+        "badge": "접수예정",
+        "organ": "국립어린이청소년도서관"
+      },
+      {
+        "ix": 113093,
+        "title": "2027년 그리고 그림책 4기 작가 공모",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113093",
+        "dday": "D-24",
+        "badge": "접수중",
+        "organ": "국립어린이청소년도서관"
+      }
+    ],
+    "devpost": [
+      {
+        "id": 32495,
+        "title": "BeyondTomorrow Summit",
+        "url": "https://beyondtomorrow-summit.devpost.com/",
+        "period": "Dec 29, 2026 - Jan 03, 2027",
+        "prize": "$<span data-currency-value>1,750</span>",
+        "org": "beyond Tomorrow Summit",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
