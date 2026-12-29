@@ -1,0 +1,1897 @@
+{
+  "date": "2026-12-30",
+  "postings": [
+    {
+      "id": "jobkorea:50614554",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50614554",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "바이트랩 (바르너/오덴틱)",
+      "title": "[바르너/오덴틱] 그로스 마케터(경력)",
+      "positions": [
+        "marketing"
+      ],
+      "positions_raw": "그로스 마케터 — 퍼포먼스 마케팅·CRM 운영, 매체 캠페인 세팅·예산 최적화, 광고 소재 기획·A/B 테스트 · 정규직 · 경력 2~5년 · 서울 강남구 삼성동",
+      "assignment_type": "pre_assignment",
+      "process_raw": "서류전형 → 인터뷰(1차/2차) → 처우 협의 → 최종 합격 및 입사 · 포지션에 따라 가벼운 커피챗이나 사전 과제가 진행될 수 있습니다. (사전 안내 예정)",
+      "policy_raw": "과제 AI 규칙 언급 없음(우대 'AI로 반복 업무를 자동화하거나 업무 프로세스를 개선해 보신 분'은 직무 요건)",
+      "deadline": "2027-02-27",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50614554): '서류전형 인터뷰(1차/2차) 처우 협의 최종 합격 및 입사' · '포지션에 따라 가벼운 커피챗이나 사전 과제가 진행될 수 있습니다. (사전 안내 예정)' · '포지션 상세 정보 (정규직) · 고용 형태 : 정규직' · '관련 경력 2~5년이신 분' — m검색 '사전과제' 12/29 등록 D-59(마감 2027-02-27 예정, m GI_Read 셸 16줄)",
+          "field": "assignment"
+        }
+      ],
+      "note": "조건부 사전과제 문구('포지션에 따라 … 진행될 수 있습니다') + 정규직 → ROUTINE_PROMPT v1.9 §7 ① 채택. 그로스 마케터 = 마케팅 빌더 직군"
+    },
+    {
+      "id": "jobkorea:50610888",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610888",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "문피아",
+      "title": "[문피아] 웹툰 PD",
+      "positions": [
+        "planning",
+        "marketing"
+      ],
+      "positions_raw": "웹툰 PD — 원작 웹소설의 웹툰화 프로젝트 기획·제작 관리·유통, 2차 IP 사업 · 정규직(수습 3개월) · 경력 · 서울",
+      "assignment_type": "pre_assignment",
+      "process_raw": "서류전형 > 사전 과제 > 1차면접(기업문화적합도 검사) > 2차면접 > 최종합격 · 서류 전형 합격 후 사전과제가 진행됩니다.",
+      "policy_raw": "JD 본문 AI 0회 — 과제 AI 규칙 언급 없음",
+      "deadline": "2027-01-17",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50610888): '서류 전형 합격 후 사전과제가 진행됩니다.' · 'ㆍ서류전형 > 사전 과제 > 1차면접(기업문화적합도 검사) > 2차면접 > 최종합격' · '웹툰팀은 문피아가 매니지먼트 하는 원작 웹소설의 웹툰화 프로젝트 기획부터 제작 관리, 작품의 유통까지 모든 과정을 담당' + m GI_Read '~1/17(일) 마감' · '웹툰 PD 경력 정규직(수습 3개월)' — m검색 '사전과제' 12/29 등록 D-18",
+          "field": "assignment"
+        }
+      ],
+      "note": "사전 과제 전형 명시. 웹툰 PD = 콘텐츠 기획·제작 관리(프로덕트/콘텐츠 빌더 직군 — 유튜브 PD·숏폼 PD 선례)"
+    },
+    {
+      "id": "jobkorea:50610849",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610849",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "아정네트웍스 (아정당)",
+      "title": "[아정당] 자동화 개발자 (부산)",
+      "positions": [
+        "backend"
+      ],
+      "positions_raw": "자동화 개발자 — Playwright·n8n·Airflow 업무 자동화, Node.js/Python API 서버·데이터 전처리 스크립트 · 정규직(수습 3개월) · 경력 4년↑ · 부산",
+      "assignment_type": "assignment",
+      "process_raw": "채용 절차 : 서류전형 - 과제 전형 - 인터뷰 (1,2차) - 레퍼런스 체크 - 처우협의 - 최종합격",
+      "policy_raw": "JD 본문 AI 0회 — 과제 AI 규칙 언급 없음('업무 자동화 관련 포트폴리오·side project 경험'은 우대)",
+      "deadline": "2027-02-26",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50610849): '[제출서류 및 채용절차] · 채용 절차 : 서류전형 - 과제 전형 - 인터뷰 (1,2차) - 레퍼런스 체크 - 처우협의 - 최종합격' · '· Playwright, n8n, Airflow 등을 활용하여 반복적인 웹 기반 작업을 자동화합니다.' + m GI_Read '~2/26(금) 마감' · '시스템개발자 경력4년↑ 정규직(수습 3개월)' — m검색 '바이브코딩' 12/29 등록 D-58",
+          "field": "assignment"
+        }
+      ],
+      "note": "과제 전형 명시. 개발(업무 자동화) 빌더 직군"
+    },
+    {
+      "id": "jobkorea:50610560",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610560",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "엔씨소프트(NC)",
+      "title": "[NC][커머스플랫폼] 결제 서비스 개발 리더 모집",
+      "positions": [
+        "backend"
+      ],
+      "positions_raw": "결제 서비스 개발 리더 — PG 연동·결제 승인/취소/환불 시스템 설계·개발, 5인 이상 개발 조직 리딩 · 정규직 · 경력 10년↑ · 경기 성남 분당",
+      "assignment_type": "pre_assignment",
+      "process_raw": "전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다. (조건부) · 정규직 전형 불합격 시 계약직 전형 제안 가능",
+      "policy_raw": "조건부 사전과제의 AI 규칙 언급 없음 — 'AI 활용을 개발의 기본 방식으로 삼고, 사람은 설계·통제·검증에 집중'·'AI 도구를 팀 개발 프…'은 직무 요건",
+      "deadline": "2027-01-31",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50610560): '전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다.' · '정규직 전형에서 불합격하신 경우, 후보자 동의하에 계약직 전형을 제안드릴 수 있습니다.' + m GI_Read '~1/31(일) 마감' · '홈페이지 지원 경력10년↑ 정규직(수습 3개월) 지역 경기도 성남시 분당구' — m검색 '사전과제' 12/29 등록 D-32",
+          "field": "assignment"
+        }
+      ],
+      "note": "NC 조건부 사전과제 문구 + 정규직 → 채택(NC 정규직 선례 — SOOP 50549747·NC 빌드 관리 PM 50567306와 동일 기준). 결제 서비스 개발 리더 = 백엔드 빌더 직군"
+    },
+    {
+      "id": "jobkorea:50610029",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610029",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "엔씨소프트(NC)",
+      "title": "[NC][AION2] VFX 아티스트 모집",
+      "positions": [
+        "design"
+      ],
+      "positions_raw": "VFX 아티스트 (AION2) · 포트폴리오 필수 · 정규직 · 경력 2년↑ · 경기 성남 분당",
+      "assignment_type": "pre_assignment",
+      "process_raw": "전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다. (조건부)",
+      "policy_raw": "조건부 사전과제의 AI 규칙 언급 없음(JD AI 4회는 직무·우대 사항)",
+      "deadline": "2027-02-26",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50610029): '포트폴리오(필수)' · '전형절차는 변동될 수 있으며 전형별 결과에 따라 절차(코딩테스트, 사전과제, 평판조회, HR 인터뷰 등)가 추가될 수 있습니다.' · '정규직 전형에서 불합격하신 경우, 후보자 동의하에 계약직 전형을 제안드릴 수 있습니다.' + m GI_Read '~2/26(금) 마감' · '홈페이지 지원 경력2년↑ 정규직(수습 3개월)' — m검색 '사전과제' 12/29 등록 D-58",
+          "field": "assignment"
+        }
+      ],
+      "note": "NC 조건부 사전과제 + 정규직 → 채택. VFX 아티스트 = 디자인/아트 빌더 직군(AION2 배경 컨셉 아티스트 50523082 선례)"
+    },
+    {
+      "id": "jobkorea:50612699",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50612699",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "티피씨 (LIKEY)",
+      "title": "[티피씨/LIKEY] Product Manager (2년 이상) 채용",
+      "positions": [
+        "pm"
+      ],
+      "positions_raw": "Product Manager — 서비스 기획·Product Manager 2년 이상, Growth/Lean 스타트업 · 포트폴리오 제출 필수 · 정규직(수습 3개월) · 서울 강남구 대치동",
+      "assignment_type": "pre_assignment",
+      "process_raw": "서류전형 > 1차 경영진 면접 > 2차 실무진 면접 > 레퍼런스 체크 > 처우협의 > 최종합격 · 상황에 따라, 1차 경영진 면접 전후에 과제 전형이 추가될 수 있습니다. (조건부)",
+      "policy_raw": "조건부 과제 전형의 AI 규칙 언급 없음",
+      "deadline": "2027-01-29",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50612699): '* 포트폴리오 제출 필수' · 'ㆍ서류전형 > 1차 경영진 면접 > 2차 실무진 면접 > 레퍼런스 체크 > 처우협의 > 최종합격' · '* 상황에 따라, 1차 경영진 면접 전후에 과제 전형이 추가될 수 있습니다.' + www GI_Read 'Product Manager(2년이상) 경력2년↑ 정규직(수습 3개월)' · '마감일 2027.01.29(금) 채용 시 마감' · 채용 단계 '지원서 검토 · 1차 경영진 면접 · 2차 실무진 면접 · 레퍼런스 체크' — m검색 '사전과제' 12/29 등록 D-30",
+          "field": "assignment"
+        }
+      ],
+      "note": "조건부 과제 전형 문구 + 정규직 → v1.9 §7 ① 채택(채용 단계 요약표에는 과제가 없으나 JD 본문의 조건부 문구가 판정 근거). PM = 프로덕트 빌더 직군. 채용 시 마감 병기"
+    },
+    {
+      "id": "jobkorea:50610660",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50610660",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "코드비전㈜",
+      "title": "DATA Project Manager (데이터 프로젝트 매니저)",
+      "positions": [
+        "pm",
+        "data"
+      ],
+      "positions_raw": "DATA PM — AI 학습·평가용 데이터셋 정의·구축 지원, 라벨링·데이터 전후처리 지원 · 계약직 · 경력무관 · 서울 마포구 상암",
+      "assignment_type": "pre_assignment",
+      "process_raw": "서류전형 -> 사전과제 -> 포트폴리오 발표 및 인터뷰(면접) -> 최종합격",
+      "policy_raw": "과제 AI 규칙 언급 없음(JD AI 11회는 회사 소개·담당업무)",
+      "deadline": "2027-01-29",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50610660): '채용절차' · '서류전형 -> 사전과제 -> 포트폴리오 발표 및 인터뷰(면접) -> 최종합격' · '제출서류 (사전과제 합격자에 한하여 별도 안내)' · '포트폴리오(필수 제출, 미제출 시 면접 불가)' + m GI_Read '~1/29(금) 마감' · 'DATA Project Manager 경력무관 계약직 지역 서울 마포구' — m검색 '사전과제' 12/29 등록 D-30 · 구 gno 50607756(12-29 채택, 마감 ~1/28)은 m GI_Read 14KB 셸·www 17.7KB 무본문 = gno 소멸 → 재등록(동일 JD)",
+          "field": "assignment"
+        }
+      ],
+      "note": "12-29 채택분 50607756의 재등록(신규 gno) — JD 동일(사전과제·계약직). 매처가 구행을 그림자화하고 신규 gno가 대표행(12-02 관례). 마감 1/28 → 1/29"
+    },
+    {
+      "id": "jobkorea:50609502",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609502",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "차량 제어 Engineer",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "차량 제어 Engineer — 자율주행 차량 제어 알고리즘 · 정규직 · 연구/개발 경력 1년↑ · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609502): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 차량 제어 Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609500",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609500",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Auto Labeling Developer",
+      "positions": [
+        "ai",
+        "backend"
+      ],
+      "positions_raw": "Auto Labeling Developer — 오토라벨링 파이프라인 개발 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609500): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Auto Labeling Developer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609498",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609498",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Back-end Engineer",
+      "positions": [
+        "backend"
+      ],
+      "positions_raw": "Back-end Engineer — 실차 주행 데이터 플랫폼(저장소·메타데이터·서비스 계층) 설계·운영, Python/Go 4년↑ · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609498): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Back-end Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609494",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609494",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "MLOps Engineer",
+      "positions": [
+        "devops"
+      ],
+      "positions_raw": "MLOps Engineer — 데이터 후처리·오토라벨링·학습·평가·배포 자동화 파이프라인, ML 인프라 4년↑ · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609494): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 MLOps Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609489",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609489",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "LiDAR Algorithm Engineer",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "LiDAR Algorithm Engineer — LiDAR 알고리즘 개발 6년↑ 또는 동등 연구 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609489): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 LiDAR Algorithm Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609482",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609482",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Data Analyst",
+      "positions": [
+        "data"
+      ],
+      "positions_raw": "Data Analyst — 센서·HD Map·객체 인식 데이터 큐레이션·해석 설계, 분석 실무 3년↑ · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609482): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Data Analyst",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609478",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609478",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "E2E/VLA Engineer",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "E2E/VLA Engineer — E2E 자율주행·로봇 정책 학습 모델 연구·개발, 석사 이상 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609478): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 E2E/VLA Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609463",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609463",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Perception Engineer",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "Perception Engineer — Backbone 및 Scene Representation 연구, 석사 이상 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609463): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Perception Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609461",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609461",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Planning Engineer",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "Planning Engineer — 주행 데이터·실차 적용 플래닝 연구, 석사 이상 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609461): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Planning Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609458",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609458",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Data-Centric ML Engineer",
+      "positions": [
+        "ai",
+        "data"
+      ],
+      "positions_raw": "Data-Centric ML Engineer — 데이터 중심 ML 연구·실차 적용 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609458): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Data-Centric ML Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609454",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609454",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Evaluation&Simulation엔지니어",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "Evaluation&Simulation 엔지니어 — 평가·시뮬레이션, 실차 적용 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609454): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Evaluation&Simulation엔지니어",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609448",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609448",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Generative World Model 연구",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "Generative World Model 연구 — 주행 장면 video diffusion·world model 조건부 생성 연구 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609448): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Generative World Model 연구",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609443",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609443",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Research Scientist",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "Research Scientist — 비디오 diffusion prior 재구성·생성 하이브리드 파이프라인 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609443): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Research Scientist",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50609439",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609439",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "모티프드라이브",
+      "title": "Research Engineer",
+      "positions": [
+        "ai"
+      ],
+      "positions_raw": "Research Engineer — 자율주행 모델 연구 엔지니어 · 정규직 · 서울 강남구 삼성동(일부 포지션 데이터 취득 차량 현장 병행)",
+      "assignment_type": "assignment",
+      "process_raw": "[채용 전형] STEP 1. 서류 전형 → STEP 2. 기술 과제 및 실무진 1차 면접(기술 과제 수행 및 실무진 대면 면접 진행) → STEP 3. 임원진 2차 면접 → STEP 4. 처우 협의 및 최종 합격 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.)",
+      "policy_raw": "기술 과제의 AI 규칙 언급 없음(JD AI 1회는 포지션 미션의 AI 도구 언급)",
+      "deadline": "2027-01-28",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50609439): '[채용 전형] STEP 1. 서류 전형 · STEP 2. 기술 과제 및 실무진 1차 면접 · ㆍ기술 과제 수행 및 실무진 대면 면접 진행 · (필요한 경우 실무와 유사한 사전 과제를 요청드릴 수 있으며, 과제 범위와 기한은 사전에 공지드립니다.) · STEP 3. 임원진 2차 면접 · STEP 4. 처우 협의 및 최종 합격' · 'ㆍ고용 형태 : 정규직' — m검색 '사전과제' 12/29 등록 D-29(마감 2027-01-28 예정) · 포지션 Research Engineer",
+          "field": "assignment"
+        }
+      ],
+      "note": "기술 과제 전형 명시(STEP 2) + 사전 과제 병행 가능. 모티프드라이브 12/29 일괄 등록 14건 공통 템플릿(정규직·서울 강남구). 과제 AI 규칙 언급 없음"
+    },
+    {
+      "id": "jobkorea:50614461",
+      "source": "jobkorea-mobile",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50614461",
+      "status": "open",
+      "ai_policy": "unspecified",
+      "first_seen": "2026-12-30",
+      "company": "어댑트 (ADAPT)",
+      "title": "AX Strategist",
+      "positions": [
+        "planning"
+      ],
+      "positions_raw": "AX Strategist(전사전략본부) — 상품기획·콘텐츠 제작·SCM 등 핵심 업무의 AI 전환 과제 정의, 생성형 AI·AI 코딩 도구로 AI Agent·업무 자동화 솔루션 구현, 경영진 주간 보고 · 경력 4년↑",
+      "assignment_type": "pre_assignment",
+      "process_raw": "서류 전형 → 면접 전형(1~2차) → Reference Check → 처우 협의 → 최종 합격 · 1차 면접에 앞서 사전 과제 제출을 요청드리며, 제출하신 과제를 바탕으로 질의응답을 진행합니다.",
+      "policy_raw": "사전 과제의 AI 규칙 언급 없음('생성형 AI 및 AI 코딩 도구를 활용해 실제 업무에 필요한 결과물을 직접 만들어 본 경험'은 자격 요건)",
+      "deadline": "2027-01-28",
+      "review": "needs_review",
+      "evidence": [
+        {
+          "quote": "잡코리아 GI_Read_Comt_Ifrm 본문 실측(2026-12-30, gno 50614461): 'ㆍ서류 전형 → 면접 전형(1~2차) → Reference Check → 처우 협의 → 최종 합격' · '- 1차 면접에 앞서 사전 과제 제출을 요청드리며, 제출하신 과제를 바탕으로 질의응답을 진행합니다.' · 'ㆍ전사전략본부는 CSO와 함께 어댑트의 중장기 성장 전략을 설계하고' · 'ㆍ경영진(CEO, CMO, CSO)과 함께 AI 전환 과제 정의 및 우선순위 설정' · 'ㆍ생성형 AI 및 AI 코딩 도구를 활용한 AI Agent·업무 자동화 솔루션 구현' — m검색 '사전과제' 12/29 등록 D-29",
+          "field": "assignment"
+        }
+      ],
+      "note": "직군 판정 대기 — 사전 과제 명시. 빌더 근거: AI Agent·업무 자동화 솔루션 직접 구현 담당 / 코퍼레이트 근거: 전사전략본부 소속, AI 전환 과제 정의·우선순위·경영진 보고 중심(경영전략 계열). 형제 공고 AX Lead 50614460(리딩·방향 수립 중심, 경력 6~12년)은 같은 사전 과제 템플릿 — 미보류(오너 판단 시 함께 결정). 채택이면 confirmed + note, 미채택이면 행 제거 관례"
+    },
+    {
+      "id": "jobkorea:50558621",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "잡코리아 실측(2026-12-30): m GI_Read '기간 2026.12.17(목) ~ 2026.12.29(화) · 채용 시 마감' · '접수가 마감되었습니다.' + www GI_Read '마감되었습니다' 2회 + m검색 '사전과제' 비노출 — 마감일 12-29 경과 종결(채용 시 마감 병기였으나 재등록 없음)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "jobkorea:50275870",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "잡코리아 실측(2026-12-30): www GI_Read '마감되었습니다' 2회 + m GI_Read 15줄 셸(모집직무 소멸) + m검색 '바이브코딩' 비노출(전일 '상시채용' 배지 노출) — 마감 12-29 경과 종결. 12-29 '상시채용 전환 추정'은 오독: 당일 배지 노출 후 종결",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "jobkorea:50566887",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "잡코리아 실측(2026-12-30): www GI_Read '마감되었습니다' 2회 + m GI_Read '~2/15(월) 마감' 표기와 함께 '접수가 마감되었습니다.' + m검색 '사전과제' 비노출(전일 D-48 노출) — 표기 마감 2/15 이전 조기 종결(채용 시 마감)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "jobkorea:50603246",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "잡코리아 실측(2026-12-30): www GI_Read SSR postingEndAt 2026-12-29T16:17:19+09:00 · 채용상세 탭 소멸(기업정보만 24줄) · m GI_Read 16줄 셸 · m검색 '사전과제' 비노출 — 12-29 채택 당일 조기 마감(공고 '채용 시 마감'·'조기 마감 가능' 병기)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "jobkorea:50607756",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "잡코리아 실측(2026-12-30): m GI_Read 14KB 셸(본문 1줄 — gno 소멸 패턴) · www GI_Read 17.7KB 무본문(타이틀 없음) · m검색 '사전과제' 비노출 → 동일 JD가 신규 gno 50610660으로 재등록(D-30, 채택) — 재등록 구공고 종결(매처 그림자화 예정)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "krafton:8883198002",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "KRAFTON boards-api 실측(2026-12-30): 활성 공고 4건(12-29 33건, -29 연말 일괄 종결 2일차) 리스트 이탈 + 개별 /jobs/8883198002 HTTP 404 '{\"status\":404,\"error\":\"Job not found\"}' — '[AI Research Div.] AI Infra Engineer Lead (8년 이상)' 종결, 동일 직무 재게시(신규 id) 없음(first_published 최신 10-26)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "krafton:8682261002",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "KRAFTON boards-api 실측(2026-12-30): 활성 공고 4건(12-29 33건, -29 연말 일괄 종결 2일차) 리스트 이탈 + 개별 /jobs/8682261002 HTTP 404 '{\"status\":404,\"error\":\"Job not found\"}' — '[AI Research Div.] ML Infrastructure Engineer (5년 이하)' 종결, 동일 직무 재게시(신규 id) 없음(first_published 최신 10-26)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "krafton:8503503002",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "KRAFTON boards-api 실측(2026-12-30): 활성 공고 4건(12-29 33건, -29 연말 일괄 종결 2일차) 리스트 이탈 + 개별 /jobs/8503503002 HTTP 404 '{\"status\":404,\"error\":\"Job not found\"}' — '[Art Dept.] Technical Art (5년 이상 / 계약직)' 종결, 동일 직무 재게시(신규 id) 없음(first_published 최신 10-26)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "krafton:8958222002",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "KRAFTON boards-api 실측(2026-12-30): 활성 공고 4건(12-29 33건, -29 연말 일괄 종결 2일차) 리스트 이탈 + 개별 /jobs/8958222002 HTTP 404 '{\"status\":404,\"error\":\"Job not found\"}' — '[Global Creative Div.] Senior Art Director (7년 이상 / 계약직)' 종결, 동일 직무 재게시(신규 id) 없음(first_published 최신 10-26)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "krafton:8783587002",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "KRAFTON boards-api 실측(2026-12-30): 활성 공고 4건(12-29 33건, -29 연말 일괄 종결 2일차) 리스트 이탈 + 개별 /jobs/8783587002 HTTP 404 '{\"status\":404,\"error\":\"Job not found\"}' — '[Global Publishing Div. 1] Franchise PM (5년 이상)' 종결, 동일 직무 재게시(신규 id) 없음(first_published 최신 10-26)",
+          "field": "status"
+        }
+      ]
+    },
+    {
+      "id": "krafton:8783635002",
+      "status": "closed",
+      "evidence": [
+        {
+          "quote": "KRAFTON boards-api 실측(2026-12-30): 활성 공고 4건(12-29 33건, -29 연말 일괄 종결 2일차) 리스트 이탈 + 개별 /jobs/8783635002 HTTP 404 '{\"status\":404,\"error\":\"Job not found\"}' — '[Studio Support Div.] Head of Visual Production Support Dept. (15년 이상)' 종결, 동일 직무 재게시(신규 id) 없음(first_published 최신 10-26)",
+          "field": "status"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ko-0064",
+      "type": "hackathon",
+      "title": "제1회 AI 트레이딩 에이전트 해커톤 (키움증권)",
+      "host": "키움증권",
+      "ai_usage": "required",
+      "format": "online",
+      "team": "국내 대학(원) 재·휴학생 · 전공·코딩 경험 무관 · 개인 또는 최대 3인 팀",
+      "prize": "1등 500만 원 · 2등 300만 원 · 3등 200만 원 · 우수자 키움증권 체험형 인턴 기회 · 팀별 LLM 크레딧·스타터킷 제공",
+      "hiring_link": true,
+      "apply_deadline": "2027-01-22",
+      "submit_deadline": "2027-02-14",
+      "result_date": "2027-02-26",
+      "status": "open",
+      "url": "https://www.thinkyou.co.kr/contest/68753",
+      "source": "thinkyou",
+      "review": "auto",
+      "evidence": [
+        "씽유 상세 브라우저 실측(2026-12-30, 68753): '접수기간 2026.12.17(목) ~ 2027.1.22(금)' · '공모주제 — 스스로 투자하는 AI Agent 개발' · '참여자격 — 국내 대학(원) 재·휴학생 · 전공 및 코딩 경험 무관 · 개인 또는 최대 3인 팀' · '기간 및 일정 — 본선 해커톤: 2027. 2. 13.(토) ~ 2. 14.(일), 24시간 진행 · 시상식: 2027. 2. 26.(금) · 본선 진출자 별도 안내 예정' · '시상내역 — 1등: 500만원 · 2등: 300만원 · 3등: 200만원 · 우수자 대상 키움증권 체험형 인턴 기회 제공' · '참가혜택 — 기본 교육 및 스타터킷 제공 · 팀별 LLM 크레딧 무료 제공' · '접수방법 — 모집 홈페이지에서 참가 신청 후 제안서 제출(코드 제출 불필요)' · '※ 대회의 모든 매매는 모의투자 환경에서 이루어지며'",
+        "씽유 리스트 'new' 뱃지(12-30 03:xx, 68753 접수중 D-23 · 응모분야 과학/공학) — 공고 게시일 12-17이나 new 뱃지로 신규 판별, 위비티·데이터 미등재 확인. 본선 장소(온라인/오프라인) 미표기"
+      ],
+      "note": "씽유 new 뱃지 발견(12-30) — 키움증권 AI 트레이딩 에이전트 해커톤: AI Agent 개발이 과제 그 자체(ai_usage required), 대학(원)생 한정이지만 전공 무관(청소년 한정과 구분되는 대학생 한정 채택 관례). 신청 후 제안서 제출 → 본선 24시간 해커톤. 체험형 인턴 기회로 hiring_link. 포맷은 본선 장소 미표기라 online(추정) — 다음 런 공식 홈페이지 확인"
+    },
+    {
+      "id": "ko-0065",
+      "type": "conference",
+      "title": "CCF 7th 창의융합포럼 — What Remains: AI 시대, 삶의 본질을 디자인하다",
+      "host": "경남정보대학교 산학협력단",
+      "ai_usage": "required",
+      "format": "hybrid",
+      "team": "누구나 · 현장 선착순 200명(부산 센텀캠퍼스 컨벤션홀) / 온라인 생중계 · 참가비 미기재",
+      "prize": null,
+      "hiring_link": false,
+      "apply_deadline": "2027-01-16",
+      "submit_deadline": "2027-01-16",
+      "result_date": null,
+      "status": "upcoming",
+      "url": "https://www.thinkyou.co.kr/contest/68760",
+      "source": "thinkyou",
+      "review": "auto",
+      "evidence": [
+        "씽유 상세 브라우저 실측(2026-12-30, 68760): '접수기간 2026-12-29 ~ 2027-01-16' · '올해로 7회째를 맞이하는 CCF 7th 창의융합포럼이 ‘What Remains — AI 시대, 삶의 본질을 디자인하다’라는 주제로 2027년 1월 16일(토) 부산에서 열립니다.' · '① AI 시대에 내 산업에서 무엇이 바뀌었는가 ② 그럼에도 변하지 않는 가치는 무엇인가' · 연사 로우로우·삼양식품·샐러드보울 스튜디오·마음스튜디오·앳홈 · '일시 | 2027. 1. 16.(토) 13:00–16:55 · 장소 | 경남정보대학교 센텀캠퍼스 컨벤션홀 · 참석 | 현장(선착순 200명) / 온라인 생중계 · 신청 | ccf.kit.ac.kr'"
+      ],
+      "note": "씽유 new 뱃지 발견 — AI 시대 디자인 강연 포럼(5연사+대담). AI 세미나·컨퍼런스 채택 선례(아키스케치 AI 시대 세미나·관광업 AX 세미나). 현장+온라인 생중계(hybrid), 참가비 미기재. 종결은 개최일 경과 후"
+    },
+    {
+      "id": "wevity:113146-nusumonster-leak-story-video-contest",
+      "type": "contest",
+      "title": "누수몬스터 누수 이야기 공모전",
+      "host": "누수몬스터",
+      "ai_usage": "allowed",
+      "format": "online",
+      "team": "누구나 참여 · 개인 · 유튜브 쇼츠/인스타 릴스/틱톡 업로드 + 네이버 카페 댓글 인증 필수",
+      "prize": "대상 1명 30만 원 · 우수상 2명 각 10만 원 · 추첨 100명 각 5,000원 모바일 상품권(총 100만 원)",
+      "hiring_link": false,
+      "apply_deadline": "2027-01-12",
+      "submit_deadline": "2027-01-12",
+      "result_date": null,
+      "status": "open",
+      "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113146",
+      "source": "wevity",
+      "review": "auto",
+      "evidence": [
+        "위비티 상세 curl 실측(2026-12-30, ix 113146, 47.3KB): '30초 안팎 세로 영상, AI로 만들어도 됩니다. 단, 반드시 누수몬스터 특허출원 형광시약을 사용해서 누수를 해결한 이야기로 구성해 주세요.' · '참가 방법' · '유튜브 쇼츠·인스타그램 릴스·틱톡 중 한 곳에 영상을 올리고 #누수몬스터공모전 해시태그를 넣은 뒤, 응모 폼을 제출해 주세요.' · '대상 1명 30만 원, 우수상 2명 각 10만 원, 추첨 100명 각 5,000원 모바일 상품권. 총 100만 원입니다.' · '접수 마감 2027년 1월 12일, 발표와 추첨은 현장쇼 방송에서 공개로 합니다.' · 접수기간 '2026-12-29 ~ 2027-01-12 D-14' · 응모대상 '누구나 참여'",
+        "씽유 68763 동일 행사(new 뱃지, 접수중 D-13) — 위비티 행으로 단일 등재"
+      ],
+      "note": "위비티 gp1 신규 ix(113146)·씽유 new 동시 발견 — AI 제작 허용 숏폼 영상 공모(ai_usage allowed, 워홀메이트 홍보영상 선례). 발표일 미명시(현장쇼 방송 공개) → result_date null"
+    },
+    {
+      "id": "global-0141",
+      "type": "hackathon",
+      "title": "BeyondTomorrow Summit — Chapter 02 (Innovate Beyond Boundaries)",
+      "host": "beyond Tomorrow Summit",
+      "ai_usage": "allowed",
+      "format": "online",
+      "team": "개인 또는 팀(국가 다중 협업 가능) · 학생·직장인·연구자·개발자·창업자·독립 혁신가 · All countries/territories, excluding standard exceptions",
+      "prize": "총 1,750달러(1위 1,000 · 2위 500 · 3위 250 달러 현금)",
+      "hiring_link": false,
+      "apply_deadline": "2027-01-03",
+      "submit_deadline": "2027-01-03",
+      "result_date": null,
+      "status": "open",
+      "url": "https://beyondtomorrow-summit.devpost.com/",
+      "source": "devpost",
+      "review": "auto",
+      "evidence": [
+        "Devpost API 실측(2026-12-30 03:0x KST): open 리스트 신규 32495 'BeyondTomorrow Summit · Dec 29, 2026 - Jan 03, 2027 · 5 days left · Online · inv 0 · reg 2' + 상세 브라우저(2026-12-30 03:3x): 'Join hackathon' · 'Who can participate — All countries/territories, excluding standard exceptions' · 'Deadline 2027년 1월 4일 @ 7:00am GMT+9' · '$1,750 in cash' · 'Open to students, working professionals, researchers, academicians, developers, entrepreneurs, and independent innovators.' · 'The event will be conducted online and welcomes participants from across the world.' · 'Artificial Intelligence: AI models, LLMs, intelligent applications, and machine learning solutions.'(9트랙 중 AI 트랙) · 'This is an open innovation challenge. Participants are expected to identify and define their own problem statements within one of the nine tracks.' · 'Shortlisted teams will present their projects live through online meetings.'"
+      ],
+      "note": "devpost open 신규(id > 직전 최대 32486·Online·invite 아님) — 개방형 온라인 혁신 해커톤, 9트랙 중 AI 트랙 → ai_usage allowed(GIL 시리즈 선례: 트랙 AI 언급). 참가자 3명 소규모·현금 소액 상금. 결과일 미명시(온라인 발표 평가)"
+    },
+    {
+      "id": "global-0097",
+      "status": "closed",
+      "evidence": [
+        "Devpost 실측(2026-12-30 03:3x KST): open 리스트(35건) 이탈 · 상세 브라우저 'This hackathon has ended' · 'Winners announced soon' — 결과일 미명시로 closed(GIL 소규모 대회 선례). ended API p1-3 미편입(등록자 수순)"
+      ]
+    },
+    {
+      "id": "global-0048",
+      "status": "closed",
+      "evidence": [
+        "Devpost API 실측(2026-12-30 03:0x KST): open 리스트 이탈 + ended API p3 'Silicon Valley Buildathon · Nov 08 - Dec 28, 2026 · Ended'(reg 878) — 12-28 재개분 마감 종결(재개·연장 패턴: closed 행도 open 리스트 대조 유지)"
+      ]
+    },
+    {
+      "id": "global-0085",
+      "status": "closed",
+      "evidence": [
+        "Devpost API 실측(2026-12-30 03:0x KST): open 리스트 이탈 + ended API p1 'ConstructEd 2026 · Dec 08 - 29, 2026 · Ended'(reg 1,042) — 마감 12-29 경과 종결"
+      ]
+    },
+    {
+      "id": "wevity:112682-kvic-startup-wings-ai-video",
+      "status": "closed",
+      "evidence": [
+        "위비티 상세 curl 실측(2026-12-30, ix 112682, 48.6KB): 위비티 파서 period_raw 2026-12-02 ~ 2026-12-29 D+0 · gp25 리스트 배지 마감 D+0 · 본문 '접수기간: 2026. 12. 2.(수) ~ 2026. 12. 29(화)' · '총 상금 500만원(2개 부문 총 10편, 온누리상품권 지급)' — 당첨자 발표 일정 문구 없음 → 결과 대기 없는 마감으로 closed"
+      ]
+    },
+    {
+      "id": "global-0132",
+      "submit_deadline": "2027-01-01",
+      "evidence": [
+        "DoraHacks 상세 브라우저 실측(2026-12-30 03:4x KST): '2 days left for submission' · 타임라인 (UTC+9) Submission 2026/12/15 01:00 · Deadline 2026/12/30 05:00 → 'Extended' · 2027/01/02 02:00 · 본문 'Submissions Open: December 14, 2026 · Submission Deadline: January 1, 2027' · 'Blockchain · AI Agents' · 10위까지 XLM 지급(1위 3,000달러·총 1만 달러) — 제출 마감 연장(12-29 → 2027-01-01, 사이트 표기 KST 01-02 02:00), open 유지"
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "id": "wevity:111800-ai-play-content",
+      "via": "list-sweep",
+      "note": "위비티 p17 스윕 배지 '마감임박' D-2 생존"
+    },
+    {
+      "id": "wevity:111713-korea-culture-ai-video-12th",
+      "via": "list-sweep",
+      "note": "위비티 p17 스윕 배지 '마감임박' D-8 생존"
+    },
+    {
+      "id": "wevity:111912-cj-hetbahn-ai",
+      "via": "list-sweep",
+      "note": "위비티 p51 스윕 배지 '마감' D+46 마감 경과"
+    },
+    {
+      "id": "wevity:112065-sourcinginmarket-ai-ad",
+      "via": "list-sweep",
+      "note": "위비티 p45 스윕 배지 '마감' D+51 마감 경과"
+    },
+    {
+      "id": "wevity:112295-busan-future-job-ai-video",
+      "via": "list-sweep",
+      "note": "위비티 p37 스윕 배지 '마감' D+6 마감 경과"
+    },
+    {
+      "id": "wevity:112319-scene-ai-shortdrama",
+      "via": "list-sweep",
+      "note": "위비티 p17 스윕 배지 '마감임박' D-2 생존"
+    },
+    {
+      "id": "wevity:112508-siadaff-ai-ad-film",
+      "via": "list-sweep",
+      "note": "위비티 p16 스윕 배지 '접수중' D-9 생존"
+    },
+    {
+      "id": "wevity:112589-newtake-ai-video",
+      "via": "list-sweep",
+      "note": "위비티 p1 스윕 배지 '마감임박' D-7 생존"
+    },
+    {
+      "id": "wevity:112736-zenprep-ai-marketing",
+      "via": "list-sweep",
+      "note": "위비티 p13 스윕 배지 '마감임박' D-4 생존"
+    },
+    {
+      "id": "wevity:112696-cube-ai-drug-design",
+      "via": "list-sweep",
+      "note": "위비티 p14 스윕 배지 '마감임박' D-2 생존"
+    },
+    {
+      "id": "wevity:112742-sme-shortform-video",
+      "via": "list-sweep",
+      "note": "위비티 p23 스윕 배지 '마감' D+5 마감 경과"
+    },
+    {
+      "id": "wevity:112766-communityversity-ai-contest",
+      "via": "list-sweep",
+      "note": "위비티 p23 스윕 배지 '마감' D+7 마감 경과"
+    },
+    {
+      "id": "wevity:112755-flower-delivery-ai-cm-contest",
+      "via": "list-sweep",
+      "note": "위비티 p13 스윕 배지 '접수중' D-12 생존"
+    },
+    {
+      "id": "wevity:112785-bomnalen-ai-taste-contest",
+      "via": "list-sweep",
+      "note": "위비티 p12 스윕 배지 '마감임박' D-2 생존"
+    },
+    {
+      "id": "wevity:112723-adobaro-ai-shortform-contest",
+      "via": "list-sweep",
+      "note": "위비티 p13 스윕 배지 '접수중' D-12 생존"
+    },
+    {
+      "id": "wevity:112771-jardin-matcha-shortform-contest",
+      "via": "list-sweep",
+      "note": "위비티 p22 스윕 배지 '마감' D+2 마감 경과 — judging, 결과 발표 12-31(내일 실측)"
+    },
+    {
+      "id": "wevity:112805-cheonan-ai-basic-society-idea",
+      "via": "list-sweep",
+      "note": "위비티 p12 스윕 배지 '마감임박' D-4 생존"
+    },
+    {
+      "id": "wevity:112817-aidea-awards",
+      "via": "list-sweep",
+      "note": "위비티 p12 스윕 배지 '마감임박' D-2 생존"
+    },
+    {
+      "id": "wevity:112853-musinsa-studio-ai-film",
+      "via": "list-sweep",
+      "note": "위비티 p11 스윕 배지 '접수중' D-17 생존"
+    },
+    {
+      "id": "wevity:112816-jindo-miracle-sea-road-ai-song-video",
+      "via": "list-sweep",
+      "note": "위비티 p12 스윕 배지 '접수중' D-61 생존"
+    },
+    {
+      "id": "wevity:112867-woholmate-promo-video",
+      "via": "list-sweep",
+      "note": "위비티 p11 스윕 배지 '마감임박' D-2 생존"
+    },
+    {
+      "id": "wevity:112945-dobogo-ai-series-awards-2027",
+      "via": "list-sweep",
+      "note": "위비티 p10 스윕 배지 '마감임박' D-1 생존 — 마감 12-30 당일 D-0 생존, 발표 2027-03-05 → 내일 judging 전환"
+    },
+    {
+      "id": "wevity:112881-aimmovie-ai-film-2026",
+      "via": "list-sweep",
+      "note": "위비티 p11 스윕 배지 '접수중' D-12 생존"
+    },
+    {
+      "id": "wevity:112974-genrank-com-dev-video-contest-2027",
+      "via": "list-sweep",
+      "note": "위비티 p9 스윕 배지 '접수중' D-13 생존"
+    },
+    {
+      "id": "wevity:112961-deepx-npu-physical-ai-challenge-2027",
+      "via": "list-sweep",
+      "note": "위비티 p9 스윕 배지 '접수중' D-10 생존"
+    },
+    {
+      "id": "wevity:112907-ycu-shortform-contest",
+      "via": "list-sweep",
+      "note": "위비티 p21 스윕 배지 '마감' D+4 마감 경과"
+    },
+    {
+      "id": "wevity:112993-vivid-replay-2-5-ai-video-contest",
+      "via": "list-sweep",
+      "note": "위비티 p8 스윕 배지 '접수중' D-13 생존"
+    },
+    {
+      "id": "wevity:112978-namisum-ai-video-ad-shortform-winter",
+      "via": "list-sweep",
+      "note": "위비티 p9 스윕 배지 '접수중' D-33 생존"
+    },
+    {
+      "id": "wevity:112947-com2us-global-game-dev-contest-3rd",
+      "via": "list-sweep",
+      "note": "위비티 p10 스윕 배지 '접수중' D-58 생존"
+    },
+    {
+      "id": "wevity:113011-daesung-ai-video-ad-contest",
+      "via": "list-sweep",
+      "note": "위비티 p1 스윕 배지 '접수중' D-19 생존"
+    },
+    {
+      "id": "wevity:113064-ttobongee-ai-goods-instagram-contest",
+      "via": "list-sweep",
+      "note": "위비티 p20 스윕 배지 '마감' D+2 마감 경과 — 상세 재실측: '수상자 발표: 2026년 12월 28일(월)' 경과 2일, 본문에 수상자 공지 없음 → judging 유지(결과 게시 시 closed)"
+    },
+    {
+      "id": "wevity:113030-kstory-ai-storybook-contest",
+      "via": "list-sweep",
+      "note": "위비티 p7 스윕 배지 '마감임박' D-2 생존"
+    },
+    {
+      "id": "wevity:113091-gamsasound-ai-song-contest",
+      "via": "list-sweep",
+      "note": "위비티 p4 스윕 배지 '접수중' D-26 생존"
+    },
+    {
+      "id": "wevity:113085-ubuntu-house-ai-video-contest",
+      "via": "list-sweep",
+      "note": "위비티 p4 스윕 배지 '접수중' D-71 생존"
+    },
+    {
+      "id": "wevity:113042-kifa-architecture-ai-student-contest",
+      "via": "list-sweep",
+      "note": "위비티 p6 스윕 배지 '마감임박' D-2 생존"
+    },
+    {
+      "id": "wevity:113113-smartplay-roblox-winter-jam",
+      "via": "list-sweep",
+      "note": "위비티 p3 스윕 배지 '마감임박' D-2 생존 — 신청 마감 12-31 D-1 생존(제출 1/16·결과 1/27)"
+    },
+    {
+      "id": "global-0013",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 25 - Feb 11, 2027"
+    },
+    {
+      "id": "global-0046",
+      "via": "api",
+      "note": "devpost open API '13 days left' · Nov 11, 2026 - Jan 11, 2027"
+    },
+    {
+      "id": "global-0052",
+      "via": "api",
+      "note": "devpost open API '14 days left' · Nov 17, 2026 - Jan 12, 2027"
+    },
+    {
+      "id": "global-0053",
+      "via": "api",
+      "note": "devpost open API '4 days left' · Aug 23, 2026 - Jan 02, 2027 — 01-02 마감 D-2"
+    },
+    {
+      "id": "global-0054",
+      "via": "api",
+      "note": "devpost open API '6 months left' · Nov 04, 2026 - Jun 26, 2027"
+    },
+    {
+      "id": "global-0065",
+      "via": "api",
+      "note": "devpost open API '2 days left' · Dec 01 - 31, 2026 — 12-31 마감 D-1"
+    },
+    {
+      "id": "global-0066",
+      "via": "api",
+      "note": "devpost open API '27 days left' · Dec 01, 2026 - Jan 25, 2027"
+    },
+    {
+      "id": "global-0067",
+      "via": "api",
+      "note": "devpost open API 'about 4 hours left' · Dec 02 - 29, 2026 — 마감일 12-29 유지(15차 연장 없음), 사이트 잔여 수 시간 → 내일 이탈 실측"
+    },
+    {
+      "id": "global-0068",
+      "via": "api",
+      "note": "devpost open API 'about 2 months left' · Dec 04, 2026 - Feb 12, 2027"
+    },
+    {
+      "id": "global-0078",
+      "via": "api",
+      "note": "devpost open API 'about 14 hours left' · Dec 05 - 30, 2026 — 12-30 마감 D-0 생존, 내일 이탈 실측"
+    },
+    {
+      "id": "global-0083",
+      "via": "api",
+      "note": "devpost open API 'about 1 month left' · Nov 18, 2026 - Feb 01, 2027"
+    },
+    {
+      "id": "global-0084",
+      "via": "api",
+      "note": "devpost open API '23 days left' · Dec 08, 2026 - Jan 21, 2027"
+    },
+    {
+      "id": "global-0091",
+      "via": "api",
+      "note": "devpost open API '12 days left' · Dec 10, 2026 - Jan 10, 2027"
+    },
+    {
+      "id": "global-0100",
+      "via": "api",
+      "note": "devpost open API '2 days left' · Dec 01 - 31, 2026 — 12-31 마감 D-1"
+    },
+    {
+      "id": "global-0105",
+      "via": "api",
+      "note": "devpost open API '19 days left' · Dec 14, 2026 - Jan 17, 2027"
+    },
+    {
+      "id": "global-0106",
+      "via": "api",
+      "note": "devpost open API '20 days left' · Dec 19, 2026 - Jan 18, 2027"
+    },
+    {
+      "id": "global-0107",
+      "via": "api",
+      "note": "devpost open API '7 days left' · Dec 19, 2026 - Jan 06, 2027"
+    },
+    {
+      "id": "global-0109",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 01 - Mar 31, 2027"
+    },
+    {
+      "id": "global-0110",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 20 - 23, 2027"
+    },
+    {
+      "id": "global-0111",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Feb 02 - 04, 2027"
+    },
+    {
+      "id": "global-0112",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Feb 05 - 12, 2027"
+    },
+    {
+      "id": "global-0113",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 25 - Feb 01, 2027"
+    },
+    {
+      "id": "global-0114",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 27 - Feb 24, 2027"
+    },
+    {
+      "id": "global-0115",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 26 - Mar 26, 2027"
+    },
+    {
+      "id": "global-0116",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Feb 14 - 21, 2027"
+    },
+    {
+      "id": "global-0117",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Mar 01 - 15, 2027"
+    },
+    {
+      "id": "global-0118",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · May 31 - Jun 17, 2027"
+    },
+    {
+      "id": "global-0119",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 15 - 22, 2027"
+    },
+    {
+      "id": "global-0121",
+      "via": "api",
+      "note": "devpost open API '15 days left' · Dec 25, 2026 - Jan 14, 2027"
+    },
+    {
+      "id": "global-0122",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Apr 24 - 30, 2027"
+    },
+    {
+      "id": "global-0123",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Apr 09 - 11, 2027"
+    },
+    {
+      "id": "global-0124",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Feb 28 - Mar 02, 2027"
+    },
+    {
+      "id": "global-0126",
+      "via": "api",
+      "note": "devpost open API '2 days left' · Nov 29 - Dec 31, 2026 — 12-31 마감 D-1"
+    },
+    {
+      "id": "global-0128",
+      "via": "api",
+      "note": "devpost open API '2 months left' · Dec 18, 2026 - Mar 11, 2027"
+    },
+    {
+      "id": "global-0130",
+      "via": "api",
+      "note": "devpost open API '7 days left' · Dec 20, 2026 - Jan 05, 2027"
+    },
+    {
+      "id": "global-0131",
+      "via": "api",
+      "note": "devpost open API '14 days left' · Dec 23, 2026 - Jan 12, 2027"
+    },
+    {
+      "id": "global-0133",
+      "via": "api",
+      "note": "devpost open API '27 days left' · Dec 22, 2026 - Jan 25, 2027"
+    },
+    {
+      "id": "global-0134",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Apr 09 - 10, 2027"
+    },
+    {
+      "id": "global-0135",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 15 - 19, 2027"
+    },
+    {
+      "id": "global-0137",
+      "via": "api",
+      "note": "devpost open API '5 days left' · Dec 27, 2026 - Jan 03, 2027"
+    },
+    {
+      "id": "global-0138",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Jan 29 - Feb 04, 2027"
+    },
+    {
+      "id": "global-0139",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Mar 13 - 15, 2027"
+    },
+    {
+      "id": "global-0140",
+      "via": "api",
+      "note": "devpost upcoming API 'Upcoming' · Feb 07 - 27, 2027 — upcoming(2027-02-07 개시·02-06 문제 공개)"
+    },
+    {
+      "id": "global-0132",
+      "via": "detail",
+      "note": "DoraHacks 상세 브라우저 실측(2026-12-30 03:4x KST): '2 days left for submission' · Deadline 2026/12/30 05:00 → Extended 2027/01/02 02:00 (UTC+9) — 제출 마감 연장(→ 2027-01-01), open 유지"
+    },
+    {
+      "id": "global-0094",
+      "via": "list-sweep",
+      "note": "DrivenData competitions 리스트 실측(2026-12-30, 62건): 'Data to Discovery: Advancing Space Crops & Astronaut Health' status active — open 생존"
+    },
+    {
+      "id": "global-0012",
+      "via": "detail",
+      "note": "Google Cloud Agents for Impact 페이지 실측(2026-12-30, 598KB): Phase I Live Hackathons [October-December 2026] · Phase II Digital AI Arena [January 2027] · Phase III Digital Hackathon [January-March 2027] — 진행 중(open 유지, overdue weekly 8일째 재방문)"
+    },
+    {
+      "id": "ko-0062",
+      "via": "detail",
+      "note": "meetup SSR 실측(2026-12-30, events/317922387): '\"status\":\"ACTIVE\"' · dateTime 2027-01-12T19:00:00+09:00 — 개최 전 upcoming 생존(overdue daily 3일째 재방문)"
+    },
+    {
+      "id": "ko-0051",
+      "via": "detail",
+      "note": "씽유 상세 브라우저 실측(2026-12-30, 68441): '참가 접수 : 2026. 12. 14.(월) ~ 12. 20.(일) · 당첨자 발표 : 2027. 01. 04.(월)' — 결과 미게시, judging 유지(overdue archive_candidate 8일째 재방문)"
+    },
+    {
+      "id": "ko-0002",
+      "via": "detail",
+      "note": "archive_candidate 16일째 — Google Form 종결 신호 없음, judging 유지(R2 후보 ⑤ overdue 노이즈)"
+    },
+    {
+      "id": "kaggle:generalist-gaming-agent",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:physical-engineerings-last-exam",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:nfl-big-data-bowl-2027",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:the-pokemon-company-ptcg-ai-battle-challenge-playground",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:name-that-llm",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:google-verifiable-quantum-circuit-compilation",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:santa-2026",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:squares-in-squares",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:playground-series-s6e12",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:5-day-ai-evaluation-intensive-course-with-google",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:petfinder-ai-fur-good",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "kaggle:novartis-breastcancer",
+      "via": "api",
+      "note": "kaggle API 리스트 생존(23건 중 비 Getting Started 12건 전부 추적)"
+    },
+    {
+      "id": "ko-0001",
+      "via": "api",
+      "note": "daker public-list published 생존(25건)"
+    },
+    {
+      "id": "ko-0049",
+      "via": "api",
+      "note": "daker public-list published 생존(25건)"
+    },
+    {
+      "id": "jobkorea:50292966",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 상시채용"
+    },
+    {
+      "id": "jobkorea:50292919",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 상시채용"
+    },
+    {
+      "id": "jobkorea:50292866",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 상시채용"
+    },
+    {
+      "id": "jobkorea:50293072",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 상시채용"
+    },
+    {
+      "id": "jobkorea:50399595",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '바이브코딩' 노출 D-19"
+    },
+    {
+      "id": "jobkorea:50411795",
+      "via": "detail",
+      "note": "한프카 플랫폼 개발자 — m검색 비노출(마감 12-06), 원티드 그림자행 wd390319 job.status active 대표행 유지 관례"
+    },
+    {
+      "id": "jobkorea:50442219",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-27"
+    },
+    {
+      "id": "jobkorea:50394136",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-19"
+    },
+    {
+      "id": "jobkorea:50441614",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '바이브코딩' 노출 D-27"
+    },
+    {
+      "id": "jobkorea:50457086",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-30"
+    },
+    {
+      "id": "jobkorea:50458008",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-1 — 12-31 마감 D-1"
+    },
+    {
+      "id": "jobkorea:50459972",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-1 — 12-31 마감 D-1"
+    },
+    {
+      "id": "jobkorea:50474508",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-3"
+    },
+    {
+      "id": "jobkorea:50456658",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-8"
+    },
+    {
+      "id": "jobkorea:50456644",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-8"
+    },
+    {
+      "id": "jobkorea:50460429",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '바이브코딩' 노출 D-4"
+    },
+    {
+      "id": "jobkorea:50484545",
+      "via": "detail",
+      "note": "m GI_Read 실측(2026-12-30): '~1/4(월) 마감 (채용 시 마감)' · '기간 2026.12.04(금) ~ 2027.01.04(월) · 채용 시 마감' — 젝토 AI 에이전트 서비스 기획 PM 생존(m검색 비노출은 종결 근거 아님, D-4)"
+    },
+    {
+      "id": "jobkorea:50507615",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-38"
+    },
+    {
+      "id": "jobkorea:50509500",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-38"
+    },
+    {
+      "id": "jobkorea:50520220",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-40"
+    },
+    {
+      "id": "jobkorea:50523082",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-32"
+    },
+    {
+      "id": "jobkorea:50538740",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-44"
+    },
+    {
+      "id": "jobkorea:50545672",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-45"
+    },
+    {
+      "id": "jobkorea:50545994",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-45"
+    },
+    {
+      "id": "jobkorea:50540677",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-30"
+    },
+    {
+      "id": "jobkorea:50549747",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-4"
+    },
+    {
+      "id": "jobkorea:50552783",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '바이브코딩' 노출 D-45"
+    },
+    {
+      "id": "jobkorea:50567306",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-18"
+    },
+    {
+      "id": "jobkorea:50567384",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-18"
+    },
+    {
+      "id": "jobkorea:50561895",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-47"
+    },
+    {
+      "id": "jobkorea:50565494",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-47"
+    },
+    {
+      "id": "jobkorea:50577544",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-50"
+    },
+    {
+      "id": "jobkorea:50577404",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-1 — 12-31 마감 D-1"
+    },
+    {
+      "id": "jobkorea:50571474",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-22"
+    },
+    {
+      "id": "jobkorea:50587455",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-11"
+    },
+    {
+      "id": "jobkorea:50599720",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-9"
+    },
+    {
+      "id": "jobkorea:50607954",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-29"
+    },
+    {
+      "id": "jobkorea:50607946",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-57"
+    },
+    {
+      "id": "jobkorea:50606117",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-29"
+    },
+    {
+      "id": "jobkorea:50608142",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-32"
+    },
+    {
+      "id": "jobkorea:50605925",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-58"
+    },
+    {
+      "id": "jobkorea:50604651",
+      "via": "detail",
+      "note": "m GI_Read 실측(2026-12-30): '~1/28(목) 마감 (채용 시 마감)' · '숏폼 콘텐츠 PD 경력무관 정규직(수습 3개월)·계약직' · '사전과제 및 실무 면접' — m검색 비노출이지만 생존(비노출은 종결 근거 아님)"
+    },
+    {
+      "id": "jobkorea:50602350",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-23"
+    },
+    {
+      "id": "jobkorea:50603287",
+      "via": "search-exposure",
+      "note": "잡코리아 m검색 '사전과제' 노출 D-29"
+    },
+    {
+      "id": "greeting:musinsa-245220",
+      "via": "list-sweep",
+      "note": "그리팅 musinsa 리스트 106건 생존(openDate 2026-11-17)"
+    },
+    {
+      "id": "greeting:musinsa-245715",
+      "via": "list-sweep",
+      "note": "그리팅 musinsa 리스트 106건 생존(openDate 2026-11-20)"
+    },
+    {
+      "id": "greeting:kurly-243220",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-11-04)"
+    },
+    {
+      "id": "greeting:kurly-170984",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2025-08-20)"
+    },
+    {
+      "id": "greeting:kurly-198009",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-06-11)"
+    },
+    {
+      "id": "greeting:kurly-248029",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-10)"
+    },
+    {
+      "id": "greeting:kurly-245870",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-11-23)"
+    },
+    {
+      "id": "greeting:kurly-241537",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-10-22)"
+    },
+    {
+      "id": "greeting:kurly-233233",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-08-14)"
+    },
+    {
+      "id": "greeting:kurly-245372",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-11-18)"
+    },
+    {
+      "id": "greeting:kurly-233276",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-08-14)"
+    },
+    {
+      "id": "greeting:kurly-242155",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-10-27)"
+    },
+    {
+      "id": "greeting:kurly-242524",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-10-29)"
+    },
+    {
+      "id": "greeting:kurly-232314",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-08-07)"
+    },
+    {
+      "id": "greeting:kurly-248052",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-10)"
+    },
+    {
+      "id": "greeting:kurly-230127",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-07-27)"
+    },
+    {
+      "id": "greeting:kurly-229393",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-07-23)"
+    },
+    {
+      "id": "greeting:kurly-216524",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-05-14)"
+    },
+    {
+      "id": "greeting:kurly-216526",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-05-14)"
+    },
+    {
+      "id": "greeting:kurly-168026",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2025-07-29)"
+    },
+    {
+      "id": "greeting:kurly-215236",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-05-06)"
+    },
+    {
+      "id": "greeting:kurly-215234",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-05-06)"
+    },
+    {
+      "id": "greeting:musinsa-246067",
+      "via": "list-sweep",
+      "note": "그리팅 musinsa 리스트 106건 생존(openDate 2026-11-24)"
+    },
+    {
+      "id": "greeting:kurly-189997",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2025-11-25)"
+    },
+    {
+      "id": "greeting:kurly-196953",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-03-10)"
+    },
+    {
+      "id": "greeting:kurly-248012",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-09)"
+    },
+    {
+      "id": "greeting:kurly-248478",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-15)"
+    },
+    {
+      "id": "greeting:kurly-246095",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-11-24)"
+    },
+    {
+      "id": "greeting:kurly-248015",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-09)"
+    },
+    {
+      "id": "greeting:kurly-247423",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-04)"
+    },
+    {
+      "id": "greeting:kurly-203084",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-02-20)"
+    },
+    {
+      "id": "greeting:kurly-244663",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-11-13)"
+    },
+    {
+      "id": "greeting:kurly-248766",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-16)"
+    },
+    {
+      "id": "greeting:kurly-203608",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-07)"
+    },
+    {
+      "id": "greeting:oliveyoung-245027",
+      "via": "list-sweep",
+      "note": "그리팅 oliveyoung 리스트 185건 생존(openDate 2026-11-16)"
+    },
+    {
+      "id": "greeting:oliveyoung-245990",
+      "via": "list-sweep",
+      "note": "그리팅 oliveyoung 리스트 185건 생존(openDate 2026-11-23)"
+    },
+    {
+      "id": "greeting:oliveyoung-245993",
+      "via": "list-sweep",
+      "note": "그리팅 oliveyoung 리스트 185건 생존(openDate 2026-11-24)"
+    },
+    {
+      "id": "greeting:oliveyoung-245996",
+      "via": "list-sweep",
+      "note": "그리팅 oliveyoung 리스트 185건 생존(openDate 2026-11-24)"
+    },
+    {
+      "id": "greeting:kurly-249129",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-21)"
+    },
+    {
+      "id": "greeting:kurly-249131",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-21)"
+    },
+    {
+      "id": "greeting:kurly-249490",
+      "via": "list-sweep",
+      "note": "그리팅 kurly 리스트 71건 생존(openDate 2026-12-23)"
+    },
+    {
+      "id": "wanted:wd381276",
+      "via": "api",
+      "note": "원티드 /api/v4/jobs/381276 job.status active(큐피스트 브랜드 디자이너, JD '*포지션 특성 상, 온라인 사전과제 전형이 진행됩니다') — 사전과제 검색 노출"
+    },
+    {
+      "id": "wanted:wd390319",
+      "via": "api",
+      "note": "원티드 /api/v4/jobs/390319 job.status active(한국프리미엄카드마케팅 플랫폼 개발자, '사전과제 제출이 필수') — 사전과제 검색 노출"
+    },
+    {
+      "id": "ko-0063",
+      "via": "list-sweep",
+      "note": "씽유 68742 코스노리 접수예정 D-5(27-01-04 개시) — upcoming 유지"
+    },
+    {
+      "id": "ko-0060",
+      "via": "list-sweep",
+      "note": "씽유 68619 왕건카레 AI 숏폼 접수중 D-13(26-12-15 ~ 27-01-11)"
+    },
+    {
+      "id": "ko-0059",
+      "via": "list-sweep",
+      "note": "씽유 68590 AI Co-Scientist — 리스트 1페이지(43행) 미노출(기간 26-12-11 ~ 27-01-07 종결 전), 다음 런 상세 확인"
+    },
+    {
+      "id": "linkareer:367876",
+      "via": "detail",
+      "note": "링커리어 상세 SSR 실측(2026-12-30, 299KB): '접수기간 2026.12.14 ~ 2026.12.31' · '지원 접수(사전과제) → 컬처에세이 -> 직무 면접 → 최종 합격' — zeta Product Engineer 인턴 생존·정책 불변(12-31 마감 D-1)"
+    },
+    {
+      "id": "krafton:8904989002",
+      "via": "list-sweep",
+      "note": "KRAFTON boards-api 리스트 4건 생존(33 → 4 연말 일괄 종결 2일차)"
+    },
+    {
+      "id": "krafton:8698992002",
+      "via": "list-sweep",
+      "note": "KRAFTON boards-api 리스트 4건 생존(33 → 4 연말 일괄 종결 2일차)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "queue-coldscan",
+      "method": "fetch",
+      "pages": 0,
+      "result": "queue/2026-12-29.json(Actions fetch-candidates 생성, 후보 2 wevity) 소비·삭제: 113129 대한적십자사 통·번역 서포터즈(서포터즈형)·113127 남이섬 일러스트레이션 공모전 대학생(비AI 공모·접수예정 D-45) → 미채택 2. statuses wevity ok 2,400ix/160p·devpost ok 36·daker 25·kaggle 23·hn thread 50716606. _ledger 유지. 로컬 coldscan 미실행(큐 파일 있음)."
+    },
+    {
+      "id": "devpost-api",
+      "method": "fetch",
+      "pages": 0,
+      "result": "open 35(전일 38, -3 = 추적 종결 3)·upcoming 111(전일 108, +3)·ended p1-3(27건) 스윕. 추적 devpost 52건(open/upcoming) 중 이탈 3 → 종결(0097 UrbanForge 상세 'This hackathon has ended'·0048 SV Buildathon ended p3·0085 ConstructEd ended p1) · 연장 1(0132 Stellar Hacks DoraHacks Deadline 12/30 05:00 → Extended 01/02 02:00 KST) · D-0 생존 2(0067 Dev Winter 'about 4 hours left' 마감일 12-29 유지·0078 NeuroQuest 'about 14 hours left' 12-30) · 신규 채택 1(32495 BeyondTomorrow Summit Chapter 02 — Online·All countries·9트랙 중 AI·1,750달러, 12-29~01-03) · 미채택/재노출 — 32071 AWS Partnerships re:Imagined(invite_only) · 32492 Hack the Concrete Jungle: Las Vegas(Hybrid TBC·reg 1) · 현장·대학·고교 60+(CODE-A-THON KIOT·SheHacks+·SB Hacks·CODE RED Jaipur 등 id > 32486은 전부 현장/초청) · 기판정 재노출(UEC BuildFest·CSAI·HACKRISE 학생한정·HackOut 고교·Teens in AI·CrackleHacks·checkpoint·JanHacks·KeanU·Steel City·Students in AI·Larpable·United Hacks·FrostByte·JerseyJam·Morocco)."
+    },
+    {
+      "id": "daker-api",
+      "method": "fetch",
+      "pages": 0,
+      "result": "public-list 25건(전일 동일)·published 2 — ko-0049 월간 해커톤 HUMAN IN THE LOOP · ko-0001 KIC(judging 유지). 신규 0."
+    },
+    {
+      "id": "kaggle-api",
+      "method": "auth-fetch",
+      "pages": 0,
+      "result": "kaggle_fetch.mjs 2 → 23건(비 Getting Started 12건 전부 추적, 전일 ref 집합 동일). 신규 0·종결 0."
+    },
+    {
+      "id": "hn-algolia-hiring",
+      "method": "fetch",
+      "pages": 0,
+      "result": "nbHits 516 · 12월 스레드 50716606 동일(T3 01-01 전체 파싱)."
+    },
+    {
+      "id": "gnews-kr-1",
+      "method": "fetch",
+      "pages": 0,
+      "result": "curl 200 34KB 28 items 중 최근 3일(≥12-27) 0건."
+    },
+    {
+      "id": "gnews-kr-5-meetup",
+      "method": "fetch",
+      "pages": 0,
+      "result": "curl 200 115KB 100 items 중 최근 3일 2건(12-29 공정위·OECD 공동 AI 컨퍼런스 개최 보도·12-28 NDS PIKA AI 세미나 제약 — 일정·신청 정보 없는 보도) → 채택 0."
+    },
+    {
+      "id": "gnews-en-meetup",
+      "method": "fetch",
+      "pages": 0,
+      "result": "curl 200 82KB 60 items 중 최근 3일 0건."
+    },
+    {
+      "id": "devto-hackathons",
+      "method": "fetch",
+      "pages": 0,
+      "result": "SSR 66.9KB — hackathon 링크 7종 전부 안내·가이드 · 구조화 신호 0."
+    },
+    {
+      "id": "vercel-atom",
+      "method": "fetch",
+      "pages": 0,
+      "result": "atom entry 100 중 최근 3일 0건(12-26 Auto Routing on AI Gateway는 전일 기록)."
+    },
+    {
+      "id": "supabase-rss",
+      "method": "fetch",
+      "pages": 0,
+      "result": "460 items 중 최근 3일 0건."
+    },
+    {
+      "id": "cloudflare-blog-rss",
+      "method": "fetch",
+      "pages": 0,
+      "result": "20 items 중 최근 3일 0건."
+    },
+    {
+      "id": "wevity-fetch",
+      "method": "fetch",
+      "pages": 0,
+      "result": "gp1-125 스윕(12병렬·15s) 125p 1,875 unique ix(15/p, 최대 ix 113146) — 신규 ix 13(> 113123): 113146 누수몬스터 누수 이야기 공모전(채택, 'AI로 만들어도 됩니다') · 113145 키위웹툰 연재 공모('생성형 AI로 만든 이미지는 사용할 수 없습니다' → banned 기록만) · 미채택 11: 113128 크리크루 SeeU Re:Voice PV 공모(뮤직비디오 단일 부문·대상 1,000만 원·AI 0회 — 비AI 공모) · 113130 대전 청년 IxR LAB(팀 프로젝트 프로그램·팀장 대전 주소) · 113127 남이섬 일러스트·113134 어린이 미술·113138 김복남맥주 영상·113143 아이테르 미술(AITHER 'AI' 오탐)·113126 앰네스티 언론상(비AI) · 113129 통번역 서포터즈·113131 청소년운영위원회·113144 누코더스 앰버서더(서포터즈형) · 113125 경국대 AI 연구캠프(12-29 기판정). 추적 37건(open/upcoming 29·judging 8) — 112682 KVIC 마감 D+0·발표일 없음 → closed · 113064 또봉이 p20 마감 D+2(수상자 공지 없음, judging 유지) · 112945 도보고 p10 마감임박 D-1(마감 당일 생존) · 113113 로블록스 D-2 · 113109 코스노리 접수예정 D-31(ko-0063 위비티 중복 등재) · 나머지 배지 관측."
+    },
+    {
+      "id": "thinkyou",
+      "method": "fetch+browser",
+      "pages": 3,
+      "result": "curl 200 81KB 43행(최신 68763). 'new' 뱃지 9: 68753 제1회 AI 트레이딩 에이전트 해커톤(키움증권 · 접수 12-17~01-22 D-23 · 상세 브라우저 '국내 대학(원) 재·휴학생·전공 무관'·'스스로 투자하는 AI Agent 개발'·본선 2/13~14 24시간·1등 500만 원·체험형 인턴 → 채택 ko-0064) · 68760 CCF 7th 창의융합포럼(경남정보대 · 2027-01-16 부산 센텀캠퍼스+온라인 생중계 · 'AI 시대, 삶의 본질을 디자인하다' 5연사 → 채택 ko-0065 conference) · 68763 누수몬스터(= 위비티 113146 동일) · 미채택 6: 68761 토마토들 자소서 꾸미기·68759 수어의 날 디자인·68756 상상인 신춘문예·68755 농심천심 논문·68752 남이섬 어린이 미술·68750 남이섬 일러스트(비AI). AI 행 기추적: 68742 코스노리 접수예정 D-5(ko-0063)·68619 왕건카레 D-13(ko-0060)·68731 문해력·68726 감성사운드 D-25·68696 대성 D-18·68666 VIVID D-12·68648 남이섬 D-32·68734 우분투하우스 D-70(=113085). 68739 AI 숏폼 페스타 마감임박(12-28 기판정 지역 한정). overdue ko-0051 AMT 68441 상세 — 당첨자 발표 2027-01-04, 결과 미게시(judging 유지)."
+    },
+    {
+      "id": "jobkorea-mobile",
+      "method": "fetch",
+      "pages": 0,
+      "result": "m검색 사전과제 656(전일 631, +25)·바이브코딩 158(전일 153, +5) → 802 unique gno(최대 50614929) · 신규 gno 53(> 50608903, 12/29 낮 등록분) 중 코퍼레이트·비빌더 12 즉시 미채택(50614929 컨설팅 CX 컨설턴트·50614779 머신비전 영업·50614390 AI 해커톤 강사·운영진·50614346 생산공정관리·50613948 초등 방과후 강사·50613922 CEO Staff·50613604 전기기술자·50612026 R&D 과제기획·50611913 사무지원·50611823/50611641 태국 크리에이터 파트너십·50611471 일본 사업개발) · NC 단기계약직 4 미채택(50610405 아이콘 디자이너·50610284 개발 PM 지원·50610148 데이터 검증 테스터·50609910 시스템 기획자 — 조건부+단기계약직) · iframe/www 실측 후 채택 22: 모티프드라이브 14(차량 제어·Auto Labeling·Back-end·MLOps·LiDAR Algorithm·Data Analyst·E2E/VLA·Perception·Planning·Data-Centric ML·Evaluation&Simulation·Generative World Model·Research Scientist·Research Engineer — 정규직·'STEP 2. 기술 과제 및 실무진 1차 면접'·D-29) · 50614554 바이트랩 그로스 마케터(정규직·조건부 '포지션에 따라 … 사전 과제' D-59) · 50610888 문피아 웹툰 PD(서류 합격 후 사전 과제·정규직 ~1/17) · 50610849 아정네트웍스 자동화 개발자(과제 전형·정규직 ~2/26) · 50610560 NC 결제 서비스 개발 리더·50610029 NC VFX 아티스트(정규직 조건부 ~1/31·~2/26) · 50612699 티피씨 PM(정규직 조건부 '과제 전형이 추가될 수 있습니다' ~1/29 채용 시 마감) · 50610660 코드비전 DATA PM(구 gno 50607756 재등록·계약직 ~1/29) · needs_review 1: 50614461 어댑트 AX Strategist(전사전략본부·'1차 면접에 앞서 사전 과제 제출'·AI Agent 구현 + 전략 과제 정의 혼재) — 형제 50614460 AX Lead는 리딩 중심으로 미보류 · 미채택 16: 50614796 그림 머신비전 SE('사전 과제 주제: (주)그림에 지원한 동기' = 지원동기 문항, 산출물 아님) · 50614668 크라우드웍스(서류→화상 면접) · 50614649 서플라이스 신사업 커머스 리드('사전 질문'≠사전과제) · 50613784 보람정보산업·50613683 LS전선·50613295 한국딥러닝·50611177 핸드인캥거루·50614394 에르고바디 마케팅 리더급·50614436 라비킷 마케팅 리더급·50613117 법무법인 지평 AX·IT(면접 템플릿) · 50612425 케이뱅크(전형 미기재·홈페이지 지원) · 50612782 보이스루 콘텐츠 마케터(서류→대면 면접) · 50611503 Precision Marketing Audience Analytics(헤드헌팅 '서류전형 후 면접전형') · 50609550 오설록 AMD 비정규직(입점몰 운영지원·과제 없음). 종결 5: 50558621 카카오계열사(m '접수가 마감되었습니다'·www '마감되었습니다') · 50275870 비오암(www 마감·m 셸) · 50566887 NHN LLM(www 마감·m '접수가 마감되었습니다' — 2/15 표기보다 조기) · 50603246 인터엑스 AX PM(www postingEndAt 12-29 16:17 조기 마감) · 50607756 코드비전 구 gno(m 14KB 셸 = 소멸 → 50610660 재등록). 추적 open 40건 중 노출 34 · 비노출 6(50484545 젝토·50604651 두토 m GI_Read 생존 · 50411795 한프카 관례 · 종결 5는 위)."
+    },
+    {
+      "id": "wanted",
+      "method": "browser+api",
+      "pages": 2,
+      "result": "사전과제 17(전일 15)·AI 과제 20(전일 20, 이탈 1 381809 페르소나에이아이 국책 PM) 카드 — 신규 id 3 JD API(job.detail) 점검 전형 문구 0: 397316 에이블랩스 소프트웨어 엔지니어(스케줄링 엔진) · 403106 몬드리안에이아이 AI 연구원(에이전틱 AI) · 405438 매니코어소프트 선행개발 엔지니어 → 신규 0. 국책과제 고정 노이즈 10 기판정(인터엑스·삼환티에프·마인드브이알·프로젝트이안·언어발전소·라온데이터·윌로그·엑소시스템즈·아키스케치·페르소나에이아이·위즈코어). 추적 wd381276 큐피스트·wd390319 한프카 job.status active."
+    },
+    {
+      "id": "jumpit",
+      "method": "browser",
+      "pages": 1,
+      "result": "사전과제 첫 화면 16건 — 신규 1(55945246 바로팜 [비알피커넥트] 데이터 프로젝트 매니저(PM) D-28) 상세 SSR '서류전형 - 1차면접(실무진) - 2차면접(임원진) - 처우협의 - 입사' → 과제 전형 없음 미채택 · 이탈 1(55891136 씨앤지 S/W 설계, 기판정)."
+    },
+    {
+      "id": "greeting-ats",
+      "method": "fetch",
+      "pages": 0,
+      "result": "컬리 71(동일)·무신사 106(전일 104, +2)·올리브영 185(전일 184, +1) — 전일 파싱 결과와 openingId 집합 비교. 신규 3 상세 SSR 실측 → 과제 전형 없음 미채택: 무신사 249914 Growth Marketer (29CM 뷰티)('서류 전형 - 1차 인터뷰 - 2차 인터뷰 - 처우 협의 - 최종 합격'·포트폴리오 선택) · 무신사 249960 브랜드개발 전략기획 Staff(같은 템플릿·코퍼레이트) · 올리브영 249900 AI/SaaS 보안 및 접근권한 담당자('서류 전형 - 1차면접 전형 -온라인 인성검사- 2차면접 전형 - 3차 전형(평판조회 및 처우협의) - 건강검진 - 합격'). 기추적 greeting open 41건 전부 리스트 생존(openDate 최신 컬리 12-23·무신사 12-29·올리브영 12-29)."
+    },
+    {
+      "id": "krafton-greenhouse",
+      "method": "fetch",
+      "pages": 0,
+      "result": "boards-api 4건(전일 33, -29 연말 일괄 종결 2일차 — PUBG Franchise 4건만 잔존) · first_published 최신 10-26(신규 0) — 추적 open 8건 중 6건 리스트 이탈 + 개별 /jobs/{id} 404 'Job not found' → closed 6(AI Infra Engineer Lead 8883198002·ML Infrastructure Engineer 8682261002·Technical Art 8503503002·Senior Art Director 8958222002·Franchise PM 8783587002·Head of Visual Production Support 8783635002) · 나머지 open 2건(PUBG 모바일 마케팅 담당자 8904989002·Global Marketer 8698992002) 리스트 생존. 미추적 23건도 동반 이탈(코퍼레이트·전문연구요원 등). 동일 직무 재게시 없음."
+    },
+    {
+      "id": "aichallenge4all",
+      "method": "fetch",
+      "pages": 0,
+      "result": "GET /api/competitions 50건(전일 60 — 응답 창이 달라짐, id 8 추가/18 이탈 모두 10~11월 생성 구행사) — 종료 43·접수중 3(베스트 유튜브 채널 어워드 8~11월·뮤직비디오 이벤트·AI 페스티벌 11-23 — 전부 기간 경과 또는 이벤트형)·준비중 1(모두의 AI 정책브랜드 공모전 10-23 생성·미개시)·빈 값 3. 신규 0."
+    },
+    {
+      "id": "news-json",
+      "method": "read",
+      "pages": 0,
+      "result": "최근 3일(≥12-27) 7건 — 12-29 가덕도신공항 AI 과제 24개 확정(국책과제 오탐)·12-28 울산대·인천대 초광역 피지컬 AI 해커톤 성료(종료 행사)·AI 채용 거부권 재검토·AI 면접 지원 등 — 추적 기업·공고 단서 0."
+    }
+  ],
+  "notes": [
+    "12-30(수) 정상 런(03:00 KST 1차 트리거 성공 · 일상 T0+T1 — T2 없음, 다음 T2 2027-01-02 토 · T3 01-01 금).",
+    "신규 공고 22(확정 21 + needs_review 1) — 전부 잡코리아 m검색 12/29 낮 등록분(신규 gno 53 중): 모티프드라이브 14(자율주행 스타트업·서울 강남구 — 차량 제어·Auto Labeling·Back-end·MLOps·LiDAR Algorithm·Data Analyst·E2E/VLA·Perception·Planning·Data-Centric ML·Evaluation&Simulation·Generative World Model 연구·Research Scientist·Research Engineer · 정규직 · 'STEP 2. 기술 과제 및 실무진 1차 면접 — 기술 과제 수행 및 실무진 대면 면접 진행' + '필요한 경우 실무와 유사한 사전 과제' · 마감 2027-01-28) · 50614554 바이트랩 그로스 마케터(정규직 · 조건부 '포지션에 따라 … 사전 과제가 진행될 수 있습니다' v1.9 ① ~2/27) · 50610888 문피아 웹툰 PD('서류 전형 합격 후 사전과제가 진행됩니다' · 정규직 ~1/17) · 50610849 아정네트웍스 자동화 개발자('서류전형 - 과제 전형 - 인터뷰 (1,2차)' · 정규직 ~2/26) · 50610560 NC 결제 서비스 개발 리더·50610029 NC VFX 아티스트(정규직 조건부 ~1/31·~2/26) · 50612699 티피씨 Product Manager(정규직 · '1차 경영진 면접 전후에 과제 전형이 추가될 수 있습니다' ~1/29 채용 시 마감) · 50610660 코드비전 DATA PM(12-29 채택 50607756의 재등록 gno — 사전과제·계약직 ~1/29). needs_review 1 — 50614461 어댑트 AX Strategist(전사전략본부 · '1차 면접에 앞서 사전 과제 제출' · AI Agent·업무 자동화 솔루션 구현 업무 vs AI 전환 과제 정의·경영진 보고 혼재, 형제 AX Lead 50614460는 미보류). ai_policy 전부 unspecified(과제 AI 규칙 언급 없음). 미채택 32 — 50614796 그림 머신비전 SE('사전 과제 주제: (주)그림에 지원한 동기' = 지원동기 문항, 산출물 아님 — '과제 제출 필수' 표기였으나 자기소개서성) · 코퍼레이트 12 · NC 단기계약직 4 · 전형 문구 없음/템플릿 16(크라우드웍스·서플라이스·보람정보산업·LS전선·한국딥러닝·케이뱅크·보이스루·핸드인캥거루·에르고바디·라비킷·법무법인 지평·헤드헌팅 Precision Marketing·오설록 AMD 등) · 원티드 신규 3(에이블랩스·몬드리안에이아이·매니코어소프트 — 전형 문구 0) · 점핏 신규 1(바로팜 데이터 PM — 면접 템플릿) · 그리팅 신규 3(무신사 249914·249960·올리브영 249900 — 면접·인성검사 템플릿). 정책 변경 0.",
+    "신규 이벤트 4 — ko-0064 제1회 AI 트레이딩 에이전트 해커톤(키움증권 · 씽유 68753 new · 접수 ~01-22 · '스스로 투자하는 AI Agent 개발' · 국내 대학(원) 재·휴학생 전공 무관·개인~3인 · 본선 2027-02-13~14 24시간 · 1등 500만·2등 300만·3등 200만 원 + 체험형 인턴 → ai_usage required · hiring_link · open) · ko-0065 CCF 7th 창의융합포럼(씽유 68760 new · 2027-01-16 토 부산 경남정보대 센텀캠퍼스 + 온라인 생중계 · 'AI 시대, 삶의 본질을 디자인하다' 5연사·대담 · 현장 선착순 200명 · 참가비 미기재 → conference required · upcoming) · wevity:113146 누수몬스터 누수 이야기 공모전(30초 세로 영상 · 'AI로 만들어도 됩니다' → allowed · 총 100만 원 · ~01-12 · 발표는 현장쇼 방송 · open) · global-0141 BeyondTomorrow Summit Chapter 02(devpost 32495 · Online · All countries · 9트랙 중 AI · 1,750달러 · 12-29~01-03 → allowed · open). 미채택 — 씽유 new 6(비AI)·위비티 신규 11(113128 크리크루 PV 공모 AI 0회·113130 IxR LAB·비AI 공모·서포터즈) · 위비티 113145 키위웹툰('생성형 AI로 만든 이미지는 사용할 수 없습니다' → banned 기록만) · devpost 신규 id > 32486은 현장·초청만 · coldscan 큐 2 · kaggle 12 추적 · daker 25 · aichallenge4all 신규 0 · gnews 3종(Vercel·Supabase·Cloudflare·DEV 최근 3일 관련 0) · HN 50716606 · news.json 단서 0.",
+    "종결 — 공고 11: 잡코리아 5(50558621 카카오계열사 12-29 마감 · 50275870 비오암 www '마감되었습니다' — 전일 '상시채용 전환 추정' 정정 · 50566887 NHN LLM 표기 2/15보다 조기 마감 · 50603246 인터엑스 AX PM 채택 당일 조기 마감(postingEndAt 12-29 16:17) · 50607756 코드비전 구 gno 소멸 → 50610660 재등록) + 크래프톤 6(boards-api 33 → 4, -29 연말 일괄 종결 2일차: AI Infra Lead·ML Infra·Technical Art·Senior Art Director·Franchise PM·Head of Visual Production Support — 개별 404). 이벤트 4: global-0097 UrbanForge(상세 'This hackathon has ended'·'Winners announced soon') · global-0048 SV Buildathon(ended p3 — 12-28 재개분) · global-0085 ConstructEd(ended p1) · wevity 112682 KVIC(마감 12-29 D+0·발표일 없음). 연장 1 — global-0132 Stellar Hacks(DoraHacks Deadline 12/30 05:00 KST → Extended 01/02 02:00 KST, 본문 'Submission Deadline: January 1, 2027' → submit_deadline 2027-01-01). D-0 생존(내일 종결 실측) — 0067 Dev Winter 'about 4 hours left'(마감일 12-29 유지·15차 연장 없음) · 0078 NeuroQuest 'about 14 hours left'(12-30) · 112945 도보고 D-1(발표 2027-03-05 → 내일 judging) · 또봉이 113064 수상자 공지 2일째 없음(judging 유지). needs_review 1(누적 1 — 어댑트 AX Strategist).",
+    "D-3(12-30~01-02) — 공고 6: jobkorea:50458008 · jobkorea:50459972 · jobkorea:50474508 · greeting:kurly-244663 · linkareer:367876 · jobkorea:50577404 · 이벤트 19: wevity:111800-ai-play-content(12-31) · wevity:112319-scene-ai-shortdrama(12-31) · global-0053(01-02) · global-0065(12-31) · kaggle:playground-series-s6e12(01-01) · wevity:112736-zenprep-ai-marketing(01-02) · wevity:112696-cube-ai-drug-design(12-31) · wevity:112785-bomnalen-ai-taste-contest(12-31) · global-0084(12-31) · wevity:112805-cheonan-ai-basic-society-idea(01-02) · wevity:112817-aidea-awards(12-31) · global-0100(12-31) · wevity:112867-woholmate-promo-video(12-31) · global-0126(12-31) · wevity:112945-dobogo-ai-series-awards-2027(12-30) · global-0132(01-01) · wevity:113030-kstory-ai-storybook-contest(12-31) · wevity:113042-kifa-architecture-ai-student-contest(12-31) · wevity:113113-smartplay-roblox-winter-jam(12-31) · judging 결과 5: ko-0013(2026-12-31) · wevity:111087-uiuc-ai-idea(2026-12-31) · wevity:112295-busan-future-job-ai-video(2027-01) · wevity:112742-sme-shortform-video(2027-01) · wevity:112771-jardin-matcha-shortform-contest(2026-12-31).",
+    "방문 9/80(씽유 상세 3[68753 키움·68760 CCF·68441 AMT overdue] · devpost 상세 2[urbanforge 종결·beyondtomorrow 판정] · DoraHacks 1[stellar-hacks-full-orbit] · 원티드 2 · 점핏 1) · checked 192(list-sweep·search-exposure·api·detail — 스크립트 자동 생성 {\"list-sweep\":83,\"api\":59,\"detail\":9,\"search-exposure\":41}) · CANARY 7/7 OK — 위비티 15/p·1,875ix@125p · devpost open 35(전일 38)·upcoming 111 · daker 25 · 잡코리아 '사전과제' 656(전일 631, +25)·30/p · HN 516 — 밴드 내 · 실패 소스 없음(씽유 리스트 curl 200 — 전일 0바이트와 다름 · REPL fetch 정상). overdue 재방문 3 — global-0012 Agents for Impact(Phase I~III 일정 확인, open 유지) · ko-0051 AMT(당첨자 발표 2027-01-04, judging 유지) · ko-0062 AWSKRUG(ACTIVE 1/12) · ko-0002 유지(archive_candidate 16일째) · linkareer:367876 zeta(~12.31 생존·정책 불변).",
+    "교훈 — ①**잡코리아 www SSR postingEndAt으로 조기 마감 확정 가능**: 50603246처럼 표기 마감(~1/27) 전에 종결된 공고는 www GI_Read JSON postingEndAt(2026-12-29T16:17) + 채용상세 탭 소멸(기업정보만 24줄)이 근거 — m GI_Read 셸과 m검색 비노출을 함께 본다. 전일 '상시채용 배지 = deadline stale' 해석은 다음 날 www '마감되었습니다'로 정정(50275870). ②**모티프드라이브 템플릿**: 'STEP 2. 기술 과제 및 실무진 1차 면접' — 정규식 '기술과제'(공백 없음)로는 못 잡는다, '기술 과제' 공백 변형 포함으로 검색. 14건 일괄 등록(17시간 전)은 한 공고로 템플릿 확인 후 전수 채택. ③**'사전 과제'가 지원동기 에세이인 공고**(그림 50614796 '주제: (주)그림에 지원한 동기')는 자기소개서 문항 — 원티드 '이력서에 3~5줄 반영' 선례와 같이 산출물 아님 → 미채택. '과제 제출 필수' 표기만으로 채택하지 말고 사전 과제 주제를 본다. ④**'AI' 서브스트링 오탐**(AITHER·AION 등 브랜드명) — 위비티 본문 AI 판정은 컨텍스트 라인까지 확인(113143 아이테르 15회 전부 AITHER). ⑤aichallenge4all GET /api/competitions 응답이 60 → 50건으로 창이 바뀜(정렬·limit 미확실) — 개수 비교가 아니라 non-종료 행의 생성일로 신규 판정. ⑥씽유 new 뱃지는 게시일과 무관하게 늦게 붙을 수 있다(키움 해커톤 12-17 게시 → 12-30 new) — new 뱃지 행은 매일 전부 판정. ⑦크래프톤 연말 일괄 종결이 2일째 지속(57 → 33 → 4) — 남은 4건은 PUBG Franchise 마케팅·Art Director·Esports Manager.",
+    "다음 런(12-31 목) 우선순위: ①종결 실측 — global-0067 Dev Winter('about 4 hours left' → open 리스트 이탈·ended API) · global-0078 NeuroQuest(12-30 마감 → ended) · global-0132 Stellar Hacks(연장 후 01-01 마감, 01-02 런에서 종결) · wevity 112945 도보고(12-30 마감 → 발표 2027-03-05 judging 전환, 상세 '결과 발표' 라인) · 112771 자뎅·ko-0013·111087(result 12-31 → 당일 미게시 가능, 01-01 런에서 closed 실측) · 112867·113030·112817(result 01-07·01-11 — 마감 12-31 → judging 전환) · 0065 Zyrelyx·0100 305 CodeFest·0126 ECWoC(12-31 마감 → 종결) · 잡코리아 50458008 S2W·50459972·50577404 NC·kurly-244663·zeta 367876(12-31 마감 → www '마감되었습니다' 실측, 채용 시 마감 병기 여부) · 50484545 젝토(~1/4 채용 시 마감) ②상태 전환 — 또봉이 113064(수상자 공지 유무) · 113113 로블록스(신청 마감 12-31 → 제출 1/16 생존) · ko-0064 키움(공식 모집 홈페이지 확인 — 본선 장소·온라인 여부, format online 추정 정정) · ko-0065 CCF(참가비 여부 ccf.kit.ac.kr) ③D-3(12-31~01-03) — 위 12-31 마감건 전부 + 50460429 제품본부 AI PO(01-03) ④오너 확인 대기(블로킹 아님) — 12-30 needs_review 1(어댑트 AX Strategist 50614461 — 채택이면 confirmed + note, 미채택이면 행 제거; AX Lead 50614460 함께 결정) + 12-29 채택 4건 유지 ⑤상시 감시 — ko-0063 코스노리 개시(01-04)·global-0140 Devsprint(02-06 문제 공개)·0053 InnovArt(01-02)·global-0071 Green Rising(약 01-16)·NHN 50566887 종결(재등록 감시)·컬리 230124 재수록·이스타항공 직접 공고(주간)·VisionPsy 0127 01-11·AWSKRUG ko-0062 01-12·0135 Neighborhood Hacks 01-14·0138 Playzy 01-29·0139 VaultHacks 03-13·0136 DrivenData 제출 개시 2027-01 말·오버듀 ko-0002(유지)·씽유 68590 Co-Scientist(리스트 1p 밖 — 01-07 종결 전 상세 확인). T2(1/2 토) — devpost 32277 MOROCCO 규칙 Eligible Countries(v1.10)·HF /hackathons 퇴출 후보·링커리어 '사전과제' 주간. T3(01-01) — HN 전체 파싱·소스 성과 리포트·MLH 2027 시즌 URL 갱신 여부. R2 후보(기록만) — ①ai_tool_skill 필드 ②devpost 제출 개시 당겨짐 apply_deadline 관례 ③월 단위 result_date 통일 ④AI 유료 플랸 조건(113091) 표기 ⑤judging 행 check_cadence가 result_date 미반영(archive_candidate 노이즈) ⑥상시채용 전환 공고의 deadline null화 ⑦wv_cmp·build_run의 위비티 필터를 url regex → id prefix로(111222 누락) ⑧모티프드라이브처럼 같은 날 14건 일괄 등록 시 회사 단위 템플릿 실측 1회 + 전수 고용형태 grep으로 처리."
+  ]
+}
