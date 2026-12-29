@@ -1,5 +1,41 @@
 [
   {
+    "id": "news-feed-44ffa778eb",
+    "topic": "AI 경진대회",
+    "tag": "정책",
+    "content": "동원그룹, AI 경진대회 개최… 물류 효율화 과제 우승",
+    "date": "2026-12-30",
+    "source": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcWdXX1FTWGxDdkh3S2ItbXZ4bGdpdHRzUUZ5Y3pxZU9sRWpuVnlDcFlCVDZYdkNGbTNVc09JeXA1Skh0b0NiX1lfODJUNDdpNnY4WWVrWGM4Y05Jc2FHWEFhMFpwSzFXR1g3clRqdjFJLVA5WVVjeUxaYjZCQmd1c25OcklNd9IBmgFBVV95cUxOaUxIMW9VdWZCNHlTTDlfaXdsZmh6bjdEZEJ2TWR2UDhRZ25kWW8zUjdjQW9IajFxS2JWRzloOFhNcExJOXV3X3JKcGQ0TUUzN1V2V2JLLXRDNjRiOFBMTXM4N2hod1FHWUI3SVFWeXMzSS1Qd3AwMHo2cWdMaTNkUGhETm11ekVUVk1KV3BUNExlODZ2Sk4xdHV3?oc=5"
+  },
+  {
+    "id": "news-feed-ed67455bdb",
+    "topic": "AI 과제 전형",
+    "tag": "정책",
+    "content": "에스이노베이션스, AMR 넘어 휴머노이드까지… 116억 원 규모 AI 과제 참여로 'SynK' 영역 확장",
+    "date": "2026-12-29",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WVFdvUHdHSXFlQm13SjRHNC1zRVVHVnhrTXNUTUhRYWRYRVcxVFh4MXM4TnNnNlRnVGI3aTZsdENwaWJVbTRTdkJPM3RaQQ?oc=5"
+  },
+  {
+    "id": "news-feed-8dfc7a50c0",
+    "topic": "삼성",
+    "tag": "업계",
+    "content": "로봇 팔 제어부터 AI 코딩까지…삼성 'SSAFY' 취업 등용문으로",
+    "date": "2026-12-29",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UZ3NGdnFLbl81ZUoxV2xJenZPOUxXSVJLSGFGZEhfa1VxX0tQcGo1Z3JoTEMtQlNIMEZzWnc0N2lsNGVXdWM2aDNjWXREQ2Q1cTc4dFIyTFJNaVdJaXZBemtLcEtQSWE1R25Bb9IBckFVX3lxTFB3bFdaY3YxRE9ERktQbnlpb0NfcWEtYTloVFZUSjBaYzZhUzRrYzNtMTFyREJndzNZMnJKSDVSOHAyT0RwZVBQTjJKeHNIcHhISWQ5U1NlX0Z6cERKbVNfelllYTdiODQ0NHg1N1JBTGdRZw?oc=5"
+  },
+  {
+    "id": "news-feed-6d1d724b10",
+    "topic": "AI 해커톤",
+    "tag": "업계",
+    "content": "알리바바, 국내 개발자 100여 명과 큐웬 기반 AI 해커톤…오픈소스 생태계 확대",
+    "date": "2026-12-29",
+    "source": "인공지능신문",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QbTZQcTRCc1hMemlvVVF4LWNaR2VYQUFPMGxIQ1A1dFVjWlRaYWl5bGNvMDRieFVDaEc3SE5mVmFJS242LTRYTjYydFdGRjZaaXZER1hxWEVPVlJOanI3bFNnNjJLdms?oc=5"
+  },
+  {
     "id": "news-feed-49e6006907",
     "topic": "AI 코딩 도구",
     "tag": "업계",
@@ -9,24 +45,6 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BZjBpUW50RlFlTVlZYjJxLWxoeGdrRnBfaE52dDFpQ3Jqa1lNOFdhdkJSU0RjNmpNdlp4MmtXajRLUTM0eURtZlVvSk5TZnd3d3BpVEthbFVVc2ljcGJpay1fN29Pczg?oc=5"
   },
   {
-    "id": "news-feed-89b6545e20",
-    "topic": "AI 과제 전형",
-    "tag": "정책",
-    "content": "가덕도신공항 AI 과제 24개 확정…20개는 2035년 개항 때 도입",
-    "date": "2026-12-29",
-    "source": "마켓잉크",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MaS1RTlhfYXZBaHlVSjZmaWJMTV9udm5XbVh0eUpIRlh6aUQtZjl4UWxGamd0THN0TEdjUDlpMDdZY192TTdPUHd1a3NRME5BMEVnMU1KWlA0SlNDaDd6YXV4SXVLRW9hVFcyUzJRaw?oc=5"
-  },
-  {
-    "id": "news-feed-5ab44b7006",
-    "topic": "AI 채용",
-    "tag": "정책",
-    "content": "사람 없는 AI 채용 탈락 대출 거절, 거부권 쓰면 30일 내 재검토",
-    "date": "2026-12-28",
-    "source": "센머니",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1ZVBTWjhKbkJ0OUJZYmV0dWt1UmZkOVk2SjRleW4zcFRuMWdOckViakpEVVBCNktJcWt3N1kwVzR5dUlHZTFPOGx2bzNZZDg?oc=5"
-  },
-  {
     "id": "news-feed-a1f2854212",
     "topic": "AI 업계 동향",
     "tag": "업계",
@@ -34,15 +52,6 @@
     "date": "2026-12-28",
     "source": "CIO",
     "url": "https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html"
-  },
-  {
-    "id": "news-feed-ef3d61971e",
-    "topic": "AI 해커톤",
-    "tag": "업계",
-    "content": "울산대·인천대 앵커사업단, ‘초광역 피지컬 AI 해커톤’ 성료",
-    "date": "2026-12-28",
-    "source": "로봇신문",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42RzdCVF85VW8zZ3JaSWx2dVlRUk5yUDNLSUkyb0FDNDZHUjdLSVpRcUFxN3VLYUM0NWhvRXYzNlQ1S3V4UGVkWmdqTzVhUllBcmc4SUdrMTRMd0s1WWhaS0xvRTFDS3RMTThqZg?oc=5"
   },
   {
     "id": "news-feed-a9bd012f38",
@@ -90,24 +99,6 @@
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ieDB2VG9vd21RTnlBeUhxTEM0RzBPbG9NeE4wWlE2Z1FISzJkd3pldURHTVAyMjdDT2dOdE5US3JEZC1lOWZkLW9TY242emlqUHc4WUNSU0MzSlVSZXBldWZQOVJ1ZUxkQi1qdnI5SQ?oc=5"
   },
   {
-    "id": "news-feed-b0805ea889",
-    "topic": "AI 해커톤",
-    "tag": "정책",
-    "content": "한진, 사내 AI 해커톤 ‘커넥톤’ 성료…우수 과제 현업 투입",
-    "date": "2026-12-23",
-    "source": "매일일보",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Q3RucVM1djFld2k5Z2dITm0zV0NMR1F1cUh3cWd1N1VqSHk4RUszdWE2WWxkRkZsU2l4eU1GQ2xWY3d0OTNxX04xZWFsWjVrdTQ3ekp1V3FVVVJ5VEpxa1pmVFU?oc=5"
-  },
-  {
-    "id": "news-feed-1ae93a1101",
-    "topic": "AI 코딩 도구",
-    "tag": "통계",
-    "content": "AI 코딩 도구 도입했더니… 글로벌기업 초급 개발자 채용 40% 줄었다",
-    "date": "2026-12-23",
-    "source": "동아일보",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EcTBJTXlYWWl1VmdoUEtJazd3UXU5OTYzVlZpZ0FuVXp0ak53RnNNb0h2a2pFUnU4Q1NGcHRPWG9IXzRtWlJlVmRoLThnQlNCOWNKXzZ1c3hFZ0t6NW1nUFoxWEJFSnoxZmhza2dZTnA1ei1CWFHSAWZBVV95cUxQQXRGYWJDcE1iaUtQMVhMNHpSN0ZCYTlkQ1MzaDUtQWc3OXBBMUlicmZERnB0Rzh0ZjNDd2FNa1FwYU1yRnN5OUlQS0pCaTA3bWI4NTAxa1pXQ2tvdmVfdWpYTXUzVFE?oc=5"
-  },
-  {
     "id": "news-feed-27f032e385",
     "topic": "AI 코딩 도구",
     "tag": "통계",
@@ -115,6 +106,15 @@
     "date": "2026-12-22",
     "source": "조선일보",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYV9fSzZMODNKeGRaS19TRUJ0RjEzM1RuYTFKN3FPTGRvV3JLNnhQMHhMeWFPbTUxbURPTGhadFBjMEd1Yko4dVVjbTBuTmliSm9PMmlHUlVTMERIVXE3NmQ5eEduNkxrYU5SeGlnQUFXQWRQOWh3cEZBUW4wR2ZGTWg0TQ?oc=5"
+  },
+  {
+    "id": "news-feed-e4db765327",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "슈퍼코더, 네오플 채용연계형 인턴십에 AI 면접 솔루션 공급",
+    "date": "2026-12-22",
+    "source": "한스경제",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qNzlncUlRQUpIcXdCdUE0VVVDQzhxT0ZxWllOazRwN1dFM2ZTb2xrTlBhenBzTEpRZFc3bHdnelB2R2tIc0czWlVsQ2MtWWNHdVhzTjVWRG9ZOURycXpXNkVVMXFocDhYR2Nz0gFvQVVfeXFMTTlnb2k0ZmYyZWZQaG1tMHBFb0p2b2RvSnN6VnVxTU5vNVExNjhDU1k2N0ZlVGtxX1JCYzV4TWViZDdZdWFzVkRac0E4MEdTNHJnZnZGbldHeTEteHdrMV9hOE9JckZmTFBPdHRDZGhJ?oc=5"
   },
   {
     "id": "news-feed-28d968d7b7",
