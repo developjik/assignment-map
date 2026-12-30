@@ -1,30 +1,39 @@
 [
   {
-    "id": "news-feed-44ffa778eb",
+    "id": "news-feed-b4665262c4",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "서울시 공무원 채용, AI 면접·집단토론 도입한다고? 필기 중심 구조 바뀌는 이유 🏛️",
+    "date": "2026-12-30",
+    "source": "뉴닉",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MUzRHRGY5MVpWOVcwVTZUSXF3enItUDl0c2ZESE1Pamw4czlVODg2VmdlZzBNeGxBUDFvYmFVNXlVOWhvRm1KY2k5dzc4alJRMUNv?oc=5"
+  },
+  {
+    "id": "news-feed-26a62e8272",
+    "topic": "AI 공모전",
+    "tag": "업계",
+    "content": "박윤진 에이아이파크 부대표, 조달청 AI 공모전 영상 부문 최우수상",
+    "date": "2026-12-30",
+    "source": "쿠키뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44QnNRM05jNGZSSUNud2pHNXJ2ZWtiSXoyY2MzaDBQQUpJRWdVem5FbFItcjZMV3NGb09FLUF2ei1SLWVyR0ZkN1dfQ1JjUUxuRG5xWTk0Y19ZLTlKbmtVU3pXOA?oc=5"
+  },
+  {
+    "id": "news-feed-719fdaadc6",
     "topic": "AI 경진대회",
     "tag": "정책",
-    "content": "동원그룹, AI 경진대회 개최… 물류 효율화 과제 우승",
+    "content": "동원그룹, 사내 AI 경진대회 개최...AI 직원 200여명 채용·업무 35만 시간 절감 - https://www.moneystorm.kr/",
     "date": "2026-12-30",
-    "source": "Chosunbiz",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcWdXX1FTWGxDdkh3S2ItbXZ4bGdpdHRzUUZ5Y3pxZU9sRWpuVnlDcFlCVDZYdkNGbTNVc09JeXA1Skh0b0NiX1lfODJUNDdpNnY4WWVrWGM4Y05Jc2FHWEFhMFpwSzFXR1g3clRqdjFJLVA5WVVjeUxaYjZCQmd1c25OcklNd9IBmgFBVV95cUxOaUxIMW9VdWZCNHlTTDlfaXdsZmh6bjdEZEJ2TWR2UDhRZ25kWW8zUjdjQW9IajFxS2JWRzloOFhNcExJOXV3X3JKcGQ0TUUzN1V2V2JLLXRDNjRiOFBMTXM4N2hod1FHWUI3SVFWeXMzSS1Qd3AwMHo2cWdMaTNkUGhETm11ekVUVk1KV3BUNExlODZ2Sk4xdHV3?oc=5"
+    "source": "구글뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DbklQdVFmSHoxX0E2WkNRUmw0STQ0c2VSWEdzQ3h0ck1nd3dqTjBiVDIxRUZYMjRXdklXcnNQRWVmTGZ0WGlqNUVkLTM4bU85SE40dVMyY25iTGJTdzZvckpQb2NOUklnODJr?oc=5"
   },
   {
-    "id": "news-feed-ed67455bdb",
+    "id": "news-feed-ec3fa733a3",
     "topic": "AI 과제 전형",
     "tag": "정책",
-    "content": "에스이노베이션스, AMR 넘어 휴머노이드까지… 116억 원 규모 AI 과제 참여로 'SynK' 영역 확장",
-    "date": "2026-12-29",
-    "source": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WVFdvUHdHSXFlQm13SjRHNC1zRVVHVnhrTXNUTUhRYWRYRVcxVFh4MXM4TnNnNlRnVGI3aTZsdENwaWJVbTRTdkJPM3RaQQ?oc=5"
-  },
-  {
-    "id": "news-feed-8dfc7a50c0",
-    "topic": "삼성",
-    "tag": "업계",
-    "content": "로봇 팔 제어부터 AI 코딩까지…삼성 'SSAFY' 취업 등용문으로",
-    "date": "2026-12-29",
-    "source": "머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UZ3NGdnFLbl81ZUoxV2xJenZPOUxXSVJLSGFGZEhfa1VxX0tQcGo1Z3JoTEMtQlNIMEZzWnc0N2lsNGVXdWM2aDNjWXREQ2Q1cTc4dFIyTFJNaVdJaXZBemtLcEtQSWE1R25Bb9IBckFVX3lxTFB3bFdaY3YxRE9ERktQbnlpb0NfcWEtYTloVFZUSjBaYzZhUzRrYzNtMTFyREJndzNZMnJKSDVSOHAyT0RwZVBQTjJKeHNIcHhISWQ5U1NlX0Z6cERKbVNfelllYTdiODQ0NHg1N1JBTGdRZw?oc=5"
+    "content": "한화시스템, 233억원 규모 ‘LLM 자율전투 AI’ 과제 맡아…2030년 5월까지 개발",
+    "date": "2026-12-30",
+    "source": "한국데이터경제신문",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WVmVXd2F4d3FXeVppUmJpdG9wd1BITUxCS2cwVGR2bFVJUWZqWjVCX296TWpZYXBWeHRZYUEzdUQwTTFKWkNGS2tILVh6TXd4N2pVSFJIc2EtTnVNVGtfdS1fc0xsd3hXcmZQX3VOZXTSAXRBVV95cUxNakd2UkI5TDlHZl9fNHFTaF9LMXJUbU1rNE00Q1ktR1UzOFlSYk1CTWVLQ1dVdkNNMi1hQl9YYk1yS2VTRHdDWlhrSjh1NXROR0tOTXVlYzlvU0E3LU9NcUhMOFY5ZnVTQzlub1NUZDdUa1FGUA?oc=5"
   },
   {
     "id": "news-feed-6d1d724b10",
@@ -81,24 +90,6 @@
     "url": "https://www.cio.com/article/4263241/what-it-leaders-should-know-about-open-weight-ai-models.html"
   },
   {
-    "id": "news-feed-e92bf332dd",
-    "topic": "AI 채용",
-    "tag": "정책",
-    "content": "공공기관 AI 채용 확산…알고리즘 편향 방지 과제",
-    "date": "2026-12-24",
-    "source": "포쓰저널",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTeGFyLUxLN2V5MzNHdVhaLWFsR1paa0lnQktmNUJxSlRDaU82UGxDbWYxbkpWQWpHd3lLUG9ZdXNWMEVDZ05QUFJ0WGlpbHVGLVNkaTM5bGdaRTVUbmZSUmRlNFQ?oc=5"
-  },
-  {
-    "id": "news-feed-10b0acc79c",
-    "topic": "바이브코딩",
-    "tag": "업계",
-    "content": "대구 수성구, 공무원 AI 경진대회 개최…바이브코딩으로 행정혁신 추진",
-    "date": "2026-12-24",
-    "source": "여성종합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ieDB2VG9vd21RTnlBeUhxTEM0RzBPbG9NeE4wWlE2Z1FISzJkd3pldURHTVAyMjdDT2dOdE5US3JEZC1lOWZkLW9TY242emlqUHc4WUNSU0MzSlVSZXBldWZQOVJ1ZUxkQi1qdnI5SQ?oc=5"
-  },
-  {
     "id": "news-feed-27f032e385",
     "topic": "AI 코딩 도구",
     "tag": "통계",
@@ -108,13 +99,13 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYV9fSzZMODNKeGRaS19TRUJ0RjEzM1RuYTFKN3FPTGRvV3JLNnhQMHhMeWFPbTUxbURPTGhadFBjMEd1Yko4dVVjbTBuTmliSm9PMmlHUlVTMERIVXE3NmQ5eEduNkxrYU5SeGlnQUFXQWRQOWh3cEZBUW4wR2ZGTWg0TQ?oc=5"
   },
   {
-    "id": "news-feed-e4db765327",
-    "topic": "AI 면접",
-    "tag": "정책",
-    "content": "슈퍼코더, 네오플 채용연계형 인턴십에 AI 면접 솔루션 공급",
+    "id": "news-feed-99955db9a8",
+    "topic": "AI 코딩 도구",
+    "tag": "통계",
+    "content": "AI 코딩 도구 도입 기업, 신입 개발자 채용 40% 줄었다",
     "date": "2026-12-22",
-    "source": "한스경제",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qNzlncUlRQUpIcXdCdUE0VVVDQzhxT0ZxWllOazRwN1dFM2ZTb2xrTlBhenBzTEpRZFc3bHdnelB2R2tIc0czWlVsQ2MtWWNHdVhzTjVWRG9ZOURycXpXNkVVMXFocDhYR2Nz0gFvQVVfeXFMTTlnb2k0ZmYyZWZQaG1tMHBFb0p2b2RvSnN6VnVxTU5vNVExNjhDU1k2N0ZlVGtxX1JCYzV4TWViZDdZdWFzVkRac0E4MEdTNHJnZnZGbldHeTEteHdrMV9hOE9JckZmTFBPdHRDZGhJ?oc=5"
+    "source": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDNRSng3VndFaC1kaFZIR0VsU0FKdnZkRzgtVjRlU1RBb3pwVVd6anBWc09FYU1oejNOU2FXMlJ0V3lTblpVcmo5N05XTzNsWjJaWEppWHpEVUtqcVhQdm1iaVl2RDVSeU9iVWJzQzRfNy1mU2t2dFo5RWVqTHdwMDVB0gGWAUFVX3lxTE1aTW1SeVBLdWMxcFUxSDJ5NGdWblVwQjdjVXRNVW5LWlpoQl9qQ0RFdmJiSHNabjdLWUNEN3BnbnZkNUFqLV82b0xqcHJBWkZaNElXNjBBVXo5QVQ2cFdxRGQ2VUVwaWQ0ZEZhd1d2d29GbzF1S3MzX21HalQ4Q1l6NFRhZ2pVbVh6NlNWRDlmb1NDTkFLUQ?oc=5"
   },
   {
     "id": "news-feed-28d968d7b7",
@@ -124,6 +115,15 @@
     "date": "2026-12-22",
     "source": "OpenAI",
     "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+  },
+  {
+    "id": "news-feed-41d98444de",
+    "topic": "AI 면접",
+    "tag": "정책",
+    "content": "슈퍼코더, 네오플 채용연계형 인턴십 '네오플레이어'에 AI 면접 솔루션 공급",
+    "date": "2026-12-22",
+    "source": "매드클럽",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rNl9DSGRGQkhyaGlCMmE0VUVmYVpOZXEzUlFBX0xqTGg4TzY0eUFRTndncjhSUFl3RVhVSVRFUVdEcTVoSkx6emhZS1RmSVM5VmZndm9CQk5IVmlqMDhOVW1mcnlMVGV0a0HSAW5BVV95cUxPR1dJejVuaWxOTTNyVktWWXZPdVZZV1lGaEs2WGJOX2hDbEtVamczQXRZNFBvZUZaR1dxQVVqY2pVSkZIa0RTX0RBR3lfb28yclJPQWdhTUhnYU55U1RTZEFnaXMyMUJKNWJma1VMZw?oc=5"
   },
   {
     "id": "news-lead-20261215-eastarjet-ai-assignment",
