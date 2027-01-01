@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-01",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 2400 ix / 160p · live≤p122",
+    "devpost": "ok 32 / 5p",
+    "daker": "ok 25",
+    "kaggle": "ok 23",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 11,
+    "devpost": 1,
+    "daker": 0,
+    "kaggle": 1,
+    "hn": 0
+  },
+  "total_candidates": 13,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 113187,
+        "title": "[광주 신세계안과] 제48회 빛창공모전 봄편 공모",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113187",
+        "dday": "D-41",
+        "badge": "접수중",
+        "organ": "신세계안과"
+      },
+      {
+        "ix": 113186,
+        "title": "2027년 제12대 금천구 청소년의회 대학생 보좌관 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113186",
+        "dday": "D-20",
+        "badge": "접수중",
+        "organ": "금천구"
+      },
+      {
+        "ix": 113184,
+        "title": "2027 대구광역시청소년수련원 청소년봉사단 또바기 10기 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113184",
+        "dday": "D-59",
+        "badge": "접수중",
+        "organ": "대구광역시청소년수련원너"
+      },
+      {
+        "ix": 113183,
+        "title": "제1회 PICK 쇼츠 어워즈",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113183",
+        "dday": "D-59",
+        "badge": "접수중",
+        "organ": "픽엔터테인먼트"
+      },
+      {
+        "ix": 113182,
+        "title": "COSRX 가나디 팝업 체험단 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113182",
+        "dday": "D-8",
+        "badge": "마감임박",
+        "organ": "코스알엑스"
+      },
+      {
+        "ix": 113180,
+        "title": "[피자먹다] 생성형 AI 영상 공모전 - 1인 피자 과거시험",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113180",
+        "dday": "D-31",
+        "badge": "접수중",
+        "organ": "(주)피자이노베이션 (피자먹다)"
+      },
+      {
+        "ix": 113149,
+        "title": "홈앤쇼핑 2027 중소기업 상품 오픈소싱",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113149",
+        "dday": "D-24",
+        "badge": "접수예정",
+        "organ": "홈앤쇼핑"
+      },
+      {
+        "ix": 113148,
+        "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113148",
+        "dday": "D-22",
+        "badge": "접수중",
+        "organ": "키움증권"
+      },
+      {
+        "ix": 113147,
+        "title": "제10회 ZA 문학 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113147",
+        "dday": "D-59",
+        "badge": "접수중",
+        "organ": "민음인"
+      },
+      {
+        "ix": 113142,
+        "title": "한국NGO신문 창사 25주년 기념, 2027년 제11회 신춘문예 시(詩) 공모",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113142",
+        "dday": "D-29",
+        "badge": "접수예정",
+        "organ": "한국NGO신문"
+      },
+      {
+        "ix": 113141,
+        "title": "제1회 송송책방 페이지 만화 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113141",
+        "dday": "D-45",
+        "badge": "접수중",
+        "organ": "송송책방"
+      }
+    ],
+    "devpost": [
+      {
+        "id": 27097,
+        "title": "evensonarisnord",
+        "url": "https://evensonarisnord.devpost.com/",
+        "period": "Dec 31, 2026",
+        "prize": "$<span data-currency-value>150</span>",
+        "org": "HoustonHacks2026",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [
+      {
+        "ref": "https://www.kaggle.com/competitions/playground-predict-rental-price",
+        "title": "Predict Rental Price",
+        "url": "https://www.kaggle.com/competitions/playground-predict-rental-price",
+        "category": "Playground"
+      }
+    ],
+    "hn": []
+  }
+}
