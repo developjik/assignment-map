@@ -765,3 +765,49 @@ test('cadence: 접수 마감은 지났지만 제출 마감이 남은 열린 이�
   assert.equal(byId.get('ev:done').check_cadence, 'archive_candidate', '마감이 전부 지났을 때만 보관 후보');
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test('dedupe: 같은 플랫폼에서 동시에 열려 있는 부분집합 제목 공고는 병합하지 않는다 — 재등록(구행이 새 행 등장 ±3일 내 종결)만 병합 (당근 Greenhouse 2027-01-02 오탐)', () => {
+  const row = (over) => ({ company: '당근마켓(당근)', status: 'open', ai_policy: 'unspecified', evidence: [{ quote: '근거', field: 'assignment' }], history: [], ...over });
+  // (a) 동시 오픈·다른 job id — 다른 자리 (당근 로컬 잡스 vs 레슨/과외 팀)
+  const a = [
+    row({ id: 'daangn:1', title: 'Software Engineer, Frontend - 로컬 잡스', url: 'https://job-boards.greenhouse.io/daangn/jobs/1', first_seen: '2027-01-02' }),
+    row({ id: 'daangn:2', title: 'Software Engineer, Frontend - 로컬 잡스 (레슨/과외)', url: 'https://job-boards.greenhouse.io/daangn/jobs/2', first_seen: '2027-01-02' }),
+  ];
+  dedupePostings(a);
+  assert.ok(a.every((p) => !p.merged_into && !p.duplicates), '서로 다른 자리는 각자 노출');
+  // (b) 재등록 — 구행이 새 행 등장 다음날 닫힘(종결 실측 지연 1일 흡수)
+  const b = [
+    row({ id: 'jobkorea:100', title: '디자인팀 팀장급', url: 'https://example.com/100', first_seen: '2026-11-07', status: 'closed', history: [{ date: '2026-12-09', event: 'status_changed', from: 'open', to: 'closed' }] }),
+    row({ id: 'jobkorea:200', title: '디자인팀 팀장급', url: 'https://example.com/200', first_seen: '2026-12-08' }),
+  ];
+  dedupePostings(b);
+  assert.equal(b.find((p) => p.id === 'jobkorea:100').merged_into, 'jobkorea:200', '재등록은 병합');
+  // (c) 새 행 등장 10일 뒤에 닫힌 구행 — 그동안 함께 열려 있었으므로 다른 자리
+  const c = [
+    row({ id: 'jobkorea:300', title: '백엔드 개발자', url: 'https://example.com/300', first_seen: '2026-12-01', status: 'closed', history: [{ date: '2026-12-20', event: 'status_changed', from: 'open', to: 'closed' }] }),
+    row({ id: 'jobkorea:400', title: '백엔드 개발자 (플랫폼)', url: 'https://example.com/400', first_seen: '2026-12-10' }),
+  ];
+  dedupePostings(c);
+  assert.ok(c.every((p) => !p.merged_into && !p.duplicates), '10일 동안 함께 열려 있었으면 다른 자리');
+  // (d) 교차 소스 이중 게재 — 동시 오픈이 정상이므로 기존대로 병합
+  const d = [
+    row({ id: 'wanted:wd1', company: '한카', title: '플랫폼 개발자', url: 'https://example.com/wd1', first_seen: '2026-12-01' }),
+    row({ id: 'jobkorea:500', company: '한카', title: '플랫폼 개발자 (사전과제)', url: 'https://example.com/500', first_seen: '2026-12-05' }),
+  ];
+  dedupePostings(d);
+  assert.ok(d.some((p) => p.duplicates?.length === 1), '교차 소스 이중 게재는 병합 유지');
+  // (e) 같은 플랫폼·동시 오픈이어도 토큰이 완전히 같으면('재공고' 표기만 차이) 이중 게재 → 병합
+  const e = [
+    row({ id: 'jobkorea:600', company: '엔씨소프트(NC)', title: '[NC][AION2] 빌드 관리 PM 모집', url: 'https://example.com/600', first_seen: '2026-12-19' }),
+    row({ id: 'jobkorea:601', company: '엔씨소프트(NC)', title: '[NC][AION2] 빌드 관리 PM 모집 (재공고)', url: 'https://example.com/601', first_seen: '2026-12-19' }),
+  ];
+  dedupePostings(e);
+  assert.ok(e.some((p) => p.duplicates?.length === 1), '토큰이 같은 이중 게재는 병합');
+  // (f) 정규직과 [계약직] 은 토큰이 다르다('계약직') — 동시 오픈이면 고용형태가 다른 별건으로 각자 노출
+  const f = [
+    row({ id: 'jobkorea:610', company: '엔씨소프트(NC)', title: '[NC][AION2] 빌드 관리 PM 모집', url: 'https://example.com/610', first_seen: '2026-12-19' }),
+    row({ id: 'jobkorea:611', company: '엔씨소프트(NC)', title: '[NC][계약직][AION2] 빌드 관리 PM 모집', url: 'https://example.com/611', first_seen: '2026-12-19' }),
+  ];
+  dedupePostings(f);
+  assert.ok(f.every((p) => !p.merged_into && !p.duplicates), '고용형태가 다른 동시 공고는 각자 노출');
+});

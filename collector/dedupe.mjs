@@ -75,10 +75,32 @@ const sameUrl = (a, b) => {
   return !!ca && ca === cb && isDetailUrl(ca);
 };
 
+// 같은 플랫폼(한 ATS 보드)에서 동시에 열려 있는 두 공고는 서로 다른 자리다 — 제목 토큰이 부분집합이어도
+// 병합하지 않는다(2027-01-02 당근 Greenhouse 오탐: 'Software Engineer, Frontend - 로컬 잡스' 와
+// '…(레슨/과외)' 는 다른 팀·job id·URL 인데 병합돼 화면에서 사라졌다). 같은 플랫폼의 재등록은 구행이
+// 새 행 등장 전후로 곧 닫히므로(잡코리아 gno 교체: 당일~익일) '구행 종결일 − 새 행 등장일 ≤ 3일' 을
+// 재등록으로 본다 — 3일은 종결 실측 지연(하루 늦게 404 확인)을 흡수하는 여유. 교차 소스 이중 게재
+// (wanted↔jobkorea 등)는 동시에 열려 있는 게 정상이므로 기존대로 병합한다.
+const closedDateOf = (r) => (r.history || []).find((h) => h.event === 'status_changed' && (h.to === 'closed' || h.to === 'gone'))?.date || '';
+const platformPrefixOf = (id) => String(id || '').split(':')[0];
+const distinctConcurrent = (a, b) => {
+  const pa = platformPrefixOf(a.id);
+  if (!pa || pa !== platformPrefixOf(b.id)) return false;
+  const [oldR, newR] = (a.first_seen || '') <= (b.first_seen || '') ? [a, b] : [b, a];
+  const c = closedDateOf(oldR);
+  if (!c) return oldR.status === 'open' || oldR.status === 'upcoming';   // 닫힌 적 없고 열려 있으면 동시 오픈
+  return Math.round((new Date(c) - new Date(newR.first_seen)) / DAY_MS) > 3;
+};
+const sameTokensExactly = (a, b) => a.length === b.length && a.every((t) => b.includes(t));
 const samePosting = (a, b) => {
   if (sameUrl(a, b)) return true;
   const ck = companyKey(a);
-  return !!ck && ck === companyKey(b) && sameTokens(titleTokens(a), titleTokens(b));
+  const ta = titleTokens(a), tb = titleTokens(b);
+  if (!ck || ck !== companyKey(b) || !sameTokens(ta, tb)) return false;
+  // 토큰이 완전히 같으면 같은 공고의 이중 게재(잡코리아 재공고·[계약직] 표기 차이)라 동시 오픈이어도 병합.
+  // 부분집합일 때만 갈린다: 접미사가 팀·레벨처럼 실제 차이(당근 '…- 로컬 잡스' vs '…(레슨/과외)')면別 자리.
+  if (sameTokensExactly(ta, tb)) return true;
+  return !distinctConcurrent(a, b);
 };
 const sameEvent = (a, b) => {
   if (sameUrl(a, b)) return true;
