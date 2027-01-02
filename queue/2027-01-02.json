@@ -1,0 +1,199 @@
+{
+  "date": "2027-01-02",
+  "generated_by": "collector/coldscan.mjs (fetch-candidates.yml)",
+  "statuses": {
+    "wevity": "ok 2400 ix / 160p · live≤p123",
+    "devpost": "ok 35 / 5p",
+    "daker": "ok 25",
+    "kaggle": "ok 23",
+    "hn": "ok thread 50716606"
+  },
+  "counts": {
+    "wevity": 18,
+    "devpost": 3,
+    "daker": 0,
+    "kaggle": 0,
+    "hn": 0
+  },
+  "total_candidates": 21,
+  "candidates": {
+    "wevity": [
+      {
+        "ix": 113191,
+        "title": "제1회 AI 아트시티 경연 - AI 음악, 그림, 영상, 실사 이미지 공모",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113191",
+        "dday": "D-58",
+        "badge": "접수중",
+        "organ": "AI 아트시티 (개인 운영)"
+      },
+      {
+        "ix": 113190,
+        "title": "2027 한국식품연구원 대학생 서포터즈 푸디 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113190",
+        "dday": "D-13",
+        "badge": "접수중",
+        "organ": "한국식품연구원"
+      },
+      {
+        "ix": 113189,
+        "title": "2027년 밀양시 SNS 알리미 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113189",
+        "dday": "D-7",
+        "badge": "마감임박",
+        "organ": "밀양시"
+      },
+      {
+        "ix": 113188,
+        "title": "크라운제과 서포터즈 14기 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113188",
+        "dday": "D-6",
+        "badge": "마감임박",
+        "organ": "크라운제과"
+      },
+      {
+        "ix": 113185,
+        "title": "2027년 한샘 공식 앰버서더 한샘홈크루 Lite 대모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113185",
+        "dday": "D-4",
+        "badge": "마감임박",
+        "organ": "한샘"
+      },
+      {
+        "ix": 113181,
+        "title": "2027년 성남시 SNS 기자단 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113181",
+        "dday": "D-4",
+        "badge": "마감임박",
+        "organ": "성남시"
+      },
+      {
+        "ix": 113179,
+        "title": "제2기 중랑 동행 서포터즈 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113179",
+        "dday": "D-11",
+        "badge": "접수예정",
+        "organ": "서울특별시 중랑구"
+      },
+      {
+        "ix": 113176,
+        "title": "2027 과천시 SNS시민기자단 공개모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113176",
+        "dday": "D-14",
+        "badge": "접수예정",
+        "organ": "과천시"
+      },
+      {
+        "ix": 113175,
+        "title": "[국무조정실] 청년영향평가 협의체 청년위원 공개모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113175",
+        "dday": "D-4",
+        "badge": "마감임박",
+        "organ": "국무조정실"
+      },
+      {
+        "ix": 113172,
+        "title": "[국무조정실] 청년정책 체감도 평가 협의체 청년위원 공개모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113172",
+        "dday": "D-4",
+        "badge": "마감임박",
+        "organ": "국무조정실"
+      },
+      {
+        "ix": 113171,
+        "title": "제3기 문화체육관광부 2030청년자문단 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113171",
+        "dday": "D-7",
+        "badge": "마감임박",
+        "organ": "문화체육관광부"
+      },
+      {
+        "ix": 113168,
+        "title": "[전남광주통합특별시 북구청] 북구 SNS 서포터즈 8기 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113168",
+        "dday": "D-6",
+        "badge": "마감임박",
+        "organ": "전남광주통합특별시 북구청"
+      },
+      {
+        "ix": 113167,
+        "title": "2027년 국립부산국악원 공연평가 모니터링단 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113167",
+        "dday": "D-4",
+        "badge": "마감임박",
+        "organ": "국립부산국악원"
+      },
+      {
+        "ix": 113164,
+        "title": "2027년 군포시청소년수련관 자치기구 청소년 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113164",
+        "dday": "D-10",
+        "badge": "접수중",
+        "organ": "군포시청소년수련관"
+      },
+      {
+        "ix": 113163,
+        "title": "2027 구미관광크리에이터 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113163",
+        "dday": "D-7",
+        "badge": "마감임박",
+        "organ": "구미시"
+      },
+      {
+        "ix": 113162,
+        "title": "전남광주통합특별시 도시브랜드 콘텐츠 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113162",
+        "dday": "D-16",
+        "badge": "접수중",
+        "organ": "전남대학교 전남광주인문사회연구원 로컬리티상생연구소"
+      },
+      {
+        "ix": 113155,
+        "title": "PKNU 미디어월 영상 공모전",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113155",
+        "dday": "D-16",
+        "badge": "접수중",
+        "organ": "국립부경대학교"
+      },
+      {
+        "ix": 113150,
+        "title": "제26기(2027년) 파주시 청소년참여위원회 위원 모집",
+        "url": "https://wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113150",
+        "dday": "D-10",
+        "badge": "접수중",
+        "organ": "파주시"
+      }
+    ],
+    "devpost": [
+      {
+        "id": 32209,
+        "title": "JanHacks™ 2027",
+        "url": "https://janhacks-2027.devpost.com/",
+        "period": "Jan 01 - Mar 01, 2027",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "JanHacks",
+        "invite_only": false
+      },
+      {
+        "id": 32031,
+        "title": "Steel City Codes Healthcare Hackathon",
+        "url": "https://scc-healthcare-hackathon.devpost.com/",
+        "period": "Jan 01 - 15, 2027",
+        "prize": "$<span data-currency-value>680</span>",
+        "org": "Steel City Codes",
+        "invite_only": false
+      },
+      {
+        "id": 32237,
+        "title": "New years goal hackothon",
+        "url": "https://thanksgiving-code.devpost.com/",
+        "period": "Jan 01 - 07, 2027",
+        "prize": "$<span data-currency-value>0</span>",
+        "org": "shrimat koti",
+        "invite_only": false
+      }
+    ],
+    "daker": [],
+    "kaggle": [],
+    "hn": []
+  }
+}
