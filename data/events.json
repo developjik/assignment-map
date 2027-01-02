@@ -19,7 +19,7 @@
     ],
     "source": "thinkyou",
     "first_seen": "2026-10-24",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "archive_candidate",
     "review": "confirmed",
     "history": [
@@ -485,7 +485,7 @@
     ],
     "source": "official",
     "first_seen": "2026-10-24",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "archive_candidate",
     "review": "confirmed",
     "history": [
@@ -1400,7 +1400,7 @@
     ],
     "source": "devpost",
     "first_seen": "2026-10-24",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "review": "confirmed",
     "history": [
@@ -4235,7 +4235,7 @@
     ],
     "source": "wevity",
     "first_seen": "2026-11-05",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "archive_candidate",
     "review": "auto",
     "history": [
@@ -4992,7 +4992,7 @@
     "source": "wevity",
     "review": "confirmed",
     "first_seen": "2026-11-12",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -5265,7 +5265,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -5891,7 +5891,7 @@
     "source": "devpost",
     "review": "confirmed",
     "first_seen": "2026-11-19",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -6068,22 +6068,28 @@
     "hiring_link": false,
     "apply_deadline": null,
     "submit_deadline": "2027-01-02",
-    "status": "open",
+    "status": "closed",
     "url": "https://innovart2027.devpost.com/",
     "evidence": [
-      "Devpost rules(2026-11-21): 'Eligibility: Open to participants of all ages and technical backgrounds' — 전 연령·전 세계 온라인 Hack Day, 제출 2026-08-23~2027-01-02"
+      "Devpost API 실측(2027-01-03 03:0x KST): open 리스트(39건) 이탈 + ended API p1-3 등재(id 31108 innovart2027.devpost.com)·upcoming 불포함 — 제출 마감 2027-01-02 경과 → closed(결과일 미명시)"
     ],
     "source": "devpost",
     "review": "confirmed",
     "note": "상금 없음, 참여형. 저우선순위",
     "first_seen": "2026-11-21",
-    "last_checked": "2027-01-02",
-    "check_cadence": "daily",
+    "last_checked": "2027-01-03",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-11-21",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2027-01-03",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -6108,7 +6114,7 @@
     "review": "confirmed",
     "note": "상금 없음, 참여형. 저우선순위",
     "first_seen": "2026-11-21",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6618,7 +6624,7 @@
     "review": "confirmed",
     "note": "queue/2026-11-24 coldscan kaggle 신규 후보 → 첫 kaggle 채택. kaggle 원장 기준선(11-22 흡수분)은 미판정 흡수 — Gemma 4 Developer Agent($75K·12-03) 등 기존 대회 큐 미노출, 채택 정책 오너 검토 과제",
     "first_seen": "2026-11-26",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6686,7 +6692,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 판정 2순위(오너 결정) — $400K 최대 상금",
     "first_seen": "2026-11-28",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -6791,7 +6797,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 데이터 분석 대회(빌드형·전지구)",
     "first_seen": "2026-11-28",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -6822,7 +6828,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — AI 게임 대결 주제",
     "first_seen": "2026-11-28",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -6853,7 +6859,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — LLM 주제",
     "first_seen": "2026-11-28",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -6884,7 +6890,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 최적화 대회(AI 테마 아님·전지구 판단 채택)",
     "first_seen": "2026-11-28",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6915,7 +6921,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 연례 산타 시리즈",
     "first_seen": "2026-11-28",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -6946,7 +6952,7 @@
     "review": "confirmed",
     "note": "kaggle 백필 — 장기 마감 Playground",
     "first_seen": "2026-11-28",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -7906,7 +7912,7 @@
     "review": "confirmed",
     "note": "T0 devpost open 리스트 원장 미관측 신규(12-01 coldscan 이후 진입) — Twilio 공식 Voice AI 해커톤",
     "first_seen": "2026-12-02",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -7929,22 +7935,28 @@
     "apply_deadline": null,
     "submit_deadline": "2027-01-01",
     "result_date": null,
-    "status": "open",
+    "status": "closed",
     "url": "https://www.kaggle.com/competitions/playground-series-s6e12",
     "evidence": [
-      "kaggle API(2026-12-02, kaggle_fetch 인증 스윕): Playground Series S6E12 \"Predicting Employee Attrition\" — deadline 2027-01-01, category Playground, reward 3 Swag, tags beginner·tabular·ROC AUC"
+      "kaggle API(kaggle_fetch 인증 스윕 2027-01-03, 23건·비 Getting Started 12건): 활성 리스트에서 playground-series-s6e12 부재(전일 01-02 런까지 잔존) — deadline 2027-01-01 23:59 UTC(01-02 08:59 KST) 경과 → closed. 후속 시즌 playground-predict-rental-price(02-01)는 01-02 채택 행 생존"
     ],
     "source": "kaggle",
     "review": "confirmed",
     "note": "queue coldscan 12-01 후보 채택 — s6e11 후속 시즌(11-03~12-01), s6e11과 동일 패턴 채택",
     "first_seen": "2026-12-02",
-    "last_checked": "2027-01-01",
-    "check_cadence": "archive_candidate",
+    "last_checked": "2027-01-03",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-12-02",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2027-01-03",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -8153,8 +8165,8 @@
       "Devpost API 실측(2027-01-02 03:0x KST): open 리스트 32134 'Dev Winter of Creativity · Dec 02, 2026 - Jan 02, 2027 · 1 day left · open_state=open' + 상세 브라우저(03:5x KST): '1 more day to deadline' · 'Deadline' · 'Online' · '7 non-cash prizes · 388 participants' — 12-31 마감에서 01-02로 17차 재연장(12-31 런 'about 4 hours left' 후) → submit_deadline 2027-01-02(미국 일자), 다음 런 종결 실측"
     ],
     "first_seen": "2026-12-03",
-    "last_checked": "2027-01-02",
-    "check_cadence": "daily",
+    "last_checked": "2027-01-03",
+    "check_cadence": "archive_candidate",
     "review": "auto",
     "history": [
       {
@@ -8303,7 +8315,7 @@
       "daker API 상세(2026-12-03, dacon-human-in-the-loop-2026): '[주제] AI를 활용한 대회 서비스 및 대회 운영 개선' · 'AI와 바이브코딩을 활용해 기획을 실제 결과물로 구현할 수 있는 인재를 찾기 위해 이번 해커톤을 개최합니다' · 1차 평가 'LLM AI 50% + 심사위원 50%' — AI 주제·AI 심사 · '기획·UX/UI·프로토타입 제작 역량을 바탕으로 데이콘 채용에 도전하고 싶은 분' — 채용 연계 · 접수마감 2027-01-04 · 최종 2027-01-29 · 총 상금 100만원 · 1인 팀만 참가 · eligibility anyone"
     ],
     "first_seen": "2026-12-03",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -8498,7 +8510,7 @@
     "review": "confirmed",
     "note": "12-05 devpost open 리스트 신규(60건 중) — 온라인 AI 에이전트 해커톤",
     "first_seen": "2026-12-05",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -9037,22 +9049,28 @@
     "apply_deadline": "2027-01-02",
     "submit_deadline": "2027-01-02",
     "result_date": null,
-    "status": "open",
+    "status": "closed",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112736",
     "evidence": [
-      "위비티 상세 실측(2026-12-05): '최신 AI 영상 제작 툴을 활용해 숏폼 콘텐츠를 제작 및 배포하며 실제 유저 유입과 전환 성과를 창출하는 실무 경험을 제공합니다' — '1차 마케팅 기계서 제출(20팀 선발) → AI 숏폼 비디오 제작 및 게시 → 실제 마케팅 성과에 따른 시상', 접수 2026-12-02 ~ 2027-01-02"
+      "위비티 상세 curl -L 재실측(2027-01-03, D+0): 접수기간 '2026-12-02 ~ 2027-01-02 D+0' 마감 · '■ 진행 방식: 1차 마케팅 기획서 제출(20팀 선발) → AI 숏폼 비디오 제작 및 게시 → 실제 마케팅 성과에 따른 시상' · '1차 예선(PDF 기획서 제출) 2027.01.09(토)' · '2차 본선(선발된 20개 팀 대상) 2027.01.16(토) ~ 2027.01.30(토)' — 발표(선정 결과) 일자 문구 없음 → 마감 후 결과 대기일 미명시 = closed(12-30 KVIC 선례)"
     ],
     "source": "wevity",
     "review": "confirmed",
     "note": "coldscan 위비티 gp 스윕 신규(ix 112736) — AI 영상 툴 활용 필수 글로벌 마케팅 챌린지",
     "first_seen": "2026-12-05",
-    "last_checked": "2027-01-02",
-    "check_cadence": "daily",
+    "last_checked": "2027-01-03",
+    "check_cadence": "none",
     "history": [
       {
         "date": "2026-12-05",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2027-01-03",
+        "event": "status_changed",
+        "from": "open",
+        "to": "closed"
       }
     ]
   },
@@ -9191,7 +9209,7 @@
     "source": "wevity",
     "note": "coldscan 후보 채택 — AI 영상 부문 존재, 소재 기업 섭외 동의서 필요",
     "first_seen": "2026-12-06",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "archive_candidate",
     "review": "auto",
     "history": [
@@ -9535,7 +9553,7 @@
     "first_seen": "2026-12-08",
     "check_cadence": "weekly",
     "review": "auto",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2026-12-08",
@@ -9755,7 +9773,7 @@
     "check_cadence": "archive_candidate",
     "review": "auto",
     "note": "coldscan 재생성 queue(12-08 잔여) — AI 캐릭터 활용이 선택 허용(ai_usage allowed)",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2026-12-09",
@@ -9793,7 +9811,7 @@
     "check_cadence": "weekly",
     "review": "auto",
     "note": "queue 재생성분(12-08) — Students only + All countries/territories = GIL 계열 채택 판정(캠퍼스/지역 제한 아님 — ZENprep·Hackstead 선례). AI try-on API 통합이 빌드 조건",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2026-12-09",
@@ -9832,7 +9850,7 @@
     "check_cadence": "weekly",
     "review": "auto",
     "note": "queue 잔여(12-08 재생성) kaggle 후보 + news.json 12-08 단서 일치 — Kaggle 자체 분류 Featured Hackathon, 5일 집중 과정형(free·certificate), 12-29 기준 2개월 여유",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2026-12-09",
@@ -9853,21 +9871,27 @@
     "hiring_link": false,
     "apply_deadline": "2027-01-02",
     "submit_deadline": "2027-01-02",
-    "result_date": null,
-    "status": "open",
+    "result_date": "2027-02-02",
+    "status": "judging",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112805",
     "evidence": [
-      "위비티 상세 실측(2026-12-10): 공모 주제 '천안시 AI 기본사회 실현을 위한 AI 활용 아이디어' · 심사준거 'AI가 문제해결 과정에서 실질적인 역할을 하는가?' · 접수 2026-12-08 ~ 2027-01-02 23:59(walla.my 접수) · 총 상금 1천만원 이하(1등 150만원) · 참가자격 전국 대학(원)생 · 공모 분야 AI복지·AI교육·AI안전/환경·AI생활/행정·AI건강/돌봄·기타(택 1)"
+      "위비티 상세 curl -L 재실측(2027-01-03, D+0): 접수기간 '2026-12-08 ~ 2027-01-02 D+0' 마감 · '선정 결과 발표 : 2027년 1월 11일(월)' · '최종 발표자료 제출 : 2027년 1월 30일(토)' · '본선 및 시상식 : 2027년 2월 2일(화)' · '공모전 시상내역 : 총상금 300만 원 상당' — 접수 마감 후 결과 대기 = judging(result_date 2027-02-02 본선·시상식, 1차 선정 발표 01-11)"
     ],
     "first_seen": "2026-12-10",
-    "last_checked": "2027-01-02",
-    "check_cadence": "daily",
+    "last_checked": "2027-01-03",
+    "check_cadence": "archive_candidate",
     "review": "auto",
     "history": [
       {
         "date": "2026-12-10",
         "event": "created",
         "status": "open"
+      },
+      {
+        "date": "2027-01-03",
+        "event": "status_changed",
+        "from": "open",
+        "to": "judging"
       }
     ],
     "source": ""
@@ -10201,7 +10225,7 @@
       "devpost 메인 실측(2026-12-11): Who can participate — Ages 14+ only, Students only, All countries/territories · Submission Dec 10, 2026 - Jan 10, 2027(Deadline Jan 10 11:45pm EST = KST 2027-01-11) · 소개 Build AI for investing and smarter financial decisions. Test ideas(AI가 빌드 대상 — required) · themes Beginner Friendly·Fintech·Machine Learning/AI"
     ],
     "first_seen": "2026-12-11",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "review": "auto",
     "history": [
@@ -10312,7 +10336,7 @@
     "check_cadence": "daily",
     "review": "auto",
     "note": "T2 drivendata 스윕 신규 2 — apply_deadline은 선택 마일스톤(중간 리뷰)일",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2026-12-12",
@@ -10872,8 +10896,8 @@
     ],
     "note": "queue/2026-12-14.json devpost 후보 채택 — 12-14 개시·1개월 진행",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
-    "check_cadence": "weekly",
+    "last_checked": "2027-01-03",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-12-15",
@@ -10904,7 +10928,7 @@
     ],
     "note": "개시 12-19 — 등록자 2,930명 대규모 학생 해커톤",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -10949,7 +10973,7 @@
     ],
     "note": "동일 주최 신규 에디션(종결 global-0024 대체 아님) — 개시 12-19",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -11045,7 +11069,7 @@
     ],
     "note": "개시 2027-01-01·90일 장기 대회",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11083,7 +11107,7 @@
     ],
     "note": "대학(원)생 한정·전 세계 온라인 — 개시 2027-01-20",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11115,7 +11139,7 @@
     ],
     "note": "인디애나 웨슬리언 대학 주최 전 세계 학생 온라인 해커톤 — 페이지 서술 품질 낮음(judging 기재 미완)",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11147,7 +11171,7 @@
     ],
     "note": "AI 트랙 3종 부문상 — 개시 2027-02-05",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11179,7 +11203,7 @@
     ],
     "note": "개시 2027-01-25",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11211,7 +11235,7 @@
     ],
     "note": "10대 학생 자원봉사 플랫폼 주최 — 개시 2027-01-27",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11243,7 +11267,7 @@
     ],
     "note": "UN 비영리 단체 인턴십 연계(hiring_link) — 개시 2027-01-26",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11275,7 +11299,7 @@
     ],
     "note": "참가 30명·비현금 소규모 — 개시 2027-02-14",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11307,7 +11331,7 @@
     ],
     "note": "개시 2027-03-01",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11339,7 +11363,7 @@
     ],
     "note": "DevNetwork 시리즈 — 2027-05-31 개시(5개월+ 원거리 upcoming). 동일 주최 DevNetwork [API+Cloud+AI] Hackathon 2027(2027-09)는 개시 9개월 전이라 추적 보류",
     "first_seen": "2026-12-15",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11409,7 +11433,7 @@
     ],
     "note": "devpost upcoming 미판정분 전수 상세 실측(12-16 — 페이지 상한 너머 96건 전수) 채택 — 1주일 온라인 AI 제품 빌드, 개시 1-15",
     "first_seen": "2026-12-16",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11479,7 +11503,7 @@
     ],
     "note": "고교 AI 동아리 주최이나 자격은 Ages 13+·Students only·전 국가(고교생 한정 아님) — 청소년 한정 미채택 5종과 구분해 채택",
     "first_seen": "2026-12-16",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -11531,7 +11555,7 @@
     ],
     "note": "1.0 에디션 미추적 — 2.0 신규 채택(인도 MSME 등록 주최·GeeksforGeeks 등 9 파트너). 등록자 1명·개시 4개월여 전이라 신뢰도 낮음 — 개시 전 재실측 대상",
     "first_seen": "2026-12-16",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11563,7 +11587,7 @@
     ],
     "note": "UCF 주최 온라인 데이터톤 — 본문·상금 구성 미기재(ai_usage unknown) → 개요 보강 시 재판정",
     "first_seen": "2026-12-16",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11595,7 +11619,7 @@
     ],
     "note": "MLH 주최 온라인 학생 해커톤 — 제목·한 줄 개요만 공개(ai_usage unknown) → 개요 보강 시 재판정",
     "first_seen": "2026-12-16",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -11658,7 +11682,7 @@
     "review": "confirmed",
     "note": "queue/2026-12-15 coldscan kaggle 신규 후보 → 채택. PetFinder.my 동물보호 후원 디지털 펀드레이징 시스템 구축(웹·앱·플러그인) — Writeup+공개 노트북+라이브 데모 링크 제출, 상금 5만달러",
     "first_seen": "2026-12-16",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -12096,7 +12120,7 @@
     ],
     "note": "Kaggle 신규 Featured(12-17 시작) — 유방암 진행 예측(PFS) ML 대회, Notebook 제출·인터넷 차단. API deadline 03-19보다 개요 Timeline Final Submission Deadline 03-18을 submit_deadline으로",
     "first_seen": "2026-12-19",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "review": "auto",
     "history": [
@@ -12193,7 +12217,7 @@
     "note": "devpost open 미추적 신규(id 32197, 12-18 개시·coldscan 큐 후보). 'Only specific countries/territories' 라벨이지만 공식 규칙 Eligible Countries(약 60개국)에 South Korea 명시 → 한국 빌더 참여 가능해 채택(특정국가 라벨 + 한국 포함 채택의 첫 사례 — 오너 확인 요청). Nebius AI Cloud/Token Factory로 돌아가는 AI 앱·에이전트 빌드 과제 required",
     "review": "auto",
     "first_seen": "2026-12-20",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -12263,7 +12287,7 @@
     "note": "Devpost open 미추적 신규(id 32430 · coldscan 큐 후보) — 스포츠 애널리틱스 오픈소스 데이터볼 5회, 학생 대상 무료, AI 규칙 미언급 → unknown",
     "review": "auto",
     "first_seen": "2026-12-21",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -12295,7 +12319,7 @@
     "note": "Devpost upcoming 미추적 신규(id 32340) — 핀테크 해커톤(Ripple 블록체인·TigerAI 등 스폰서 트랙), AI 트랙 포함 → allowed. 3주 내 개시",
     "review": "auto",
     "first_seen": "2026-12-21",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -12386,7 +12410,7 @@
     "note": "coldscan 큐 신규(ix 113011, 12-21 게시) — 대성쎌틱/히트에너지 2개 브랜드 과제(AI 영상광고·AI 숏폼)로 생성형 AI 제작 80% 이상 필수 → required. 1차 심사 2027-01-18~24 · 대중 평가 01-25~02-01(유튜브 공개 평가 반영) · 발표 02-05",
     "first_seen": "2026-12-22",
     "last_checked": "2027-01-01",
-    "check_cadence": "weekly",
+    "check_cadence": "daily",
     "history": [
       {
         "date": "2026-12-22",
@@ -12417,7 +12441,7 @@
     ],
     "note": "Devpost Learn 시리즈 Round 3 — 종결 행 global-0029(10월 라운드)가 쓰던 URL이 Round 3으로 교체됨(이전 라운드는 -10-26/-11-26 서브도메인으로 이동, 0029 url 정정). AR 앱을 AI 코딩 에이전트로 빌드(Lens Studio) → required. 12-22(현지) 제출 개시 예정 — 다음 런 open 전환 확인",
     "first_seen": "2026-12-22",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -12457,7 +12481,7 @@
     ],
     "note": "신규 발견(upcoming 리스트 id 32447, 기판정 없음) — 등록자 1명·상금 100달러의 소규모 24시간 온라인 해커톤, 2027-04-09~10(약 3.5개월 뒤). 학생 한정이면 All countries·Online 이면 채택 관례 적용. 종결은 open 리스트 이탈 + 상세 'This hackathon has ended'로 실측",
     "first_seen": "2026-12-23",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -12489,7 +12513,7 @@
     ],
     "note": "coldscan 위비티 gp 스윕 신규(ix 113064) — 브랜드 AI 굿즈 기획·제작 SNS 공모전(12-21~27 접수 6일·D-4), 12-28 발표",
     "first_seen": "2026-12-24",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "archive_candidate",
     "history": [
       {
@@ -12567,7 +12591,7 @@
     ],
     "note": "신규 발견(upcoming 리스트 id 32455, 기판정 없음) — 등록자 2명·상금 없음(비금전)의 소규모 온라인 해커톤, 2027-01-14~18(상세 기준). Ages 13+(고교·대학생) — 'Ages 13-18 only' 고교 한정 미채택과 구분. 종결은 open 리스트 이탈 + 상세 'This hackathon has ended'로 실측",
     "first_seen": "2026-12-24",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -12707,7 +12731,7 @@
     ],
     "note": "T2 drivendata 스윕 신규(competitions/317, 리스트 'active' — 기판정 없음). 대회 주제가 LLM 기반 RCT 결과 예측이라 required(Open division은 사람 전문가 판단도 허용). 라운드 3회(2027-03~11, 각 3개월) + final stretch 종료 2028-01-01~03-01 사이라 submit_deadline 2028-03-01·result_date 2028-03(월 단위 — R2 후보 ③ 관례). 연구 참여 초청('Research opportunities')·고성능 팀 논문 공동 집필 가능",
     "first_seen": "2026-12-26",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -12739,7 +12763,7 @@
     ],
     "note": "신규 발견(upcoming 리스트 id 32470, 기판정 없음 — 'VentureForge' grep 0) — GIL 주최 겨울방학 스타트업 챌린지, 2026-12-27~2027-01-03(8일)·등록자 6명·비현금 상금(Momen 크레딧). 내일 개시라 실질 참여 가능. 종결은 open 리스트 이탈 + 상세 'This hackathon has ended'로 실측",
     "first_seen": "2026-12-26",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -12779,7 +12803,7 @@
     ],
     "note": "신규 발견(upcoming 리스트 id 32468, 기판정 없음 — 'Playzy' grep 0) — 브라우저 게임 빌드 해커톤, 2027-01-29~02-04·등록자 6명·비현금 상금. 테마에 AI는 없으나 AI 도구 사용 명시 허용",
     "first_seen": "2026-12-26",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -12813,7 +12837,7 @@
     ],
     "note": "신규 발견(upcoming 리스트 id 32433, 기판정 없음 — 'VaultHacks' grep 0) — 초심자 온라인 해커톤, 2027-03-13~15·등록자 2명·비현금 상금(3개월 뒤라 9개월+ 원거리 보류 대상 아님)",
     "first_seen": "2026-12-26",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -12945,7 +12969,7 @@
     ],
     "note": "devpost upcoming 미판정 신규(id 32486) → 상세 실측 채택. 문제정보는 Unstop·WhatsApp(IST) 공개 예정 · 등록자 0(개시 전) · 증명서형 상금(저가치). 일정 세부(제출 마감·결과)는 개시 전 재공지 예정이므로 submit_deadline 2027-02-27(기간 종료일)·result_date 미정 — open 전환 시 재확인",
     "first_seen": "2026-12-29",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "weekly",
     "history": [
       {
@@ -13010,7 +13034,7 @@
     ],
     "note": "씽유 new 뱃지 발견 — AI 시대 디자인 강연 포럼(5연사+대담). AI 세미나·컨퍼런스 채택 선례(아키스케치 AI 시대 세미나·관광업 AX 세미나). 현장+온라인 생중계(hybrid), 참가비 미기재. 종결은 개최일 경과 후",
     "first_seen": "2026-12-30",
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -13075,7 +13099,7 @@
     ],
     "note": "devpost open 신규(id > 직전 최대 32486·Online·invite 아님) — 개방형 온라인 혁신 해커톤, 9트랙 중 AI 트랙 → ai_usage allowed(GIL 시리즈 선례: 트랙 AI 언급). 참가자 3명 소규모·현금 소액 상금. 결과일 미명시(온라인 발표 평가)",
     "first_seen": "2026-12-30",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "check_cadence": "daily",
     "history": [
       {
@@ -13109,7 +13133,7 @@
       "QuantHacks 규칙 페이지 브라우저 실측(2026-12-31 03:1x KST, quanthacks.devpost.com/rules): 'Third-party libraries, open-source resources, and AI-assisted development tools are permitted, provided their use is appropriately disclosed.' → ai_usage allowed · 'Quant Hacks will take place entirely online from January 10 to February 10, 2027.' · 'Competition Begins: January 10, 2027, at 12:00 AM PST · Submission Deadline: February 10, 2027, at 11:59 PM PST · Judging Period: February 11–17, 2027 · Winners Announced: February 18, 2027' · 'Quant Hacks is proud to partner with CodeCrafters to provide prizes to the three highest-ranking eligible teams.' · 지역 라벨 'All countries/territories, excluding standard exceptions'(한국 제외 아님 — v1.10 확인 결과 채택)"
     ],
     "note": "devpost upcoming 신규(id > 직전 최대 32495 · Online · invite 아님) — 학생 한정·전 세계·온라인 공개 해커톤(GIL·305 CodeFest 채택 관례). Python 트레이딩 봇 빌드+리서치 리포트 제출, AI 보조 개발 도구 허용(사용 공개 조건) → allowed. 13명 소규모·현금 $5,040. 심사 2/11~17·발표 2/18",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2026-12-31",
@@ -13202,7 +13226,7 @@
     "evidence": [
       "Devpost API 실측(2027-01-02 03:0x KST): open 리스트 32506 'Marina Winter STEM Challenge 2027 · Jan 01 - Mar 20, 2027 · 3 months left · Online'(전일 upcoming) — 해킹 시작 01-01 16:00 UTC(01-02 09:00 KST) 예정이었으나 API가 이미 open으로 전환 → open(submit_deadline 2027-03-20 유지)"
     ],
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2027-01-01",
@@ -13272,7 +13296,7 @@
       "kaggle API(2027-01-02, kaggle_fetch 인증 스윕 23건): \"Predict Rental Price\" — ref playground-predict-rental-price · deadline 2027-02-01 · category Playground · reward Swag · organization Kaggle · tags beginner·tabular·mcrmse — s6e12(12-02~01-01) 종료 직후 새로 열린 Playground 시즌, 추적 미매치 1건 = queue/2027-01-01.json kaggle 후보 1건"
     ],
     "note": "queue coldscan(01-01 Actions) 후보 채택 — s6e12 후속 Playground 시즌, s6e11·s6e12와 동일 패턴(ML 예측 대회 = ai_usage required). s6e12는 01-01 마감(UTC) → 01-02 08:59 KST 종료, 다음 런 종결 실측",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2027-01-02",
@@ -13304,7 +13328,7 @@
       "Devpost API 실측(2027-01-02 03:xx KST): upcoming 32493 'Swift Hacks · Jan 15 - Feb 07, 2027 · Online · Beginner Friendly · Web · Machine Learning/AI'(runs 전체 id grep 0회) + 상세 브라우저(04:0x KST): 'Submissions open soon · Jan 15 – Feb 7, 2027 · Online' · 'Ages 13+ only · Students only · All countries/territories, excluding standard exceptions' · 'Swift Hacks 1.0 is a global, online, student-led hackathon … Built to be 100% free and accessible to students anywhere in the world, Swift Hacks gives high school and university builders a space to turn bold ideas into working software, AI tools, or simulated hardware projects' · 'Hacking & Submissions Open: January 15, 2027 at 12:00 PM EST · Submission Deadline: January 31, 2027 at 11:59 PM EST · Judging Period: February 1 – 5, 2027 · Winners Announced: February 6, 2027' · 'Open globally to all current high school and university students. Team size: Solo or teams of 1–4 students.' · 3트랙(Open Innovation & Web/Mobile Apps · AI & Data for Good · Hardware & Embedded Simulation) — 전 세계 고교·대학생 온라인 빌드 해커톤(Marina 0143·로블록스 선례: AI 금지 없음·unknown) → 채택. 제출 마감 01-31 11:59 PM EST = 02-01 14:59 KST → submit_deadline 2027-02-01"
     ],
     "note": "학생 한정(고교+대학)은 청소년 한정 미채택과 구분되는 대학생 포함 채택 관례(GIL·Marina 선례). 상금 TBD(비현금)",
-    "last_checked": "2027-01-02",
+    "last_checked": "2027-01-03",
     "history": [
       {
         "date": "2027-01-02",
@@ -13342,6 +13366,39 @@
         "date": "2027-01-02",
         "event": "created",
         "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "global-0145",
+    "type": "hackathon",
+    "title": "Kestra Flow State — 인프라 자동화·데이터 파이프라인·AI 워크플로우 트랙",
+    "host": "Kestra Technologies",
+    "ai_usage": "allowed",
+    "format": "online",
+    "team": "개인/팀/조직(거주국 성년 개인·팀·법인)",
+    "prize": "$10,000 USD (데이터셋별 상금 카테고리 — Jaffle Shop·Kubernetes·자체/사내 데이터 + Weaviate 특별상)",
+    "hiring_link": false,
+    "apply_deadline": null,
+    "submit_deadline": "2027-02-16",
+    "result_date": "2027-03-10",
+    "status": "open",
+    "url": "https://kestraflowstate.devpost.com/",
+    "source": "devpost",
+    "review": "auto",
+    "first_seen": "2027-01-03",
+    "check_cadence": "weekly",
+    "evidence": [
+      "Devpost 상세 브라우저 실측(2027-01-03 03:2x KST, kestraflowstate.devpost.com): 'Create a complete, end-to-end automation use case built with Kestra in one of the following areas: infrastructure automation, data pipelines, or AI workflows.' · 'For 6 weeks, we're inviting developers, data engineers, platform teams and AI builders to use Kestra to build a complete, end-to-end automation in one of three tracks' · 'AI workflows: LLM pipelines, vector databases, agents, model orchestration, human-in-the-loop flows' · 'Deadline 2027년 2월 16일 @ 1:45pm GMT+9' · 'Online' · '$10,000 in cash' · 태그 'Databases DevOps Machine Learning/AI' — API open 리스트 id 32118('Jan 02 - Feb 15, 2027'), 미추적 open 중 미판정(judge=false) 상세 방문",
+      "공식 규칙(/rules 171KB, 2027-01-03): 'Registration and Submission Period: January 2, 2027 (9:00 am EST) – February 15, 2027 (11:45 pm EST)' · 'Judging Period: February 19, 2027 (9:00 am EST) – March 5, 2027 (5:00 pm EST)' · 'Winners Announced: On or around March 10, 2027 (4:00 pm EST)' · Eligibility 'The Hackathon IS open to: Individuals who are at least the age of majority where they reside …; Teams of Eligible Individuals; and Organizations' — 제외국 'Brazil, Quebec, Russia, Crimea, Cuba, Iran, and North Korea'(한국 제외 없음) · 제출물 = 'A public Pull Request to the Kestra Flow State GitHub repository'(Apache 2.0) + '#KestraFlowState' 소셜 포스트"
+    ],
+    "note": "3트랙 중 'AI Workflows' 트랙(LLM 파이프라인·벡터 DB·에이전트) 선택 가능 → ai_usage allowed(BeyondTomorrow 9트랙 중 AI 트랙 선례). 6주간 빌드·제출(PR)형 해커톤, 전 세계·온라인·무료. 마감은 사이트 KST 표기(02-16 13:45) 기준, 결과 03-10 예정.",
+    "last_checked": "2027-01-03",
+    "history": [
+      {
+        "date": "2027-01-03",
+        "event": "created",
+        "status": "open"
       }
     ]
   }
